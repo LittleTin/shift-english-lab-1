@@ -1,12 +1,12 @@
 # SHIFT 稽核驗收紀錄
 
-截至 2026-12-01。這是驗收紀錄，不替代 [SHIFT-SPEC.md](../SHIFT-SPEC.md)。公開網站核對基準為 `6327f8c00ebefd11b31aa28b6e2454379bcba0aa`；主頁載入的 `assets/app.js` SHA-256 為 `56fbaa11388ac25c7e872eef1e752a470679291b004eea0f8a072bd1676faa0c`。正式題庫仍是第 1～9 回；此稽核不驗收或發布下一回題庫。瀏覽器測試使用隔離的雲端 Chromium 和合成紀錄；F10 並行載入另外使用本機 headless Edge 的全新設定檔，以及業主專供測試的 Chrome。未使用正式帳號資料，不等同實體 iPhone、正式後端壓測，或完整無障礙認證。
+截至 2026-12-01。這是驗收紀錄，不替代 [SHIFT-SPEC.md](../SHIFT-SPEC.md)。公開網站核對基準為 `b0d73f45`（加入 CSP）；主頁載入的 `assets/app.js` 未變，SHA-256 仍為 `56fbaa11388ac25c7e872eef1e752a470679291b004eea0f8a072bd1676faa0c`。正式題庫仍是第 1～9 回；此稽核不驗收或發布下一回題庫。瀏覽器測試使用隔離的雲端 Chromium 和合成紀錄；F10 並行載入與 F5 CSP 另外使用本機 headless Edge／Chrome 的全新設定檔，以及業主專供測試的 Chrome。未使用正式帳號資料，不等同實體 iPhone、正式後端壓測，或完整無障礙認證。
 
 | 項目 | 實際驗收／處置 |
 | --- | --- |
 | F1–F2：儲存與多分頁 | 已修正儲存失敗與分頁衝突提示、備份還原先寫入再替換。用原生儲存失敗、同瀏覽器兩分頁及已登入的合成帳號驗證較舊分頁不覆蓋已存的選項。 |
 | F3：正式模考 | 已驗證分頁切換的正式聽力、分段緩衝、自然播完、完整五秒提示及 75 分鐘閱讀。閱讀交卷修正 `9709cf2` 不再被無關題庫擋住；必要原題無法驗證仍不寫入成績。 |
-| F4–F5：網域與內容安全政策 | 業主決定（2026-12-01）維持 `https://littletin.github.io/shift-english-lab-1/`，不改自訂網域或 DNS；同步設定只在這個網址啟用。`littletin.github.io` 根網址回應 404，但同一網域下是否有其他專案頁、是否不受信任，尚待業主確認。內容安全政策只在隔離 HTTP 預覽驗證獨立使用說明與語音試聽；未完成原支援的本機整包開啟驗收，不發布。 |
+| F4–F5：網域與內容安全政策 | 業主決定（2026-12-01）維持 `https://littletin.github.io/shift-english-lab-1/`，不改自訂網域或 DNS；同步設定只在這個網址啟用。`littletin.github.io` 根網址回應 404，但同一網域下是否有其他專案頁、是否不受信任，尚待業主確認。內容安全政策已發布（`b0d73f4`），4 個頁面都以 `<meta>` 宣告，使用說明與語音試聽改用外部腳本；先確認注入的 inline 腳本會被擋下並回報（偵測有效），再逐項核對，均沒有違規。本機 HTTP、本機整包 file://（Edge 與 Chrome）及正式站：練習與交卷、題解、聽力練習與正式聽力音訊、錯題／收藏／學習紀錄、匯出備份、匯入題包、Question Debug 與播放診斷、使用說明、語音試聽。本機合成服務：登入、同步、上傳、Sync Now 與登出。正式站：連到 Supabase 時 CSP 放行（回應 401，無金鑰），連到其他網域時在送出前就被擋下。業主的測試用 Chrome：首頁、聽力音訊載入、Supabase 連線、使用說明、語音試聽、Question Debug，console 沒有 CSP 訊息。`<meta>` 不支援 `frame-ancestors`，因此不宣稱具備防框架嵌入保護。 |
 | F6：已完成歷史同步 | 手動完整核對不再被背景增量吞掉（`704cfca`）。達批次上限可接續（`15987d8`）；相同紀錄不重寫本機（`802bb8c`）；已接續的批次再遇中斷，從最後已儲存頁面重試（`73bdea6`）。保留原定完整核對以補抓較晚出現的舊紀錄；不宣稱取消完整掃描或全面降低雲端流量。 |
 | F7：自助忘記密碼 | 不實作；既有登入後修改密碼與管理員協助不在此次新增範圍。 |
 | F8–F9：音訊計時與同步模組 | 共用片段的時間檢查只在需要時運作。帳號流程共用單一版本化同步模組；不改正式倍速、播放計畫或已鎖題組。 |
@@ -17,4 +17,4 @@
 | F19：釋出檢查 | 開發分支保存素材與新增回次的結構檢查，以及同步、交卷回歸測試；不是已啟用的遠端 CI。第 1～9 回已驗證 2,799 個參照指向 1,238 個有效素材路徑，結構檢查不取代逐檔播放。 |
 | F20–F21：架構與容量 | 不因重構建議更動部署或依賴。曾核對既有部署素材約 284.3 MB；後續每個候選版本依原門檻重新量測，不限制或清除既有作答資料。 |
 
-重新驗收時，先核對正式首頁連到的版本與 Git 中檔案雜湊。針對更新後的 `assets/app.js`，可從開發分支執行 `qa/formal/formal-reading-expiry-pack-scope.cjs`、`qa/supabase/manual-history-reconciliation.cjs`、`qa/supabase/durable-replay-cursor.cjs`、`qa/supabase/late-visibility.cjs` 及 `qa/formal/pack-loading.cjs`，各將待測應用程式檔案作為第一個參數。跑完自動檢查仍需以隔離瀏覽器驗證實際異常提示、儲存、重試及顯示結果。
+重新驗收時，先核對正式首頁連到的版本與 Git 中檔案雜湊。針對更新後的 `assets/app.js`，可從開發分支執行 `qa/formal/formal-reading-expiry-pack-scope.cjs`、`qa/supabase/manual-history-reconciliation.cjs`、`qa/supabase/durable-replay-cursor.cjs`、`qa/supabase/late-visibility.cjs` 及 `qa/formal/pack-loading.cjs`，各將待測應用程式檔案作為第一個參數；`qa/site/csp-pages.cjs` 則以網站根目錄作為第一個參數。跑完自動檢查仍需以隔離瀏覽器驗證實際異常提示、儲存、重試及顯示結果。
