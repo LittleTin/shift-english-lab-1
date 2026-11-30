@@ -1,0 +1,74 @@
+--- a/assets/app.js
++++ b/assets/app.js
+@@ -89,7 +89,7 @@ async function prepareResume(s){
+  if(state.active?.id!==s.id)throw new Error('The active test changed while its archive loaded.');
+  resumeEnv=next.packs.size?next:null;
+ }
+-let Q=new Map(),G=new Map(),loaded=new Set(),loading=new Map(),busy=false,activeTranscript=null,lastResult=null,reviewDetail=null,currentAudioGroup=null,currentQuestionStart=now();
++let Q=new Map(),G=new Map(),loaded=new Set(),loading=new Map(),packDownloads=new Map(),busy=false,activeTranscript=null,lastResult=null,reviewDetail=null,currentAudioGroup=null,currentQuestionStart=now();
+ let persistentError='';
+ let guestBackupApplying=false;
+ let leavePendingList=null;
+@@ -1125,32 +1125,50 @@ async function loadTest(id){
+   if(!p)throw new Error('Test pack not found: '+id);
+   registerPack(p);return;
+  }
++ const promise=downloadPack(t).then(p=>{
++  registerPack(p,true);
++  if(persistentError===packLoadMessage(t)){persistentError='';showPersistentError()}
++ });
++ loading.set(id,promise);try{await promise}finally{loading.delete(id);packDownloads.delete(id)}
++}
++// A download only fetches and runs the pack script; loadTest registers it.
++// Sharing downloads lets loadTests fetch packs in parallel without changing who registers them.
++function downloadPack(t){
++ if(packDownloads.has(t.id))return packDownloads.get(t.id);
+  const promise=new Promise((resolve,reject)=>{
+   const script=document.createElement('script');
+   script.src=t.path+(location.protocol==='file:'?'':'?v='+encodeURIComponent(catalog.assetRevision||catalog.version||VERSION));
+-  script.onload=()=>{try{
+-   const p=(window.SHIFT_PACKS||[]).find(p=>p.testId===id);
+-   if(!p)throw new Error('The test-pack file has no content');
+-   registerPack(p,true);
+-   if(persistentError===packLoadMessage(t)){persistentError='';showPersistentError()}
+-   resolve()
+-  }catch(e){reject(e)}};
++  script.onload=()=>{
++   const p=(window.SHIFT_PACKS||[]).find(p=>p.testId===t.id);
++   p?resolve(p):reject(new Error('The test-pack file has no content'));
++  };
+   script.onerror=()=>{script.remove();reject(new Error(packLoadMessage(t)))};
+   document.head.append(script)
+  });
+- loading.set(id,promise);try{await promise}finally{loading.delete(id)}
+-}
+-async function loadAllOfficial(){for(const t of catalog.tests)await loadTest(t.id)}
++ packDownloads.set(t.id,promise);
++ return promise;
++}
++// Request every missing pack at once, but register them in list order, so the question
++// order never depends on which download finishes first. A pack that fails does not stop
++// the others; the first failure in list order is reported once all have settled.
++async function loadTests(ids){
++ for(const id of ids){const t=officialEntry(id);if(t&&!officialPacks.has(id))downloadPack(t).catch(()=>{})}
++ let failure=null;
++ for(const id of ids){try{await loadTest(id)}catch(e){failure??=e}}
++ if(failure)throw failure;
++}
++async function loadAllOfficial(){await loadTests(catalog.tests.map(t=>t.id))}
+ async function installPackIndexes(){
+  Q=new Map();G=new Map();loaded=new Set();archivedIds.clear();officialPacks.clear();unavailableCustom.clear();
+- for(const p of window.SHIFT_PACKS||[])if(officialEntry(p.testId))registerPack(p,true);
++ // Parallel downloads can finish in any order, so re-register what is already here in catalog order.
++ for(const t of catalog.tests){const p=(window.SHIFT_PACKS||[]).find(p=>p.testId===t.id);if(p)registerPack(p,true)}
+  if(!state.importedPacks.length)return;
+  await loadAllOfficial();
+  for(const p of state.importedPacks){
+   try{registerPack(p)}catch(e){unavailableCustom.add(p.testId);console.warn('Custom pack not loaded:',p.testId,e.message)}
+  }
+ }
+-async function loadAll(){for(const t of allTests())await loadTest(t.id)}
++async function loadAll(){await loadTests(allTests().map(t=>t.id))}
+ function customTest(p){return {id:p.testId,title:p.title||p.testId,subtitle:'Custom pack',reading:p.questions.filter(q=>q.part>4).length,listening:p.questions.filter(q=>q.part<5).length,imported:true}}
+ function allTests(){return catalog.tests.concat(state.importedPacks.filter(p=>!officialEntry(p.testId)&&!unavailableCustom.has(p.testId)).map(customTest))}
+ function allQuestions(){return [...Q.values()].filter(q=>!archivedIds.has(q.id))}
