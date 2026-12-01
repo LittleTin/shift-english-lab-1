@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g035",
+  "questionNumbers": [
+    35,
+    36,
+    37
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g035/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "6f79e5333a89104037e9ca26d9cc7104c2cd102be2798c58e73ad62ee47eb989",
+      "wavSha256": "c4c6c3e99b4074b1d2b3e7a0f9c271c1b17ccddac1767517c5d20fbbda621859",
+      "pcmSha256": "02548894a983f889d41a18159de46573a82ec2fe0ab33e9aabae96e51565afd9",
+      "samples": 2458800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "e053a84af9fe1fc1a4c2b92bffcb4d9a3df14cf6fe0286581c13554cb71006b1",
+      "wavSha256": "37ed6b05b49e8ad561474aa4a4c4b25b48e78a3f8ca0782dcc419dd0941bc671",
+      "pcmSha256": "378d84306ed3666514b0bcdecd6d5dcb1cf860d1c00853887652a6b48b2f06ad",
+      "samples": 1609080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "df98e014ce5d47df3c5e5455ec5f014b066eaaa25867177ecf8e3e91e261f127",
+      "wavSha256": "1b22fd1e44c967d011395b6b0bef86fbb7e6747a8655a3cafe7df40e6839f279",
+      "pcmSha256": "2b9341d85c3c7534c22fdf6bbbb6d499f4b2c1f929a5f01212f96722e279e93d",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      292141
+    ],
+    [
+      407549,
+      801699
+    ],
+    [
+      918629,
+      1609080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2554800,
+      "pcmSha256": "02548894a983f889d41a18159de46573a82ec2fe0ab33e9aabae96e51565afd9",
+      "speechLeadFrames": 8229,
+      "speechTrailFrames": 38875
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2554800,
+      "endFrame48k": 2650800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "2b9341d85c3c7534c22fdf6bbbb6d499f4b2c1f929a5f01212f96722e279e93d",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 35 through 37 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2810400,
+      "pcmSha256": "02548894a983f889d41a18159de46573a82ec2fe0ab33e9aabae96e51565afd9",
+      "speechLeadFrames": 8229,
+      "speechTrailFrames": 38875
+    },
+    {
+      "phase": "question-stem",
+      "question": 35,
+      "startFrame48k": 2810400,
+      "endFrame48k": 3102541,
+      "pcmSha256": "af3e3d8d8adb821475db5fc0b47df17b46a47bc5b7790e22cd54040b9e5ce7d6",
+      "speechLeadFrames": 7052,
+      "speechTrailFrames": 17498,
+      "text": "Number 35. What makes the rise in sales difficult to attribute to the move alone?"
+    },
+    {
+      "phase": "response",
+      "question": 35,
+      "startFrame48k": 3102541,
+      "endFrame48k": 3486541,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 36,
+      "startFrame48k": 3486541,
+      "endFrame48k": 3880691,
+      "pcmSha256": "f98913fa3d1a6042c0d69eb2855d35b1741712c7375964d4507c46412cb418d9",
+      "speechLeadFrames": 17395,
+      "speechTrailFrames": 17042,
+      "text": "Number 36. Which comparison gives the best evidence about whether a better position makes more people notice the stand?"
+    },
+    {
+      "phase": "response",
+      "question": 36,
+      "startFrame48k": 3880691,
+      "endFrame48k": 4264691,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 37,
+      "startFrame48k": 4264691,
+      "endFrame48k": 4955142,
+      "pcmSha256": "88fe9885142fdd0fc6cc34a6a9fc765c078a265d79a968842720f4a521d41f8f",
+      "speechLeadFrames": 17053,
+      "speechTrailFrames": 38847,
+      "text": "Number 37. The stand beside the card reader records far more stops, but few of those customers touch a lunch box. Why shouldn’t the manager treat the extra stops as proof that people noticed the display?"
+    },
+    {
+      "phase": "response",
+      "question": 37,
+      "startFrame48k": 4955142,
+      "endFrame48k": 5339142,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5339142,
+      "endFrame48k": 5435142,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g035/media/audio/formal-groups/test-14/t14-g035.ogg",
+      "pcmSamples": 5435142,
+      "pcmSha256": "9846385ba2ee03355dec0dbb2abac1ae56e0b5a70409ce70dcee46ef6c7ea192",
+      "decodedSamples": 5435142,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518538,
+      "bytes": 617299,
+      "sha256": "3992b4f08ec13188306373d705a66ffa7e00dce2c0df0ee2d6af5126334ba7d3",
+      "averageKbps": 43.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g035/media/audio/practice-groups/test-14/t14-g035.ogg",
+      "pcmSamples": 2650800,
+      "pcmSha256": "da9bc30000d77797040ca55e59178fd90b84e1a087c68270324edf497835c1d3",
+      "decodedSamples": 2650800,
+      "leadingQuietSamples": 103851,
+      "trailingQuietSamples": 134392,
+      "bytes": 366024,
+      "sha256": "32a84aca59bf03bef36f0c5fa4bdcb777f1e6a0e0b3c25245d8ac32a671d5942",
+      "averageKbps": 53.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

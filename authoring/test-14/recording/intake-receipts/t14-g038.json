@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g038",
+  "questionNumbers": [
+    38,
+    39,
+    40
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g038/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "12fb96ee18c0fda531f8d63112d4439ee1cf513179818414a0bc32053891e842",
+      "wavSha256": "b400bdd11ded92111a6f8b0cb838e7e64a028ff1e20a758541d61c83298c21a5",
+      "pcmSha256": "e49308e200e06c884a992307e62a01a76011897b51c55dae6caa2ab619ea2088",
+      "samples": 2548485,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "203f654918eaa7c55db414c5361479a9deeac63b73d4cfea042a4fd02c024d62",
+      "wavSha256": "fa93a1fb9ba38a30f93811f2e10ff4fb9931a5b282739259efdd5e6ca0ab9cf4",
+      "pcmSha256": "ae0c39d6fad42ea518f77419af130d523ddc441a1d1660d265c720f2f2127cf3",
+      "samples": 1817880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "5b2af336c6d9f61ea8c9b9ac72119e61b92d2f41113d30d9b7103aef943f57d9",
+      "wavSha256": "d9d8edcb98b9c37d35a6c2fabb4f0d51de50b4d4991ff3e1344738c30d721150",
+      "pcmSha256": "73ad25668af4b922902e09d460fb283fc9ed47490c8f3fa679b7bc138e116e0f",
+      "samples": 247800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      349041
+    ],
+    [
+      465432,
+      1103464
+    ],
+    [
+      1219483,
+      1817880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2644485,
+      "pcmSha256": "e49308e200e06c884a992307e62a01a76011897b51c55dae6caa2ab619ea2088",
+      "speechLeadFrames": 7123,
+      "speechTrailFrames": 42822
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2644485,
+      "endFrame48k": 2740485,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 343800,
+      "pcmSha256": "73ad25668af4b922902e09d460fb283fc9ed47490c8f3fa679b7bc138e116e0f",
+      "speechLeadFrames": 7368,
+      "speechTrailFrames": 38785,
+      "text": "Questions 38 through 40 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 343800,
+      "endFrame48k": 360600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 360600,
+      "endFrame48k": 2909085,
+      "pcmSha256": "e49308e200e06c884a992307e62a01a76011897b51c55dae6caa2ab619ea2088",
+      "speechLeadFrames": 7123,
+      "speechTrailFrames": 42822
+    },
+    {
+      "phase": "question-stem",
+      "question": 38,
+      "startFrame48k": 2909085,
+      "endFrame48k": 3258126,
+      "pcmSha256": "cd0c45b03c9d1dcacaf136a3c02f16b6588b27b675cac7701b219b9fa479badc",
+      "speechLeadFrames": 7040,
+      "speechTrailFrames": 17105,
+      "text": "Number 38. Look at the graphic. Which route should the man choose for himself and his father?"
+    },
+    {
+      "phase": "response",
+      "question": 38,
+      "startFrame48k": 3258126,
+      "endFrame48k": 3642126,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 39,
+      "startFrame48k": 3642126,
+      "endFrame48k": 4280158,
+      "pcmSha256": "9023d73391c9e68879f49f01e7a2e17b54fc0efa2f3c210547022778db455c97",
+      "speechLeadFrames": 17075,
+      "speechTrailFrames": 17462,
+      "text": "Number 39. The first marked viewing point is narrow, but an unmarked pullout nearby has room for the stool. What should the man do if he wants his father to sit and count with him at a designated spot?"
+    },
+    {
+      "phase": "response",
+      "question": 39,
+      "startFrame48k": 4280158,
+      "endFrame48k": 4664158,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 40,
+      "startFrame48k": 4664158,
+      "endFrame48k": 5262555,
+      "pcmSha256": "72362baf0cdf36553a644a17169c3e8730f6aa5aa0e5a7d064c010e3c85f0dab",
+      "speechLeadFrames": 15678,
+      "speechTrailFrames": 39238,
+      "text": "Number 40. At a viewing point, another walker calls out a total. The man later sees only some of those birds through the binoculars. What should he put on his sheet?"
+    },
+    {
+      "phase": "response",
+      "question": 40,
+      "startFrame48k": 5262555,
+      "endFrame48k": 5646555,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5646555,
+      "endFrame48k": 5742555,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g038/media/audio/formal-groups/test-14/t14-g038.ogg",
+      "pcmSamples": 5742555,
+      "pcmSha256": "e004f8ea6b97d464de011d5daf7849d61264708eec00da89002dc57540afd74c",
+      "decodedSamples": 5742555,
+      "leadingQuietSamples": 103352,
+      "trailingQuietSamples": 519140,
+      "bytes": 641391,
+      "sha256": "1e0c1571b3caf60b79430fafa5ad86fc8eef65619e9d4c3c6cbd014df989c434",
+      "averageKbps": 42.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g038/media/audio/practice-groups/test-14/t14-g038.ogg",
+      "pcmSamples": 2740485,
+      "pcmSha256": "12f0ca451a285f34f219c3dbfa4f89c12186bb61cb7fc08858afadbf76b54a45",
+      "decodedSamples": 2740485,
+      "leadingQuietSamples": 102826,
+      "trailingQuietSamples": 138628,
+      "bytes": 366655,
+      "sha256": "8242a70a7a35a4ac7f95119a86423efc43c16e147d0fd0755fcfa5c6ed8e670f",
+      "averageKbps": 51.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

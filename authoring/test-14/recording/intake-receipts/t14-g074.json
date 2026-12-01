@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g074",
+  "questionNumbers": [
+    74,
+    75,
+    76
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g074/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "32e2b87ef1f2bf00ca0979455814bdebca3ecfb58188534e62625648f4dbb1b6",
+      "wavSha256": "b2f83cbdbee6faf13ebae6b374f7c55ad9a564d79d5e711c5382acbfbb9542b3",
+      "pcmSha256": "fbec0aed4ec459d301d00252cccbadcbb306dab9c76a569df7af6426c3d76d22",
+      "samples": 2248800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "81f6995eedba360dda9a47c9e72af9f4d50c95c2959786362e4c6dda4165abd3",
+      "wavSha256": "5613384d4ef354af86bf299be5180f15c16f1b1cae665128f9e88f864aafd8d9",
+      "pcmSha256": "350e3e502bc7a18a6fbe92a5ff85a3d7a110ac3e45e99084f72dd92f6fdc7b73",
+      "samples": 1831080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0fe47d6b8e2bdff5557ee9c6bc4d1b04e6fbf3b0a223a1715f08c3088f86d4c0",
+      "wavSha256": "f919f24a005af5f9b0aafed9b818c0c11b10d44cbdf32cf45195fb6ce41bfc13",
+      "pcmSha256": "a10569a90df6a007ed85279674772651119b63b416656adafdfd7541317d21f3",
+      "samples": 225600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      509855
+    ],
+    [
+      626148,
+      1186885
+    ],
+    [
+      1303100,
+      1831080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2344800,
+      "pcmSha256": "fbec0aed4ec459d301d00252cccbadcbb306dab9c76a569df7af6426c3d76d22",
+      "speechLeadFrames": 6731,
+      "speechTrailFrames": 38498
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2344800,
+      "endFrame48k": 2440800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 321600,
+      "pcmSha256": "a10569a90df6a007ed85279674772651119b63b416656adafdfd7541317d21f3",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 74 through 76 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 321600,
+      "endFrame48k": 338400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 338400,
+      "endFrame48k": 2587200,
+      "pcmSha256": "fbec0aed4ec459d301d00252cccbadcbb306dab9c76a569df7af6426c3d76d22",
+      "speechLeadFrames": 6731,
+      "speechTrailFrames": 38498
+    },
+    {
+      "phase": "question-stem",
+      "question": 74,
+      "startFrame48k": 2587200,
+      "endFrame48k": 3097055,
+      "pcmSha256": "b235785aee21ed5e537f8380ee931b7f8dac36892c863646e0e49371953d1b3d",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17717,
+      "text": "Number 74. The curtains look even from the pavement, but the study hem is still too close to its heater on the home hooks. What should the customer try?"
+    },
+    {
+      "phase": "response",
+      "question": 74,
+      "startFrame48k": 3097055,
+      "endFrame48k": 3481055,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 75,
+      "startFrame48k": 3481055,
+      "endFrame48k": 4041792,
+      "pcmSha256": "0c8880957c7bf306c231474ed528cec291f6ad42c617bd8166d9faf40f0ceaac",
+      "speechLeadFrames": 15710,
+      "speechTrailFrames": 17616,
+      "text": "Number 75. The study curtain brushes the heater on the shop hooks, while the folds look even from the pavement. Which conclusion can Noel draw before the home trial?"
+    },
+    {
+      "phase": "response",
+      "question": 75,
+      "startFrame48k": 4041792,
+      "endFrame48k": 4425792,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 76,
+      "startFrame48k": 4425792,
+      "endFrame48k": 4953772,
+      "pcmSha256": "2a4de85c5a5ca39f16f8d9ae0dee0e74760f2ce34157d31eef10506528f17581",
+      "speechLeadFrames": 17168,
+      "speechTrailFrames": 38900,
+      "text": "Number 76. A customer asks Noel to cut both curtains now and promises to send the home measurements later. Why does the order matter?"
+    },
+    {
+      "phase": "response",
+      "question": 76,
+      "startFrame48k": 4953772,
+      "endFrame48k": 5337772,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5337772,
+      "endFrame48k": 5433772,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g074/media/audio/formal-groups/test-14/t14-g074.ogg",
+      "pcmSamples": 5433772,
+      "pcmSha256": "c2d834a8e1a16607fc2906e55a3799fb27ddcc3e88ff2a5a02e016f9aa619e6d",
+      "decodedSamples": 5433772,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518585,
+      "bytes": 617242,
+      "sha256": "402bf6e948d0e8317b0977dd58a0310011be1548b572d96f521e6d1261c9b02d",
+      "averageKbps": 43.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g074/media/audio/practice-groups/test-14/t14-g074.ogg",
+      "pcmSamples": 2440800,
+      "pcmSha256": "851e7700125223b37cfac45e13b28739112cdaa71ba8685ce021c075f0071e60",
+      "decodedSamples": 2440800,
+      "leadingQuietSamples": 102666,
+      "trailingQuietSamples": 134201,
+      "bytes": 332900,
+      "sha256": "05e339939ba936939f7dc1f1cfeaca32d4fcd2270fd09e0f848377f0632430ea",
+      "averageKbps": 52.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

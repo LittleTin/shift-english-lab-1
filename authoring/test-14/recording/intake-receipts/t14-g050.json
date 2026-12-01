@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g050",
+  "questionNumbers": [
+    50,
+    51,
+    52
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g050/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "44b66eb67b7965b546f1a4dc9a5a0c865daaddc4e6d372fd27422154bbcdb263",
+      "wavSha256": "d16a2f3ba830775d19cbcc8a4d1343b05678134b4cbc03aa3a96d57de95139c3",
+      "pcmSha256": "91539ddce3ddade682bde02018a985f9f04d4ec8c843e70aca88541b7491f530",
+      "samples": 3474600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "20d0afe7d217b5dae2c63b1f244e2e8e24115a6dd91aa55b0c1b6afb7e54fbda",
+      "wavSha256": "814483ddb8ab1e0908370dcc4acc1b38193aac9617f3e1f8ee315fdc620df533",
+      "pcmSha256": "763b9f7489b4dccb8371cd537ba2560aa5c1f5af33a66c111c5941e66127dcc9",
+      "samples": 1665480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6030a48956007a4230824787f8bede294de99e31311056d38e8adbcf10173df8",
+      "wavSha256": "1d6751b9f872730af1c894f1c77e4496d486aaea36a89ec502634f9e86790fe8",
+      "pcmSha256": "26a508b2f0470453e729ac90d900a0aa4cdcdaf7182433f7767c7356b311a35a",
+      "samples": 222600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      473230
+    ],
+    [
+      589623,
+      1159052
+    ],
+    [
+      1275500,
+      1665480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3570600,
+      "pcmSha256": "91539ddce3ddade682bde02018a985f9f04d4ec8c843e70aca88541b7491f530",
+      "speechLeadFrames": 7322,
+      "speechTrailFrames": 38106
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3570600,
+      "endFrame48k": 3666600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318600,
+      "pcmSha256": "26a508b2f0470453e729ac90d900a0aa4cdcdaf7182433f7767c7356b311a35a",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39329,
+      "text": "Questions 50 through 52 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318600,
+      "endFrame48k": 335400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 335400,
+      "endFrame48k": 3810000,
+      "pcmSha256": "91539ddce3ddade682bde02018a985f9f04d4ec8c843e70aca88541b7491f530",
+      "speechLeadFrames": 7322,
+      "speechTrailFrames": 38106
+    },
+    {
+      "phase": "question-stem",
+      "question": 50,
+      "startFrame48k": 3810000,
+      "endFrame48k": 4283230,
+      "pcmSha256": "6fa47cf5708cf7e962c5feff5f4a0daf64832cd6e4af61a9dc86061dc7e39f0b",
+      "speechLeadFrames": 6814,
+      "speechTrailFrames": 17534,
+      "text": "Number 50. The man offers to hold the rattling latch shut for the whole evening. Why would that alone not address what the woman wants to find out?"
+    },
+    {
+      "phase": "response",
+      "question": 50,
+      "startFrame48k": 4283230,
+      "endFrame48k": 4667230,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 51,
+      "startFrame48k": 4667230,
+      "endFrame48k": 5236659,
+      "pcmSha256": "25389c95d552051f3405ebfc0b1fb9d3ab7e4b8fc60d835c9ecad7be9c9f5d5c",
+      "speechLeadFrames": 17062,
+      "speechTrailFrames": 17481,
+      "text": "Number 51. The long rattle continues in both trials, but the two taps occur only when the stool is pulled out the usual way. What can the neighbours reasonably conclude?"
+    },
+    {
+      "phase": "response",
+      "question": 51,
+      "startFrame48k": 5236659,
+      "endFrame48k": 5620659,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 52,
+      "startFrame48k": 5620659,
+      "endFrame48k": 6010639,
+      "pcmSha256": "63cd299a20d0475f4ee3263bbedf6dc51fc66b1e442b197935d2cdef7f191922",
+      "speechLeadFrames": 17060,
+      "speechTrailFrames": 39753,
+      "text": "Number 52. Besides marking the two attempts, how should the woman collect the sound clip the repairman needs?"
+    },
+    {
+      "phase": "response",
+      "question": 52,
+      "startFrame48k": 6010639,
+      "endFrame48k": 6394639,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6394639,
+      "endFrame48k": 6490639,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g050/media/audio/formal-groups/test-14/t14-g050.ogg",
+      "pcmSamples": 6490639,
+      "pcmSha256": "260c4b6aef41f0dfbee77b7d8fc10ba477f4884c1e85de8d1c156dfccac544a5",
+      "decodedSamples": 6490639,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518819,
+      "bytes": 737045,
+      "sha256": "32e333bb826d6064029802cb3e7e2e824fc576897234bade6bf72daf9c8d53ab",
+      "averageKbps": 43.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g050/media/audio/practice-groups/test-14/t14-g050.ogg",
+      "pcmSamples": 3666600,
+      "pcmSha256": "328401658a73bf868b25e69a9e02de6a5b958cdd5ff1bf63e231325ce93efc30",
+      "decodedSamples": 3666600,
+      "leadingQuietSamples": 103289,
+      "trailingQuietSamples": 133654,
+      "bytes": 480192,
+      "sha256": "db769650fe120dc553054d2df2f30b283ca8e75688aecc74dfb55c22e13476e0",
+      "averageKbps": 50.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

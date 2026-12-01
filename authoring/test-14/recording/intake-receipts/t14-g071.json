@@ -1,0 +1,217 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g071",
+  "questionNumbers": [
+    71,
+    72,
+    73
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g071/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8c28651c712790f3662df4613c091dbdf012518c248e257ddec0383a76681d6d",
+      "wavSha256": "e9d85593f1809ef956207d30fa285ee27c4c7a5d7a604fc6e25680d9a589fb61",
+      "pcmSha256": "ca4776cd11257e8f5c583b341ef602f6603adc0085a829b6350c9f398993487a",
+      "samples": 2865152,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "04bc6595679be248d68e7ddb1aacbad1079c864f62e4914d96b68f703a928fd2",
+      "wavSha256": "c377eec43f3bcd8271bae607c213b614d45726093a8fe56634a4a05edd8d1153",
+      "pcmSha256": "0eec9230aad262b5fbb2d47342061830976dca7c805ae6515a2db23729267b82",
+      "samples": 2002680,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "349b29abfc380f11478116627dcbed1ef9781798a26a16cd9f6844e6bfeb2c98",
+      "wavSha256": "c6fb17797dee84dce972b40160aef423554b92edec1d60d2cb2bf598779d484a",
+      "pcmSha256": "3d53420a21087488b319bb342f6183ad91bbee40e16a885a199e00fe9df64f24",
+      "samples": 543000,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "1ad9a7484bf7fe46d3202a1f22c545f84cd11465b9cf37633636a4e4039a42e2",
+      "wavSha256": "c592e0409f62d9b7d8cbbd33d619f83aae819818e8bda1dfed52d423132d10ac",
+      "pcmSha256": "b61c6493a24693d54fdaf5a1e7d89665f90fef65fcd22f002aeb3abc51e77387",
+      "samples": 220200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      506232
+    ],
+    [
+      622291,
+      1299073
+    ],
+    [
+      1414906,
+      2002680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2961152,
+      "pcmSha256": "ca4776cd11257e8f5c583b341ef602f6603adc0085a829b6350c9f398993487a",
+      "speechLeadFrames": 6684,
+      "speechTrailFrames": 40221
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2961152,
+      "endFrame48k": 3057152,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 639000,
+      "pcmSha256": "3d53420a21087488b319bb342f6183ad91bbee40e16a885a199e00fe9df64f24",
+      "speechLeadFrames": 7136,
+      "speechTrailFrames": 39143,
+      "text": "Part Four. Listen to each talk and answer three questions about it. When a question refers to a graphic, use the talk and the information shown in the graphic."
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 639000,
+      "endFrame48k": 859200,
+      "pcmSha256": "b61c6493a24693d54fdaf5a1e7d89665f90fef65fcd22f002aeb3abc51e77387",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 39686,
+      "text": "Questions 71 through 73 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 859200,
+      "endFrame48k": 876000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 876000,
+      "endFrame48k": 3741152,
+      "pcmSha256": "ca4776cd11257e8f5c583b341ef602f6603adc0085a829b6350c9f398993487a",
+      "speechLeadFrames": 6684,
+      "speechTrailFrames": 40221
+    },
+    {
+      "phase": "question-stem",
+      "question": 71,
+      "startFrame48k": 3741152,
+      "endFrame48k": 4247384,
+      "pcmSha256": "06fcbb431541383f670f60a750522012178c166ded07dbbf57fd31a880e79a7f",
+      "speechLeadFrames": 6979,
+      "speechTrailFrames": 17199,
+      "text": "Number 71. A shopper’s receipt puts a hot dish and a jar under one sale total. What, if anything, does that tell the trader about the voucher?"
+    },
+    {
+      "phase": "response",
+      "question": 71,
+      "startFrame48k": 4247384,
+      "endFrame48k": 4631384,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 72,
+      "startFrame48k": 4631384,
+      "endFrame48k": 5308166,
+      "pcmSha256": "33e2a69be0ca0bd00a6744632e5c5ed5547fbf3594256e6cb57490fa39166061",
+      "speechLeadFrames": 16059,
+      "speechTrailFrames": 17442,
+      "text": "Number 72. A hot dish is marked at seven dollars but sells today for four. The shopper also buys a three-dollar jar and hands over a five-dollar voucher. What goes on the back of the voucher?"
+    },
+    {
+      "phase": "response",
+      "question": 72,
+      "startFrame48k": 5308166,
+      "endFrame48k": 5692166,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 73,
+      "startFrame48k": 5692166,
+      "endFrame48k": 6279940,
+      "pcmSha256": "07ff73347b445e09a9f26d95430ffa3cc157b02ffd26afcf9c2d0645d6075e61",
+      "speechLeadFrames": 17443,
+      "speechTrailFrames": 39236,
+      "text": "Number 73. At closing, a trader finds a shopper’s discounted meal and a staff meal with the same till figure. Which records belong in the pilot savings count?"
+    },
+    {
+      "phase": "response",
+      "question": 73,
+      "startFrame48k": 6279940,
+      "endFrame48k": 6663940,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6663940,
+      "endFrame48k": 6759940,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g071/media/audio/formal-groups/test-14/t14-g071.ogg",
+      "pcmSamples": 6759940,
+      "pcmSha256": "c66ad2b3ab8a315b8f4350c3852087513a5ceeec44325a68a4a9e0c4abfc93c5",
+      "decodedSamples": 6759940,
+      "leadingQuietSamples": 103085,
+      "trailingQuietSamples": 518701,
+      "bytes": 794774,
+      "sha256": "98afa5aac9bb260fe5af11811b13bacc3d71332058d252eced7a40558faced8d",
+      "averageKbps": 45.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g071/media/audio/practice-groups/test-14/t14-g071.ogg",
+      "pcmSamples": 3057152,
+      "pcmSha256": "3f532de38e0a12b8f59307b1a3a6d6cb2c5a65cfab4bcf3e89fa5ce6aa578fe7",
+      "decodedSamples": 3057152,
+      "leadingQuietSamples": 101004,
+      "trailingQuietSamples": 135886,
+      "bytes": 405772,
+      "sha256": "36241fd3b845d8df6260ef2f6ae491d2c28f5cd93f31d6dfe14739ef38ce0ed5",
+      "averageKbps": 51.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "880bf1b3af5a16180e0f94d3b157859e3248b23831d5041af3e909e36e96759b",
+      "wavSha256": "dafff7eae328b5dd57d519ecbf8244792c9739054e2bb6f0cec184ef826edd31",
+      "pcmSha256": "6f1920a76f617ea57c88d57c4d855066b1adcf3c9222e6821c4865bd4057f132",
+      "samples": 3799584,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "0b835921cba8d8679671625013adc350dd969eb6241ce98b66fb15be70cf1689",
+      "wavSha256": "92e79bf279edcf7036f16e8d147e91f2ede7cb09a9c25a2050da3767b0091c52",
+      "pcmSha256": "659e84c4d2c2367922da78aac031929a037ab23cab8c74d8c6965d8ac757ffbc",
+      "samples": 1918680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "a982511be6f902979157b1e35667c4dd0cc3396decdf9839059f50b1242f0cef",
+      "pcmSha256": "f10fe8e72d7b0a073d47b401baa45f5c2c2cddc0626330c7403eb9b3f1bb9cf8",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      580074
+    ],
+    [
+      696402,
+      1123308
+    ],
+    [
+      1239601,
+      1918680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3895584,
+      "pcmSha256": "6f1920a76f617ea57c88d57c4d855066b1adcf3c9222e6821c4865bd4057f132",
+      "speechLeadFrames": 6935,
+      "speechTrailFrames": 43491
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3895584,
+      "endFrame48k": 3991584,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "f10fe8e72d7b0a073d47b401baa45f5c2c2cddc0626330c7403eb9b3f1bb9cf8",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 4152384,
+      "pcmSha256": "6f1920a76f617ea57c88d57c4d855066b1adcf3c9222e6821c4865bd4057f132",
+      "speechLeadFrames": 6935,
+      "speechTrailFrames": 43491
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 4152384,
+      "endFrame48k": 4732458,
+      "pcmSha256": "cc67c5e59abfe5c586ecfef761a2ad39e12dc4d56a75a6fee6ab23956ac6a705",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 16842,
+      "text": "Number 62. The screen says Live but shows moving scores. Someone at the ground texts that the teams are still shaking hands. Which feed should the man get ready?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 4732458,
+      "endFrame48k": 5116458,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 5116458,
+      "endFrame48k": 5543364,
+      "pcmSha256": "7ad79f0c4b86a69d272aff2b40ff974fbc0fabe232e676004601e7e9558b3e53",
+      "speechLeadFrames": 16897,
+      "speechTrailFrames": 16857,
+      "text": "Number 63. How should the man get the replay ready so his father can see captions from the start and watch the news as usual tomorrow?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 5543364,
+      "endFrame48k": 5927364,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 5927364,
+      "endFrame48k": 6606443,
+      "pcmSha256": "fcc3add4db4d618acb4df33d60af952b8880a5933f7ffc2e4fa53e1309c71324",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 38869,
+      "text": "Number 64. The man wants his father to find the instructions as soon as he reaches the television, even if no one has put the remote back. Which arrangement meets that need without disrupting his usual viewing?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 6606443,
+      "endFrame48k": 6990443,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6990443,
+      "endFrame48k": 7086443,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g062/media/audio/formal-groups/test-14/t14-g062.ogg",
+      "pcmSamples": 7086443,
+      "pcmSha256": "3df091e62e4cec71844f5de6fe035fb42886e79adf82b117de50842aae9ecd5d",
+      "decodedSamples": 7086443,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518576,
+      "bytes": 824143,
+      "sha256": "72862b0e25abf9f58f1d39f00c71c69a9468f61686b81cbc7d07c53874d9580d",
+      "averageKbps": 44.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g062/media/audio/practice-groups/test-14/t14-g062.ogg",
+      "pcmSamples": 3991584,
+      "pcmSha256": "cd3bf0957bf10d3b0fe1e76730e0a19bfc69b2805ad1fa9c999a6e7a5ca9fac0",
+      "decodedSamples": 3991584,
+      "leadingQuietSamples": 102931,
+      "trailingQuietSamples": 139057,
+      "bytes": 522256,
+      "sha256": "609c2b9b9bb329b85c97a6c63133b99d3e8b7f4359cfbee16f4292001ec81c46",
+      "averageKbps": 50.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

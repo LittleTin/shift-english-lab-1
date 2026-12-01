@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "b9762d88012620f72827c49ae9dc55ed8b23332636e68742819b7c458ad7c961",
+      "wavSha256": "9565cc0d96e88fda6b40beb1916f6d419a51c11502a616d159b6ec90ca7ba90d",
+      "pcmSha256": "8d8ea94c28cc9e6577f412b59b183e21c0e7611a92a7491cfb27819cab057dc8",
+      "samples": 2231400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "59bf96f1e0fcf94d9b44c8e81d3c638d0da1c2e688a76473fcb73acd928cc42b",
+      "wavSha256": "10c64a9b6bbc77d32f7099f910c32eb3b38a6a49234c8c0fa57e6a303f6e8ad0",
+      "pcmSha256": "297b433279fdd95c06442358a3c9e33499e51b0c560d70d79b82d9266c99a2e4",
+      "samples": 2151480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "0bc8edbf2e564ca0b4828744d327e8e7adbdd6a904627b29fe47340b37965e65",
+      "pcmSha256": "2b1f3ce58cc01c8db510a9fa3b2d41b12e2ff7e93151aa4f4690e563c7503a24",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      676604
+    ],
+    [
+      793453,
+      1329950
+    ],
+    [
+      1446501,
+      2151480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2327400,
+      "pcmSha256": "8d8ea94c28cc9e6577f412b59b183e21c0e7611a92a7491cfb27819cab057dc8",
+      "speechLeadFrames": 6709,
+      "speechTrailFrames": 40245
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2327400,
+      "endFrame48k": 2423400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "2b1f3ce58cc01c8db510a9fa3b2d41b12e2ff7e93151aa4f4690e563c7503a24",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 2578800,
+      "pcmSha256": "8d8ea94c28cc9e6577f412b59b183e21c0e7611a92a7491cfb27819cab057dc8",
+      "speechLeadFrames": 6709,
+      "speechTrailFrames": 40245
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 2578800,
+      "endFrame48k": 3255404,
+      "pcmSha256": "500725b30c96e9eda719f037e4a2f5d79db4233d877a275db09ad4a18d19d881",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17144,
+      "text": "Number 44. At the window seat, a dark patch and a bright reflection seem to overlap. How could the speakers test whether the dark patch belongs to the print without risking the original or switching to a different image?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 3255404,
+      "endFrame48k": 3639404,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 3639404,
+      "endFrame48k": 4175901,
+      "pcmSha256": "78981681acd7bdbef504ab02037e92fce71dcf8f9788c121930d340e9d3a968c",
+      "speechLeadFrames": 16946,
+      "speechTrailFrames": 17148,
+      "text": "Number 45. A guest notices a mark and asks to look at the original outdoors to see if it is dirty as well. How would the man most likely handle the request?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 4175901,
+      "endFrame48k": 4559901,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 4559901,
+      "endFrame48k": 5264880,
+      "pcmSha256": "4918e4409d8cd582f4ab8063c5b87697f5e31791bfd43a6cbbe0aac7fa889e7d",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 39668,
+      "text": "Number 46. The sun goes behind a cloud before the rainwater has drained away. Later the path is clear, but bright light comes back through the porch glass. What changes between those two moments?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 5264880,
+      "endFrame48k": 5648880,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5648880,
+      "endFrame48k": 5744880,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g044/media/audio/formal-groups/test-14/t14-g044.ogg",
+      "pcmSamples": 5744880,
+      "pcmSha256": "8e9f78e230df97e41902b139dba85fa13a5dc09b46dd88163b4ece400ace4368",
+      "decodedSamples": 5744880,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518467,
+      "bytes": 650269,
+      "sha256": "252b9ae2c15a0f91d4361ed35007ebffb1824d7bbd814bc913620d270aabe093",
+      "averageKbps": 43.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g044/media/audio/practice-groups/test-14/t14-g044.ogg",
+      "pcmSamples": 2423400,
+      "pcmSha256": "fc726a70df1d9d3f98e59a0390519088f159d202413c499a7da02195e18dc990",
+      "decodedSamples": 2423400,
+      "leadingQuietSamples": 101509,
+      "trailingQuietSamples": 135061,
+      "bytes": 322716,
+      "sha256": "f8d41ea2f8f659db65196f869307a7173dbe55bb55d0d2f3aa8a022e6eaf2002",
+      "averageKbps": 51.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

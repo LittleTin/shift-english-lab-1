@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g047",
+  "questionNumbers": [
+    47,
+    48,
+    49
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g047/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "cd14ace03c56028f9e7fd1c6b0682b8670c9a32837d8c63547508ec6daafcd0f",
+      "wavSha256": "8e224de68815282870bf7de99d8813e89b515e6f25ec1a21e1139d6f5d441fd4",
+      "pcmSha256": "4a07b28265aeb1db6de631927a866001fd4dcbda76d883220ae2d86b260325cd",
+      "samples": 3319200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "ad72c424cacefd9d4787d393d6e6beb7e00c795154dea5baa777cf53887a5630",
+      "wavSha256": "24865047f4c0af891034323d6af851e28d958e21eb9ad23b9e31d1b2a5da1dc1",
+      "pcmSha256": "592b282dfc7db410d00b8b2f2f9c6eb73805ed42cc9a2f757b9389f2aa25aaef",
+      "samples": 1585680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d56b4de4e3658db573c87410c19afbef0b4c06253e0fb4dc0db0cef92a4d86e4",
+      "wavSha256": "5d895aef6c59d8d8d858f94adc8f8e9157a7b229ac8a547d29df89dc7b06ef89",
+      "pcmSha256": "6a12cce4987a878e35bf18dec4a544981cd0c98b5755db0d94d51e5712507c4c",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      332402
+    ],
+    [
+      448451,
+      918695
+    ],
+    [
+      1034904,
+      1585680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3415200,
+      "pcmSha256": "4a07b28265aeb1db6de631927a866001fd4dcbda76d883220ae2d86b260325cd",
+      "speechLeadFrames": 6831,
+      "speechTrailFrames": 39428
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3415200,
+      "endFrame48k": 3511200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "6a12cce4987a878e35bf18dec4a544981cd0c98b5755db0d94d51e5712507c4c",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38852,
+      "text": "Questions 47 through 49 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 3670800,
+      "pcmSha256": "4a07b28265aeb1db6de631927a866001fd4dcbda76d883220ae2d86b260325cd",
+      "speechLeadFrames": 6831,
+      "speechTrailFrames": 39428
+    },
+    {
+      "phase": "question-stem",
+      "question": 47,
+      "startFrame48k": 3670800,
+      "endFrame48k": 4003202,
+      "pcmSha256": "a088cbec3970b07793ec780c81b5a1b97846d4bef2b3fe8519bea646bda3141a",
+      "speechLeadFrames": 7003,
+      "speechTrailFrames": 17102,
+      "text": "Number 47. Which test would best recreate the conditions that might interrupt the morning bread order?"
+    },
+    {
+      "phase": "response",
+      "question": 47,
+      "startFrame48k": 4003202,
+      "endFrame48k": 4387202,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 48,
+      "startFrame48k": 4387202,
+      "endFrame48k": 4857446,
+      "pcmSha256": "1cfb51e1bc5813fed8b6b8b2390d29d253a9268df660302af2e623e0579051d7",
+      "speechLeadFrames": 16809,
+      "speechTrailFrames": 17588,
+      "text": "Number 48. The receptionist hears that the woman is outside. What should the receptionist do so she can get the tub inside on her own?"
+    },
+    {
+      "phase": "response",
+      "question": 48,
+      "startFrame48k": 4857446,
+      "endFrame48k": 5241446,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 49,
+      "startFrame48k": 5241446,
+      "endFrame48k": 5792222,
+      "pcmSha256": "f6e6438a176376cce5d5e2e20bdeae410cb0ddef364d6b1801a6943f5b44cc03",
+      "speechLeadFrames": 17232,
+      "speechTrailFrames": 39767,
+      "text": "Number 49. Suppose only the loan mixer is available before service. What would stay possible and what remains uncertain under the woman’s revised schedule?"
+    },
+    {
+      "phase": "response",
+      "question": 49,
+      "startFrame48k": 5792222,
+      "endFrame48k": 6176222,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6176222,
+      "endFrame48k": 6272222,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g047/media/audio/formal-groups/test-14/t14-g047.ogg",
+      "pcmSamples": 6272222,
+      "pcmSha256": "d4f7265e202abd5eb466dcbc379bd6ffd1662691db83cc6283473a775363832f",
+      "decodedSamples": 6272222,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518454,
+      "bytes": 739470,
+      "sha256": "6a62e7b326ca28055d136d8cb22718c1fac5b6b8a6fbd2f31a03b720a960fa2c",
+      "averageKbps": 45.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g047/media/audio/practice-groups/test-14/t14-g047.ogg",
+      "pcmSamples": 3511200,
+      "pcmSha256": "e0cfab5b9c0a5addd98b1b144c5c6780717f9af4ee4846b4ec41d36a62c97e98",
+      "decodedSamples": 3511200,
+      "leadingQuietSamples": 102573,
+      "trailingQuietSamples": 134340,
+      "bytes": 493151,
+      "sha256": "6c183b7719dac9ab28ce54a1d95b0e968d8fabcffcaa2bc217ab8c3c22bcd6ce",
+      "averageKbps": 53.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

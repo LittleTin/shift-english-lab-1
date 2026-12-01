@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g059",
+  "questionNumbers": [
+    59,
+    60,
+    61
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g059/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8b17ffd3cb55ac580c1fb87245d8f550ee434030a696e1f4182c849ee5062837",
+      "wavSha256": "b5e95e65a4ce893375d6591c35eff65b8acd1209177f5aea036e79d34befa47d",
+      "pcmSha256": "92987a1fc87aab5927680336e2f3241a784abda14cc07989ff66fc0d24224f60",
+      "samples": 2529600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "a283f4698f9b4d8d153748927e9957b040d8b43ae17b76f37809da4b638c91ff",
+      "wavSha256": "b312c49d9647a06167091a2785bf2b9cd2f447e5279fbb472defa67c8b98114a",
+      "pcmSha256": "f6d0b7b08d888574f48c25761fc40ada9c6a7d5aa9160625a503f3c0de3ed420",
+      "samples": 1485480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "88c1dfe16d1217d33a85b5aedc020b66f7226a28c5806a2c3a83ae1abaef1adb",
+      "wavSha256": "d037dd1aa07c8a2513b997d8ec9a04de5d9756e4cfaabbdad20fe5db34639a2e",
+      "pcmSha256": "9e3262e8bd76539c4136289b6ef7391af1c9e0741f99c4d08821600a46b7af55",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      637073
+    ],
+    [
+      753260,
+      1092704
+    ],
+    [
+      1208489,
+      1485480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2625600,
+      "pcmSha256": "92987a1fc87aab5927680336e2f3241a784abda14cc07989ff66fc0d24224f60",
+      "speechLeadFrames": 7208,
+      "speechTrailFrames": 38603
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2625600,
+      "endFrame48k": 2721600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "9e3262e8bd76539c4136289b6ef7391af1c9e0741f99c4d08821600a46b7af55",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38844,
+      "text": "Questions 59 through 61 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2881200,
+      "pcmSha256": "92987a1fc87aab5927680336e2f3241a784abda14cc07989ff66fc0d24224f60",
+      "speechLeadFrames": 7208,
+      "speechTrailFrames": 38603
+    },
+    {
+      "phase": "question-stem",
+      "question": 59,
+      "startFrame48k": 2881200,
+      "endFrame48k": 3518273,
+      "pcmSha256": "9c039820aec95b3d3b18af45d07204a86e3c87863e70a28564ebaab483139d57",
+      "speechLeadFrames": 7049,
+      "speechTrailFrames": 17164,
+      "text": "Number 59. A volunteer suggests stocking only the gallery, and bringing everything upstairs after the first guests have arrived. Which problem remains even if the gallery trolley works well?"
+    },
+    {
+      "phase": "response",
+      "question": 59,
+      "startFrame48k": 3518273,
+      "endFrame48k": 3902273,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 60,
+      "startFrame48k": 3902273,
+      "endFrame48k": 4241717,
+      "pcmSha256": "32a4e10b9744ab7e5f946444b1dc7fe11e0d6d380d59fd84165f7b0cbab816df",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 16832,
+      "text": "Number 60. Which setup works for someone arriving back after the interval while the solo is under way?"
+    },
+    {
+      "phase": "response",
+      "question": 60,
+      "startFrame48k": 4241717,
+      "endFrame48k": 4625717,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 61,
+      "startFrame48k": 4625717,
+      "endFrame48k": 4902708,
+      "pcmSha256": "36c38d803599c0744035995f06352993de08049907024aa688c66cda066b4e6a",
+      "speechLeadFrames": 16927,
+      "speechTrailFrames": 39462,
+      "text": "Number 61. Why does the coordinator want to check the side door?"
+    },
+    {
+      "phase": "response",
+      "question": 61,
+      "startFrame48k": 4902708,
+      "endFrame48k": 5286708,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5286708,
+      "endFrame48k": 5382708,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g059/media/audio/formal-groups/test-14/t14-g059.ogg",
+      "pcmSamples": 5382708,
+      "pcmSha256": "434cce649a64b55cfb08522f12759c512a96f7ba38117916f75e589a1138f035",
+      "decodedSamples": 5382708,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518570,
+      "bytes": 617648,
+      "sha256": "0272f21df3c387f2a34caee1e85e72a3c629dbe88ea9f3b622b69a1fe26f4b74",
+      "averageKbps": 44.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g059/media/audio/practice-groups/test-14/t14-g059.ogg",
+      "pcmSamples": 2721600,
+      "pcmSha256": "b9a6f9c3712b942d3162a58dafcd9b249397a10bdd51af91e1cf291e8e2927ed",
+      "decodedSamples": 2721600,
+      "leadingQuietSamples": 102860,
+      "trailingQuietSamples": 134367,
+      "bytes": 379001,
+      "sha256": "1adbc145660e3970767c4f6b4bfba170efcf7c180bb7e2becc131079296daee2",
+      "averageKbps": 53.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

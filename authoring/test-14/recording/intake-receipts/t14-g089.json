@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "03aefb8533576b6c017d34c45c62b357b4ab6312f25dfd7a59fbc539f9060da0",
+      "wavSha256": "e53bca34c3c92347eeff16c7a4ecebd6efa3582f2eb173201438d3a10263d6c6",
+      "pcmSha256": "9a413288531943f53054a4a4ea41420b1dcd1c46333807c1e45cf73c4f4d6b0e",
+      "samples": 2962800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "22f95c422deb560364eac3d184d0d33b47c89186bf2572b2c3237f7906b52919",
+      "wavSha256": "44e0d198f1c87eb50613fa75aee14a89855ddb0cf8dec0f3a6d08c30530ff935",
+      "pcmSha256": "ed088515428b7bf8a98eb445f4fb6dc88218a39caadb2af60de0a5dfe0a6d845",
+      "samples": 1552680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d0a70bff7b9e493963d27a274cad64dc02d77b871ed29c4ec6b01a6008ca9e8f",
+      "wavSha256": "929cdc44d8de84df060be2d406fac481e48ec5f47be584ef24b091e9f6395b53",
+      "pcmSha256": "037f50642f0bd1d13f7ed4959555bd6f4a2e4ac89cff15833855f428c638a807",
+      "samples": 214800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      432601
+    ],
+    [
+      549248,
+      1013489
+    ],
+    [
+      1129694,
+      1552680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3058800,
+      "pcmSha256": "9a413288531943f53054a4a4ea41420b1dcd1c46333807c1e45cf73c4f4d6b0e",
+      "speechLeadFrames": 7286,
+      "speechTrailFrames": 40067
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3058800,
+      "endFrame48k": 3154800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 310800,
+      "pcmSha256": "037f50642f0bd1d13f7ed4959555bd6f4a2e4ac89cff15833855f428c638a807",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 89 through 91 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 310800,
+      "endFrame48k": 327600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 327600,
+      "endFrame48k": 3290400,
+      "pcmSha256": "9a413288531943f53054a4a4ea41420b1dcd1c46333807c1e45cf73c4f4d6b0e",
+      "speechLeadFrames": 7286,
+      "speechTrailFrames": 40067
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 3290400,
+      "endFrame48k": 3723001,
+      "pcmSha256": "6660a986644e1e5134bdc288d0daa3a4e86a2aefb83a6ba447750e226e6decf6",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17031,
+      "text": "Number 89. A visitor has sewn neatly along a stripe. Which follow-up best shows whether they can guide the cloth without it?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 3723001,
+      "endFrame48k": 4107001,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 4107001,
+      "endFrame48k": 4571242,
+      "pcmSha256": "9fd5dfdfd54e35fd265cf87fd1b111ff4880aad9d0f4e78bc5b128e52b122a10",
+      "speechLeadFrames": 16812,
+      "speechTrailFrames": 17106,
+      "text": "Number 90. A jacket has a stretch cuff, a loose button and lining held by clips. How should it reach the specialist after opening?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 4571242,
+      "endFrame48k": 4955242,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 4955242,
+      "endFrame48k": 5378228,
+      "pcmSha256": "c958485f6e2298fc8afb81c1a0ca5a1d096e8c097221cac6345a97832c575d1e",
+      "speechLeadFrames": 17000,
+      "speechTrailFrames": 38579,
+      "text": "Number 91. How could a helper direct a visitor to the work that was done without turning the slip into an identification label?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 5378228,
+      "endFrame48k": 5762228,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5762228,
+      "endFrame48k": 5858228,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g089/media/audio/formal-groups/test-14/t14-g089.ogg",
+      "pcmSamples": 5858228,
+      "pcmSha256": "66b691d9ff3896950cec7ebb02eabed51c929f3175116651a483fe82925a0f89",
+      "decodedSamples": 5858228,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518543,
+      "bytes": 678176,
+      "sha256": "0f3f8242723e8f856f31012e108c64cf899579fc0ac0b8106014b54bd85ba00d",
+      "averageKbps": 44.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g089/media/audio/practice-groups/test-14/t14-g089.ogg",
+      "pcmSamples": 3154800,
+      "pcmSha256": "d43edf5c8bdad028c096c61ca1153699c599d629a29c89936e84029b8a9d0848",
+      "decodedSamples": 3154800,
+      "leadingQuietSamples": 103270,
+      "trailingQuietSamples": 135666,
+      "bytes": 432889,
+      "sha256": "4ba988414856f31551a3cb075fa9ff3ee1e96084c5124e3a4aef9b0f9d641677",
+      "averageKbps": 52.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g083",
+  "questionNumbers": [
+    83,
+    84,
+    85
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g083/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "1025eedfff9c6eb45ce2928a3de05224b6604f1221a76e16080b5dbecc1874cd",
+      "wavSha256": "d235c25527d1110fb3b74817caca6fb283880e40c6dfab82f173cf77af56cc13",
+      "pcmSha256": "fdb872fc9e66ba458588fc337956d8724a2d57ac5195a19a8c4bc9f9d1e15ec4",
+      "samples": 3381600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "8a0bbfb749ac5a38856c3c0b77c65ac8d6d53660c0fb61cb84d0639766602bdd",
+      "wavSha256": "6e2f43c7f02d91bec738baa919fe256b566ad47332712ee16691fc4194a05f36",
+      "pcmSha256": "80461deeae612519efc677bf7382dedcdf77eb4ffaf87838be14ac536492cdaf",
+      "samples": 1726080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "22454bde11abb36e3d11291c7e27063d75bad73e85b1af8bae66d2b318aa54f1",
+      "wavSha256": "8aca94258ac0e9b028a756d7331219e0a30d9cab3e39d019be4cce2d151043bf",
+      "pcmSha256": "4cd5d0190a9306f9d4d350cd95eff45c561a1471d54abb44866f521e72898056",
+      "samples": 213000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      532912
+    ],
+    [
+      649623,
+      1087909
+    ],
+    [
+      1203894,
+      1726080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3477600,
+      "pcmSha256": "fdb872fc9e66ba458588fc337956d8724a2d57ac5195a19a8c4bc9f9d1e15ec4",
+      "speechLeadFrames": 9055,
+      "speechTrailFrames": 38816
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3477600,
+      "endFrame48k": 3573600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 309000,
+      "pcmSha256": "4cd5d0190a9306f9d4d350cd95eff45c561a1471d54abb44866f521e72898056",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39686,
+      "text": "Questions 83 through 85 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 309000,
+      "endFrame48k": 325800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 325800,
+      "endFrame48k": 3707400,
+      "pcmSha256": "fdb872fc9e66ba458588fc337956d8724a2d57ac5195a19a8c4bc9f9d1e15ec4",
+      "speechLeadFrames": 9055,
+      "speechTrailFrames": 38816
+    },
+    {
+      "phase": "question-stem",
+      "question": 83,
+      "startFrame48k": 3707400,
+      "endFrame48k": 4240312,
+      "pcmSha256": "f45b80e04822c80604920476820d0be144ee971af953db13968d8d6d41fd1e51",
+      "speechLeadFrames": 7033,
+      "speechTrailFrames": 17717,
+      "text": "Number 83. A customer wants an unframed album copy showing the whole date and the handwritten initials. Which work order is most likely to meet both wishes?"
+    },
+    {
+      "phase": "response",
+      "question": 83,
+      "startFrame48k": 4240312,
+      "endFrame48k": 4624312,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 84,
+      "startFrame48k": 4624312,
+      "endFrame48k": 5062598,
+      "pcmSha256": "adf6ef5e0c3029c8e27a81c0fefc2d1b57ad96bd00e800bdb5d9c320d72a1e17",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 17598,
+      "text": "Number 84. A customer can get to the shop only on Saturday afternoon. What should they do to collect the order that day?"
+    },
+    {
+      "phase": "response",
+      "question": 84,
+      "startFrame48k": 5062598,
+      "endFrame48k": 5446598,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 85,
+      "startFrame48k": 5446598,
+      "endFrame48k": 5968784,
+      "pcmSha256": "1e89ce657ef1904e05ebda5b020ba0758f31865a3a8a22138984c43f7b4e9f2a",
+      "speechLeadFrames": 15663,
+      "speechTrailFrames": 38587,
+      "text": "Number 85. The new frame has a wider outside but the same opening. What could the lab infer about using the same full image at the same scale?"
+    },
+    {
+      "phase": "response",
+      "question": 85,
+      "startFrame48k": 5968784,
+      "endFrame48k": 6352784,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6352784,
+      "endFrame48k": 6448784,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g083/media/audio/formal-groups/test-14/t14-g083.ogg",
+      "pcmSamples": 6448784,
+      "pcmSha256": "9d22b08d00c8a181fd5b9467964ad970ec1d89fe4dd6314228ab5ffa666d0843",
+      "decodedSamples": 6448784,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518543,
+      "bytes": 791894,
+      "sha256": "2acce3060586dca9c2d90829dbf53c5e34c81edc1683a04226732454f6421ba3",
+      "averageKbps": 47.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g083/media/audio/practice-groups/test-14/t14-g083.ogg",
+      "pcmSamples": 3573600,
+      "pcmSha256": "5d0b46cd1f43149f62ce6bbe27280431703a201c196bfb59a6fbda7901222f0d",
+      "decodedSamples": 3573600,
+      "leadingQuietSamples": 104866,
+      "trailingQuietSamples": 133667,
+      "bytes": 529694,
+      "sha256": "675d8e03a54ad0ae62e2dc4072caf2475c7cfd09f690d7a45f2c7e9d6309f451",
+      "averageKbps": 56.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g041",
+  "questionNumbers": [
+    41,
+    42,
+    43
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g041/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "7e938e9c7f3e0ce28ac96a83b13d315ee223e83702880f9732d2c5fa7100b8e2",
+      "wavSha256": "97ab9a3252fce0930df0267c5900e26b685f568e58cd28af822939ac02ae1096",
+      "pcmSha256": "43d97d14767002722f45b891217d342bc8d216e74d8cccf782b5cedfaced021b",
+      "samples": 2308200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "02988e6eb3221c4826c3d7b71b2200b5231c960969777a0d8a314fe58099e53a",
+      "wavSha256": "ec4465bbc2372ef080bfaca78ee5307ce0c9444b94552be456d70d36436f27f0",
+      "pcmSha256": "4cf13d84a94db60c12b37253d746a6b9ae00c6fee9f14fecba6c908c86e3c1cd",
+      "samples": 1679280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "14f12e7942297d1a8fda8c0c1635857968cbfaa18c05d7cda3ec814323c58119",
+      "wavSha256": "70f6e3a9c44857d90061fc1c012dbaa096ce23a25cfa055720fc7c8786cfd4da",
+      "pcmSha256": "b5502adc63eed1dd6eaf96401ab6e8ca40cd565f1a36e43609fda2aac44c65ef",
+      "samples": 232200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      579170
+    ],
+    [
+      695764,
+      1228887
+    ],
+    [
+      1345213,
+      1679280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2404200,
+      "pcmSha256": "43d97d14767002722f45b891217d342bc8d216e74d8cccf782b5cedfaced021b",
+      "speechLeadFrames": 9968,
+      "speechTrailFrames": 40014
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2404200,
+      "endFrame48k": 2500200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 328200,
+      "pcmSha256": "b5502adc63eed1dd6eaf96401ab6e8ca40cd565f1a36e43609fda2aac44c65ef",
+      "speechLeadFrames": 7370,
+      "speechTrailFrames": 39158,
+      "text": "Questions 41 through 43 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 328200,
+      "endFrame48k": 345000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 345000,
+      "endFrame48k": 2653200,
+      "pcmSha256": "43d97d14767002722f45b891217d342bc8d216e74d8cccf782b5cedfaced021b",
+      "speechLeadFrames": 9968,
+      "speechTrailFrames": 40014
+    },
+    {
+      "phase": "question-stem",
+      "question": 41,
+      "startFrame48k": 2653200,
+      "endFrame48k": 3232370,
+      "pcmSha256": "b838c416a313854c56e273339c403e20b391528f32c90612f132c5911b81642e",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 17350,
+      "text": "Number 41. Another case has snug-looking corners and no mark on the painted face, but it rattles when tipped. What is still possible despite those reassuring appearances?"
+    },
+    {
+      "phase": "response",
+      "question": 41,
+      "startFrame48k": 3232370,
+      "endFrame48k": 3616370,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 42,
+      "startFrame48k": 3616370,
+      "endFrame48k": 4149493,
+      "pcmSha256": "7a35edc8eab02f0fe1c9c03927f5930aee2c68387581e34f13dc21a4f29d3954",
+      "speechLeadFrames": 16958,
+      "speechTrailFrames": 17104,
+      "text": "Number 42. A colleague recommends the worker’s thick sheet for routine packing, because it eliminated the rattle. What would make that recommendation premature?"
+    },
+    {
+      "phase": "response",
+      "question": 42,
+      "startFrame48k": 4149493,
+      "endFrame48k": 4533493,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 43,
+      "startFrame48k": 4533493,
+      "endFrame48k": 4867560,
+      "pcmSha256": "0aca9dc4f91af3f886b065db8f91ed53867d39e6d2b3dfb4a8e45a18eb1ae7d2",
+      "speechLeadFrames": 16929,
+      "speechTrailFrames": 38769,
+      "text": "Number 43. Which result would support sending cases packed with the revised strip?"
+    },
+    {
+      "phase": "response",
+      "question": 43,
+      "startFrame48k": 4867560,
+      "endFrame48k": 5251560,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5251560,
+      "endFrame48k": 5347560,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g041/media/audio/formal-groups/test-14/t14-g041.ogg",
+      "pcmSamples": 5347560,
+      "pcmSha256": "c86eb56445b74a9bd317c8fdaee55fbb04862a225137a5eb7ae82f6380e28fad",
+      "decodedSamples": 5347560,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518443,
+      "bytes": 605307,
+      "sha256": "737f4f494c9141dc57b3afaca1965df3b8d301f128988203eb329d10c3a41c9b",
+      "averageKbps": 43.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g041/media/audio/practice-groups/test-14/t14-g041.ogg",
+      "pcmSamples": 2500200,
+      "pcmSha256": "8d738fca4fa9ca13b6c24fc4561b58bc1e1c20c35e49e7a3a4f68f48ebc47751",
+      "decodedSamples": 2500200,
+      "leadingQuietSamples": 105561,
+      "trailingQuietSamples": 135995,
+      "bytes": 346987,
+      "sha256": "7bdaa1a9fe86ca5613daea1ba8487c79fc33d5fd2a6b68bd7b07c73077dd5bbf",
+      "averageKbps": 53.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "9be1599aca03c6273c140c05bffdab17ec6cdaf463ebffbb9f63d5737287880b",
+      "wavSha256": "6276bf9ef2da14722b415460407a5249cc4074c167890633109488794700c30f",
+      "pcmSha256": "c788a9821564e961166d6bd4045f441476fed31b9df5c14cf44659e85329c73a",
+      "samples": 4092000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "7c8f039e52725cc60b19a14d9c5c4b64d4a7f41eeea42c169404d14e0c23c647",
+      "wavSha256": "eb8963a759e1e324c9f2282752aa3916c8e3ce2d8789afee793ae0888d696723",
+      "pcmSha256": "41db60b787be843e6e1298998663da67bbbc37a6ca15bcdeac6486d4976f6d67",
+      "samples": 2063280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d2e5e8c1fb9582783b3a6e04565e21119ce1e4924e40cce1906eb1c38d252df8",
+      "wavSha256": "a6bcab83081ad51fb9df60eb86b18e944b222411de41608d42d9cb3adb3ab0f4",
+      "pcmSha256": "5713c63df647f7902ee0237897515116befdce1a33d7a2710d48f2c2b36d5ef2",
+      "samples": 222000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      603184
+    ],
+    [
+      719654,
+      1461775
+    ],
+    [
+      1577732,
+      2063280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4188000,
+      "pcmSha256": "c788a9821564e961166d6bd4045f441476fed31b9df5c14cf44659e85329c73a",
+      "speechLeadFrames": 7347,
+      "speechTrailFrames": 38448
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4188000,
+      "endFrame48k": 4284000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318000,
+      "pcmSha256": "5713c63df647f7902ee0237897515116befdce1a33d7a2710d48f2c2b36d5ef2",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 39863,
+      "text": "Questions 95 through 97 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318000,
+      "endFrame48k": 334800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 334800,
+      "endFrame48k": 4426800,
+      "pcmSha256": "c788a9821564e961166d6bd4045f441476fed31b9df5c14cf44659e85329c73a",
+      "speechLeadFrames": 7347,
+      "speechTrailFrames": 38448
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 4426800,
+      "endFrame48k": 5029984,
+      "pcmSha256": "93d6484ec91aafa27d8580103b52196e425606de1acb8c39904ceeaacbd38e12",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17133,
+      "text": "Number 95. A helper wants the children to identify the plain cakes from their seats and still let adults reserve particular cakes. Which change would make the display work for both groups?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 5029984,
+      "endFrame48k": 5413984,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 5413984,
+      "endFrame48k": 6156105,
+      "pcmSha256": "83458175751fd6362f7ca4c71592d4ce21e1fd020c6116fcb4bbb17dd324b597",
+      "speechLeadFrames": 16978,
+      "speechTrailFrames": 17197,
+      "text": "Number 96. A helper tests pear batter in a new paper cup. There is no split along the fold, but liquid starts to show directly under the fruit, while the plain cakes are already set. What should the host infer?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 6156105,
+      "endFrame48k": 6540105,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 6540105,
+      "endFrame48k": 7025653,
+      "pcmSha256": "6919391189a65f593166f6305c810a559e8de8203bc880e59df9634fadfc6de3",
+      "speechLeadFrames": 17047,
+      "speechTrailFrames": 39332,
+      "text": "Number 97. With one rack and less packing time, which sequence makes efficient use of the two containers without changing the picnic portions?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 7025653,
+      "endFrame48k": 7409653,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7409653,
+      "endFrame48k": 7505653,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g095/media/audio/formal-groups/test-14/t14-g095.ogg",
+      "pcmSamples": 7505653,
+      "pcmSha256": "22346c5d76b55d1574f7414aeb374b7404bdef6450be8f8495eaf489612866f5",
+      "decodedSamples": 7505653,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 519004,
+      "bytes": 941574,
+      "sha256": "6da03d0d4baceac82f006529b5dba808cc3290617387f4bc4b2e781a1578bf82",
+      "averageKbps": 48.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g095/media/audio/practice-groups/test-14/t14-g095.ogg",
+      "pcmSamples": 4284000,
+      "pcmSha256": "34fd3b0d15d3103fe17ae81c9190d342101bae1da7631a7b08fcd5b5e4db32e8",
+      "decodedSamples": 4284000,
+      "leadingQuietSamples": 103230,
+      "trailingQuietSamples": 134015,
+      "bytes": 616151,
+      "sha256": "aa3d42f42c5ce173868b6633d705fc8985aa879eea14d110cff9dfc5f0da3008",
+      "averageKbps": 55.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

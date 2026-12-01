@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g056",
+  "questionNumbers": [
+    56,
+    57,
+    58
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g056/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "eeca448c18647bd35ee88a52a2f8318c4ac832bfa6e456efdcf08ab663104933",
+      "wavSha256": "5f24cd07260802c9796971297c653d67b6d22a4de59414fd475fc3e787088dd4",
+      "pcmSha256": "4cf5532aab9e844b6daf9b203ea2a5993a940d1ec81bfc1158bcf251d6b5e2b7",
+      "samples": 3150771,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "706327d7f94c00b1c3c298bec344a8f2e3c4036d33d5427fecb9a32e3bab69a9",
+      "wavSha256": "cc71f9852e00d0e03cfd8dc2258319130b8ca92a558a45df2fccf76442a1dd3e",
+      "pcmSha256": "45dc1cbed1e38f020a99ef32f945ef79820bffe869b0e791f741a71c415f13d1",
+      "samples": 1616280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "e96730ce48a9b14f5aabbb99348af51dd01c4da2c3b6b2df63f37b1771283cbb",
+      "wavSha256": "d42392cf1898576ab291988ef1282206113ebcff7fc53b2cc4d29f7aad38d2b4",
+      "pcmSha256": "01f0213b0749791257de83f9f6806db41a142158ecd47a833ef3fd4e167825a6",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      292658
+    ],
+    [
+      409041,
+      904902
+    ],
+    [
+      1020432,
+      1616280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3246771,
+      "pcmSha256": "4cf5532aab9e844b6daf9b203ea2a5993a940d1ec81bfc1158bcf251d6b5e2b7",
+      "speechLeadFrames": 9403,
+      "speechTrailFrames": 39337
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3246771,
+      "endFrame48k": 3342771,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330000,
+      "pcmSha256": "01f0213b0749791257de83f9f6806db41a142158ecd47a833ef3fd4e167825a6",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38864,
+      "text": "Questions 56 through 58 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330000,
+      "endFrame48k": 346800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 346800,
+      "endFrame48k": 3497571,
+      "pcmSha256": "4cf5532aab9e844b6daf9b203ea2a5993a940d1ec81bfc1158bcf251d6b5e2b7",
+      "speechLeadFrames": 9403,
+      "speechTrailFrames": 39337
+    },
+    {
+      "phase": "question-stem",
+      "question": 56,
+      "startFrame48k": 3497571,
+      "endFrame48k": 3790229,
+      "pcmSha256": "50fb3d7614b504fd6fbc4e042027f7b15a0e436063059f1b4d5da6b5725a1e62",
+      "speechLeadFrames": 6994,
+      "speechTrailFrames": 17045,
+      "text": "Number 56. How should the two groups use the marjoram and the large basil this week?"
+    },
+    {
+      "phase": "response",
+      "question": 56,
+      "startFrame48k": 3790229,
+      "endFrame48k": 4174229,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 57,
+      "startFrame48k": 4174229,
+      "endFrame48k": 4670090,
+      "pcmSha256": "13b6314923f826f4d665a19b752f64de8817893b065dfeb81bdf9c7e09c306c1",
+      "speechLeadFrames": 16931,
+      "speechTrailFrames": 16829,
+      "text": "Number 57. The teacher offers to bring a covered cup or clear a bigger place on the demonstration bench. What should the volunteer ask for today?"
+    },
+    {
+      "phase": "response",
+      "question": 57,
+      "startFrame48k": 4670090,
+      "endFrame48k": 5054090,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 58,
+      "startFrame48k": 5054090,
+      "endFrame48k": 5649938,
+      "pcmSha256": "6172d282803a27790415f0a15c58d92a99e90b9b2747f87089116a2b27290cde",
+      "speechLeadFrames": 17710,
+      "speechTrailFrames": 39238,
+      "text": "Number 58. The greenhouse caretaker says both basils can be propagated from stems, so he plans to treat them alike this afternoon. What difference has he overlooked?"
+    },
+    {
+      "phase": "response",
+      "question": 58,
+      "startFrame48k": 5649938,
+      "endFrame48k": 6033938,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6033938,
+      "endFrame48k": 6129938,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g056/media/audio/formal-groups/test-14/t14-g056.ogg",
+      "pcmSamples": 6129938,
+      "pcmSha256": "096a29b0982978fe0fcc53b339543a34fc40a80ad9496167fd90c225caf5c658",
+      "decodedSamples": 6129938,
+      "leadingQuietSamples": 103369,
+      "trailingQuietSamples": 518895,
+      "bytes": 715356,
+      "sha256": "802693fea24bb8a598e93fd08b4e22afc50eca7ab87b1bfeb71cf1e809cc0936",
+      "averageKbps": 44.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g056/media/audio/practice-groups/test-14/t14-g056.ogg",
+      "pcmSamples": 3342771,
+      "pcmSha256": "6654f7cceda485dde527de9e7ce69ad64bdb2cd1a36ba9ef8513a5a771ad17f9",
+      "decodedSamples": 3342771,
+      "leadingQuietSamples": 103554,
+      "trailingQuietSamples": 133981,
+      "bytes": 468402,
+      "sha256": "694bf7c9273fca2ef0099c0fe95973107c72472479d9830f88e32bb1cabb7092",
+      "averageKbps": 53.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

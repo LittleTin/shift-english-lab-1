@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g053",
+  "questionNumbers": [
+    53,
+    54,
+    55
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g053/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "62dffb7efdaf3a5b73854c63f017642cb390b101ce244d311f512f36247ebe6b",
+      "wavSha256": "c0ed5ac78bf645d9632fb97b8f6ece592f22ab18c8fd20a67d3c79a6403abe8e",
+      "pcmSha256": "fff41b43bd0d442a813c1e84a972c68686d3fc12e65028b120dc0ff3bc68ef35",
+      "samples": 3679200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "688922ce27bdd2c6390f083ca1acbdcd64051c9986e649fa6091bed0ab14e633",
+      "wavSha256": "1d69c7912c04e3524d6d53f6d454d4893e4bed9ccd06738c260677b562da07f0",
+      "pcmSha256": "86785459fcf6a4736726f60a13c289dad43c2bb9b2bedf2334d669b94fc25f74",
+      "samples": 1349880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6719a5c54f95f86e7cb6b5e528decb3c4bfeb6ef0b7338d3353c7bd0fe33438d",
+      "wavSha256": "94c67efa650c21d5bc4661525f7bdf91dc06bd903c3d2128f6b04192ee6b8226",
+      "pcmSha256": "23e0790e5b28f89ff1093d25b3bb0c39ff9982445463f9732736b6712bd29e4e",
+      "samples": 238200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      375819
+    ],
+    [
+      492423,
+      759109
+    ],
+    [
+      875437,
+      1349880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3775200,
+      "pcmSha256": "fff41b43bd0d442a813c1e84a972c68686d3fc12e65028b120dc0ff3bc68ef35",
+      "speechLeadFrames": 8763,
+      "speechTrailFrames": 39903
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3775200,
+      "endFrame48k": 3871200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334200,
+      "pcmSha256": "23e0790e5b28f89ff1093d25b3bb0c39ff9982445463f9732736b6712bd29e4e",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39022,
+      "text": "Questions 53 through 55 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334200,
+      "endFrame48k": 351000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351000,
+      "endFrame48k": 4030200,
+      "pcmSha256": "fff41b43bd0d442a813c1e84a972c68686d3fc12e65028b120dc0ff3bc68ef35",
+      "speechLeadFrames": 8763,
+      "speechTrailFrames": 39903
+    },
+    {
+      "phase": "question-stem",
+      "question": 53,
+      "startFrame48k": 4030200,
+      "endFrame48k": 4406019,
+      "pcmSha256": "afc2570409fda73eb7aefa2422b30d3fb2f64b24c5376d27ff3d4fc4ae8d44fe",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17952,
+      "text": "Number 53. Which fitting check could uncover the problem from last year without presenting a misleading view of the coat?"
+    },
+    {
+      "phase": "response",
+      "question": 53,
+      "startFrame48k": 4406019,
+      "endFrame48k": 4790019,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 54,
+      "startFrame48k": 4790019,
+      "endFrame48k": 5056705,
+      "pcmSha256": "7055558059e97c50c58dc01759b2bd354267ea302ccc420c4642f007472d1b3b",
+      "speechLeadFrames": 17084,
+      "speechTrailFrames": 16875,
+      "text": "Number 54. How should the staff handle the coat set aside for Mo?"
+    },
+    {
+      "phase": "response",
+      "question": 54,
+      "startFrame48k": 5056705,
+      "endFrame48k": 5440705,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 55,
+      "startFrame48k": 5440705,
+      "endFrame48k": 5915148,
+      "pcmSha256": "79d88c6336a91a8549b4e00968453866e20fd3bd20c6b6b33ddc722ce898db91",
+      "speechLeadFrames": 16924,
+      "speechTrailFrames": 39147,
+      "text": "Number 55. A visitor reaches the side door at six and has a question about the coats. What should a volunteer suggest?"
+    },
+    {
+      "phase": "response",
+      "question": 55,
+      "startFrame48k": 5915148,
+      "endFrame48k": 6299148,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6299148,
+      "endFrame48k": 6395148,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g053/media/audio/formal-groups/test-14/t14-g053.ogg",
+      "pcmSamples": 6395148,
+      "pcmSha256": "66de40c65114c21caec781f6a8c9e03eab3c85d744d78a20a5a7df8ea497d371",
+      "decodedSamples": 6395148,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518888,
+      "bytes": 788582,
+      "sha256": "2f869775a1c4dc2aae719299a5d337ea000c44c4e637645a3fdad93ba94c492d",
+      "averageKbps": 47.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g053/media/audio/practice-groups/test-14/t14-g053.ogg",
+      "pcmSamples": 3871200,
+      "pcmSha256": "70d7754a389f4c93db2dd7a7effd3f88783adb0e777a69a89bb648214d862e10",
+      "decodedSamples": 3871200,
+      "leadingQuietSamples": 104721,
+      "trailingQuietSamples": 134996,
+      "bytes": 580360,
+      "sha256": "7b309986c2b3a187ec5bfb53b0f7a29a510f3a341550f57d68e829ee94b857e4",
+      "averageKbps": 57.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

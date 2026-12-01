@@ -1,0 +1,217 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g098",
+  "questionNumbers": [
+    98,
+    99,
+    100
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g098/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "4170e2fff99bd9e6cb57cd5c8baa406ba0663f624d5dca151820e61b92df288f",
+      "wavSha256": "0e140e72cc39564ba16b08c87a98c44af12494ac777ff634fc704252e3cc2ef1",
+      "pcmSha256": "cfbb1580986f87b18d9d0d477e8ddcb761fe1166a6ce5cb968a03bb8fb91acdf",
+      "samples": 4966023,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "68076e8bde6f2bdf4a0aad079a24097a288a01e0a140cf8047556962f8d12314",
+      "wavSha256": "a182f45171dda3c324d36fdcbbf8cbfb8383c3ca7fb715e6c54b917534bc72b6",
+      "pcmSha256": "bfd3f8bde0333507563bfd253d4f4e273f457b5f36102f6c20e587ebc54f1346",
+      "samples": 2683080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fedfb5b04d14ba84d2b6d19a027b7fe0fbecfbdc69e323bad6bc65dea77de995",
+      "wavSha256": "83f6256e9238aed7d0b4ba1a8eab857993189d082e23a981095a5a942afc8f4c",
+      "pcmSha256": "5a2bbf2fabf7f6ad4b418ad2a2a4365dec5ab5475bed89bf7eadaca7745f12d3",
+      "samples": 209400,
+      "attempt": 1
+    },
+    "closing": {
+      "ssmlSha256": "f55168ea52c86ca63f635310933e34269801c8a1e7d77567055c85e4553b1249",
+      "wavSha256": "bfac6f947f8c1b4252faaae1dd81eae0dc4b05f7705bd99c92ef7e920fa792d1",
+      "pcmSha256": "52a15328402765c23a6fd67e47754a7646a1c8c88102a5548270ec906c6b9076",
+      "samples": 278400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      556635
+    ],
+    [
+      672853,
+      1635060
+    ],
+    [
+      1751293,
+      2683080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5062023,
+      "pcmSha256": "cfbb1580986f87b18d9d0d477e8ddcb761fe1166a6ce5cb968a03bb8fb91acdf",
+      "speechLeadFrames": 7493,
+      "speechTrailFrames": 43352
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5062023,
+      "endFrame48k": 5158023,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 305400,
+      "pcmSha256": "5a2bbf2fabf7f6ad4b418ad2a2a4365dec5ab5475bed89bf7eadaca7745f12d3",
+      "speechLeadFrames": 7314,
+      "speechTrailFrames": 39372,
+      "text": "Questions 98 through 100 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 305400,
+      "endFrame48k": 322200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 322200,
+      "endFrame48k": 5288223,
+      "pcmSha256": "cfbb1580986f87b18d9d0d477e8ddcb761fe1166a6ce5cb968a03bb8fb91acdf",
+      "speechLeadFrames": 7493,
+      "speechTrailFrames": 43352
+    },
+    {
+      "phase": "question-stem",
+      "question": 98,
+      "startFrame48k": 5288223,
+      "endFrame48k": 5844858,
+      "pcmSha256": "669d2119b22ec32dd0021c30d063f6017a47fe8c6a5bb03b4dcbfa20c41d54d7",
+      "speechLeadFrames": 6624,
+      "speechTrailFrames": 17106,
+      "text": "Number 98. A passenger has an onward ticket to the village but sees only Brook Junction on the suitcase tag. Why might the passenger and suitcase take different routes there?"
+    },
+    {
+      "phase": "response",
+      "question": 98,
+      "startFrame48k": 5844858,
+      "endFrame48k": 6228858,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 99,
+      "startFrame48k": 6228858,
+      "endFrame48k": 7191065,
+      "pcmSha256": "ef5ca08a78e7b5061853eb97f4d198f67147794c3ef1511d07ce3363befb695f",
+      "speechLeadFrames": 17239,
+      "speechTrailFrames": 17113,
+      "text": "Number 99. The board shows the village name. An announcement says, “This service terminates here today. Rail tickets are valid on the road connection.” A traveller using a wheeled walker can board a bus with a ramp but cannot take steps. Which path should the traveller use?"
+    },
+    {
+      "phase": "response",
+      "question": 99,
+      "startFrame48k": 7191065,
+      "endFrame48k": 7575065,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 100,
+      "startFrame48k": 7575065,
+      "endFrame48k": 8506852,
+      "pcmSha256": "89c518122ff55a77a370bdfe616a160789a56ba5d8dbb58fa91f6e90b97cbe3d",
+      "speechLeadFrames": 17227,
+      "speechTrailFrames": 38743,
+      "text": "Number 100. A traveller has an active S receipt for a suitcase. The suitcase still wears a tag with the village name from yesterday. A second bag has a village tag issued today and a crossed-out S receipt showing the very same tag number. What is the best conclusion?"
+    },
+    {
+      "phase": "response",
+      "question": 100,
+      "startFrame48k": 8506852,
+      "endFrame48k": 8986852,
+      "pcmSha256": "b9163d03c43083a18e6101539b555cb5e363eed61fa4b3a3b54f50ae60eb5b52"
+    },
+    {
+      "phase": "closing",
+      "startFrame48k": 8986852,
+      "endFrame48k": 9265252,
+      "pcmSha256": "52a15328402765c23a6fd67e47754a7646a1c8c88102a5548270ec906c6b9076",
+      "speechLeadFrames": 6921,
+      "speechTrailFrames": 38572,
+      "text": "This is the end of the listening section. Please continue to the reading section."
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 9265252,
+      "endFrame48k": 9361252,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g098/media/audio/formal-groups/test-14/t14-g098.ogg",
+      "pcmSamples": 9361252,
+      "pcmSha256": "b307630031b3ab5ebd795324ec116f296fc7484d1415b2d390f047d741c1a93a",
+      "decodedSamples": 9361252,
+      "leadingQuietSamples": 103128,
+      "trailingQuietSamples": 134529,
+      "bytes": 1185047,
+      "sha256": "e712c971c403660c3f63e9129d8567ce824b0073500429f16959296eb043d8bf",
+      "averageKbps": 48.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g098/media/audio/practice-groups/test-14/t14-g098.ogg",
+      "pcmSamples": 5158023,
+      "pcmSha256": "c1bde05bb568f4c174f80d9e39b3d536b7af5fe5225726aeedf02d4763f4f3da",
+      "decodedSamples": 5158023,
+      "leadingQuietSamples": 103350,
+      "trailingQuietSamples": 139220,
+      "bytes": 746714,
+      "sha256": "2f29f5b9bd90160c0ef67346971a563238b7ed1960b498035be2ffe4b2dc54e0",
+      "averageKbps": 55.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

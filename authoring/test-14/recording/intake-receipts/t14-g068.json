@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g068",
+  "questionNumbers": [
+    68,
+    69,
+    70
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g068/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "aca5e524f9fda59a7c92418a7c77ade97545e660fafc8c777706a55c3129dbb8",
+      "wavSha256": "433a93a65ad4d3865de46e81405531666cf78b00da08d9083145e76569f16dd5",
+      "pcmSha256": "a2e16d6ce9f3a6b6b3e0167dd9bd4fa49f27afd1a88e2a0b6372768be07d23c1",
+      "samples": 2487000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "236e5beb130ad9b275fd66025a4f3d4786e6f2778dd504fdb06b62771658fa8e",
+      "wavSha256": "89c885d25be767a9603b03aa72f985ee3960f788ffdb4b435c2128ac5d155c2d",
+      "pcmSha256": "30fe8cacf6a786e990c10921a775806820353a1019b28b8f6ff1c905b00fb75f",
+      "samples": 1192080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "87d0c6920334f216a36de131c592ea496e921e520c381521e51042cdf126e3f6",
+      "wavSha256": "59b467460eb629fcfa72c5dce3b03d9f7d2b722e84adbb3453823e0928bbde3f",
+      "pcmSha256": "d0dd79768aed6c091fdc462dd58f6e6862ef770648a75f276df749a6161dfbce",
+      "samples": 224400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      374399
+    ],
+    [
+      490589,
+      805977
+    ],
+    [
+      922097,
+      1192080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2583000,
+      "pcmSha256": "a2e16d6ce9f3a6b6b3e0167dd9bd4fa49f27afd1a88e2a0b6372768be07d23c1",
+      "speechLeadFrames": 7464,
+      "speechTrailFrames": 39702
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2583000,
+      "endFrame48k": 2679000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 320400,
+      "pcmSha256": "d0dd79768aed6c091fdc462dd58f6e6862ef770648a75f276df749a6161dfbce",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38697,
+      "text": "Questions 68 through 70 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 320400,
+      "endFrame48k": 337200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 337200,
+      "endFrame48k": 2824200,
+      "pcmSha256": "a2e16d6ce9f3a6b6b3e0167dd9bd4fa49f27afd1a88e2a0b6372768be07d23c1",
+      "speechLeadFrames": 7464,
+      "speechTrailFrames": 39702
+    },
+    {
+      "phase": "question-stem",
+      "question": 68,
+      "startFrame48k": 2824200,
+      "endFrame48k": 3198599,
+      "pcmSha256": "6b8fab1776628833c057973bf387c2fd3165ed191ae26f6971f74b0590e57d63",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17118,
+      "text": "Number 68. Which approach distinguishes a playback fault from Grandad’s speaking style while preserving the recording?"
+    },
+    {
+      "phase": "response",
+      "question": 68,
+      "startFrame48k": 3198599,
+      "endFrame48k": 3582599,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 69,
+      "startFrame48k": 3582599,
+      "endFrame48k": 3897987,
+      "pcmSha256": "906d4e2630a2757a1ab2b4335c6cd9b988868a7e04a3f694e437bddbe3a5609a",
+      "speechLeadFrames": 16931,
+      "speechTrailFrames": 17108,
+      "text": "Number 69. Which excerpt would let the joke work at the party without changing the setup?"
+    },
+    {
+      "phase": "response",
+      "question": 69,
+      "startFrame48k": 3897987,
+      "endFrame48k": 4281987,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 70,
+      "startFrame48k": 4281987,
+      "endFrame48k": 4551970,
+      "pcmSha256": "17249eb44982e0e32fcfaf2f8b94e771120613ca60de17592d49f2b60d9b9cc3",
+      "speechLeadFrames": 17224,
+      "speechTrailFrames": 38708,
+      "text": "Number 70. Why does the woman favour bringing a speaker from home?"
+    },
+    {
+      "phase": "response",
+      "question": 70,
+      "startFrame48k": 4551970,
+      "endFrame48k": 4935970,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4935970,
+      "endFrame48k": 5031970,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g068/media/audio/formal-groups/test-14/t14-g068.ogg",
+      "pcmSamples": 5031970,
+      "pcmSha256": "eb4f7e052fa5cfe4ba5ef8fa6150a8c61228cbcf602d4c85748f28ae556188fe",
+      "decodedSamples": 5031970,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 518544,
+      "bytes": 552241,
+      "sha256": "a61866fe6664434647435277dc0d4e1c700682ee4fa79637eeaf163ac44230a6",
+      "averageKbps": 42.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g068/media/audio/practice-groups/test-14/t14-g068.ogg",
+      "pcmSamples": 2679000,
+      "pcmSha256": "0f67fc2d29cba02f97527585d20070cb735429a18a2a57f1862a58905d6a784a",
+      "decodedSamples": 2679000,
+      "leadingQuietSamples": 103246,
+      "trailingQuietSamples": 135413,
+      "bytes": 364879,
+      "sha256": "1e2e6663056fc4102e1aa6eda8419ddfb865b5a64eaff3617668fe69eef5e015",
+      "averageKbps": 52.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

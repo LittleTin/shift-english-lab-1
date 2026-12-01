@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g065",
+  "questionNumbers": [
+    65,
+    66,
+    67
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-032-070.json",
+    "sha256": "0068b3cb27fafc482fbbea4a5f599f2eb218294e94769632222b8071e6122951"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g065/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "a6874ca9a4ac3f5da10e3209f7d8f91cb957f3660b719fb0494f25df416825c0",
+      "wavSha256": "e4084b8d336b31930b131a11da55064adbc4ce73bf80733639d85adfd99922e8",
+      "pcmSha256": "894aedbe6af7b64a991eb9f5fb7a510d3141b63b7e6ced6b625495463bd6ec9f",
+      "samples": 2651400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "90fd4edc0bb601c42429382494fc561dcfa1ae87e43a86845005e4da6054df77",
+      "wavSha256": "c67a564337ffbd14f87c5a09b9e340cbd589a0cbe735224ad020de86764d6581",
+      "pcmSha256": "811ad1047a696f54b1e381d40abb3bea257c2a5b5e3f886663ca3c2d0656f69a",
+      "samples": 1538880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "01141a8d977c82422a1cab0e20dd0bda9bb973570a334e66a8b48533b46f4488",
+      "wavSha256": "4f924013a22a3b572b1f5616391995c7c1cc69ff31a35e6cb9cf9fc6237a0596",
+      "pcmSha256": "c1217ba8e9ff1c5a5ee54b4e2ca0fbfecaa050bb0300a038daf14c8d3bd0f0f0",
+      "samples": 246000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      349633
+    ],
+    [
+      465860,
+      1058651
+    ],
+    [
+      1174842,
+      1538880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2747400,
+      "pcmSha256": "894aedbe6af7b64a991eb9f5fb7a510d3141b63b7e6ced6b625495463bd6ec9f",
+      "speechLeadFrames": 9975,
+      "speechTrailFrames": 40648
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2747400,
+      "endFrame48k": 2843400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 342000,
+      "pcmSha256": "c1217ba8e9ff1c5a5ee54b4e2ca0fbfecaa050bb0300a038daf14c8d3bd0f0f0",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38852,
+      "text": "Questions 65 through 67 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 342000,
+      "endFrame48k": 358800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 358800,
+      "endFrame48k": 3010200,
+      "pcmSha256": "894aedbe6af7b64a991eb9f5fb7a510d3141b63b7e6ced6b625495463bd6ec9f",
+      "speechLeadFrames": 9975,
+      "speechTrailFrames": 40648
+    },
+    {
+      "phase": "question-stem",
+      "question": 65,
+      "startFrame48k": 3010200,
+      "endFrame48k": 3359833,
+      "pcmSha256": "48cfd39bfdfd4bbdc2ccd651436aaa5890749af72bef39a8291f75fa75e3d446",
+      "speechLeadFrames": 7001,
+      "speechTrailFrames": 17038,
+      "text": "Number 65. Which result would justify adopting the spot heater instead of warming entire trays?"
+    },
+    {
+      "phase": "response",
+      "question": 65,
+      "startFrame48k": 3359833,
+      "endFrame48k": 3743833,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 66,
+      "startFrame48k": 3743833,
+      "endFrame48k": 4336624,
+      "pcmSha256": "4eb1fd9cf5b4702a550ed54973a445c8e1622eb2f30fd60d171e6da5c51fae9c",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 17142,
+      "text": "Number 66. A supervisor suggests using the upward-facing labels and a single diagram to show every operator where to start peeling. What would the technician likely say?"
+    },
+    {
+      "phase": "response",
+      "question": 66,
+      "startFrame48k": 4336624,
+      "endFrame48k": 4720624,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 67,
+      "startFrame48k": 4720624,
+      "endFrame48k": 5084662,
+      "pcmSha256": "cb40d490f31cbe544f66c3034508777ddc63a434af76c600d27f83fa529dd321",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 38579,
+      "text": "Number 67. What problem would be hidden if a supervisor stopped checking as soon as a tray was clean?"
+    },
+    {
+      "phase": "response",
+      "question": 67,
+      "startFrame48k": 5084662,
+      "endFrame48k": 5468662,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5468662,
+      "endFrame48k": 5564662,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g065/media/audio/formal-groups/test-14/t14-g065.ogg",
+      "pcmSamples": 5564662,
+      "pcmSha256": "14785829f507cfdb48c101adc91adb11bcce7fbd25d67f386cf17c310272ffc7",
+      "decodedSamples": 5564662,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 518318,
+      "bytes": 646548,
+      "sha256": "542ae3a5df65c95e7cc4a7378a58f0cb65e9c265cd967f0690641cfe78664cd1",
+      "averageKbps": 44.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g065/media/audio/practice-groups/test-14/t14-g065.ogg",
+      "pcmSamples": 2843400,
+      "pcmSha256": "85e2fd981cec5509519eaa6af1fdf3e348b594374d80db11978d07a9981a0df7",
+      "decodedSamples": 2843400,
+      "leadingQuietSamples": 105648,
+      "trailingQuietSamples": 135908,
+      "bytes": 408473,
+      "sha256": "c21164ac2bd9ff28c72132da04dbbccc73b94f28404aa25c7814e4edc166f535",
+      "averageKbps": 55.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

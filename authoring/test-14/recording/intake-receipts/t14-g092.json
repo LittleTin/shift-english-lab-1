@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g092",
+  "questionNumbers": [
+    92,
+    93,
+    94
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g092/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d6e401f2731eefee0584f0007e0aea784a19ae357ff1a38970b76cb6dcc6e94b",
+      "wavSha256": "ee8b3ed88ba1a03cb23b3fd667fb3a2fafe4720e72c19b0bcc4755169270eb53",
+      "pcmSha256": "58681346ef2371f5ba0a55a81796de579f456c6ee1cd6909b8e461e4e8aa22d3",
+      "samples": 2503200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "383aac7b562fdc5395c5e1e82e78a2d47058a714327c2be5517bf7d7733b39c4",
+      "wavSha256": "dc8dc05fb0c591a485297c3fb72a99206466642d62b133fb920b5ae69e9072c3",
+      "pcmSha256": "27eb299915ffe7cb8acc165004ff6a810678f648f6509672a8d61ab9c716604e",
+      "samples": 1463280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+      "wavSha256": "5dc2aebacb337ae0e551c74cdc190a4b7c6b0beab3c283ba0058c6fd347571d7",
+      "pcmSha256": "7f7d955d2db5f7a25eb102ca117a00fb3eb4d351662de7dfa7c5245a48b8f0c6",
+      "samples": 217200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      361621
+    ],
+    [
+      477852,
+      980524
+    ],
+    [
+      1098008,
+      1463280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2599200,
+      "pcmSha256": "58681346ef2371f5ba0a55a81796de579f456c6ee1cd6909b8e461e4e8aa22d3",
+      "speechLeadFrames": 9261,
+      "speechTrailFrames": 39710
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2599200,
+      "endFrame48k": 2695200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 313200,
+      "pcmSha256": "7f7d955d2db5f7a25eb102ca117a00fb3eb4d351662de7dfa7c5245a48b8f0c6",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 92 through 94 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 313200,
+      "endFrame48k": 330000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 330000,
+      "endFrame48k": 2833200,
+      "pcmSha256": "58681346ef2371f5ba0a55a81796de579f456c6ee1cd6909b8e461e4e8aa22d3",
+      "speechLeadFrames": 9261,
+      "speechTrailFrames": 39710
+    },
+    {
+      "phase": "question-stem",
+      "question": 92,
+      "startFrame48k": 2833200,
+      "endFrame48k": 3194821,
+      "pcmSha256": "4bd6c3cdb001fec12b737ee5b6935fe2c7ddf5b0a15ceae7391336089cc48094",
+      "speechLeadFrames": 6622,
+      "speechTrailFrames": 17106,
+      "text": "Number 92. Why would simply replacing all short screens with tall ones fail to solve the room’s problems?"
+    },
+    {
+      "phase": "response",
+      "question": 92,
+      "startFrame48k": 3194821,
+      "endFrame48k": 3578821,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 93,
+      "startFrame48k": 3578821,
+      "endFrame48k": 4081493,
+      "pcmSha256": "cac00674e71a80e73dcf73f84b7d808aab88afed571ad70963437757ba1ce8b9",
+      "speechLeadFrames": 17016,
+      "speechTrailFrames": 16877,
+      "text": "Number 93. A visitor needs to fill in paperwork and then discuss private details with a staff member. What arrangement protects both steps?"
+    },
+    {
+      "phase": "response",
+      "question": 93,
+      "startFrame48k": 4081493,
+      "endFrame48k": 4465493,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 94,
+      "startFrame48k": 4465493,
+      "endFrame48k": 4830765,
+      "pcmSha256": "3256abc176782cdad0b4f6bede71468f01f9b9aedc54a98bfc8c960a727873b6",
+      "speechLeadFrames": 16952,
+      "speechTrailFrames": 38841,
+      "text": "Number 94. What would make the rehearsal a realistic check without disclosing personal information?"
+    },
+    {
+      "phase": "response",
+      "question": 94,
+      "startFrame48k": 4830765,
+      "endFrame48k": 5214765,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5214765,
+      "endFrame48k": 5310765,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g092/media/audio/formal-groups/test-14/t14-g092.ogg",
+      "pcmSamples": 5310765,
+      "pcmSha256": "5687e5ac9ffef0ac1f6533b3178ede6c5e13efbc673c631d9d127f0e03310e55",
+      "decodedSamples": 5310765,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518464,
+      "bytes": 657328,
+      "sha256": "ad30cf9b30ba4541446e4d62cc26dc99e6e8d7a14ed87fb97a1c271f58d8f3c8",
+      "averageKbps": 47.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g092/media/audio/practice-groups/test-14/t14-g092.ogg",
+      "pcmSamples": 2695200,
+      "pcmSha256": "1da4311694e60a480b546ce2d6ed17aa3ad95516d611dcc050c0ed8e62f89df1",
+      "decodedSamples": 2695200,
+      "leadingQuietSamples": 105109,
+      "trailingQuietSamples": 135309,
+      "bytes": 427912,
+      "sha256": "b2e2b246d0df99830ff57d38aca17e554230747eb1730c929b7e4eb4fb5df1bc",
+      "averageKbps": 61.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

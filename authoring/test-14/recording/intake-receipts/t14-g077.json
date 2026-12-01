@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g077",
+  "questionNumbers": [
+    77,
+    78,
+    79
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g077/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "4669d64fec45a6c67d37a820dac3f2e356385f8c52e0794f278b74ea6ea4f1b9",
+      "wavSha256": "3e0ca2b1f8e9b0ef988e78c6d97bed1f43982f404fe27d894f213aa1581cb4b1",
+      "pcmSha256": "62994341062b60630249db6596df704b351eee80f2757ce446487b7beeca460d",
+      "samples": 3690600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "74a3c61959f07f72e6c4287ad5bd5b9fc8196826c14be164c8e342f528dd289e",
+      "wavSha256": "5d2ac2c7e1166c6800cfedc98c8ceb98a7545950547e7d938d6e4d2b8b03f7c0",
+      "pcmSha256": "b87ce3ef859387ff2c5e6818902bd7ba710a7adc07f6db9ab8a4e068b93694b7",
+      "samples": 2183280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fbc23794c765d74aa0d83f6b1e0ffe582d99f7930c6f60ba3c4373951c732f22",
+      "wavSha256": "e611d070f80e0cc4a6d7e85c0bd94b0b568d7b61bee74714045fa1b13aacdecb",
+      "pcmSha256": "061c7e3222705f967bea8df1ba5d0d2888c942a96cec55544ec08ff126aad2de",
+      "samples": 226200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      835672
+    ],
+    [
+      951857,
+      1603288
+    ],
+    [
+      1719643,
+      2183280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3786600,
+      "pcmSha256": "62994341062b60630249db6596df704b351eee80f2757ce446487b7beeca460d",
+      "speechLeadFrames": 7317,
+      "speechTrailFrames": 40330
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3786600,
+      "endFrame48k": 3882600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 322200,
+      "pcmSha256": "061c7e3222705f967bea8df1ba5d0d2888c942a96cec55544ec08ff126aad2de",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39686,
+      "text": "Questions 77 through 79 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 322200,
+      "endFrame48k": 339000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 339000,
+      "endFrame48k": 4029600,
+      "pcmSha256": "62994341062b60630249db6596df704b351eee80f2757ce446487b7beeca460d",
+      "speechLeadFrames": 7317,
+      "speechTrailFrames": 40330
+    },
+    {
+      "phase": "question-stem",
+      "question": 77,
+      "startFrame48k": 4029600,
+      "endFrame48k": 4865272,
+      "pcmSha256": "f6863a229e4535c9f3756010a3b1339abc116a58f551833845fbda31dbd39983",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17088,
+      "text": "Number 77. At five past eleven, two players decide to share. One has an unused word-puzzle card; the other wants the number pack already being printed for her. How could the second player make sure she can collect both packs without changing the print run?"
+    },
+    {
+      "phase": "response",
+      "question": 77,
+      "startFrame48k": 4865272,
+      "endFrame48k": 5249272,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 78,
+      "startFrame48k": 5249272,
+      "endFrame48k": 5900703,
+      "pcmSha256": "286ea433e9e817e2c222b7d688311809555a52a5abe5accc6f75df6b886522fa",
+      "speechLeadFrames": 17052,
+      "speechTrailFrames": 17428,
+      "text": "Number 78. The entrance place is already in use. A visitor needs to leave before the break, but nobody can help move a tray. How could the host still give her an unobstructed way out?"
+    },
+    {
+      "phase": "response",
+      "question": 78,
+      "startFrame48k": 5900703,
+      "endFrame48k": 6284703,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 79,
+      "startFrame48k": 6284703,
+      "endFrame48k": 6748340,
+      "pcmSha256": "f538caa46ac1629751876c3550e02d0d04c5c47b4b9d860b955224e919fda176",
+      "speechLeadFrames": 17093,
+      "speechTrailFrames": 39238,
+      "text": "Number 79. Someone took the remaining blue-capped pen into the courtyard. Which task is blocked until it is brought back?"
+    },
+    {
+      "phase": "response",
+      "question": 79,
+      "startFrame48k": 6748340,
+      "endFrame48k": 7132340,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7132340,
+      "endFrame48k": 7228340,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g077/media/audio/formal-groups/test-14/t14-g077.ogg",
+      "pcmSamples": 7228340,
+      "pcmSha256": "39bec2f51208edd32fc1feb9497cb434fffe36c7e8ef7363574bf7b0942689ec",
+      "decodedSamples": 7228340,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 519142,
+      "bytes": 895710,
+      "sha256": "a16d99acb438dfb802125db977dc35d11d6307b5b3cba7d3c5d896be6fc84db9",
+      "averageKbps": 47.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g077/media/audio/practice-groups/test-14/t14-g077.ogg",
+      "pcmSamples": 3882600,
+      "pcmSha256": "e1434cdae842ba6e542454db49fd09f08f1e3f7ca94f157080bbb1e8493e94b2",
+      "decodedSamples": 3882600,
+      "leadingQuietSamples": 103279,
+      "trailingQuietSamples": 135947,
+      "bytes": 559074,
+      "sha256": "1343a627ea3b3bface4048b63971e2632e8be87d1add57919ad33456d7fa0f72",
+      "averageKbps": 55.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

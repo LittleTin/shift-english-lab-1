@@ -1,0 +1,201 @@
+{
+  "testId": "test-14",
+  "edition": "t14",
+  "lockVersion": "t14-q-lock-v1",
+  "questionLockCommit": "8a98d2ea222b55301981829534774181da1c3c5a",
+  "groupId": "t14-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-14/recording/manuscript-071-100.json",
+    "sha256": "e1f55f85d3f1a787e5333cbb099469561a1315de653fbc594d81e8ffdadec907"
+  },
+  "lockedGroupSource": "authoring/test-14/groups/t14-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "a7c44ca7b47893d495e22f5f1297fce15c71d1a27db7c100fe9462a8af3219db",
+      "wavSha256": "2032f09eca0e6d5d0c4fc3f65f4fd3577cfcb308cf1f69d7a59c19d958ad7cdb",
+      "pcmSha256": "07d5181a65357683c1799dfc7032f7535d84ae5e08d918ab8dc34c27c9e2e350",
+      "samples": 2555400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "f659a5213131a0288f34cfd8e1425506cec06f3c1833d5dab2e98f856ab84282",
+      "wavSha256": "faa92695ef17c5d8ed95a9700a4b4121c7b5857c27dbd7f0e9ad80451dff0f37",
+      "pcmSha256": "83cd742dc5fca897c256b94d409e979d834cc7444b90fa4059f9438ea1012a7f",
+      "samples": 1850880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "9c375768ccbcb298b1fd82128a9025e25d61559301a4a7670994be5917d0b25a",
+      "wavSha256": "da86a31de965e813c842f96e49aaba40789bdece8b7af419eef6a3eb6cd4eb81",
+      "pcmSha256": "8c3ed2f9244c60941f305cae5362eaf418b95708b29efddea3b552acc8b0a757",
+      "samples": 221400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      326873
+    ],
+    [
+      442916,
+      983259
+    ],
+    [
+      1099693,
+      1850880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2651400,
+      "pcmSha256": "07d5181a65357683c1799dfc7032f7535d84ae5e08d918ab8dc34c27c9e2e350",
+      "speechLeadFrames": 9543,
+      "speechTrailFrames": 39523
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2651400,
+      "endFrame48k": 2747400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 317400,
+      "pcmSha256": "8c3ed2f9244c60941f305cae5362eaf418b95708b29efddea3b552acc8b0a757",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38785,
+      "text": "Questions 80 through 82 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 317400,
+      "endFrame48k": 334200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 334200,
+      "endFrame48k": 2889600,
+      "pcmSha256": "07d5181a65357683c1799dfc7032f7535d84ae5e08d918ab8dc34c27c9e2e350",
+      "speechLeadFrames": 9543,
+      "speechTrailFrames": 39523
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 2889600,
+      "endFrame48k": 3216473,
+      "pcmSha256": "bdfb0c406370bae0dacdf2704ebcca0a8bc8fb27959608d900e9d8ecd3b76099",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 16852,
+      "text": "Number 80. Look at the graphic. Which wrapper should the team choose for the next trial?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 3216473,
+      "endFrame48k": 3600473,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 3600473,
+      "endFrame48k": 4140816,
+      "pcmSha256": "5f93aa38033bf229d9e0b66b77767ef87e0269254c879dd0549eed5d778549a1",
+      "speechLeadFrames": 15598,
+      "speechTrailFrames": 17164,
+      "text": "Number 81. A colleague says the guides should be adjusted on every wrapper, since none of the print results became unacceptable. What has the colleague overlooked?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 4140816,
+      "endFrame48k": 4524816,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 4524816,
+      "endFrame48k": 5276003,
+      "pcmSha256": "6f9c822b1f2f9365bd79c3c2d45a7189f53dde4768a3f5daa98ef384966298cf",
+      "speechLeadFrames": 16809,
+      "speechTrailFrames": 38567,
+      "text": "Number 82. While the press is idle, an operator finds two rolls of the same wrapper type. One has its code written on an order form; the other is due to be mounted for a new trial. What should the operator do?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 5276003,
+      "endFrame48k": 5660003,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5660003,
+      "endFrame48k": 5756003,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-14/groups/t14-g080/media/audio/formal-groups/test-14/t14-g080.ogg",
+      "pcmSamples": 5756003,
+      "pcmSha256": "72daf0d1b4902617e82b7ef26db87fcfe31b69a152dae623c2573bc1f7b3ed7e",
+      "decodedSamples": 5756003,
+      "leadingQuietSamples": 103352,
+      "trailingQuietSamples": 518520,
+      "bytes": 671093,
+      "sha256": "339a621ef453d211ac81380eeb2a425a98735ebbebd9b31e032320a5b552d7a9",
+      "averageKbps": 44.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-14/groups/t14-g080/media/audio/practice-groups/test-14/t14-g080.ogg",
+      "pcmSamples": 2747400,
+      "pcmSha256": "72272ee41adddf627d0c4117d572ed06501531cb1541df365e9077dc8a4c2d7f",
+      "decodedSamples": 2747400,
+      "leadingQuietSamples": 105474,
+      "trailingQuietSamples": 135389,
+      "bytes": 393611,
+      "sha256": "8535152d5a2bd374b32715bda5ddf2b97f0d1d26692bbf3e6b9f43c30512e50c",
+      "averageKbps": 55.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
