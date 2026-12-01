@@ -1,5 +1,5 @@
 {
-  "testId": "test-13",
+  "testId": "test-13v2",
   "edition": "t13",
   "lockVersion": "t13-q-lock-v1",
   "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
@@ -18,7 +18,7 @@
   "method": {
     "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
     "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
-    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row.",
     "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
     "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
     "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
@@ -27,10 +27,10 @@
   },
   "sources": {
     "shared": {
-      "ssmlSha256": "adffd911687b6f90f7afcffad4bcdaa53e297b7b137a9fcfe637fdaee7c7ae59",
-      "wavSha256": "ea24794deab586720a01ced8ccc77728c084b2d7e372083e675e4630697602c2",
-      "pcmSha256": "ff1376cf043c1c1d5a963e129b03b954c1626be6874f21419dce838ae7d6b2d9",
-      "samples": 3472200,
+      "ssmlSha256": "1f5181ed16d2e6bb4c274760a19ca7bb48609b5a1b2bdc35746c7529e342d718",
+      "wavSha256": "9608fe7b6d8e953ed960639a9a6ebb660c331af4741640abfb173f0c0afcb18a",
+      "pcmSha256": "559929b625ef4d58ebefb9dafb6d18ebef8b724b085fdee2ba102e7774d5112b",
+      "samples": 3468000,
       "attempt": 1
     },
     "stems": {
@@ -72,15 +72,15 @@
     {
       "phase": "shared",
       "startFrame48k": 96000,
-      "endFrame48k": 3568200,
-      "pcmSha256": "ff1376cf043c1c1d5a963e129b03b954c1626be6874f21419dce838ae7d6b2d9",
+      "endFrame48k": 3564000,
+      "pcmSha256": "559929b625ef4d58ebefb9dafb6d18ebef8b724b085fdee2ba102e7774d5112b",
       "speechLeadFrames": 6823,
       "speechTrailFrames": 38592
     },
     {
       "phase": "edge-tail",
-      "startFrame48k": 3568200,
-      "endFrame48k": 3664200,
+      "startFrame48k": 3564000,
+      "endFrame48k": 3660000,
       "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
     }
   ],
@@ -109,16 +109,16 @@
     {
       "phase": "shared",
       "startFrame48k": 352800,
-      "endFrame48k": 3825000,
-      "pcmSha256": "ff1376cf043c1c1d5a963e129b03b954c1626be6874f21419dce838ae7d6b2d9",
+      "endFrame48k": 3820800,
+      "pcmSha256": "559929b625ef4d58ebefb9dafb6d18ebef8b724b085fdee2ba102e7774d5112b",
       "speechLeadFrames": 6823,
       "speechTrailFrames": 38592
     },
     {
       "phase": "question-stem",
       "question": 62,
-      "startFrame48k": 3825000,
-      "endFrame48k": 4205239,
+      "startFrame48k": 3820800,
+      "endFrame48k": 4201039,
       "pcmSha256": "66817c2329de2840874a481c68dfb2690dc4ce99371586bc654ae91189f1d9f9",
       "speechLeadFrames": 6869,
       "speechTrailFrames": 17981,
@@ -127,15 +127,15 @@
     {
       "phase": "response",
       "question": 62,
-      "startFrame48k": 4205239,
-      "endFrame48k": 4589239,
+      "startFrame48k": 4201039,
+      "endFrame48k": 4585039,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "question-stem",
       "question": 63,
-      "startFrame48k": 4589239,
-      "endFrame48k": 4896733,
+      "startFrame48k": 4585039,
+      "endFrame48k": 4892533,
       "pcmSha256": "a6c08920aa067431d1fbac8517775dc8a5a3daba43b8e75bc143474bbfedb3df",
       "speechLeadFrames": 16897,
       "speechTrailFrames": 17041,
@@ -144,15 +144,15 @@
     {
       "phase": "response",
       "question": 63,
-      "startFrame48k": 4896733,
-      "endFrame48k": 5280733,
+      "startFrame48k": 4892533,
+      "endFrame48k": 5276533,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "question-stem",
       "question": 64,
-      "startFrame48k": 5280733,
-      "endFrame48k": 5957412,
+      "startFrame48k": 5276533,
+      "endFrame48k": 5953212,
       "pcmSha256": "d76c35f319863e99c8639fc54a44f8a284c7f208e8ba45cc2f767742d15860df",
       "speechLeadFrames": 16941,
       "speechTrailFrames": 38864,
@@ -161,41 +161,61 @@
     {
       "phase": "response",
       "question": 64,
-      "startFrame48k": 5957412,
-      "endFrame48k": 6341412,
+      "startFrame48k": 5953212,
+      "endFrame48k": 6337212,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "edge-tail",
-      "startFrame48k": 6341412,
-      "endFrame48k": 6437412,
+      "startFrame48k": 6337212,
+      "endFrame48k": 6433212,
       "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
     }
   ],
   "media": {
     "formal": {
       "path": "authoring/test-13/groups/t13-g062/media/audio/formal-groups/test-13/t13-g062.ogg",
-      "pcmSamples": 6437412,
-      "pcmSha256": "5fde0dc7d0931d386166c5b863666769f836a722e8e5bb85db3e312d0ed640a1",
-      "decodedSamples": 6437412,
+      "pcmSamples": 6433212,
+      "pcmSha256": "ae1330de5a004a60a691ee5d10741c2171e2ef80df36da330fbbd8ea30881153",
+      "decodedSamples": 6433212,
       "leadingQuietSamples": 103366,
-      "trailingQuietSamples": 518559,
-      "bytes": 754580,
-      "sha256": "ad340b8f75a8745e98d126fcf54d1945732a6657af19ac45638b4bdde91c30ce",
+      "trailingQuietSamples": 518552,
+      "bytes": 754679,
+      "sha256": "bfc93ecc7c494f4df26e6eb429d4ecd413c6dadc43a4d4936c32d2046b717a97",
       "averageKbps": 45.0,
       "maxAbsInZeroPhasesDecoded": 0
     },
     "practice": {
       "path": "authoring/test-13/groups/t13-g062/media/audio/practice-groups/test-13/t13-g062.ogg",
-      "pcmSamples": 3664200,
-      "pcmSha256": "15eede43643737d9cfe2112f58d52ea8a7e88a16c12b7dc8017afa7409b93318",
-      "decodedSamples": 3664200,
+      "pcmSamples": 3660000,
+      "pcmSha256": "07135a0db65405b87d916b30ad9eb4009fa5c1fac5ab0eeca40114deabdf83f5",
+      "decodedSamples": 3660000,
       "leadingQuietSamples": 101182,
-      "trailingQuietSamples": 134318,
-      "bytes": 509112,
-      "sha256": "0bfe2cf28306454adb5a3012547f2a3c78b89f1a169f07153a8abba99daae20d",
-      "averageKbps": 53.4,
+      "trailingQuietSamples": 134230,
+      "bytes": 509884,
+      "sha256": "862f031da40bda170d2c38c491b947cbf97eea97f6db5f58e99d736cfec001ab",
+      "averageKbps": 53.5,
       "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "\\bfill them(?= to the same mark)",
+        "<prosody rate=\"-20%\"><phoneme alphabet=\"ipa\" ph=\"fɪl\">fill</phoneme> them</prosody>"
+      ]
+    ]
+  },
+  "replaces": {
+    "deliveryCommit": "b1854f14217d978c0c561f96d5413eeacd0403d2",
+    "formal": {
+      "sha256": "ad340b8f75a8745e98d126fcf54d1945732a6657af19ac45638b4bdde91c30ce",
+      "pcmSha256": "5fde0dc7d0931d386166c5b863666769f836a722e8e5bb85db3e312d0ed640a1"
+    },
+    "practice": {
+      "sha256": "0bfe2cf28306454adb5a3012547f2a3c78b89f1a169f07153a8abba99daae20d",
+      "pcmSha256": "15eede43643737d9cfe2112f58d52ea8a7e88a16c12b7dc8017afa7409b93318"
     }
   }
 }
