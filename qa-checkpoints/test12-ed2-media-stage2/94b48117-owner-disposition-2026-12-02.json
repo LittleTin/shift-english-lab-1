@@ -1,0 +1,175 @@
+{
+  "format": "shift-t12-owner-disposition-and-redelivery-scope-v1",
+  "test": "test-12",
+  "date": "2026-12-02",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "lockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "reviewedDelivery": "94b48117381c433b7fc50c7cc32be358cf9f7c3c",
+  "originalEvidence": {
+    "commit": "2de446ebd542cfdbc0bc43d575e3bee7d2462b6c",
+    "path": "qa-checkpoints/test12-ed2-media-stage2/94b48117-stage2-hold.json",
+    "preserveRawAsr": true
+  },
+  "accepted": [
+    {
+      "group": "t12-ed2-g059",
+      "role": "core Q059–Q061 South/East venue distinction; locked en-SG-LunaNeural and en-SG-WayneNeural",
+      "locked": "our South counter; pickups stay at South; in the viewing rack at South",
+      "windowsSeconds": {
+        "formal": [
+          [
+            8.91,
+            9.21
+          ],
+          [
+            20.63,
+            20.87
+          ],
+          [
+            29.53,
+            29.95
+          ]
+        ],
+        "practice": [
+          [
+            3.02,
+            3.3
+          ],
+          [
+            14.74,
+            14.98
+          ],
+          [
+            23.64,
+            24.06
+          ]
+        ]
+      },
+      "classification": "DECODER_SENSITIVE_OWNER_REVIEW",
+      "evidence": "First and third instances remain 'self/as self' or 'itself' across engines and alternate speeds; second recovered as 'at South' both modes by Zipformer but 'itself/at self' by Base. Whole nominal Small recovers all three Souths in both modes; keep as conflict and do not call wrong word.",
+      "ownerDecision": "accepted-existing-pronunciation-no-rerecord",
+      "ownerRationaleZh": "業主接受 South；整檔辨識支持，切段分歧未證明影響計分。"
+    },
+    {
+      "group": "t12-ed2-g053",
+      "role": "compatibility chart placement in shared conversation",
+      "locked": "tape a little compatibility chart to the side of the display",
+      "windowsSeconds": {
+        "formal": [
+          45.42,
+          45.62
+        ],
+        "practice": [
+          40.12,
+          40.32
+        ]
+      },
+      "classification": "LITERAL_AMBIGUITY_NO_DEMONSTRATED_SCORE_CHANGE",
+      "evidence": "Small whole and cropped Base/Zipformer choose take in both modes; pen/chart/till distinction and model/refill checks elsewhere intact.",
+      "ownerDecision": "accepted-existing-pronunciation-no-rerecord",
+      "ownerRationaleZh": "業主接受 tape；圖表作業脈絡保留，未證明影響計分。"
+    },
+    {
+      "group": "t12-ed2-g047",
+      "role": "crate location on old/new trolley",
+      "locked": "a crate parked at the far end",
+      "windowsSeconds": {
+        "formal": [
+          31.3,
+          31.58
+        ],
+        "practice": [
+          25.98,
+          26.26
+        ]
+      },
+      "classification": "LITERAL_AMBIGUITY_NO_DEMONSTRATED_SCORE_CHANGE",
+      "evidence": "Both modes full Small and standalone Base/Zipformer consistently packed. Location at far end independently exact and repeated. Same pull and two wheel locations independently recoverable.",
+      "ownerDecision": "accepted-existing-pronunciation-no-rerecord",
+      "ownerRationaleZh": "業主接受 parked；另有完整位置佐證，未證明影響計分。"
+    },
+    {
+      "group": "t12-ed2-g009",
+      "role": "keyed A bare label",
+      "locked": "A. Make that address staff only and leave the page where it is.",
+      "windowsSeconds": {
+        "formal": [
+          8.86,
+          10.36
+        ],
+        "practice": [
+          6.69,
+          8.19
+        ]
+      },
+      "classification": "DECODER_SENSITIVE_OWNER_REVIEW",
+      "evidence": "Practice full Small decodes A exactly; formal Small omits, cropped Base/Zipformer merge label with Make. Shared structure comparable; label not independently corroborated in formal.",
+      "ownerDecision": "accepted-existing-pronunciation-no-rerecord",
+      "ownerRationaleZh": "練習與正式使用相同共用來源 PCM；練習全檔已精確辨識 A。保留，不重錄。"
+    },
+    {
+      "group": "t12-ed2-g083",
+      "role": "pottery studio contextual term",
+      "locked": "The kiln opens on Sunday evening",
+      "windowsSeconds": {
+        "formal": [
+          63.6,
+          63.76
+        ],
+        "practice": [
+          58.8,
+          58.98
+        ]
+      },
+      "classification": "LITERAL_AMBIGUITY_NO_DEMONSTRATED_SCORE_CHANGE",
+      "evidence": "Small whole and phase Base/Zipformer call kiln “kill” in both modes. Firing slip, Sunday evening, pottery, timing and all answer-relevant actions intact; this could be consonant reduction, not established wrong text.",
+      "ownerDecision": "accepted-existing-pronunciation-no-rerecord",
+      "ownerRationaleZh": "業主接受 kiln；工作室／燒製語境完整，未證明影響計分。"
+    }
+  ],
+  "replacements": [
+    {
+      "group": "t12-ed2-g001",
+      "modes": [
+        "formal"
+      ],
+      "scope": "Crop the original 4 unscored example utterances to voice boundaries and reassemble with only the locked 350 ms between them; no scored/main speech or practice changes."
+    },
+    {
+      "group": "t12-ed2-g024",
+      "modes": [
+        "formal",
+        "practice"
+      ],
+      "scope": "SSML say-as characters for option letters, shared speech re-synthesis under same locked text."
+    },
+    {
+      "group": "t12-ed2-g026",
+      "modes": [
+        "formal",
+        "practice"
+      ],
+      "scope": "SSML say-as characters for option letters, shared speech re-synthesis under same locked text."
+    },
+    {
+      "group": "t12-ed2-g041",
+      "modes": [
+        "formal",
+        "practice"
+      ],
+      "scope": "IPA localized to the second spares, shared speech re-synthesis under same locked text."
+    },
+    {
+      "group": "t12-ed2-g056",
+      "modes": [
+        "formal",
+        "practice"
+      ],
+      "scope": "IPA localized to both work tokens, shared speech re-synthesis under same locked text."
+    }
+  ],
+  "onlyRecheckTheseFiveGroups": true,
+  "recheck": "Compare later exact immutable commit diff and lock; nine replaced mode files only. Reuse exact proofs for 99 unchanged assets, recompute complete timeline from actual decoded receipts. G001 practice may not change. No action until owner reports the commit.",
+  "state": "awaiting-owner-replacement-not-an-exam-lock",
+  "release": false
+}
