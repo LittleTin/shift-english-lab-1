@@ -1,0 +1,73 @@
+{
+  "packSha256": "28e17ea8481ff412da53008d46b1a6136bf19921804c3f17dca0631f3f795d3f",
+  "validatorSha256": "28215d261a54fe1646aa464c3f7efb7566a223b6615d2463da4134718dd34836",
+  "baselineSha256": "950dec9d63b13e2f2b4b8d2d59df672427d1d74b31b700a8505c19655ddf0c48",
+  "exact": {
+    "old": [
+      "REJECT",
+      "t13-g007: bad part direction"
+    ],
+    "new": [
+      "PASS",
+      null
+    ]
+  },
+  "mutations": {
+    "short": {
+      "geometry": "PASS",
+      "validator": [
+        "REJECT",
+        "t13-g007: invalid exact two-second leading silence for Part 2"
+      ]
+    },
+    "first_not_direction": {
+      "geometry": "PASS",
+      "validator": [
+        "REJECT",
+        "t13-g007: Part direction wrong asset, phase or local sample interval"
+      ]
+    },
+    "wrong_part": {
+      "geometry": "PASS",
+      "validator": [
+        "REJECT",
+        "t13-g007: bad audio frame ownership"
+      ]
+    },
+    "wrong_group_same_part": {
+      "geometry": "PASS",
+      "validator": [
+        "REJECT",
+        "t13-g007: Part 2 direction must occur just once at its first group"
+      ]
+    },
+    "duplicate": {
+      "geometry": "PASS",
+      "validator": [
+        "REJECT",
+        "t13-g007: Part 2 direction must occur just once at its first group"
+      ]
+    },
+    "wrong_source": {
+      "geometry": "PASS",
+      "validator": [
+        "REJECT",
+        "t13-g007: Part direction wrong asset, phase or local sample interval"
+      ]
+    },
+    "wrong_direction_end": {
+      "geometry": "PASS",
+      "validator": [
+        "REJECT",
+        "t13-g007: Part direction wrong asset, phase or local sample interval"
+      ]
+    },
+    "absent": {
+      "geometry": "'listeningPlan'",
+      "validator": [
+        "REJECT",
+        "test-13.json: missing formal audio plan"
+      ]
+    }
+  }
+}

@@ -4,7 +4,7 @@ from collections import Counter,defaultdict
 from pathlib import Path
 import argparse,json,math,re,subprocess
 from add_pack import validate_pack, PACK_WRAPPER, parse_json
-from release_qa_v151.continuous_contract import RATE, SILENCE_ROLES, geometry, timeline
+from release_qa_v151.continuous_contract import RATE, SILENCE_ROLES, at48, geometry, timeline
 from release_qa_v151.group_layout import (require_contiguous_groups, require_part7_layout,
                                           require_physical_part7_documents,
                                           uses_physical_part7_layout, uses_source_document_count)
@@ -106,7 +106,7 @@ def exam(root,filename,durations,allow_no_plan,authoring=None):
     check(bool(plan and plan.get('frames')),f'{filename.name}: missing formal audio plan')
     check(plan.get('testId')==p['testId'],f'{filename.name}: formal plan exam mismatch')
     total,_=timeline(plan)
-    geometry(plan,p['testId'])
+    group_geometry=geometry(plan,p['testId'])
     order=[]
     frames_by_group=defaultdict(list)
     for frame in plan['frames']:
@@ -131,6 +131,12 @@ def exam(root,filename,durations,allow_no_plan,authoring=None):
     expected=list(dict.fromkeys(x['groupId'] for x in q if x['part']<5))
     check(order==expected,f'{filename.name}: wrong group playback order')
     direction_parts=[]
+    exact_direction_validation=p['testId']=='test-13'
+    if exact_direction_validation:
+        first_group_by_part={}
+        for gid in expected:
+            first_group_by_part.setdefault(g[gid]['part'],gid)
+        check(set(group_geometry)==set(expected),f'{filename.name}: missing exact continuous group geometry')
     for gid in order:
         f=frames_by_group[gid]
         roles=Counter(x['role'] for x in f)
@@ -139,8 +145,33 @@ def exam(root,filename,durations,allow_no_plan,authoring=None):
         check([x.get('questionId') for x in f if x['role']=='answer']==nums,f'{gid}: answer window wrong questions')
         if g[gid]['part']>=3:
             check([x.get('questionId') for x in f if x['role'] in ('question','question-cue') or (x['role']=='cue' and x.get('questionId'))]==nums,f'{gid}: missing or misplaced spoken stems')
+        if exact_direction_validation:
+            part=g[gid]['part']
+            section_start=gid==first_group_by_part[part]
+            check(roles['direction']==int(section_start),
+                  f'{gid}: Part {part} direction must occur just once at its first group')
+            if section_start:
+                media=group_geometry[gid]
+                first=f[0]
+                local=media['frames']
+                check(first['kind']=='silence' and first['role']==('intro' if part==1 else 'gap')
+                      and first.get('src') is None and first.get('questionId') is None
+                      and (local[0]['start'],local[0]['end'])==(0,2*RATE),
+                      f'{gid}: invalid exact two-second leading silence for Part {part}')
+                if part==1:
+                    check(len(f)>2 and f[1]['kind']=='audio' and f[1]['role']=='intro',
+                          f'{gid}: missing formal listening opening')
+                idx=2 if part==1 else 1
+                direction=f[idx]
+                edge=local[idx]
+                check(direction['kind']=='audio' and direction['role']=='direction'
+                      and direction.get('questionId') is None and direction.get('src')==media['src']
+                      and direction.get('start') is not None and direction.get('end') is not None
+                      and at48(direction['start'])==edge['start'] and at48(direction['end'])==edge['end'],
+                      f'{gid}: Part direction wrong asset, phase or local sample interval')
         if 'direction' in roles:
-            check(roles['direction']==1 and next((t for t in f if t['role']!='intro'),{}).get('role')=='direction',f'{gid}: bad part direction')
+            if not exact_direction_validation:
+                check(roles['direction']==1 and next((t for t in f if t['role']!='intro'),{}).get('role')=='direction',f'{gid}: bad part direction')
             direction_parts.append(g[gid]['part'])
     check(direction_parts==[1,2,3,4],f'{filename.name}: incorrect section directions')
     print(f'{p["testId"]}: 200 questions; {len(order)} listening groups; {len(plan["frames"])} frames; {total/RATE:.3f}s; {len(archived)} archived IDs retained.')
