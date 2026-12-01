@@ -1,0 +1,74 @@
+{
+  "id": "t15-q159",
+  "testId": "test-15",
+  "groupId": "t15-r-q159-161",
+  "number": 159,
+  "part": 7,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "answer": "D",
+  "prompt": "Which instruction should be entered to hold the batch made to the wrong specification?",
+  "promptZh": "應輸入哪一項指示，才能暫扣按錯誤規格生產的批次？",
+  "options": [
+    {
+      "text": "Hold the pallet batch under the first packing-screen code.",
+      "zh": "以包裝畫面的第一個代碼暫扣棧板上的批次。",
+      "whyZh": "第一批無印刷，已核准加寬。",
+      "id": "A"
+    },
+    {
+      "text": "Hold the pallet batch under the second dispatch-report code.",
+      "zh": "以出貨報表的第二個代碼暫扣棧板上的批次。",
+      "whyZh": "棧板上的無印刷袋符合要求，且報表不是目前的辨認依據。",
+      "id": "B"
+    },
+    {
+      "text": "Hold the untested batch under the second dispatch-report code.",
+      "zh": "以出貨報表的第二個代碼暫扣尚未測試的批次。",
+      "whyZh": "找對了實體批次，但出貨報表仍是舊順序，不能拿來填代碼。",
+      "id": "C"
+    },
+    {
+      "text": "Hold the untested batch under the second packing-screen code.",
+      "zh": "以包裝畫面的第二個代碼暫扣尚未測試的批次。",
+      "whyZh": "第二批印有徽章卻照第一批加寬，應用包裝畫面上的代碼暫扣。",
+      "id": "D"
+    }
+  ],
+  "evidence": "This week she approved a wider seam on the unprinted sacks, but the signed drawing for sacks bearing her crest still shows the standard seam.\nOn Tuesday the sales team moved her unprinted order ahead of the crested order.\nIts setup card says “wide.” The second batch has not reached the drop-test station. The operator set its guide by copying the card from the pallet.\nIf any stock needs to be held, enter the code from the packing screen: the dispatch report’s rows can no longer be used to identify physical stock.",
+  "explanationZh": "包裝畫面第二批是印徽章的袋子。本應用標準接縫，但操作員照第一批設定，做成加寬接縫。暫扣要用包裝畫面的代碼，不能沿用報表順序。",
+  "vocabulary": [
+    {
+      "term": "specification",
+      "zh": "規格",
+      "note": "指產品依核准圖面應符合的要求。"
+    }
+  ],
+  "revision": 1,
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 37,
+      "charEnd": 178,
+      "quote": "This week she approved a wider seam on the unprinted sacks, but the signed drawing for sacks bearing her crest still shows the standard seam."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 179,
+      "charEnd": 258,
+      "quote": "On Tuesday the sales team moved her unprinted order ahead of the crested order."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 402,
+      "charEnd": 549,
+      "quote": "Its setup card says “wide.” The second batch has not reached the drop-test station. The operator set its guide by copying the card from the pallet."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 605,
+      "charEnd": 752,
+      "quote": "If any stock needs to be held, enter the code from the packing screen: the dispatch report’s rows can no longer be used to identify physical stock."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "t15-q035",
+  "testId": "test-15",
+  "groupId": "t15-g035",
+  "number": 35,
+  "part": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "What would best show whether moving the shelf itself reduced requests for directions?",
+  "promptZh": "什麼比較最能看出移動取餐架本身是否減少問路次數？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Compare requests at this hall before and after it made both changes.",
+      "zh": "比較這個餐廳兩項措施實施前後的問路次數。",
+      "whyZh": "這樣無法區分架子位置與訊息內容的影響。"
+    },
+    {
+      "id": "B",
+      "text": "Compare the two halls’ request totals after the new messages went out.",
+      "zh": "比較兩處發出新版訊息後的問路總數。",
+      "whyZh": "只比更新後數字，忽略兩處可能原本就有差異。"
+    },
+    {
+      "id": "C",
+      "text": "Compare each hall’s change in requests from before to after the update.",
+      "zh": "比較兩處各自在更新前後的問路次數變化。",
+      "whyZh": "兩處同時改訊息，只有一處移架；比較各自前後變化較能區分架子位置的影響。"
+    },
+    {
+      "id": "D",
+      "text": "Compare the change in requests here with the change in South Hall’s sales.",
+      "zh": "把這邊問路次數的變化與南廳的銷量變化相比。",
+      "whyZh": "南廳銷量的變化不能當作南廳問路次數的替代。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "兩處同時改訊息，只有一處移架；比較各自前後變化較能區分架子位置的影響。",
+  "revision": 2,
+  "evidence": "But we also added the pickup location to the confirmation message that same day. / Their shelf hasn’t moved, but they got the new message too.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 108,
+      "endChar": 188,
+      "exactQuote": "But we also added the pickup location to the confirmation message that same day."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 44,
+      "endChar": 103,
+      "exactQuote": "Their shelf hasn’t moved, but they got the new message too."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "pickup location",
+      "zh": "取餐地點",
+      "note": "告訴已下單的顧客前往何處領取。"
+    }
+  ],
+  "explanationEn": "Both halls introduced the new message, but only this hall moved its shelf. Comparing the change at each helps filter out a common message effect and avoids assuming both halls started at the same level."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "t15-q019",
+  "groupId": "t15-g019",
+  "number": 19,
+  "testId": "test-15",
+  "part": 2,
+  "topic": "news",
+  "prompt": "My transfer expires at half past nine. The next bus was due at twenty past, but it’s running fifteen minutes late. Will I need another ticket?",
+  "promptZh": "我的轉乘票九點半到期。下一班公車原定九點二十分到，但目前誤點十五分鐘。我得再買一張票嗎？",
+  "answer": "B",
+  "revision": 2,
+  "difficulty": "advanced",
+  "explanationZh": "下一班原定九點二十分，誤點十五分鐘後預計九點三十五分才到，已晚於九點半的有效期限。B 說明應以上車時間為準；若誤點沒有縮短，就得再買票。",
+  "options": [
+    {
+      "id": "A",
+      "text": "No, the scheduled time is still within the transfer window.",
+      "zh": "不用，時刻表上的到站時間還在轉乘有效時間內。",
+      "whyZh": "用的是原定九點二十分，沒把十五分鐘誤點算進去。"
+    },
+    {
+      "id": "B",
+      "text": "Probably. It has to be valid when you board, not when the bus was due.",
+      "zh": "可能要。上車時轉乘票得還有效，不能按原定到站時間來算。",
+      "whyZh": "誤點十五分鐘後預計九點三十五分到，晚於九點半；按實際上車時間判斷，所以若誤點未縮短就要再買。"
+    },
+    {
+      "id": "C",
+      "text": "No, just make sure you’re at the stop before half past.",
+      "zh": "不用，只要確保在九點半前到站牌就好。",
+      "whyZh": "提早到站牌並未使用轉乘票；票是否有效看上車時間。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "transfer",
+      "zh": "轉乘票",
+      "note": "在規定時限內轉搭下一班車所用的票。"
+    },
+    {
+      "term": "was due",
+      "zh": "原定到站",
+      "note": "用來交代表定時間，不一定等於實際到達時間。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 0,
+      "charEnd": 38,
+      "passageStart": 0,
+      "passageEnd": 38,
+      "quote": "My transfer expires at half past nine."
+    },
+    {
+      "turn": 1,
+      "charStart": 39,
+      "charEnd": 114,
+      "passageStart": 39,
+      "passageEnd": 114,
+      "quote": "The next bus was due at twenty past, but it’s running fifteen minutes late."
+    },
+    {
+      "turn": 3,
+      "charStart": 10,
+      "charEnd": 70,
+      "passageStart": 219,
+      "passageEnd": 279,
+      "quote": "It has to be valid when you board, not when the bus was due."
+    }
+  ],
+  "evidence": "My transfer expires at half past nine.\nThe next bus was due at twenty past, but it’s running fifteen minutes late.\nIt has to be valid when you board, not when the bus was due."
+}

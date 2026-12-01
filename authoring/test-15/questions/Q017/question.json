@@ -1,0 +1,73 @@
+{
+  "id": "t15-q017",
+  "groupId": "t15-g017",
+  "number": 17,
+  "testId": "test-15",
+  "part": 2,
+  "topic": "manufacturing",
+  "prompt": "The old motor ran fine empty, then cut out with boxes on the belt. The new one runs empty, too. Can we sign off on it?",
+  "promptZh": "舊馬達在輸送帶空轉時運轉正常，放上紙箱後卻停了。新馬達空轉也正常。我們可以簽核了嗎？",
+  "answer": "A",
+  "revision": 2,
+  "difficulty": "advanced",
+  "explanationZh": "舊馬達空轉時正常，但輸送帶載有紙箱時停機。新馬達也只確認了空轉，不能據此簽核。A 建議先在先前出問題的條件下測試。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Not yet. Let’s see how it runs with boxes on the belt.",
+      "zh": "還不行。先放紙箱上輸送帶，看看運轉情況。",
+      "whyZh": "空轉沒能找出舊馬達的問題；先在有紙箱的情況下試新馬達，才能判斷是否可簽核。"
+    },
+    {
+      "id": "B",
+      "text": "Yes. It passed the same test as the old one.",
+      "zh": "可以。它通過了和舊馬達一樣的測試。",
+      "whyZh": "舊馬達空轉也正常，卻在載貨時停機；通過同樣的測試還不能簽核。"
+    },
+    {
+      "id": "C",
+      "text": "Not yet. Let it run empty for another ten minutes.",
+      "zh": "還不行。再讓它空轉十分鐘。",
+      "whyZh": "雖然也主張暫不簽核，但延長空轉並未重現舊馬達停機時的負載。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "cut out",
+      "zh": "突然停止運轉",
+      "note": "此處指運轉中的馬達突然停下。"
+    },
+    {
+      "term": "sign off on",
+      "zh": "簽核、正式驗收",
+      "note": "指正式確認測試結果可接受。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 0,
+      "charEnd": 66,
+      "passageStart": 0,
+      "passageEnd": 66,
+      "quote": "The old motor ran fine empty, then cut out with boxes on the belt."
+    },
+    {
+      "turn": 1,
+      "charStart": 67,
+      "charEnd": 95,
+      "passageStart": 67,
+      "passageEnd": 95,
+      "quote": "The new one runs empty, too."
+    },
+    {
+      "turn": 2,
+      "charStart": 9,
+      "charEnd": 54,
+      "passageStart": 131,
+      "passageEnd": 176,
+      "quote": "Let’s see how it runs with boxes on the belt."
+    }
+  ],
+  "evidence": "The old motor ran fine empty, then cut out with boxes on the belt.\nThe new one runs empty, too.\nLet’s see how it runs with boxes on the belt."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "t15-q011",
+  "groupId": "t15-g011",
+  "testId": "test-15",
+  "number": 11,
+  "part": 2,
+  "topic": "technology",
+  "prompt": "Finance wants a count of yesterday’s real orders, including any refunded today. The dashboard only shows orders still open. The export flags test orders. What should I send?",
+  "promptZh": "財務部要的是昨天真實訂單的數量，包括今天已退款的。儀表板只顯示尚未結案的訂單。匯出的檔案會標記測試訂單。我該送什麼？",
+  "answer": "C",
+  "revision": 2,
+  "difficulty": "advanced",
+  "explanationZh": "財務部要依原始下單日算實單，而不是只算尚未結案的訂單。匯出檔可辨識測試資料，也不必按照儀表板的限制排除已退款訂單。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Add today’s refunds to the number on the dashboard.",
+      "zh": "把今天的退款筆數加到儀表板上的數量。",
+      "whyZh": "補回退款，卻仍漏掉其他已結案的真實訂單；也沒有按下單日期核對退款。"
+    },
+    {
+      "id": "B",
+      "text": "Use the export, but keep only yesterday’s orders that are still open.",
+      "zh": "用匯出的檔案，但只保留昨天尚未結案的訂單。",
+      "whyZh": "來源選對，也選了昨天，但又套用了儀表板的限制，漏掉已退款及其他已結案的真實訂單。"
+    },
+    {
+      "id": "C",
+      "text": "Count yesterday’s rows in the export, leaving out the tests but not the refunds.",
+      "zh": "用匯出檔計算昨天的筆數，剔除測試訂單，不剔除退款訂單。",
+      "whyZh": "用逐筆資料按日期及測試標記篩選，同時保留題目指定要算的退款訂單。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "refunded",
+      "zh": "已退款的",
+      "note": "這裡的退款狀態不改變訂單原先的下單日期。"
+    },
+    {
+      "term": "flags test orders",
+      "zh": "標記測試訂單",
+      "note": "flag 當動詞是加上辨識標記；有標記不表示已剔除。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 0,
+      "charEnd": 173,
+      "passageStart": 0,
+      "passageEnd": 173,
+      "quote": "Finance wants a count of yesterday’s real orders, including any refunded today. The dashboard only shows orders still open. The export flags test orders. What should I send?"
+    },
+    {
+      "turn": 4,
+      "charStart": 0,
+      "charEnd": 80,
+      "passageStart": 305,
+      "passageEnd": 385,
+      "quote": "Count yesterday’s rows in the export, leaving out the tests but not the refunds."
+    }
+  ],
+  "evidence": "Finance wants a count of yesterday’s real orders, including any refunded today. The dashboard only shows orders still open. The export flags test orders. What should I send?\nCount yesterday’s rows in the export, leaving out the tests but not the refunds."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "t15-q050",
+  "testId": "test-15",
+  "groupId": "t15-g050",
+  "number": 50,
+  "part": 3,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "prompt": "Which Tuesday plan makes use of the visit without disrupting the white order?",
+  "promptZh": "星期二採取哪項安排能善用維修人員到場的機會，又不影響白色訂單？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Check Line Four first and fit the new guides on Line Two after the pickup.",
+      "zh": "先檢查四號線，取貨後再在二號線裝上新導引器。",
+      "whyZh": "四號線的導引器未到，但可先檢查；二號線等白色訂單取貨、貨箱移開後再安裝。"
+    },
+    {
+      "id": "B",
+      "text": "Check Line Two first and fit its new guides before the pickup.",
+      "zh": "先檢查二號線，在取貨前裝上新導引器。",
+      "whyZh": "二號線要等白色訂單的貨箱移離工作檯後才可檢修。"
+    },
+    {
+      "id": "C",
+      "text": "Fit the new guides on Line Four while Line Two is finishing the order.",
+      "zh": "二號線完成訂單的同時，在四號線裝上新導引器。",
+      "whyZh": "星期一到貨的是二號線的零件，寬度不同，不能用在四號線。"
+    },
+    {
+      "id": "D",
+      "text": "Wait for the pickup before inspecting either line, then fit both sets of guides.",
+      "zh": "等取貨後才檢查兩條產線，再把兩組導引器都裝上。",
+      "whyZh": "四號線可以先檢查，而且沒有可裝到四號線的替換件。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "四號線的導引器未到，但可先檢查；二號線等白色訂單取貨、貨箱移開後再安裝。",
+  "revision": 1,
+  "evidence": "Only the guides for Line Two are coming. The guides for Line Four are a different width.\nThe white order uses Line Two, and that customer is coming for it on Tuesday morning.\nI can inspect Line Four without fitting anything. On Line Two we can start as soon as the customer’s boxes are off the worktable.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 88,
+      "exactQuote": "Only the guides for Line Two are coming. The guides for Line Four are a different width."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 63,
+      "endChar": 148,
+      "exactQuote": "The white order uses Line Two, and that customer is coming for it on Tuesday morning."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 0,
+      "endChar": 129,
+      "exactQuote": "I can inspect Line Four without fitting anything. On Line Two we can start as soon as the customer’s boxes are off the worktable."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "fit",
+      "zh": "安裝",
+      "note": "此處指裝上相應產線的零件。"
+    }
+  ]
+}

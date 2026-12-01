@@ -1,0 +1,65 @@
+{
+  "id": "t15-q009",
+  "groupId": "t15-g009",
+  "testId": "test-15",
+  "number": 9,
+  "part": 2,
+  "topic": "manufacturing",
+  "prompt": "The first box was weighed before the scale was zeroed. I need its net weight without breaking the seal. This empty box has the same packaging. Can we use it?",
+  "promptZh": "第一個箱子是在磅秤歸零前秤的。我需要在不拆封的情況下知道它的淨重。這個空箱用的是相同的包材。我們能利用它嗎？",
+  "answer": "A",
+  "revision": 2,
+  "difficulty": "advanced",
+  "explanationZh": "淨重是去掉包材的重量。原量測未歸零，必須重秤；空箱使用相同包材，因此可用它取得應扣的重量。全部都能在不拆封的情況下完成。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Weigh the sealed box again on a zeroed scale, then subtract the weight of the empty one.",
+      "zh": "用已歸零的磅秤重秤封好的箱子，再扣掉空箱的重量。",
+      "whyZh": "重新取得可信的總重並扣除同款包材重量，即可算出內容物淨重，不必拆封。"
+    },
+    {
+      "id": "B",
+      "text": "Zero the scale with the empty box on it, then set the sealed one beside it.",
+      "zh": "把空箱放在秤上歸零，再把封好的箱子放在旁邊。",
+      "whyZh": "空箱已在歸零時被抵銷；在原地另放封箱，讀值仍是新增封箱的總重，而非內容物淨重。"
+    },
+    {
+      "id": "C",
+      "text": "Weigh the sealed box again and use the difference from the old reading.",
+      "zh": "重秤封好的箱子，取新舊讀值的差。",
+      "whyZh": "差值只反映兩次量測的變化，不能取代空箱的重量；而且舊讀值本來就不可靠。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "net weight",
+      "zh": "淨重",
+      "note": "扣除容器與包材之後，內容物本身的重量。"
+    },
+    {
+      "term": "zeroed",
+      "zh": "已歸零",
+      "note": "指把磅秤的起始讀值設為零。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 0,
+      "charEnd": 157,
+      "passageStart": 0,
+      "passageEnd": 157,
+      "quote": "The first box was weighed before the scale was zeroed. I need its net weight without breaking the seal. This empty box has the same packaging. Can we use it?"
+    },
+    {
+      "turn": 2,
+      "charStart": 0,
+      "charEnd": 88,
+      "passageStart": 161,
+      "passageEnd": 249,
+      "quote": "Weigh the sealed box again on a zeroed scale, then subtract the weight of the empty one."
+    }
+  ],
+  "evidence": "The first box was weighed before the scale was zeroed. I need its net weight without breaking the seal. This empty box has the same packaging. Can we use it?\nWeigh the sealed box again on a zeroed scale, then subtract the weight of the empty one."
+}

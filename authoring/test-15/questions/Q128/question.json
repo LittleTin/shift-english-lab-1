@@ -1,0 +1,47 @@
+{
+  "id": "t15-q128",
+  "testId": "test-15",
+  "number": 128,
+  "part": 5,
+  "topic": "technology",
+  "difficulty": "intermediate",
+  "prompt": "Staff can test the new checkout button only after signing in to the live site because the test needs real payment records. Shoppers, including those with accounts, should not see the button until the test is over. During the test, the developer will make it visible to ____.",
+  "promptZh": "工作人員必須登入正式網站才能測試新的結帳按鈕，因為測試需要真實的付款紀錄。在測試結束前，購物者即使有帳號也不應看見按鈕。測試期間，開發人員會讓____看見按鈕。",
+  "options": [
+    {
+      "id": "A",
+      "text": "anyone signed in to the live site",
+      "zh": "任何已登入正式網站的人",
+      "whyZh": "這也會讓已登入的購物者看見按鈕，違反測試期間的限制。"
+    },
+    {
+      "id": "B",
+      "text": "only staff signed in to the live site",
+      "zh": "只有已登入正式網站的工作人員",
+      "whyZh": "同時符合角色和環境的條件：工作人員在正式網站使用真實紀錄，但購物者看不到按鈕。"
+    },
+    {
+      "id": "C",
+      "text": "only staff signed in to a copy of the site",
+      "zh": "只有已登入網站副本的工作人員",
+      "whyZh": "網站副本即使只給工作人員使用，也不符測試必須登入正式網站的要求。"
+    },
+    {
+      "id": "D",
+      "text": "only shoppers with existing accounts",
+      "zh": "只有已有帳號的購物者",
+      "whyZh": "有帳號的購物者也明確排除在測試之外。"
+    }
+  ],
+  "answer": "B",
+  "evidence": "Staff can test the new checkout button only after signing in to the live site because the test needs real payment records. Shoppers, including those with accounts, should not see the button until the test is over. During the test, the developer will make it visible to only staff signed in to the live site.",
+  "explanationZh": "不能只依有無帳號開放。測試需要在正式網站登入，且限於工作人員；一般購物者即使登入也必須看不到按鈕。",
+  "vocabulary": [
+    {
+      "term": "live site",
+      "zh": "正式網站",
+      "note": "指實際營運的網站，不是用來練習或測試的副本。"
+    }
+  ],
+  "revision": 3
+}

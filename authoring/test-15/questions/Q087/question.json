@@ -1,0 +1,65 @@
+{
+  "id": "t15-q087",
+  "testId": "test-15",
+  "groupId": "t15-g086",
+  "number": 87,
+  "part": 4,
+  "topic": "public-services",
+  "difficulty": "advanced",
+  "prompt": "A homeowner already has a single-price quote and wants work to begin as soon as it qualifies. What should the homeowner do?",
+  "promptZh": "一名屋主手上已有只列總價的報價，想一符合補助資格就開工。應該怎麼做？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Submit the existing quote and wait for a message with a job reference.",
+      "zh": "上傳現在的報價，等有工程參考編號的通知。",
+      "whyZh": "知道要等編號，但只有總價的報價不會進入審核。"
+    },
+    {
+      "id": "B",
+      "text": "Get a quote with separate amounts and start once the office acknowledges receipt.",
+      "zh": "請承包商分列金額，等辦公室確認收件就開工。",
+      "whyZh": "符合報價要求，但收件信不提供開工所需的編號。"
+    },
+    {
+      "id": "C",
+      "text": "Ask for separate amounts and put the contractor’s quote number on the job sheet.",
+      "zh": "請承包商分列金額，把承包商的報價單編號填入工程單。",
+      "whyZh": "報價要拆列是對的，但要填補助通知的編號，不是承包商的報價單編號。"
+    },
+    {
+      "id": "D",
+      "text": "Submit an itemised quote and wait for the reference before letting work begin.",
+      "zh": "提交分項報價，拿到參考編號後才讓施工開始。",
+      "whyZh": "報價必須分列人工和材料才能進審核，且未拿到後續通知中的參考編號不能開工。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "報價必須分列人工和材料才能進審核，且未拿到後續通知中的參考編號不能開工。",
+  "evidence": "The review team works from quotes that list labour and materials separately; a single figure for the whole job won't go into the queue.\nStarting the work without that reference makes it ineligible.",
+  "revision": 1,
+  "usesGraphic": false,
+  "vocabulary": [
+    {
+      "term": "ineligible",
+      "zh": "不符資格",
+      "note": "在此指工程不能申請這筆補助。"
+    }
+  ],
+  "reviewedEvidenceAnchors": [
+    {
+      "kind": "turn",
+      "reference": 1,
+      "charStart": 168,
+      "charEnd": 303,
+      "quote": "The review team works from quotes that list labour and materials separately; a single figure for the whole job won't go into the queue."
+    },
+    {
+      "kind": "turn",
+      "reference": 2,
+      "charStart": 227,
+      "charEnd": 288,
+      "quote": "Starting the work without that reference makes it ineligible."
+    }
+  ]
+}

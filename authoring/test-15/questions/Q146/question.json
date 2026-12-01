@@ -1,0 +1,65 @@
+{
+  "id": "t15-q146",
+  "testId": "test-15",
+  "groupId": "t15-r-q143-146",
+  "number": 146,
+  "part": 6,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "Choose the best completion for blank 146.",
+  "promptZh": "選出最適合填入第 146 格的答案。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Send the query back to East and keep North as the paying unit.",
+      "zh": "把查詢退回東區，並保留北區為付款部門。",
+      "whyZh": "這把查詢與付款責任都分錯了：北區處理查詢，付款應留在原訂部門。"
+    },
+    {
+      "id": "B",
+      "text": "Have North answer the query and leave the claim as it is.",
+      "zh": "由北區回答查詢，請款單維持原樣。",
+      "whyZh": "查詢分工對，但請款單的北區付款欄錯了。"
+    },
+    {
+      "id": "C",
+      "text": "Ask East to answer the query after changing the paying unit to East.",
+      "zh": "把付款部門改為東區後，再請東區回答查詢。",
+      "whyZh": "付款修正對，但改組後查詢應由北區接辦。"
+    },
+    {
+      "id": "D",
+      "text": "Let North handle the query and correct the claim so that East pays.",
+      "zh": "由北區處理查詢，並修正請款單，由東區付款。",
+      "whyZh": "查詢分工已轉給北區，但那筆預訂未轉移，仍由東區負擔。"
+    }
+  ],
+  "answer": "D",
+  "evidence": "North handles all queries formerly handled by East.\nA fare stays with the unit that booked the journey unless the booking itself was moved before travel.\nThe booking record shows no move, but the paying unit on the claim currently reads North.",
+  "explanationZh": "查詢的接手部門與原先的費用負擔部門是兩回事。預訂沒有轉移，因此查詢留給北區，付款欄更正為東區。",
+  "vocabulary": [
+    {
+      "term": "paying unit",
+      "zh": "付款部門",
+      "note": "負擔請款金額的部門，與查詢窗口不一定相同。"
+    }
+  ],
+  "revision": 3,
+  "evidenceSpans": [
+    {
+      "charStart": 1202,
+      "charEnd": 1253,
+      "quote": "North handles all queries formerly handled by East."
+    },
+    {
+      "charStart": 1254,
+      "charEnd": 1355,
+      "quote": "A fare stays with the unit that booked the journey unless the booking itself was moved before travel."
+    },
+    {
+      "charStart": 1434,
+      "charEnd": 1523,
+      "quote": "The booking record shows no move, but the paying unit on the claim currently reads North."
+    }
+  ]
+}

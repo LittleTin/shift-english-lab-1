@@ -1,0 +1,66 @@
+{
+  "id": "t15-q195",
+  "testId": "test-15",
+  "groupId": "t15-r-q191-195",
+  "number": 195,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "intermediate",
+  "answer": "B",
+  "prompt": "A technician asks where the tester had been plugged in just before it worked on the second bench. Where should the floor staff direct the technician?",
+  "promptZh": "技術人員問，在測試器換到第二張桌並成功通電前，原本插在哪裡。現場人員應請技術人員去哪裡？",
+  "options": [
+    {
+      "id": "A",
+      "text": "By the wash sink.",
+      "zh": "洗手槽旁。",
+      "why": "The tester worked at the bench by the wash sink on the retry; that is the second location.",
+      "whyZh": "測試器換到洗手槽旁的工作桌才成功通電；那是第二個地點。"
+    },
+    {
+      "id": "B",
+      "text": "Near the cabinet.",
+      "zh": "櫃子旁。",
+      "why": "The tester first got no power at bench 41 by the cabinet, then worked immediately after it was moved to bench 38.",
+      "whyZh": "測試器先在櫃子旁的 41 號桌無法通電，隨即移到 38 號桌才成功。"
+    },
+    {
+      "id": "C",
+      "text": "To the cart.",
+      "zh": "推車那裡。",
+      "why": "The cart held the removable R28 label, not the outlet where the tester was tried.",
+      "whyZh": "推車上是 R28 的可移除標籤，不是測試器插過的插座。"
+    },
+    {
+      "id": "D",
+      "text": "To the evening class attendance desk.",
+      "zh": "晚間課程的出席登記台。",
+      "why": "The attendance information is for the coordinator, not a location where the tester was plugged in.",
+      "whyZh": "出席資訊是交給協調員的，並未指示測試器曾插在登記台。"
+    }
+  ],
+  "evidence": "Bench 38, by the wash sink: R16 returned all accessories at 15:20. Its outlet powered the tester. Bench 41, near the cabinet: R28 returned all accessories at 15:35, but the tester got no power. We tried that same tester immediately at bench 38 and it worked. The removable R28 label was lying on the cart, so I left it there.\nThe evening coordinator already has the attendance list.",
+  "explanationZh": "測試器先在櫃子旁的 41 號桌無法通電，隨即移到 38 號桌才成功。",
+  "revision": 2,
+  "vocabulary": [
+    {
+      "term": "near the cabinet",
+      "zh": "櫃子旁",
+      "note": "標記工作桌實際位置。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc2",
+      "charStart": 0,
+      "charEnd": 325,
+      "quote": "Bench 38, by the wash sink: R16 returned all accessories at 15:20. Its outlet powered the tester. Bench 41, near the cabinet: R28 returned all accessories at 15:35, but the tester got no power. We tried that same tester immediately at bench 38 and it worked. The removable R28 label was lying on the cart, so I left it there."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 150,
+      "charEnd": 206,
+      "quote": "The evening coordinator already has the attendance list."
+    }
+  ]
+}

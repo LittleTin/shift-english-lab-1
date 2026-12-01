@@ -1,0 +1,60 @@
+{
+  "id": "t15-q015",
+  "groupId": "t15-g015",
+  "number": 15,
+  "testId": "test-15",
+  "part": 2,
+  "topic": "business",
+  "prompt": "The tenant signed to say they received the estimate. Can I book the crew, or are we still waiting for the owner?",
+  "promptZh": "房客已簽收估價單。我可以排施工班了，還是還得等屋主？",
+  "answer": "C",
+  "revision": 1,
+  "difficulty": "advanced",
+  "explanationZh": "房客簽名是在簽收估價單，不是批准施工。C 釐清可以先暫排，但還不能正式安排施工。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Yes, the tenant signed both copies.",
+      "zh": "可以，房客兩份都簽了。",
+      "whyZh": "兩份都有簽名，只能確認房客簽收，不代表屋主同意施工。"
+    },
+    {
+      "id": "B",
+      "text": "The owner approved the inspection last week.",
+      "zh": "屋主上週已經同意檢查。",
+      "whyZh": "屋主同意的是檢查，不是估價單上的施工。"
+    },
+    {
+      "id": "C",
+      "text": "We can pencil in a date, but the owner hasn’t approved the work.",
+      "zh": "我們可以暫排日期，但屋主還沒同意施工。",
+      "whyZh": "區分暫排日期和正式安排施工，並交代屋主尚未同意。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "pencil in",
+      "zh": "暫排、暫定",
+      "note": "指先保留一個日期，尚未正式確定。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 11,
+      "charEnd": 51,
+      "passageStart": 11,
+      "passageEnd": 51,
+      "quote": "signed to say they received the estimate"
+    },
+    {
+      "turn": 4,
+      "charStart": 29,
+      "charEnd": 63,
+      "passageStart": 232,
+      "passageEnd": 266,
+      "quote": "the owner hasn’t approved the work"
+    }
+  ],
+  "evidence": "signed to say they received the estimate\nthe owner hasn’t approved the work"
+}

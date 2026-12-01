@@ -1,0 +1,84 @@
+{
+  "id": "t15-q192",
+  "testId": "test-15",
+  "groupId": "t15-r-q191-195",
+  "number": 192,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "advanced",
+  "answer": "D",
+  "prompt": "Suppose bench 38 was the expected bench all along. What change should the supervisor make to the afternoon records and notices?",
+  "promptZh": "假設原本就排定使用 38 號桌。主管應如何處理下午的紀錄與通知？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Count only R16 as returned and ask the coordinator to move the class to 41.",
+      "zh": "只計入 R16 歸還，並請協調員把課程改至 41 號桌。",
+      "why": "R28 was a complete return; 41 cannot power the tester.",
+      "whyZh": "R28 已完整歸還；41 號桌無法供電。"
+    },
+    {
+      "id": "B",
+      "text": "Count both returns and send the coordinator an update that the class must still use 38.",
+      "zh": "計入兩筆歸還，另通知協調員晚間仍須用 38 號。",
+      "why": "Returns are correct, but an unchanged class assignment does not trigger coordinator notice; the defect still needs maintenance.",
+      "whyZh": "歸還筆數正確，但課程桌號未變不須通知協調員，故障仍應通報維修。"
+    },
+    {
+      "id": "C",
+      "text": "Leave both benches available because both reservations are complete.",
+      "zh": "兩張桌都繼續開放，因為兩筆預約已結清。",
+      "why": "Returning everything does not close a repair hold.",
+      "whyZh": "附件歸還完成不代表修繕停用解除。"
+    },
+    {
+      "id": "D",
+      "text": "Count both returns, keep 41 out of service, and notify maintenance only.",
+      "zh": "計入兩筆歸還、維持 41 號桌停用，只通知維修。",
+      "why": "The scheduled 38 remains available; preserve normal return counts and handle the fault separately.",
+      "whyZh": "原排定的 38 號仍可用；保留正常歸還紀錄，另處理 41 號故障。"
+    }
+  ],
+  "evidence": "mark the bench out of service even after the booking clears\nR16 returned all accessories at 15:20\nR28 returned all accessories at 15:35\nOtherwise, speak only to maintenance about defects.\nPlease leave the normal returns in today’s totals even if a fault is reported.",
+  "explanationZh": "原排定的 38 號仍可用；保留正常歸還紀錄，另處理 41 號故障。",
+  "revision": 1,
+  "vocabulary": [
+    {
+      "term": "repair hold",
+      "zh": "因維修而暫停使用",
+      "note": "有故障時禁止調度工作桌。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 204,
+      "charEnd": 263,
+      "quote": "mark the bench out of service even after the booking clears"
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 28,
+      "charEnd": 65,
+      "quote": "R16 returned all accessories at 15:20"
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 126,
+      "charEnd": 163,
+      "quote": "R28 returned all accessories at 15:35"
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 288,
+      "charEnd": 339,
+      "quote": "Otherwise, speak only to maintenance about defects."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 340,
+      "charEnd": 418,
+      "quote": "Please leave the normal returns in today’s totals even if a fault is reported."
+    }
+  ]
+}

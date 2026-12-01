@@ -1,0 +1,73 @@
+{
+  "id": "t15-q065",
+  "testId": "test-15",
+  "groupId": "t15-g065",
+  "number": 65,
+  "part": 3,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "If the caretaker finds a complete checkout record, how should the tenant’s bill be worked out?",
+  "promptZh": "如果管理員找到完整的退租點交紀錄，這名租客的帳單應如何重算？",
+  "options": [
+    {
+      "id": "A",
+      "text": "End the daily fee at key return but split the water used according to how many days each tenant paid rent.",
+      "zh": "每日基本費算到交還鑰匙，依兩名租客各付租金的天數拆分用水費。",
+      "whyEn": "The end date is correct, but use is split by the meter, not by rental days.",
+      "whyZh": "基本費停收時間正確，但用量按水表拆分，不按承租天數。"
+    },
+    {
+      "id": "B",
+      "text": "End the daily fee at key return and use the recorded reading to separate later use.",
+      "zh": "每日基本費算到交還鑰匙，以點交表的讀數區隔之後的用量。",
+      "whyEn": "The key date governs the service fee, and a verified same-day reading governs consumption.",
+      "whyZh": "基本費以交還鑰匙為準，用量以當日可核驗的讀數切分。"
+    },
+    {
+      "id": "C",
+      "text": "Charge the daily fee until the next move-in and use the recorded reading to separate later use.",
+      "zh": "每日基本費收到下任租客入住前，再依紀錄的讀數區隔之後的用量。",
+      "whyEn": "The reading route is correct but the next move-in does not set the former tenant’s daily fee.",
+      "whyZh": "用量可按讀數分，但原租客的基本費不取決於新租客何時入住。"
+    },
+    {
+      "id": "D",
+      "text": "Use the checkout date for the fee but charge all of May’s water to the outgoing tenant.",
+      "zh": "基本費算到退租日，但五月整月用水算給原租客。",
+      "whyEn": "An accepted checkout reading prevents all May use from being automatically assigned to him.",
+      "whyZh": "讀數一旦採用，就不能直接把整個五月的用量算給他。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "基本費以交還鑰匙為準，用量以當日可核驗的讀數切分。",
+  "explanationEn": "The key date governs the service fee, and a verified same-day reading governs consumption.",
+  "revision": 1,
+  "evidence": "We stop your daily fee when we get the keys back. / Water is split using a meter reading taken that day. / If the caretaker’s checkout sheet includes the meter number and reading, we can use that instead.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 66,
+      "endChar": 115,
+      "exactQuote": "We stop your daily fee when we get the keys back."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 116,
+      "endChar": 168,
+      "exactQuote": "Water is split using a meter reading taken that day."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 39,
+      "endChar": 136,
+      "exactQuote": "If the caretaker’s checkout sheet includes the meter number and reading, we can use that instead."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "checkout sheet",
+      "zh": "退租點交表",
+      "note": "退租移交時記錄狀況的表單。"
+    }
+  ]
+}

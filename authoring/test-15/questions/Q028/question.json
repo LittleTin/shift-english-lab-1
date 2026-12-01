@@ -1,0 +1,60 @@
+{
+  "id": "t15-q028",
+  "groupId": "t15-g028",
+  "number": 28,
+  "testId": "test-15",
+  "part": 2,
+  "topic": "technology",
+  "prompt": "Our meter readings are in local time, but the power company’s are in UTC. Could that be why our peaks don’t line up?",
+  "promptZh": "我們的電表讀數使用當地時間，但電力公司的用的是 UTC。這會不會就是尖峰對不上的原因？",
+  "answer": "C",
+  "revision": 1,
+  "difficulty": "intermediate",
+  "explanationZh": "這裡是在比對尖峰出現的時間，不是讀數頻率或尖峰大小。C 提議使用同一時間基準再比對。",
+  "options": [
+    {
+      "id": "A",
+      "text": "No, both meters take a reading every hour.",
+      "zh": "不會，兩具電表都是每小時記錄一次。",
+      "whyZh": "讀取頻率相同，不能排除時間標示不同造成錯位。"
+    },
+    {
+      "id": "B",
+      "text": "Yes, our meter recorded a higher peak.",
+      "zh": "會，我們的電表記錄到較高的尖峰。",
+      "whyZh": "用電尖峰高低不同，不能解釋尖峰在時間上為何對不上。"
+    },
+    {
+      "id": "C",
+      "text": "Let’s put both sets on the same clock and see.",
+      "zh": "我們先把兩組資料換成同一種時間基準再看看。",
+      "whyZh": "先統一時間基準再比較，就能檢查是否是時間標示造成錯位。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "line up",
+      "zh": "對得上",
+      "note": "此處指兩組資料的尖峰在時間上吻合。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 23,
+      "charEnd": 72,
+      "passageStart": 23,
+      "passageEnd": 72,
+      "quote": "in local time, but the power company’s are in UTC"
+    },
+    {
+      "turn": 4,
+      "charStart": 10,
+      "charEnd": 37,
+      "passageStart": 218,
+      "passageEnd": 245,
+      "quote": "both sets on the same clock"
+    }
+  ],
+  "evidence": "in local time, but the power company’s are in UTC\nboth sets on the same clock"
+}

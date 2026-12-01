@@ -1,0 +1,78 @@
+{
+  "id": "t15-q191",
+  "testId": "test-15",
+  "groupId": "t15-r-q191-195",
+  "number": 191,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "advanced",
+  "answer": "B",
+  "prompt": "The evening class was promised bench 41 if it came back on time. Which two messages are now needed?",
+  "promptZh": "若 41 號桌準時歸還，原本就會留給晚間課程。現在需要發出哪兩則通知？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Ask maintenance to check 38; tell the class coordinator to keep 41.",
+      "zh": "請維修查 38 號；通知班務協調員仍用 41 號。",
+      "why": "38 powered the same tester; 41 did not.",
+      "whyZh": "同一台測試器在 38 號可用，41 號不行。"
+    },
+    {
+      "id": "B",
+      "text": "Report bench 41 to maintenance and tell the coordinator to use bench 38.",
+      "zh": "向維修人員通報 41 號桌，並通知協調員使用 38 號桌。",
+      "why": "Bench 41 must be held even though its booking cleared; returned 38 works and is by the sink.",
+      "whyZh": "41 號預約已結清仍須停用；38 號已歸還、可供電，也在洗手槽旁。"
+    },
+    {
+      "id": "C",
+      "text": "Report R28 to maintenance and tell the coordinator to switch to 38.",
+      "zh": "向維修人員通報 R28，並通知協調員改用 38 號。",
+      "why": "The alternate bench is right, but R28 tracks the reservation, not the faulty equipment.",
+      "whyZh": "替代桌選對，但 R28 是預約號，不是故障桌號。"
+    },
+    {
+      "id": "D",
+      "text": "Report bench 41 to maintenance but do not tell the coordinator unless an accessory is missing.",
+      "zh": "向維修人員通報 41 號；只在附件短少時才通知協調員。",
+      "why": "The trigger is an unavailable bench, regardless of accessories.",
+      "whyZh": "預定的桌不能用就須通知，與附件是否短少無關。"
+    }
+  ],
+  "evidence": "The number on an out-of-service notice must be the etched one\nthe tester got no power\nWe tried that same tester immediately at bench 38 and it worked.\nIf the expected bench is unavailable, tell the coordinator the new bench number.",
+  "explanationZh": "41 號預約已結清仍須停用；38 號已歸還、可供電，也在洗手槽旁。",
+  "revision": 1,
+  "vocabulary": [
+    {
+      "term": "etched",
+      "zh": "蝕刻的",
+      "note": "刻在桌上、不隨預約更換的標號。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 265,
+      "charEnd": 326,
+      "quote": "The number on an out-of-service notice must be the etched one"
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 169,
+      "charEnd": 192,
+      "quote": "the tester got no power"
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 194,
+      "charEnd": 258,
+      "quote": "We tried that same tester immediately at bench 38 and it worked."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 207,
+      "charEnd": 287,
+      "quote": "If the expected bench is unavailable, tell the coordinator the new bench number."
+    }
+  ]
+}

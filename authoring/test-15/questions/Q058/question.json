@@ -1,0 +1,79 @@
+{
+  "id": "t15-q058",
+  "testId": "test-15",
+  "groupId": "t15-g056",
+  "number": 58,
+  "part": 3,
+  "topic": "news",
+  "difficulty": "advanced",
+  "prompt": "A new timing check finds that only two seconds of the pause can be removed. What does that mean for the editing plan?",
+  "promptZh": "重新確認時間後，發現停頓只能剪掉兩秒。這對剪輯計畫有什麼影響？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Shorten the pause and the four seconds of music and traffic, then find one more second elsewhere.",
+      "zh": "剪短停頓及那四秒的音樂和車聲，再另外找一秒可剪。",
+      "whyEn": "Those cuts save six seconds, and a separate one-second cut is still needed without dropping the station name.",
+      "whyZh": "這兩處只能省下六秒；還要另外剪掉一秒，同時保留台名。"
+    },
+    {
+      "id": "B",
+      "text": "Shorten the pause and the four seconds of music and traffic, then send the report as it is.",
+      "zh": "剪短停頓及那四秒的音樂和車聲，就把報導送出。",
+      "whyEn": "This saves only six seconds, one short of the required cut.",
+      "whyZh": "這樣只會省下六秒，還差一秒。"
+    },
+    {
+      "id": "C",
+      "text": "Keep the pause and remove the music and the station name together.",
+      "zh": "保留停頓，把音樂和台名一起剪掉。",
+      "whyEn": "The station name must be retained.",
+      "whyZh": "台名必須保留。"
+    },
+    {
+      "id": "D",
+      "text": "Cut the pause and keep the music at its current length, then move the station name earlier.",
+      "zh": "剪短停頓，保留原有音樂長度，把台名提前。",
+      "whyEn": "Moving a retained segment does not remove the remaining five seconds.",
+      "whyZh": "把保留的片段移到前面，不會讓報導再縮短其餘五秒。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "這兩處只能省下六秒；還要另外剪掉一秒，同時保留台名。",
+  "explanationEn": "Those cuts save six seconds, and a separate one-second cut is still needed without dropping the station name.",
+  "revision": 1,
+  "evidence": "We need to lose seven seconds from your interview for the news at six. / The music covers four seconds of traffic, with no speech. / The station name comes after that, and we need to keep it. / I’ll trim the pause and shorten the music before the station name.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 70,
+      "exactQuote": "We need to lose seven seconds from your interview for the news at six."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 112,
+      "endChar": 169,
+      "exactQuote": "The music covers four seconds of traffic, with no speech."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 170,
+      "endChar": 228,
+      "exactQuote": "The station name comes after that, and we need to keep it."
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 11,
+      "endChar": 77,
+      "exactQuote": "I’ll trim the pause and shorten the music before the station name."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "station name",
+      "zh": "電台名稱",
+      "note": "指讓聽眾辨認電台的台名，不是節目名稱。"
+    }
+  ]
+}

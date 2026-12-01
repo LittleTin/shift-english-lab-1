@@ -1,0 +1,78 @@
+{
+  "id": "t15-q193",
+  "testId": "test-15",
+  "groupId": "t15-r-q191-195",
+  "number": 193,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "advanced",
+  "answer": "A",
+  "prompt": "What follow-up would best show whether bench 41 fails regardless of the lamp or only when the lamp is plugged in?",
+  "promptZh": "要區分 41 號桌插不插工作燈都會故障，還是只在插上工作燈時才故障，怎麼追查最有效？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Have the electrician use the same tester at both benches, with and without the same lamp plugged in at each.",
+      "zh": "請電工用同一台測試器在兩張桌各試兩次，分別插上與拔掉同一盞工作燈。",
+      "why": "This separates the two benches and the two lamp conditions without changing the instruments or giving an unauthorized person control of the held bench.",
+      "whyZh": "同一組設備可讓桌號與是否接燈分開比較，也不讓未授權的人操作停用桌。"
+    },
+    {
+      "id": "B",
+      "text": "Have the electrician repeat the original tests with the same setup, once at each bench.",
+      "zh": "請電工用原來的配置在兩張工作桌各重試一次。",
+      "why": "The original comparison changed the bench and the lamp condition at the same time. Repeating it cannot separate them.",
+      "whyZh": "原比較同時改變桌號和接燈狀態；原樣重試無法分辨是哪一項造成差異。"
+    },
+    {
+      "id": "C",
+      "text": "Ask the class coordinator to try both benches with and without the lamp before class.",
+      "zh": "請班務協調員上課前在兩張桌各試有接燈和沒接燈的情況。",
+      "why": "The test varies the right conditions, but only an electrician may energize a bench on hold.",
+      "whyZh": "比較條件沒錯，但只有電工可為測試而讓停用的桌子恢復供電。"
+    },
+    {
+      "id": "D",
+      "text": "Have the electrician try both benches once with the lamp unplugged, then leave them in that state.",
+      "zh": "請電工拔掉工作燈，在兩張桌各試一次，之後保持不接燈。",
+      "why": "Matching the lamp-free tests controls one issue, but without a matched test with the lamp it cannot isolate a lamp-dependent fault.",
+      "whyZh": "兩桌都不接燈可統一部分條件，但若不再做兩桌都接燈的比較，仍不能確認故障是否由接燈觸發。"
+    }
+  ],
+  "evidence": "Only an electrician may energize a bench under a repair hold for a test.\nWe tried that same tester immediately at bench 38 and it worked.\nThe task lamp was plugged into the second socket at 41 during the first test.\nNo lamp was plugged in when we tried the tester at 38.",
+  "explanationZh": "同一組設備可讓桌號與是否接燈分開比較，也不讓未授權的人操作停用桌。",
+  "revision": 2,
+  "vocabulary": [
+    {
+      "term": "task lamp",
+      "zh": "工作燈",
+      "note": "用於工作桌局部照明的燈具；本題要控制是否接上它。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 372,
+      "charEnd": 444,
+      "quote": "Only an electrician may energize a bench under a repair hold for a test."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 194,
+      "charEnd": 258,
+      "quote": "We tried that same tester immediately at bench 38 and it worked."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 326,
+      "charEnd": 403,
+      "quote": "The task lamp was plugged into the second socket at 41 during the first test."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 404,
+      "charEnd": 458,
+      "quote": "No lamp was plugged in when we tried the tester at 38."
+    }
+  ]
+}

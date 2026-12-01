@@ -1,0 +1,47 @@
+{
+  "id": "t15-q110",
+  "testId": "test-15",
+  "number": 110,
+  "part": 5,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "The hall applied a $120 April prepayment to a $90 May reservation. We used the reserved room, but the hall returned only $10 to our bank, retaining the balance for a future booking. The grant return separates used hire, bank refunds and unapplied credit. We should record ____.",
+  "promptZh": "場館把四月預付的 120 美元用於抵付五月預約的 90 美元。我們確實使用了預約的房間，但場館只退回 10 美元到銀行帳戶，其餘留待下次預約折抵。補助申報表分列已使用場租、銀行退款與未折抵款項。我們應記錄____。",
+  "options": [
+    {
+      "id": "A",
+      "text": "$90 as hire, $20 as a bank refund and $10 as unapplied credit",
+      "zh": "$90 場租、$20 銀行退款與 $10 未折抵款項",
+      "whyZh": "雖然餘額合計 $30，但 $10 才是實際入帳金額，不能和未折抵額對調。"
+    },
+    {
+      "id": "B",
+      "text": "$90 as hire and $30 as a bank refund",
+      "zh": "$90 場租與 $30 銀行退款",
+      "whyZh": "銀行只收到 $10，另外 $20 仍留在場館帳上。"
+    },
+    {
+      "id": "C",
+      "text": "$80 as hire, $10 as a bank refund and $30 as unapplied credit",
+      "zh": "$80 場租、$10 銀行退款與 $30 未折抵款項",
+      "whyZh": "退款是從抵付 $90 場租後的餘額退回，不是把 $90 場租再減 $10。"
+    },
+    {
+      "id": "D",
+      "text": "$90 as hire, $10 as a bank refund and $20 as unapplied credit",
+      "zh": "$90 場租、$10 銀行退款與 $20 未折抵款項",
+      "whyZh": "已使用的場租 $90、實際到帳退款 $10，剩餘 $20 留待未來折抵。"
+    }
+  ],
+  "answer": "D",
+  "evidence": "The hall applied a $120 April prepayment to a $90 May reservation. We used the reserved room, but the hall returned only $10 to our bank, retaining the balance for a future booking. The grant return separates used hire, bank refunds and unapplied credit. We should record $90 as hire, $10 as a bank refund and $20 as unapplied credit.",
+  "explanationZh": "先從 $120 扣除已使用的場租 $90，再從餘額 $30 扣除實際入帳的退款 $10。留在場館帳上、未用於預約的只有 $20，三筆須按性質分列。",
+  "vocabulary": [
+    {
+      "term": "unapplied credit",
+      "zh": "尚未折抵的款項",
+      "note": "已留在場館帳上，但尚未用於任何預約的金額。"
+    }
+  ],
+  "revision": 3
+}

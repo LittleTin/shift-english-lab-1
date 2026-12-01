@@ -1,0 +1,57 @@
+{
+  "id": "t15-q118",
+  "testId": "test-15",
+  "number": 118,
+  "part": 5,
+  "topic": "technology",
+  "difficulty": "intermediate",
+  "prompt": "When the ticketing site came back online, it showed only bookings made after the outage. The earlier bookings had already been confirmed and were still in the sales ledger, so the technician used that ledger to ____ the missing records.",
+  "promptZh": "售票網站恢復上線後，只顯示停機後完成的訂位。較早的訂位早已確認，也仍保存在銷售帳冊中，因此技術人員用該帳冊____遺漏的紀錄。",
+  "options": [
+    {
+      "id": "A",
+      "text": "deduplicate",
+      "zh": "去除重複",
+      "whyZh": "帳冊中的舊訂位在網站上缺失，問題不是同一筆訂位在網站上出現兩次。"
+    },
+    {
+      "id": "B",
+      "text": "backfill",
+      "zh": "補登歷史資料",
+      "whyZh": "舊訂位已實際成立，現在網站已有較新的訂位，但舊資料缺漏；以保留的帳冊回補這段歷史紀錄是 backfill。"
+    },
+    {
+      "id": "C",
+      "text": "archive",
+      "zh": "歸檔",
+      "whyZh": "歸檔是保存或移至檔案庫，不能讓網站恢復顯示漏掉的訂位。"
+    },
+    {
+      "id": "D",
+      "text": "reconcile",
+      "zh": "核對並調節差異",
+      "whyZh": "核對兩邊帳目可以找出差異，但題幹指出差異已知，且動作的受詞是要補回的缺漏紀錄，不是要相互核對的兩套帳。"
+    }
+  ],
+  "answer": "B",
+  "evidence": "it showed only bookings made after the outage. The earlier bookings had already been confirmed and were still in the sales ledger, so the technician used that ledger to backfill the missing records",
+  "explanationZh": "舊訂位已實際成立，現在網站已有較新的訂位，但舊資料缺漏；以保留的帳冊回補這段歷史紀錄是 backfill。",
+  "vocabulary": [
+    {
+      "term": "outage",
+      "zh": "服務中斷",
+      "note": "指售票網站無法提供服務的期間。"
+    },
+    {
+      "term": "sales ledger",
+      "zh": "銷售帳冊",
+      "note": "保存已確認訂位、可供補登的原始紀錄。"
+    },
+    {
+      "term": "backfill",
+      "zh": "補登遺漏的紀錄",
+      "note": "在新紀錄已開始出現後，回頭補齊缺少的舊紀錄。"
+    }
+  ],
+  "revision": 2
+}
