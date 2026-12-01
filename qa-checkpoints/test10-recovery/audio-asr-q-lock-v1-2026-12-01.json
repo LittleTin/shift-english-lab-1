@@ -1,0 +1,631 @@
+{
+  "testId": "test-10",
+  "lockVersion": "t10-q-lock-v1",
+  "lockCommit": "64bc544244939c0e35f1615bc70c4eba61c04fbe",
+  "audioCommit": "dcd38e6ed7d90a57c442c05464be87fe5da554e9",
+  "status": "Scoped offline ASR and keyed cue review only. Whole-round playback acceptance not complete.",
+  "models": {
+    "whisperSmall": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "whisperBase": "3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+    "zipformer": "672fbf1b30579d6585301139bb363f42a0ad4a24"
+  },
+  "scope": {
+    "modeFiles": 20,
+    "groupCount": 10,
+    "questionNumbers": 30,
+    "spokenPhases": 61,
+    "wholeRoundGroups": 54
+  },
+  "method": "Actual exact Opus decoded locally. Blind ASR per marked spoken phase: no expected utterance, cue text, or prompt passed to model. Study keyed passages only after independent recognition. Offline model-weight downloads only; no audio transmitted. Separate score-bearing meaning review, do not infer original speech words from spelling alone.",
+  "observations": {
+    "announcements": "All 30 numbered stems recovered by at least two configurations counting digits or words, including Q063 and Q070; Zipformer recovered complete number labels in all. The closing cue followed Q100 and was recovered independently.",
+    "q062q064": "Garden gate and little of the walk recovered by Zipformer; circling by Small in the shared recording and the numbered Q063 phrase by all. Other decoders vary. Remaining path choice evidence (paved handoff, the short leash stays at her knee, the bridge pulls and first bench comes before it, clips are mute and captions possible) preserved.",
+    "q066": "Three general and targeted decoders repeatedly transcribe 'the whole sheet in both doors' where the script has 'the whole sheet and both doors'. Painted door used by pupils vs glass entrance shut, the close shot loses the dot corner, and full shot and both doors all remain independently identifiable. No confirmed effect on answer A; recheck this specific junction during candidate playback, do not claim word-for-word ASR.",
+    "q068q070": "Both mode outputs recover the signed thirty, two outstanding badges, one serving per badge and the kitchen follows the signed count. Formal Q070 number is confirmed by independent Zipformer.",
+    "q088": "Small.en recovers 'slid a card inside' and pouch shape in both modes; Base and Zipformer render cut/cart and sometimes shade for shape, while agreeing on the inserted object, visible gap, fixed workbench lamp and earlier flat test. No confirmed different answer, flag junction for candidate playback.",
+    "q093": "Full Small and Zipformer recover 'far stack' in both modes and focused Small repeats this; shelves and rack effect preserved despite Base's 'fast'.",
+    "q098q100": "Natural confusions on Jo/Joe, drawstring compound, and phrasing in Zipformer, without deleting bottom step, gap beneath lid, consent excludes selling tickets or the unlinked photo. Closing words recovered independently."
+  },
+  "limits": [
+    "This is not a formal speech pass for every token and not native browser playback. Hold full round acceptance until remaining groups, G001 image/intro, voice attribution, player behaviors and mobile-width candidate are verified. No inference about exact speaker identity or accents from ASR alone.",
+    "No change to locked question words, photo, audio or production."
+  ],
+  "groups": [
+    {
+      "groupId": "t10-g053",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "c6e70c88ca0a93e87907274a8119e7c5a704f1c5d0c13e72f1fe716f1c5df500",
+        "whisper-base-en": "71c1ae7361352349b1c70e7f690669cd01133abcc7a769bd52229240b2bfd65d",
+        "zipformer": "fe0a2bbd6c14006455fb056476299d19982241c0262a98230738179812170e47"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTIONS FIFTY THREE THROUGH FIFTY FIVE REFER TO THE FOLLOWING CONVERSATION",
+          "whisperSmall": "Questions 53 through 55 refer to the following conversation.",
+          "whisperBase": "Questions 53 through 55 refer to the following conversation."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 53,
+          "zipformer": "NUMBER FIFTY THREE WHERE SHOULD SENA GO FIRST FOR THE DECORATIONS",
+          "whisperSmall": "Number 53. Where should Sana'a go first for the decorations?",
+          "whisperBase": "53. Where should Sanago first for the decorations? // // // // // // // // // // // // // // // // // // // // // //"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 54,
+          "zipformer": "NUMBER FIFTY FOUR HOW SHOULD SANA ARRANGE THE MESSAGE IF THE PICNIC MOVES",
+          "whisperSmall": "No. 54 How should Sanaa arrange the message if the picnic moves?",
+          "whisperBase": "54. How should Sanaa arrange the message if the picnic moves?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 55,
+          "zipformer": "NUMBER FIFTY FIVE WHEN WOULD IT MAKE SENSE FOR SONATA TO COLLECT EACH SEVEN AS WELL",
+          "whisperSmall": "Number 55. When would it make sense for Sanaa to collect H7 as well?",
+          "whisperBase": "Number 55. When would it make sense for Sanaa to collect H7 as well?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g062",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "0efc47b6b8870f18fbd95a0d9da744183f7326d17e5af78ec6f0889133a57844",
+        "whisper-base-en": "8ef7e41fae7d507c92bc68ad88d6d85b9fa1fa5a839f406f358b2907f8b2164c",
+        "zipformer": "cd97546a51b29f6ad2ab4fa425e0416f5a6db500995792c2fd9a5e2914f37fef"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTION SIXTY TWO THROUGH SIXTY FOUR REFER TO THE FOLLOWING CONVERSATION",
+          "whisperSmall": "Questions 62 through 64 refer to the following conversation.",
+          "whisperBase": "Questions 62 through 64 refer to the following conversation."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 62,
+          "zipformer": "NUMBER SIXTY TWO WHICH HAND OFF AT THE GATE WOULD GIVE THE WOMAN THE UNINTERRUPTED STRETCH SHE WANTS",
+          "whisperSmall": "Number 62. Which handoff at the gate would give the woman the uninterrupted stretch she wants?",
+          "whisperBase": "Number 62. Which handoff at the gate would give the woman the uninterrupted stretch she wants? You"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 63,
+          "zipformer": "NUMBER SIXTY THREE IF THE GROUP VISITS THE RIVER PATH AFTERWARD WHICH PLAN WOULD AVOID PATCH CIRCLING BEHIND HER OR PULLING SIDEWAYS AT THE BRIDGE",
+          "whisperSmall": "If the group visits the river path afterward, which plan would avoid patch circling behind her or pulling sideways at the bridge?",
+          "whisperBase": "63. If the group visits the river path afterward, which plan would avoid patch circling behind her or pulling sideways at the bridge."
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 64,
+          "zipformer": "NUMBER SIXTY FOUR HOW SHOULD THE SPEAKERS INCLUDE JOE IN THE ALBUM",
+          "whisperSmall": "No. 64. How should the speakers include Joe in the album?",
+          "whisperBase": "Number 64. How should the speakers include Joe in the album?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g065",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "80c2465b4f944948e3812d64b19d14f97dbb6dc6b64c3fb23e3d670d008c5c60",
+        "whisper-base-en": "54a1fab096c4d60417acb9bc25d24f5af490274b32dc813be517c48a54da36e9",
+        "zipformer": "20c943dbc1b05cc28bd6b28d2d5f2c47caf3ddcf19e8a3bab8ab82218fe63cc5"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTION SIXTY FIVE THROUGH SIXTY SEVEN REFER TO THE FOLLOWING CONVERSATION",
+          "whisperSmall": "Questions 65 through 67 refer to the following conversation.",
+          "whisperBase": "Questions 65-67 refer to the following conversation."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 65,
+          "zipformer": "NUMBER SIXTY FIVE WHERE SHOULD THE SKETCH GROUP WORK AFTER THE BOAT ARRIVES",
+          "whisperSmall": "Number 65. Where should the sketch group work after the boat arrives?",
+          "whisperBase": "Number 65. Where should the sketch group work after the boat arrives? You"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 66,
+          "zipformer": "NUMBER SIXTY SIX WHICH SET UP SHOULD TOM CHOOSE FOR THE NEXT PHOTO",
+          "whisperSmall": "Number 66. Which setup should Tom choose for the next photo?",
+          "whisperBase": "Number 66. Which setup should Tom choose for the next photo?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 67,
+          "zipformer": "NUMBER SIXTY SEVEN WHICH CAPTION AND EXPLANATION FIT THE SHEET WITH THE DOT",
+          "whisperSmall": "Number 67 Which caption and explanation fit the sheet with the dot?",
+          "whisperBase": "Number 67. Which caption and explanation fit the sheet with the dot?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g068",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "8bb232663770ef0ba31fd5e3e5841df908780a728e18e6e20d430048978ccbef",
+        "whisper-base-en": "f9ef34dc4cff021f2a15aae6a4da3a785a7651db7c0705ecd9af418bf0001ae4",
+        "zipformer": "28717e889824fffa23078f85973efc539a4c544060f890c4b8f1a34f34a4f877"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTION SIXTY EIGHT THROUGH SEVENTY REFER TO THE FOLLOWING CONVERSATION",
+          "whisperSmall": "Questions 68 through 70 refer to the following conversation.",
+          "whisperBase": "Questions 68-70 refer to the following conversation."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 68,
+          "zipformer": "NUMBER SIXTY EIGHT THE FIRST TRAY WILL BE GONE BEFORE THE LATER TOUR ARRIVES WHICH PLAN KEEPS THE BOOKING ON TRACK",
+          "whisperSmall": "Number 68. The first tray will be gone before the later tour arrives. Which plan keeps the booking on track?",
+          "whisperBase": "Number 68. The first tray will be gone before the later tour arrives. Which plan keeps the booking on track?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 69,
+          "zipformer": "NUMBER SIXTY NINE WHICH SET UP WOULD HOLD THE PLATES THE CLIENT WANTS WITHOUT CHANGING THE ROOM LAY OUT",
+          "whisperSmall": "Number 69. Which setup would hold the plates the client wants without changing the room layout?",
+          "whisperBase": "Number 69. Which setup would hold the plates the client wants without changing the room layout?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 70,
+          "zipformer": "NUMBER SEVENTY WHAT SHOULD HAPPEN SO THE KITCHEN SENDS THE RIGHT NUMBER OF PORTIONS WHEN THE RUNNER ARRIVES",
+          "whisperSmall": "70. What should happen so the kitchen sends the right number of portions when the runner arrives?",
+          "whisperBase": "What should happen so the kitchen sends the right number of portions when the runner arrives?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g083",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "1a52382690c56a8e42e8d6445b8be60a20c9354c10c026e43d41fd00176d52b5",
+        "whisper-base-en": "21b916615d1e57a922c739dac63dde6b5e03b17438106e7e341367bcae9f5853",
+        "zipformer": "5cb4f0f5c20b8e6ec9eb54b1b328393df54c04f00c0ff81ed49851718527aa07"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTIONS EIGHTY THREE THROUGH EIGHTY FIVE REFER TO THE FOLLOWING TALK",
+          "whisperSmall": "Questions 83 through 85 refer to the following talk.",
+          "whisperBase": "Questions 83-85 refer to the following talk."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 83,
+          "zipformer": "NUMBER EIGHTY THREE WHICH ACTION SHOULD THE DESK TAKE WITH THE BASKETS AT NOON",
+          "whisperSmall": "Number 83. Which action should the desk take with the baskets at noon?",
+          "whisperBase": "Number 83. Which action should the desk take with the baskets at noon? . . . . . ."
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 84,
+          "zipformer": "NUMBER EIGHTY FOUR WHY DOES THE SPEAKER DIRECT PEOPLE WITH SMALL ITEMS TO THE SHELF BY THE ENTRANCE",
+          "whisperSmall": "84. Why does the speaker direct people with small items to the shelf by the entrance?",
+          "whisperBase": "Number 84. Why does the speaker direct people with small items to the shelf by the entrance?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 85,
+          "zipformer": "NUMBER EIGHTY FIVE A RESIDENT ARRIVES HOPING TO TAKE THE FOLDING RACK WHAT CAN THE DESK TELL HER",
+          "whisperSmall": "Number 85. A resident arrives hoping to take the folding rack. What can the desk tell her?",
+          "whisperBase": "Number 85. A resident arrives hoping to take the folding rack. What can the desk tell her?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g086",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "9ce95982a58c284b26cb057997151eeba49ed5f637b05edb197e7f69f64a1434",
+        "whisper-base-en": "2ab04c539912f7297955e73ae6cfc0c0c7c1dda5244ae39d9ba5ea5f5b1515fe",
+        "zipformer": "7f609c32e85d7bb819d8cd2d3e42d30f700ee782364de5b0e8edb5f8880abd7c"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTIONS EIGHTY SIX THROUGH EIGHTY EIGHT REFER TO THE FOLLOWING TALK",
+          "whisperSmall": "Questions 86 through 88 refer to the following talk.",
+          "whisperBase": "Questions 86-88 refer to the following talk."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 86,
+          "zipformer": "NUMBER EIGHTY SIX WHAT SHOULD A VOLUNTEER USED TO FIX SAM'S HANDLE",
+          "whisperSmall": "Number 86. What should a volunteer use to fix Sam's handle?",
+          "whisperBase": "Number 86. What should a volunteer use to fix Sam's handle? You"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 87,
+          "zipformer": "NUMBER EIGHTY SEVEN WHAT MAY SOME ONE WHO COMES WITHOUT A BAG DO",
+          "whisperSmall": "87. What may someone who comes without a bag do?",
+          "whisperBase": "Number 87. What may someone who comes without a bag do?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 88,
+          "zipformer": "NUMBER EIGHTY EIGHT WHICH TWO PICTURES WOULD BEST SHOW WHETHER A POUCHES SEAM WAS CLOSED BY THE REPAIR",
+          "whisperSmall": "88. Which two pictures would best show whether a pouch's seam was closed by the repair?",
+          "whisperBase": "No. 88 Which two pictures would best show whether a pouches seam was closed by the repair?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g089",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "8eb31d67a1d3b958123f498043a480c9253b16bd45c0f0b694ae74b461ac6f3f",
+        "whisper-base-en": "0a0d2a215ecca8cf155794688fbab5db3d62a1d802e3409f86434ade05bc9e97",
+        "zipformer": "bac4bd31bc9b6c4229cbc132a5dcce3294572a042c00b63439f42ec52c3f101c"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTIONS EIGHTY NINE THROUGH NINETY ONE REFER TO THE FOLLOWING TALK",
+          "whisperSmall": "Questions 89 through 91 refer to the following talk.",
+          "whisperBase": "Questions 89-91 refer to the following talk."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 89,
+          "zipformer": "NUMBER EIGHTY NINE WHAT SHOULD THE TEAM SERVE THE CAFE MANAGER IF SHE VISITS AGAIN",
+          "whisperSmall": "Number 89. What should the team serve the cafe manager if she visits again?",
+          "whisperBase": "Number 89. What should the team serve the cafe manager if she visits again?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 90,
+          "zipformer": "NUMBER NINETY WHAT CONCERN DOES THE SPEAKER RAISE ABOUT USING CERTAIN CUPS",
+          "whisperSmall": "90. What concern does the speaker raise about using certain cups?",
+          "whisperBase": "Number 90. What concern does the speaker raise about using certain cups?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 91,
+          "zipformer": "NUMBER NINETY ONE WHICH ITEM SHOULD THE TEAM PREPARE FOR THE CAFE TO TAKE AWAY",
+          "whisperSmall": "Number 91. Which item should the team prepare for the cafe to take away?",
+          "whisperBase": "No. 91. Which item should the team prepare for the cafe to take away?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g092",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "3e72324d1456cf13fd92c2537e52a58cd576ccbde2eb52f2339857982a41cb85",
+        "whisper-base-en": "24ac0a8627938f556bd08c4f302006f85b4d23e909b013ebb01433382e7634c5",
+        "zipformer": "d16a6cf43a1f354391e8ff3c23e96fa77e46d157b0379936c47ed0f3cb1a0f26"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTIONS NINETY TWO THROUGH NINETY FOUR REFER TO THE FOLLOWING TALK",
+          "whisperSmall": "Questions 92 through 94 refer to the following talk.",
+          "whisperBase": "Questions 92 through 94 refer to the following talk."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 92,
+          "zipformer": "NUMBER NINETY TWO HOW SHOULD NORA'S RUN BE ENTERED ON THE DISTANCE BOARD",
+          "whisperSmall": "Number 92. How should NOR's run be entered on the distance board?",
+          "whisperBase": "Number 92. How should nors run be entered on the distance board? You"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 93,
+          "zipformer": "NUMBER NINETY THREE WHAT SHOULD A VISITOR DO TO GET PAPER FOR A BOAT AND THEN WATCH FROM A MARKED VIEWING SPOT",
+          "whisperSmall": "93. What should a visitor do to get paper for a boat and then watch from a marked viewing spot?",
+          "whisperBase": "Number 93. What should a visitor do to get paper for a boat and then watch from a marked viewing spot?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 94,
+          "zipformer": "NUMBER NINETY FOUR HOW SHOULD A BOAT ON TO DAY'S DISTANCE BOARD BE SET UP BEFORE IT STARTS",
+          "whisperSmall": "Number 94. How should a boat on today's distance board be set up before it starts?",
+          "whisperBase": "Number 94. How should a boat on today's distance board be set up before it starts?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g095",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "f8d93d24e30fde68ddf7ec40971dd381aae96200cf0c1f19d93f146e90574bf6",
+        "whisper-base-en": "4dba1bc8f5ce8adf8b6d71cc2153caef5d96346eac0b30bf255ddd68a3fd3663",
+        "zipformer": "8603ad2714b24b98115bbf4fc719736109febd213c8223d39713044281fd6f1c"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTIONS NINETY FIVE THROUGH NINETY SEVEN REFER TO THE FOLLOWING TALK",
+          "whisperSmall": "Questions 95 through 97 refer to the following talk.",
+          "whisperBase": "Questions 95-97 refer to the following talk."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 95,
+          "zipformer": "NUMBER NINETY FIVE WHICH VERSION OF THE ENTRANCE TIME TABLE SHOULD THE TEAM PREPARE",
+          "whisperSmall": "Number 95 which version of the entrance timetable should the team prepare?",
+          "whisperBase": "Number 95. Which version of the entrance timetable should the team prepare? You"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 96,
+          "zipformer": "NUMBER NINETY SIX WHICH TEST WOULD ANSWER THE WORKSHOP'S QUESTION ABOUT THE PALE LINE",
+          "whisperSmall": "Number 96. Which test would answer the workshop's question about the pail line?",
+          "whisperBase": "Number 96. Which test would answer the workshop's question about the pale line?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 97,
+          "zipformer": "NUMBER NINETY SEVEN WHAT SHOULD THE TEAM DO BEFORE SENDING A BANNER TO THE EXHIBITION",
+          "whisperSmall": "97. What should the team do before sending a banner to the exhibition?",
+          "whisperBase": "Number 97. What should the team do before sending a banner to the exhibition?"
+        }
+      ]
+    },
+    {
+      "groupId": "t10-g098",
+      "blindTranscriptResultSha256": {
+        "whisper-small-en": "65d1f196a402b5889c1d3b12e0b362dffbf52880b2a372b922ebc3b958641dde",
+        "whisper-base-en": "3cc548aba6f9d3aea139bcbb75a12794fe889318aabeabcd5f336383d58f00cd",
+        "zipformer": "a8e5d2964cdbd24582e580af83ea7a2c03aecfc15cb27a7f1081d465bb129911"
+      },
+      "phases": [
+        {
+          "mode": "practice",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "group-range",
+          "question": null,
+          "zipformer": "QUESTIONS NINETY EIGHT THROUGH ONE HUNDRED REFER TO THE FOLLOWING TALK",
+          "whisperSmall": "Questions 98 through 100 refer to the following talk.",
+          "whisperBase": "Questions 98 through 100 refer to the following talk."
+        },
+        {
+          "mode": "formal",
+          "phase": "shared",
+          "question": null,
+          "zipformer": null,
+          "whisperSmall": null,
+          "whisperBase": null
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 98,
+          "zipformer": "NUMBER NINETY EIGHT WHICH SEATING INSTRUCTION WOULD MAKE THE MOST SENSE FOR THE OPENING SCENE",
+          "whisperSmall": "Number 98 which seating instruction would make the most sense for the opening scene",
+          "whisperBase": "Number 98. Which seating instruction would make the most sense for the opening scene?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 99,
+          "zipformer": "NUMBER NINETY NINE HOW SHOULD JO USE THE CLOTH BAG WHEN MOVING THINGS ACROSS THE SQUARE",
+          "whisperSmall": "99. How should Joe use the cloth bag when moving things across the square?",
+          "whisperBase": "Number 99. How should Joe use the cloth bag when moving things across the square?"
+        },
+        {
+          "mode": "formal",
+          "phase": "question-stem",
+          "question": 100,
+          "zipformer": "NUMBER ONE HUNDRED WHICH NEWS LETTER LAY OUT WOULD HONOUR MINA'S PERMISSION AND STILL USE ONE OF THE PHOTOGRAPHS",
+          "whisperSmall": "100. Which newsletter layout would honor Mina's permission and still use one of the photographs?",
+          "whisperBase": "Number 100. Which newsletter layout would honor Mina's permission and still use one of the photographs?"
+        },
+        {
+          "mode": "formal",
+          "phase": "closing",
+          "question": null,
+          "zipformer": "THIS IS THE END OF THE LISTENING SECTION PLEASE CONTINUE TO THE READING SECTION",
+          "whisperSmall": "This is the end of the listening section. Please continue to the reading section.",
+          "whisperBase": "This is the end of the listening section. Please continue to the reading section."
+        }
+      ]
+    }
+  ],
+  "comparisonReportSha256": "878942825e0a0f7b4254791df43f3582211ddb116f8a4aeca68b5b59fd3ef356",
+  "focusedReportSha256": "ecd99d2e4ec17aa7227538269459737db9b4828b4bf89e7cc3a6cd2969882f66",
+  "modelHashes": {
+    "decoder-epoch-99-avg-1-chunk-16-left-128.int8.onnx": "98da299f471e38bb4e1a8df579b8cc9122d6039576a77e357b3c60f17dd83b02",
+    "encoder-epoch-99-avg-1-chunk-16-left-128.int8.onnx": "563fde436d16cf7607cf408cd6b30909819d03162652ef389c2450ced3f45ac1",
+    "joiner-epoch-99-avg-1-chunk-16-left-128.int8.onnx": "d944208d660d67c8d72cd2acaeac971fa5ceb8c80e76c1968148846fedd6e297",
+    "tokens.txt": "49e3c2646595fd907228b3c6787069658f67b17377c60aeb8619c4551b2316fb"
+  }
+}
