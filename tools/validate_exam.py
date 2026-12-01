@@ -131,7 +131,7 @@ def exam(root,filename,durations,allow_no_plan,authoring=None):
     expected=list(dict.fromkeys(x['groupId'] for x in q if x['part']<5))
     check(order==expected,f'{filename.name}: wrong group playback order')
     direction_parts=[]
-    exact_direction_validation=p['testId']=='test-13'
+    exact_direction_validation=p['testId'] in ('test-13','test-15')
     if exact_direction_validation:
         first_group_by_part={}
         for gid in expected:
