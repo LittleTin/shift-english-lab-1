@@ -1,12 +1,12 @@
 {
   "testId": "test-10",
   "schemaVersion": 1,
-  "scope": "Question manuscripts and pre-recording instructions only; no recorded audio or release",
+  "scope": "Question lock v2 adds editorial vocabulary only; unchanged recording locks and no release authorization",
   "status": "questions-locked",
-  "mediaState": "awaiting-owner-audio",
-  "lockVersion": "t10-q-lock-v1",
+  "mediaState": "owner-audio-received-same-recording-lock-exam-verification-pending",
+  "lockVersion": "t10-q-lock-v2",
   "dateTaipei": "2026-12-01",
-  "sourceCommit": "b25aa13b59504d16a02b71753959cfcb94c64067",
+  "sourceCommit": "50f5463a1fae1f59f9114dbe3b14149566abc0e9",
   "pinnedQuestionSourceSnapshot": "a6e8e0be7064e3ff6f24b29d3d985061e73aede0",
   "officialBaseline": "a9745fd6f4c0250dc221a9e6ae4d0e0acc46718c",
   "counts": {
@@ -75,6 +75,13 @@
       "path": "qa-checkpoints/test10-recovery/question-lock-formal-cue-qa-2026-12-01.json",
       "commit": "b25aa13b59504d16a02b71753959cfcb94c64067",
       "note": "Package checks ran on manuscript against exact JSON again: 54 independent groups per mode, 31 pre-shared question numbers with options verified, 23 Part 3/4 range cues and 69 exact after-shared stems; one response interval per each of the 100 scored items. Same role, text and recording referenced by both modes."
+    },
+    "vocabularyAmendment": {
+      "path": "qa-checkpoints/test10-recovery/question-lock-v2-vocabulary-only-amendment-2026-12-01.json",
+      "independentReview": "qa-checkpoints/test10-recovery/question-lock-v2-independent-vocabulary-review-2026-12-01.json",
+      "independentReviewSha256": "7ea3ae7e0c682fe710c488eb4f968f7c04e1b7908c078969f11e9235204cebdb",
+      "questionCount": 30,
+      "mediaReuse": "Manuscripts, recordings and question figures remain identical to v1 delivery; no re-recording."
     }
   },
   "manuscripts": [
@@ -899,7 +906,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g032",
       "path": "authoring/test-10/questions/Q032/question.json",
-      "sha256": "d3a9a39e057bb104600a1b670e5ab51e04d697171807bb74d148e0d00856a624"
+      "sha256": "39142fde4440fa0e35efd8aa023f4801ba9838bf63b5e16c754cbd1f8653d543"
     },
     {
       "number": 33,
@@ -910,7 +917,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g032",
       "path": "authoring/test-10/questions/Q033/question.json",
-      "sha256": "aef15c5f93483dda82c6392d5de2e3425f69beceb7def2b636ed14836ee61361"
+      "sha256": "dda86cf3f2733edcd9ff339bde09644802ca81647abb71fd7889c468cc5094b9"
     },
     {
       "number": 34,
@@ -921,7 +928,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g032",
       "path": "authoring/test-10/questions/Q034/question.json",
-      "sha256": "703f056bf202385deacea6547c7716d610029694d415eec2cd44a5075a4b026e"
+      "sha256": "9fe6c24419b05b1bd9ce3803b29070da256b35b5f24fe3abf45cd3f55377e886"
     },
     {
       "number": 35,
@@ -932,7 +939,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g035",
       "path": "authoring/test-10/questions/Q035/question.json",
-      "sha256": "f38cddc8aa914229c91a5f84a73492617ecfd6f4bb38c473f2b472e3974598b8"
+      "sha256": "39e5e5eabbf12085695122b024d182100240a239c4769ab51d43782fd9e79b54"
     },
     {
       "number": 36,
@@ -943,7 +950,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g035",
       "path": "authoring/test-10/questions/Q036/question.json",
-      "sha256": "12ec35d5940205b30f1e958bd68769799deb0f868927ed95d5815d9337a7875a"
+      "sha256": "906c6219a8930ee984ef711092477510b5a0ee5e75c4c2b6ad443641e2d378ba"
     },
     {
       "number": 37,
@@ -954,7 +961,7 @@
       "difficulty": "foundation",
       "groupId": "t10-g035",
       "path": "authoring/test-10/questions/Q037/question.json",
-      "sha256": "860dcb6cc87c0e89303c74568f45bd64fefb6e8eb6a4484dbb4e33a825255c71"
+      "sha256": "41b744c625087425efea6d4553e2bc875d6e33c6fc474b9fe0895c82563cc6a6"
     },
     {
       "number": 38,
@@ -965,7 +972,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g038",
       "path": "authoring/test-10/questions/Q038/question.json",
-      "sha256": "111ad0a53affa711223be60f47d77c1e2932b74fe0d65d0c46b0fd112125ae30"
+      "sha256": "95f028777ee56c3a5910057d6e68e3c8a7144d2f0ffe6e853a890d3fb71cfb9c"
     },
     {
       "number": 39,
@@ -976,7 +983,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g038",
       "path": "authoring/test-10/questions/Q039/question.json",
-      "sha256": "406d943619009eb45f59f416664a0edadbe51ba850adc85a7c79c150dc0b781e"
+      "sha256": "dd3247afaf975db9f98dd538b13a106adef9504376b9d9e823a5c3132a12d2f2"
     },
     {
       "number": 40,
@@ -987,7 +994,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g038",
       "path": "authoring/test-10/questions/Q040/question.json",
-      "sha256": "ebd13e6293219e5fc490aea261b535f8ef9e1dad79e3fc4b6a16b3564c7dc252"
+      "sha256": "536671b8340f7b20562bf755ec9172de56d927090ce28d61ed545fb20430d241"
     },
     {
       "number": 41,
@@ -998,7 +1005,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g041",
       "path": "authoring/test-10/questions/Q041/question.json",
-      "sha256": "0abb69dde003d1de6d84d2ba90af51c812a82eea51b3ce5affb6bfdee3966a4b"
+      "sha256": "6d8e0c2226b72caece22e39f34941af8f0a474d7abb759838fba494f21b54b81"
     },
     {
       "number": 42,
@@ -1009,7 +1016,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g041",
       "path": "authoring/test-10/questions/Q042/question.json",
-      "sha256": "9c6cada9db034a1c587e9329cd788c38a782b9b34f408aa8116b0c0ee068e360"
+      "sha256": "66e3efa5b90604096f3abfbdb138aca622083104666c1fe370512aa9e6ccc329"
     },
     {
       "number": 43,
@@ -1020,7 +1027,7 @@
       "difficulty": "foundation",
       "groupId": "t10-g041",
       "path": "authoring/test-10/questions/Q043/question.json",
-      "sha256": "b81973fe5bf0e31b439ad72f1c3c736bddbd5cf7b03d44f8535d40b781a3b3f4"
+      "sha256": "deaa91baee5618d18a52e01f97993aa0383d96e81d73faccfc3dcd1346b8172b"
     },
     {
       "number": 44,
@@ -1031,7 +1038,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g044",
       "path": "authoring/test-10/questions/Q044/question.json",
-      "sha256": "362f35cca5de0adf0ed283b6f31e70006c5427099c5524114d87a2b38d087660"
+      "sha256": "3c5e9d014091d24a376af027bae6054559479a503cc6921b460b03f74c2675f2"
     },
     {
       "number": 45,
@@ -1042,7 +1049,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g044",
       "path": "authoring/test-10/questions/Q045/question.json",
-      "sha256": "8107871f58312c038fc9442ff6578d3034c9a8a9fa9f504a58863d9838f1dbdc"
+      "sha256": "4740a5f80dc744d06fe2987188f4399dda210dc6b905badfeed8f36f27f56a38"
     },
     {
       "number": 46,
@@ -1053,7 +1060,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g044",
       "path": "authoring/test-10/questions/Q046/question.json",
-      "sha256": "5ebd17f8516b5fa70b7bf86a5eefce345a453e629a026b31fe732735d3a20d25"
+      "sha256": "78f2b8ccac2fa4650ac85d3e8cb27cd275ab54298ae25c9b613d742c622a98f7"
     },
     {
       "number": 47,
@@ -1064,7 +1071,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g047",
       "path": "authoring/test-10/questions/Q047/question.json",
-      "sha256": "b3627d7c2890f54e0ef162c9c0e6f19bf1a63dd35d523645ff75e678dfe2784a"
+      "sha256": "b9506b9b3bf235aa16a3ed5429545f7208f016a826b6275903f12899f7115f9f"
     },
     {
       "number": 48,
@@ -1075,7 +1082,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g047",
       "path": "authoring/test-10/questions/Q048/question.json",
-      "sha256": "c1585620932abbb0de405d23d05804b52e658545000eacb54f67ac4b3fcfb49c"
+      "sha256": "add431f914c26ea5796024ccfd08f8b4d16759279209cdf913759ec4adf94578"
     },
     {
       "number": 49,
@@ -1086,7 +1093,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g047",
       "path": "authoring/test-10/questions/Q049/question.json",
-      "sha256": "01811470b819d107d672a19e71870524cc0903e18e16d304ff5b9a497c18c4b3"
+      "sha256": "d37f7fad6334ae62aafb7f88b5681eea16f0044ed7574d9bd89090623a77cab1"
     },
     {
       "number": 50,
@@ -1328,7 +1335,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g071",
       "path": "authoring/test-10/questions/Q071/question.json",
-      "sha256": "951d8272c92d3d650d5550cba227038614c36987c788dffdbcb128b1e3591e31"
+      "sha256": "7046d091993d6ac42c7895ddc49acc9b3009fe83617a019c1ef8e31bef872916"
     },
     {
       "number": 72,
@@ -1339,7 +1346,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g071",
       "path": "authoring/test-10/questions/Q072/question.json",
-      "sha256": "8e20b26e961b3b39a6214a1fc9513697783f71ecffba062e8d08149f85544f02"
+      "sha256": "21b9e6b4c2e77f8a93bc5e2434daa8342e9fc1c63869fa4cbff1ff3785ed581d"
     },
     {
       "number": 73,
@@ -1350,7 +1357,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g071",
       "path": "authoring/test-10/questions/Q073/question.json",
-      "sha256": "7af07de95dfdda7fb39be732d4aa205e3b02a756791d3c548f43e5bfd76cbfb0"
+      "sha256": "ebaa05d683304c78492cf5bb5c86963f291fa03cd2e49339bd5ca62fa5e659ec"
     },
     {
       "number": 74,
@@ -1361,7 +1368,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g074",
       "path": "authoring/test-10/questions/Q074/question.json",
-      "sha256": "31e2bafee59709590b0bb2f5361c7cc4eb9d3be53ddf868b3b1bc722212b39e3"
+      "sha256": "7cc859554ef46e3dd03a01b82d2a445e2bbe12af096f2e1238135a865b12001b"
     },
     {
       "number": 75,
@@ -1372,7 +1379,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g074",
       "path": "authoring/test-10/questions/Q075/question.json",
-      "sha256": "a6fff76182498d5f56c955f0222f20668d66d363af5280a947def97e833a194c"
+      "sha256": "ed1d2f16516765d262532f17a8581222c3cf60286c8fa6a9002cc770b47b1d78"
     },
     {
       "number": 76,
@@ -1383,7 +1390,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g074",
       "path": "authoring/test-10/questions/Q076/question.json",
-      "sha256": "fb4912ada7c85e16a73fc2b1f6c32b6e6a3cfafcc64fc3112e4ca0ecf1c55768"
+      "sha256": "180b1b51d0257c83bd8b54690bda3a2aaacf1449b91486a75f9edd1ddcf6521c"
     },
     {
       "number": 77,
@@ -1394,7 +1401,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g077",
       "path": "authoring/test-10/questions/Q077/question.json",
-      "sha256": "4477176d50eb9149842b06b32a37e09c1ca784bd0df577ef39f9c37d982fc48d"
+      "sha256": "bb1e5210898470a7deb66f8af6665ad031fd0157b4f6bc714df3661e222ef2c1"
     },
     {
       "number": 78,
@@ -1405,7 +1412,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g077",
       "path": "authoring/test-10/questions/Q078/question.json",
-      "sha256": "b52eef5412ed83431998c50121020de5afa7da73fed2134223d693e2ec39153b"
+      "sha256": "782a7fdc2b5d02eec405403dce97c5c439027cdd5fa09f390fca7a7b835a1c18"
     },
     {
       "number": 79,
@@ -1416,7 +1423,7 @@
       "difficulty": "foundation",
       "groupId": "t10-g077",
       "path": "authoring/test-10/questions/Q079/question.json",
-      "sha256": "0fa3531476b0ffe5f24df823e900f512288705603774172437d4ffba3edf079c"
+      "sha256": "a54fb076a2a7bbb8113a53d1edc0ad5b7547bb4244cfaf88535b7555f8f3db8f"
     },
     {
       "number": 80,
@@ -1427,7 +1434,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g080",
       "path": "authoring/test-10/questions/Q080/question.json",
-      "sha256": "add00cb65453f94168c60332fbb08cca2b74d77f52b198e47b7e4445ccb52fa1"
+      "sha256": "43107880aea4db28fa0ae626074217f0a9c3e47cc6720c29c5d323f55a651a95"
     },
     {
       "number": 81,
@@ -1438,7 +1445,7 @@
       "difficulty": "intermediate",
       "groupId": "t10-g080",
       "path": "authoring/test-10/questions/Q081/question.json",
-      "sha256": "d7be8210be95c7998fa642ebfe24a2b8028f934fd1c25a3d10bf5ec2454ee6c9"
+      "sha256": "a706ca431de564fa2c1af851abf7467007d27cb0643f3d91e64daee13a306d20"
     },
     {
       "number": 82,
@@ -1449,7 +1456,7 @@
       "difficulty": "advanced",
       "groupId": "t10-g080",
       "path": "authoring/test-10/questions/Q082/question.json",
-      "sha256": "b886d38acadd6fce35816de4f66eeeca231ff77b7b6eaaa762a401ca20984352"
+      "sha256": "6fd893fd0ee1713ba7159da95aa40510c927a7e6be3b23e846867ab0532afcdb"
     },
     {
       "number": 83,
@@ -2749,5 +2756,12 @@
       "path": "authoring/test-10/questions/Q200/question.json",
       "sha256": "31c083ce3d2cacb68e2e8e4615931f3c0e392283e3c6232c2763af53fed57e04"
     }
-  ]
+  ],
+  "priorVersion": {
+    "version": "t10-q-lock-v1",
+    "commit": "64bc544244939c0e35f1615bc70c4eba61c04fbe",
+    "path": "authoring/test-10/question-lock.json",
+    "sha256": "d48e941ccac6e1e464563aeaf1af517b0cccc41b69c0f1fb174cc29c55ce0233"
+  },
+  "candidateSource": "Base commit and path hashes plus the vocabulary-only amendment in the commit carrying this manifest."
 }

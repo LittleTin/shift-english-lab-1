@@ -1,0 +1,49 @@
+--- a/assets/app.js
++++ b/assets/app.js
+@@ -1346,12 +1346,17 @@
+  const map=g&&formalPlan(g,s)?.groupAudio;
+  return map&&Object.hasOwn(map,g.id)?map[g.id]:null;
+ }
++function displayRoleForFrame(frame){
++ const display=frame?.displayRole;
++ return frame?.kind==='silence'&&(frame.role==='intro'||frame.role==='gap')&&
++   (display==='direction'||display==='example'||display==='closing')?display:frame?.role;
++}
+ function currentFormalStage(g,s=state.active){
+  if(!g||!listening(s)||s.audioEdition!==FORMAL_EDITION)return '';
+  if(formalRunning&&currentAudioGroup===g.id)return Object.hasOwn(FORMAL_STAGE_TITLES,formalRole)?formalRole:'';
+  const u=s.audioUsed?.[g.id];
+  if(u?.status==='ended')return '';
+- const frames=groupFrames(g),head=frames[resumePosition(u,frames).frame]?.role;
++ const frames=groupFrames(g),head=displayRoleForFrame(frames[resumePosition(u,frames).frame]);
+  if(u)return Object.hasOwn(FORMAL_STAGE_TITLES,head)?head:'';
+  return head==='intro'||head==='direction'?head:'';
+ }
+@@ -1811,7 +1816,7 @@
+  const token=audioRun,{frame,offset}=resumePosition(prior,frames);
+  let elapsed=frames.slice(0,frame).reduce((sum,f)=>sum+(Number(f.duration)||0),0),savedAt=now();
+  const u=s.audioUsed[g.id]={status:'started',unlockAt:0,frame,offset};
+- currentAudioGroup=g.id;formalRunning=true;formalRole=frames[frame]?.role||'';formalElapsed=elapsed+offset;
++ currentAudioGroup=g.id;formalRunning=true;formalRole=displayRoleForFrame(frames[frame])||'';formalElapsed=elapsed+offset;
+  if(!s.listeningStartedAt)s.listeningStartedAt=now();
+  syncListeningCountdown(s);void persist();render();
+  try{
+@@ -1825,7 +1830,8 @@
+     while(i+1<frames.length&&at>=starts[i+1])i++;
+     u.frame=i;u.offset=Math.max(0,Math.min(frames[i].duration,at-starts[i]));
+     formalElapsed=at;
+-    if(formalRole!==frames[i].role){formalRole=frames[i].role;syncFormalStage(g);}
++    const displayRole=displayRoleForFrame(frames[i]);
++    if(formalRole!==displayRole){formalRole=displayRole;syncFormalStage(g);}
+     if(now()-savedAt>=2000){savedAt=now();void persist()}
+    };
+    if(position>=continuous.duration-.000001)throw new Error('Unable to resume at the saved audio position');
+@@ -1836,7 +1842,7 @@
+   }else for(let i=frame;i<frames.length;i++){
+    if(token!==audioRun)return;
+    const f=frames[i],duration=Number(f.duration),from=i===frame?offset:0;
+-   u.frame=i;u.offset=from;formalRole=f.role;syncFormalStage(g);
++   u.frame=i;u.offset=from;formalRole=displayRoleForFrame(f);syncFormalStage(g);
+    const progress=pos=>{
+     if(token!==audioRun)return;
+     u.offset=Math.max(u.offset,Math.min(duration,pos));
