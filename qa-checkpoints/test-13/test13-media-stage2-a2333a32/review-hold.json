@@ -1,0 +1,126 @@
+{
+  "testId": "test-13",
+  "status": "media-qa-hold-after-targeted-redelivery",
+  "delivery": "a2333a3291a0ccb3b26c2fe1e13ffc247a703739",
+  "previousDelivery": "b1854f14217d978c0c561f96d5413eeacd0403d2",
+  "questionLock": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "ownerAdjudicationCommit": "641721e011d485e4b775bb090a3acc93c10874a1",
+  "physical": {
+    "retainedOggIdentical": 100,
+    "replacedOgg": 8,
+    "replacedReceipts": 4,
+    "exactZeroEdgeGuards": 216,
+    "formalTotalSamples48k": 201485554,
+    "formalSeconds": 4197.615708333334,
+    "deltaSeconds": 0.125,
+    "Q100GapFrames": 480000,
+    "Q100ResponseGlobalFrames": [
+      200631154,
+      201111154
+    ],
+    "closingGlobalFrames": [
+      201111154,
+      201389554
+    ],
+    "endGuardFrames": 96000,
+    "priorSharedSourceOnlyChanges": true
+  },
+  "offline": {
+    "pass": [
+      {
+        "g": "G062",
+        "text": "fill them to the same mark",
+        "formal": [
+          55.72,
+          57.02
+        ],
+        "practice": [
+          50.36,
+          51.64
+        ]
+      },
+      {
+        "g": "G074",
+        "text": "recessed doorway",
+        "formal": [
+          96.9,
+          102.3
+        ],
+        "practice": [
+          91.86,
+          97.24
+        ]
+      }
+    ],
+    "hold": [
+      {
+        "g": "G002",
+        "q": "Q002 D",
+        "expected": "leans",
+        "recognized": "lanes",
+        "formal": [
+          28.94,
+          29.2
+        ],
+        "practice": [
+          26.74,
+          27.04
+        ]
+      },
+      {
+        "g": "G092",
+        "q": "Q094 context",
+        "expected": "tick",
+        "recognized": "take",
+        "formal": [
+          59.5,
+          59.6
+        ],
+        "practice": [
+          54.64,
+          54.72
+        ]
+      }
+    ],
+    "note": "Model disagreement is lexical evidence only, not proof of incorrect synthesis."
+  },
+  "metadata": {
+    "canonical": "test-13",
+    "received": "test-13v2",
+    "scope": [
+      "G002",
+      "G062",
+      "G074",
+      "G092"
+    ],
+    "note": "Only correct the receipt field or supply explicit recorded canonical binding. No audio or source content change is needed for metadata."
+  },
+  "native": {
+    "appSHA256": "4023d40382ca12b8b8417b43dbcfe9d87636056b2c8c6c7be7859f4cd4ae3772",
+    "packSHA256": "26b118d95c02fbed1dbcc377e38aee3a7920c0d3d2b95ce8658808f56647ed6d",
+    "httpRangeChecks": "16/16 for eight replacement Ogg files, all exact mapped SHA and audio/ogg",
+    "sampledNativeFormal": {
+      "openingGroup": "G001",
+      "endedSeconds": 88.909167,
+      "exampleShowSeconds": 29.490313,
+      "exampleHideSeconds": 48.693521,
+      "thenExactGroup": "G002",
+      "initialSeconds": 0,
+      "measuredBrowserSeconds": 43.2515,
+      "manualPauseSeconds": 8.099922,
+      "manualResumeSameFileSampleSeconds": 8.354985,
+      "playbackRate": 1
+    },
+    "sampledNativePracticeG002": {
+      "viewportCssWidth": 390,
+      "initialUi": "0:00",
+      "observedPlayingSeconds": 0.254035,
+      "browserDurationSeconds": 33.0815,
+      "playbackRate": 1
+    }
+  },
+  "noChangesFigOrText": true,
+  "noTTS": true,
+  "publication": "HOLD; no exam-lock, no main change. Wait for owner disposition of two remaining lexical items and canonical receipt metadata."
+}
