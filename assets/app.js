@@ -1346,12 +1346,17 @@ function continuousGroupAudio(g,s=state.active){
  const map=g&&formalPlan(g,s)?.groupAudio;
  return map&&Object.hasOwn(map,g.id)?map[g.id]:null;
 }
+function displayRoleForFrame(frame){
+ const display=frame?.displayRole;
+ return frame?.kind==='silence'&&(frame.role==='intro'||frame.role==='gap')&&
+   (display==='direction'||display==='example'||display==='closing')?display:frame?.role;
+}
 function currentFormalStage(g,s=state.active){
  if(!g||!listening(s)||s.audioEdition!==FORMAL_EDITION)return '';
  if(formalRunning&&currentAudioGroup===g.id)return Object.hasOwn(FORMAL_STAGE_TITLES,formalRole)?formalRole:'';
  const u=s.audioUsed?.[g.id];
  if(u?.status==='ended')return '';
- const frames=groupFrames(g),head=frames[resumePosition(u,frames).frame]?.role;
+ const frames=groupFrames(g),head=displayRoleForFrame(frames[resumePosition(u,frames).frame]);
  if(u)return Object.hasOwn(FORMAL_STAGE_TITLES,head)?head:'';
  return head==='intro'||head==='direction'?head:'';
 }
@@ -1388,23 +1393,30 @@ function listeningDurationLabel(plan){
  return m+' min'+(r?' '+r+' sec':'');
 }
 function listeningTimelineSeconds(s,g=sessionGroup(questionByActive()?.groupId,s)){
- if(!g)return 2700;
+ // On a cold Home screen the saved session exists before its pack is loaded.
+ // Do not substitute a 45-minute clock for an unresolved timeline.
+ if(!g)return null;
  const plan=formalPlan(g,s),frames=plan?.frames||[],first=frames.findIndex(f=>f.groupId===g.id);
- const before=first<0?0:frames.slice(0,first).reduce((sum,f)=>sum+(Number(f.duration)||0),0);
- return (Number(plan?.duration)||2700)-before-(formalRunning&&currentAudioGroup===g.id?formalElapsed:savedGroupElapsed(g,s.audioUsed?.[g.id]));
+ if(first<0||!Number.isFinite(plan?.duration))return null;
+ const before=frames.slice(0,first).reduce((sum,f)=>sum+(Number(f.duration)||0),0);
+ return plan.duration-before-(formalRunning&&currentAudioGroup===g.id?formalElapsed:savedGroupElapsed(g,s.audioUsed?.[g.id]));
 }
 // Advance the listening display only as the media timeline advances visibly.
 let formalCountdown=null;
 function countdownFor(s){
  if(formalCountdown?.session!==s){
-  const media=Math.max(0,listeningTimelineSeconds(s));
+  const resolved=listeningTimelineSeconds(s);
+  if(resolved===null)return null;
+  const media=Math.max(0,resolved);
   const saved=Number.isFinite(s.listeningRemaining)?s.listeningRemaining:media;
   formalCountdown={session:s,left:Math.max(media,saved),position:media,charging:route==='quiz'&&!document.hidden,lastSave:performance.now()};
  }
  return formalCountdown;
 }
 function listeningCountdownLeft(c){
- const media=Math.max(0,listeningTimelineSeconds(c.session));
+ const resolved=listeningTimelineSeconds(c.session);
+ if(resolved===null)return c.left;
+ const media=Math.max(0,resolved);
  const position=Math.min(c.position,media),travelled=c.position-position;
  if(c.charging)c.left=Math.max(position,c.left-travelled);
  c.position=position;
@@ -1412,8 +1424,8 @@ function listeningCountdownLeft(c){
 }
 function syncListeningCountdown(s){
  if(!listening(s)||!s.listeningStartedAt)return;
- const c=countdownFor(s);listeningCountdownLeft(c);
- c.charging=route==='quiz'&&!document.hidden;
+ const c=countdownFor(s);if(!c)return;
+ listeningCountdownLeft(c);c.charging=route==='quiz'&&!document.hidden;
 }
 function saveListeningCountdown(){
  const s=state.active,c=formalCountdown;
@@ -1423,7 +1435,8 @@ function saveListeningCountdown(){
 }
 function examSeconds(s){
  if(!listening(s))return formal(s)&&s.readingStartsOnReturn?75*60:((formal(s)?s.sectionDeadline:s.deadline)-now())/1000;
- return listeningCountdownLeft(countdownFor(s));
+ const c=countdownFor(s);
+ return c?listeningCountdownLeft(c):Number.isFinite(s.listeningRemaining)?Math.max(0,s.listeningRemaining):0;
 }
 function timerText(s,left=examSeconds(s)){return time(formal(s)?Math.ceil(left):left)}
 function updateExamClock(left){
@@ -1474,7 +1487,9 @@ function beginFormalExpiry(s){
  const pending={listening:listening(s),until:listening(s)?null:now()+5000,transitioning:false};
  formalExpiryNotices.set(s,pending);
  if(pending.listening){
-  stopAudio();const c=countdownFor(s);c.left=0;c.position=0;c.charging=false;s.listeningRemaining=0;
+  stopAudio();const c=countdownFor(s);
+  if(c){c.left=0;c.position=0;c.charging=false}
+  s.listeningRemaining=0;
   if(!diagnostic)void persist();
  }
  updateExamClock(0);showFormalExpiryNotice(s,pending);
@@ -1551,10 +1566,19 @@ async function copyQuestionUuid(el){
 }
 function questionCard(q,s){const selected=s.answers[q.id],hidden=q.part<=2;return '<article class="question-panel grouped-question" data-question-id="'+q.id+'"><div class="panel-head"><span>Part '+q.part+' · Q'+q.number+'</span><span class="tag">'+(selected?'Answered':'Unanswered')+'</span></div><div class="panel-body"><div class="question-top"><span class="question-number">Question '+(s.questionIds.indexOf(q.id)+1)+' of '+s.questionIds.length+'</span><button class="icon-button '+(state.stars[q.id]?'starred':'')+'" data-action="star" data-id="'+q.id+'" aria-label="Save question">'+icon('star')+'</button></div>'+questionReference(q.id)+'<h2 class="question-text">'+(q.part===2?'Listen to the question and three responses, then choose the best answer.':q.part===1?'Look at the picture, listen to four statements, and choose the best answer.':esc(q.prompt))+'</h2><div class="options" role="group" aria-label="Question '+q.number+' answer options">'+q.options.map(o=>'<button class="option '+(o.id===selected?'selected':'')+'" data-action="answer" data-question="'+q.id+'" data-option="'+o.id+'" aria-pressed="'+(o.id===selected)+'"><span class="option-letter">'+o.id+'</span><span class="option-text">'+(hidden?'Choose '+o.id:esc(o.text))+'</span></button>').join('')+'</div><p class="hint">'+(selected?'Selected '+selected+'. You can change this answer before leaving the page.':'Answers, translations, and explanations are hidden until submission.')+'</p>'+(!formal(s)?'<details class="note-box"><summary>My Notes</summary><textarea class="group-note" data-id="'+q.id+'" maxlength="20000" aria-label="Question '+q.number+' notes">'+esc(state.notes[q.id]||'')+'</textarea><div class="word-count" data-note-status="'+q.id+'">'+esc(noteStatusText(q.id))+'</div></details>':'')+'</div></article>'}
 
+function formalExampleImage(g,s){
+ const example=formalPlan(g,s)?.formalExample;
+ if(example&&safeMedia(example.image)&&example.image.startsWith('assets/')&&/\.(svg|png|jpe?g|webp)$/.test(example.image)){
+  const alt=typeof example.alt==='string'&&example.alt.trim()?example.alt.trim().slice(0,200):'Photograph for the unscored example';
+  return {src:example.image,alt};
+ }
+ return {src:'assets/scenes/formal-example.svg',alt:'Unscored example showing a lamp and mug on a desk'};
+}
+
 function formalStageCard(g,s){
  if(!listening(s)||s.audioEdition!==FORMAL_EDITION)return '';
- const stage=currentFormalStage(g,s);
- return '<div class="formal-stage" '+(stage?'':'hidden')+'><h3 role="status">'+esc(FORMAL_STAGE_TITLES[stage]||'')+'</h3><p class="formal-lead" '+(stage==='example'?'hidden':'')+'>'+esc(stage==='closing'?'The reading section will begin next.':'Listen to the directions before the questions begin.')+'</p><div class="formal-example" '+(stage==='example'?'':'hidden')+'><img class="scene-img" src="assets/scenes/formal-example.svg" alt="Unscored example showing a lamp and mug on a desk"></div></div>';
+ const stage=currentFormalStage(g,s),example=formalExampleImage(g,s);
+ return '<div class="formal-stage" '+(stage?'':'hidden')+'><h3 role="status">'+esc(FORMAL_STAGE_TITLES[stage]||'')+'</h3><p class="formal-lead" '+(stage==='example'?'hidden':'')+'>'+esc(stage==='closing'?'The reading section will begin next.':'Listen to the directions before the questions begin.')+'</p><div class="formal-example" '+(stage==='example'?'':'hidden')+'><img class="scene-img" src="'+esc(example.src)+'" alt="'+esc(example.alt)+'"></div></div>';
 }
 
 function officialReviewedChart(g){
@@ -1802,7 +1826,7 @@ async function runFormalGroup(g,{prepareOnly=false}={}){
  const token=audioRun,{frame,offset}=resumePosition(prior,frames);
  let elapsed=frames.slice(0,frame).reduce((sum,f)=>sum+(Number(f.duration)||0),0),savedAt=now();
  const u=s.audioUsed[g.id]={status:'started',unlockAt:0,frame,offset};
- currentAudioGroup=g.id;formalRunning=true;formalRole=frames[frame]?.role||'';formalElapsed=elapsed+offset;
+ currentAudioGroup=g.id;formalRunning=true;formalRole=displayRoleForFrame(frames[frame])||'';formalElapsed=elapsed+offset;
  if(!s.listeningStartedAt)s.listeningStartedAt=now();
  syncListeningCountdown(s);void persist();render();
  try{
@@ -1816,7 +1840,8 @@ async function runFormalGroup(g,{prepareOnly=false}={}){
     while(i+1<frames.length&&at>=starts[i+1])i++;
     u.frame=i;u.offset=Math.max(0,Math.min(frames[i].duration,at-starts[i]));
     formalElapsed=at;
-    if(formalRole!==frames[i].role){formalRole=frames[i].role;syncFormalStage(g);}
+    const displayRole=displayRoleForFrame(frames[i]);
+    if(formalRole!==displayRole){formalRole=displayRole;syncFormalStage(g);}
     if(now()-savedAt>=2000){savedAt=now();void persist()}
    };
    if(position>=continuous.duration-.000001)throw new Error('Unable to resume at the saved audio position');
@@ -1827,7 +1852,7 @@ async function runFormalGroup(g,{prepareOnly=false}={}){
   }else for(let i=frame;i<frames.length;i++){
    if(token!==audioRun)return;
    const f=frames[i],duration=Number(f.duration),from=i===frame?offset:0;
-   u.frame=i;u.offset=from;formalRole=f.role;syncFormalStage(g);
+   u.frame=i;u.offset=from;formalRole=displayRoleForFrame(f);syncFormalStage(g);
    const progress=pos=>{
     if(token!==audioRun)return;
     u.offset=Math.max(u.offset,Math.min(duration,pos));
@@ -2395,7 +2420,7 @@ setInterval(()=>{
  if(listening(s)&&!s.listeningStartedAt){syncAudioUI();return}
  const left=examSeconds(s);
  updateExamClock(left);
- if(listening(s)&&route==='quiz'&&!document.hidden&&performance.now()-countdownFor(s).lastSave>=2000)void persist();
+ if(listening(s)&&route==='quiz'&&!document.hidden&&performance.now()-(countdownFor(s)?.lastSave??Infinity)>=2000)void persist();
  syncAudioUI();
  if(formal(s)&&formalClockExpired(s)){beginFormalExpiry(s);advanceExpiredFormalPhase()}else if(left<=0&&!busy&&!formal(s))void withBusy(()=>scoreExpiredLegacySession(s));
 },1000);
