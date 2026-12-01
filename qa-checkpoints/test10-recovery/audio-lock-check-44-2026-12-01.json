@@ -1,0 +1,1612 @@
+{
+  "testId": "test-10",
+  "lockVersion": "t10-q-lock-v1",
+  "questionLockCommit": "64bc544244939c0e35f1615bc70c4eba61c04fbe",
+  "checkedBranchCommit": "d93b2b6f6673365752fea1a1f15ad00231e7117c",
+  "date": "2026-12-01",
+  "status": "Owner-requested comparison of the 44 groups outside audio-t10-q-lock-v1-2026-12-01.json with the locked manuscripts. Evidence for media acceptance, not media acceptance itself.",
+  "result": {
+    "reusedMatchingLock": 33,
+    "rebuilt": 11,
+    "rebuildCommit": "d93b2b6f6673365752fea1a1f15ad00231e7117c",
+    "rebuildRecord": "qa-checkpoints/test10-recovery/audio-t10-q-lock-v1-rebuild-2026-12-01.json"
+  },
+  "method": {
+    "receipts": "Each current Opus file was matched to the authoring receipt naming its exact SHA-256; the receipt phase list gives order and lengths.",
+    "structure": "Formal: 2 s lead and tail, the pre-passage cue then 16800 frames, shared speech, then 384000-frame answer windows (Part 3/4 after each stem); part directions or the Part 1 opening and example where the lock has them. Practice: 2 s + shared + 2 s with the same passage PCM as formal.",
+    "text": "group.json and question.json blobs at the commit that last wrote each audio file equal the locked files (same SHA-256 as question-lock.json).",
+    "rangeCueWording": "Part 3/4 pre-passage cues: 10 ms log-RMS envelope of the cue speech searched for the suffix of a fresh Aria render of \"... refer to the following conversation.\" or \"... talk.\"; the best match must end at the end of the cue. Locked lines that end \"conversation and graphic.\" therefore do not match an old cue that ends at \"conversation.\".",
+    "optionLabels": "Part 1/2: the first speech run of each item. \"Option A.\" in the old g006 recording is a separate 670-805 ms run; retained Part 1 items have 300-480 ms \"A.\" runs followed by about 1 s pause; retained Part 2 labels run into the response, and the old g007 runs equal the new \"A.\"-script render of g007 within 40 ms."
+  },
+  "limits": [
+    "Spoken numbers in \"Number N.\" and \"Questions X through Y\" were not recognized word by word; blind ASR is still required.",
+    "Retained Part 1 items g002-g004 pause about 1 s after the option letter; the rebuilt g001, g005 and g006 follow dot's recovery 550 ms convention without that pause. Same words, different pacing.",
+    "Lock timings are nominal; use measured frames from the receipts and records."
+  ],
+  "reused": {
+    "t10-g002": {
+      "part": 1,
+      "receipt": "qa-checkpoints/test-10/listening-q001-002.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q002/media/audio/practice-groups/test-10/t10-g002.ogg",
+          "sha256": "fe5fec5a1162b45976b34895e51ed070a6ab2114af4f4618431b5632495a0aef"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q002/media/audio/formal-groups/test-10/t10-g002.ogg",
+          "sha256": "1f73b9ad0fae10338cb487f12552f9a31dd9266145f89f6368f0dbc18aa1acda"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        40298
+      ],
+      "audioCommit": "c2b20fcc207f841eef807c309c627cbd4dac2267",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        300,
+        355,
+        365,
+        375
+      ]
+    },
+    "t10-g003": {
+      "part": 1,
+      "receipt": "qa-checkpoints/test-10/listening-q003.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q003/media/audio/practice-groups/test-10/t10-g003.ogg",
+          "sha256": "639b697ba85b704858ce8c2281bc7d00126fe34093e9498943a0e24ec7daaa0d"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q003/media/audio/formal-groups/test-10/t10-g003.ogg",
+          "sha256": "dcbd9452eaf8a38b9c0d8e271dbc65c77ddd2e9fb54dfe09b0ecd7cf4d386553"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        39868
+      ],
+      "audioCommit": "646c0459da287e92a3da0490c07adf4a4e68b7b6",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        380,
+        320,
+        415,
+        375
+      ]
+    },
+    "t10-g004": {
+      "part": 1,
+      "receipt": "qa-checkpoints/test-10/listening-q004.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q004/media/audio/practice-groups/test-10/t10-g004.ogg",
+          "sha256": "dc4213cfd0967314350a523b011f112d4070ef9f13a6e246990d538e7f06bd60"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q004/media/audio/formal-groups/test-10/t10-g004.ogg",
+          "sha256": "3380dbe1dd90357675b4a01b2f7aa3f41797487451d55dafe761e2a79eb1722c"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        38514
+      ],
+      "audioCommit": "88334e92a8d3f437d8fdeb20f3aecce4f219923e",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        380,
+        405,
+        480,
+        405
+      ]
+    },
+    "t10-g008": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q007-008.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q008/media/audio/practice-groups/test-10/t10-g008.ogg",
+          "sha256": "94af3cf0659aae760215d97a9ad27a8c65744e555c3dcc995507746622569003"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q008/media/audio/formal-groups/test-10/t10-g008.ogg",
+          "sha256": "60f3d2878141965d1bb0b9c616fbdfd8213fbe3cc8943782d30fbe3c825f5080"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        39552
+      ],
+      "audioCommit": "4e2971acd9cd75f8c4e8758b25edb58bbcc96135",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2145,
+        2440,
+        1850,
+        2180
+      ]
+    },
+    "t10-g009": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q009.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q009/media/audio/practice-groups/test-10/t10-g009.ogg",
+          "sha256": "19f5409c220e7ea8c4996c6292779eec4dc46b98c6027a64ce6a8699c498ccfa"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q009/media/audio/formal-groups/test-10/t10-g009.ogg",
+          "sha256": "a5e7c7e4606e3e4767f91a2e5ca16673982465e39111ab62034776eed3a6ec0a"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        39646
+      ],
+      "audioCommit": "95f9d9899b2deff27e3706491051fc626b292e58",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2570,
+        2810,
+        2690,
+        2040
+      ]
+    },
+    "t10-g010": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q010.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q010/media/audio/practice-groups/test-10/t10-g010.ogg",
+          "sha256": "280d66cbd1d91781ee5c319d0d7ba432d4faf99ed21d9c5309c2787eab692657"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q010/media/audio/formal-groups/test-10/t10-g010.ogg",
+          "sha256": "959756396a4d32bdc146cdacbdfd47ca3b73bb0d75d704b6ce5e43970753b03b"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        39640
+      ],
+      "audioCommit": "acf44c4387bd09e7ca638b25c5cd993d4ae23453",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2810,
+        1830,
+        2600,
+        2285
+      ]
+    },
+    "t10-g011": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q011-012.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q011/media/audio/practice-groups/test-10/t10-g011.ogg",
+          "sha256": "840764529fb736fb1142279d09e6e71de6901a9b679099e4e2a249319237fd03"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q011/media/audio/formal-groups/test-10/t10-g011.ogg",
+          "sha256": "0a8960ee75c09aa8d5aa21a237731e990e6070e63dac82d00b42d1110b9d041f"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        45546
+      ],
+      "audioCommit": "1057b95c9bf0e41b37c75e6e79d6bf69a084657f",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2470,
+        2180,
+        2145,
+        2705
+      ]
+    },
+    "t10-g012": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q011-012.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q012/media/audio/practice-groups/test-10/t10-g012.ogg",
+          "sha256": "4ad36681b5451fca7506b7a69ac6cfb7c0414b917b767d52d367caf54a456874"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q012/media/audio/formal-groups/test-10/t10-g012.ogg",
+          "sha256": "e787b13c0a6f78ff9d79ea4829c229b8aeceff1a03149a809d0ce5efc6a354a8"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        45284
+      ],
+      "audioCommit": "1057b95c9bf0e41b37c75e6e79d6bf69a084657f",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2325,
+        1940,
+        1615,
+        2495
+      ]
+    },
+    "t10-g013": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q013-014.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q013/media/audio/practice-groups/test-10/t10-g013.ogg",
+          "sha256": "8817bc9103cc3bdb9cdcd5a6cea559da22e625cefe9c04076251ee908c9e7734"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q013/media/audio/formal-groups/test-10/t10-g013.ogg",
+          "sha256": "d2a2f1ff939ae30b9da4baf0e2af7776973fd7fe4b59dc2da68a6ee17d73dff3"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        51924
+      ],
+      "audioCommit": "e662be940e77f8dc0be3353749bd259ae60326d1",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        1225,
+        2425,
+        2410,
+        2260
+      ]
+    },
+    "t10-g014": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q013-014.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q014/media/audio/practice-groups/test-10/t10-g014.ogg",
+          "sha256": "1ccd2f057b9889ef76650c321b56444a0b3196702e0cb55455f3a3bc7f9c0324"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q014/media/audio/formal-groups/test-10/t10-g014.ogg",
+          "sha256": "cc477e71bb2e70d802f06a7393b548471c5760de972b983fe780be4675c451d7"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        48184
+      ],
+      "audioCommit": "e662be940e77f8dc0be3353749bd259ae60326d1",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2755,
+        2195,
+        825,
+        2765
+      ]
+    },
+    "t10-g015": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q015-016.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q015/media/audio/practice-groups/test-10/t10-g015.ogg",
+          "sha256": "06c764cc380405a67a368a8174555c758df338f87ce4b355604b384df7d8405f"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q015/media/audio/formal-groups/test-10/t10-g015.ogg",
+          "sha256": "66fba4f97f82db7f03945a504ba7019fcb8220526c66be9d26c7f303d8b6358c"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        47856
+      ],
+      "audioCommit": "74a96f8605b6f12984b50dc9eb1f647f0e8b898c",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2240,
+        2090,
+        2725,
+        2815
+      ]
+    },
+    "t10-g016": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q015-016.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q016/media/audio/practice-groups/test-10/t10-g016.ogg",
+          "sha256": "77ff35c0214c77ba0880f53dc4bcb124be97687f370892862aee6161d8d9b5dc"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q016/media/audio/formal-groups/test-10/t10-g016.ogg",
+          "sha256": "dcfd6e72310af81d5573a280f0bc4ac26d1696c0366e3acef1ba101cddb9d7af"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        49778
+      ],
+      "audioCommit": "74a96f8605b6f12984b50dc9eb1f647f0e8b898c",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2525,
+        2960,
+        2230,
+        2025
+      ]
+    },
+    "t10-g017": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q017-018.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q017/media/audio/practice-groups/test-10/t10-g017.ogg",
+          "sha256": "fb58730278c46112017540c55a47b4cac649442840d476bab87752543f7576ea"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q017/media/audio/formal-groups/test-10/t10-g017.ogg",
+          "sha256": "08d54109ffad27cfd5945e6f88dc34dceb83b2b42acb864db053afbbbe8fbcc7"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        52692
+      ],
+      "audioCommit": "18106d21ca32fba20130eaa7ce6295539fe33364",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2665,
+        2355,
+        2420,
+        1910
+      ]
+    },
+    "t10-g018": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q017-018.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q018/media/audio/practice-groups/test-10/t10-g018.ogg",
+          "sha256": "e61bae677b448f76de146ac3c909755b3b4de44ea300e299a9a957977505cebb"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q018/media/audio/formal-groups/test-10/t10-g018.ogg",
+          "sha256": "bad6a27d7377b1efaa2770317095fe6373e2f485c925cc532164d12d90e9ac2b"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        46828
+      ],
+      "audioCommit": "18106d21ca32fba20130eaa7ce6295539fe33364",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2445,
+        2325,
+        2175,
+        1485
+      ]
+    },
+    "t10-g019": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q019-020.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q019/media/audio/practice-groups/test-10/t10-g019.ogg",
+          "sha256": "47e2e4a3cef5d9e348ec35e2cd8295b5029d92cea5e0d121eb18eb775dfc864a"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q019/media/audio/formal-groups/test-10/t10-g019.ogg",
+          "sha256": "8b6b9f9aecec6c18b75b2be30d41df1de9128e7ba97940741891c7ae1bb37c30"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        50388
+      ],
+      "audioCommit": "bb6044deaba76671ec942997aaa51ad2e92c86a4",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2155,
+        2060,
+        2710,
+        2710
+      ]
+    },
+    "t10-g020": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q019-020.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q020/media/audio/practice-groups/test-10/t10-g020.ogg",
+          "sha256": "4aab0f19f9f28679bedb463e4d85062fbbf44432ebb35107700f62fed91a747f"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q020/media/audio/formal-groups/test-10/t10-g020.ogg",
+          "sha256": "3b07c84101f4d5aa3bb04a6d2f1245ce2d5349da7157c41a5194adcf924b4cf1"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        46460
+      ],
+      "audioCommit": "bb6044deaba76671ec942997aaa51ad2e92c86a4",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2835,
+        2265,
+        2125,
+        2780
+      ]
+    },
+    "t10-g021": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q021-022.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q021/media/audio/practice-groups/test-10/t10-g021.ogg",
+          "sha256": "73ebc0999e687987bb03c38f37f80d1946796d5403697ae96212fa53ce5057cf"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q021/media/audio/formal-groups/test-10/t10-g021.ogg",
+          "sha256": "59e2cdf9035a5e918a6e9fce8174be14ea4b05af6fc6de2bde506e9ce7b3cbdb"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        53398
+      ],
+      "audioCommit": "b453b4f8e52c61a2cfe380eb4ef717be7a2493ff",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2485,
+        2455,
+        2465,
+        2930
+      ]
+    },
+    "t10-g022": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q021-022.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q022/media/audio/practice-groups/test-10/t10-g022.ogg",
+          "sha256": "15e528deee4f291cd61efd3b6e5a18e655b5e109e132a89ff412f7fbb2d135e6"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q022/media/audio/formal-groups/test-10/t10-g022.ogg",
+          "sha256": "c805022507b91f1c17212357d824576ac57de6ee637591cc7864046f64f64dd3"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        53290
+      ],
+      "audioCommit": "b453b4f8e52c61a2cfe380eb4ef717be7a2493ff",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        3500,
+        2520,
+        2025,
+        2810
+      ]
+    },
+    "t10-g023": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q023-024.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q023/media/audio/practice-groups/test-10/t10-g023.ogg",
+          "sha256": "d14e7594f723c779348398e36dfcabba4f76090fbfa59460b03d39f637c07342"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q023/media/audio/formal-groups/test-10/t10-g023.ogg",
+          "sha256": "df1553242048c95447a7ded1a76bc1da6146cb24b0b969091ac3a8b6611e8df8"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        57080
+      ],
+      "audioCommit": "1fcbcc1d8bace72608eddf2a724bda7067919e9c",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        3635,
+        2385,
+        4055,
+        3490
+      ]
+    },
+    "t10-g024": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q023-024.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q024/media/audio/practice-groups/test-10/t10-g024.ogg",
+          "sha256": "fd83d9652d1aed58edde1b1be1c3eed225ca01dd1cbb36e1f2fd64a72d88130f"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q024/media/audio/formal-groups/test-10/t10-g024.ogg",
+          "sha256": "2c3ebb30d460d2721df01b767fa2c9473e46847c2afee26434e2db7a8a2a58ba"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        56814
+      ],
+      "audioCommit": "1fcbcc1d8bace72608eddf2a724bda7067919e9c",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2560,
+        2750,
+        2850,
+        1880
+      ]
+    },
+    "t10-g025": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q025-026.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q025/media/audio/practice-groups/test-10/t10-g025.ogg",
+          "sha256": "948b7956d5fce357f746dc4c78c62092a3176b79a03f5b8d793ab9640eee7ad7"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q025/media/audio/formal-groups/test-10/t10-g025.ogg",
+          "sha256": "c00ef963a866679547f9c5174c83b6a4517374449e6b4385f9ae5a189c8907cc"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        56802
+      ],
+      "audioCommit": "51679af1669dfe220ed19f3cb7707ab575eb374a",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2545,
+        2300,
+        2065,
+        2295
+      ]
+    },
+    "t10-g026": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q025-026.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q026/media/audio/practice-groups/test-10/t10-g026.ogg",
+          "sha256": "f41f41ca9c9ccf6f4f0b2ad202cad09ed783b15d201c5e1051949daf7158077a"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q026/media/audio/formal-groups/test-10/t10-g026.ogg",
+          "sha256": "af4921784b6be8517d67d321292f4df3020e8d8917d6babad9655c6dd37a0127"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        56746
+      ],
+      "audioCommit": "51679af1669dfe220ed19f3cb7707ab575eb374a",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2210,
+        2160,
+        3025,
+        2160
+      ]
+    },
+    "t10-g027": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q027-028.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q027/media/audio/practice-groups/test-10/t10-g027.ogg",
+          "sha256": "3832d020f41fb283c2ee80d19cca6464a14cadad697d77719f12242996c5fd52"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q027/media/audio/formal-groups/test-10/t10-g027.ogg",
+          "sha256": "3108ade2fee1fcdcf3f8bcfc16bcbc2c18d32a9165d9e53c0f8d826b594353a6"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        58372
+      ],
+      "audioCommit": "b622f45a3b9bcdaa8ae8bf8749acf29d4bb88d01",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        5200,
+        3585,
+        3285,
+        3445
+      ]
+    },
+    "t10-g028": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q027-028.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q028/media/audio/practice-groups/test-10/t10-g028.ogg",
+          "sha256": "b94d30d46ae373bbf4af968041e2bde72f68289ff5e8ab528208afd154b8703f"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q028/media/audio/formal-groups/test-10/t10-g028.ogg",
+          "sha256": "1888bfdecd76e9ba8a5e6bd3dc0cb09ea5f75187a3f63695c21f79da4224c084"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        53842
+      ],
+      "audioCommit": "b622f45a3b9bcdaa8ae8bf8749acf29d4bb88d01",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2160,
+        3465,
+        1580,
+        2730
+      ]
+    },
+    "t10-g029": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q029-030.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q029/media/audio/practice-groups/test-10/t10-g029.ogg",
+          "sha256": "cf015a14a05aaea452f8d5fa283e20644e9d890539f02a29b2965ae9ff7c3bf2"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q029/media/audio/formal-groups/test-10/t10-g029.ogg",
+          "sha256": "799e10d36002551e00e8d371a8de7f99d3fbe25850cbdfa17a42ef920d18ac4d"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        54682
+      ],
+      "audioCommit": "bc550494e977520672b1708dabf23461b9ec4d42",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2095,
+        2380,
+        555,
+        610
+      ]
+    },
+    "t10-g030": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q029-030.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q030/media/audio/practice-groups/test-10/t10-g030.ogg",
+          "sha256": "e8cc0ccdfb0e96b6436fa05025f922c188e75b4966bc2ef07d8a9eec428e504a"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q030/media/audio/formal-groups/test-10/t10-g030.ogg",
+          "sha256": "2f092361dafa3b2b27dadf4cfa0b53a1133b39e969914a247cb0cae7a693e0a2"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        42768
+      ],
+      "audioCommit": "bc550494e977520672b1708dabf23461b9ec4d42",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        2345,
+        2065,
+        2710,
+        3120
+      ]
+    },
+    "t10-g031": {
+      "part": 2,
+      "receipt": "qa-checkpoints/test-10/listening-q031.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/questions/Q031/media/audio/practice-groups/test-10/t10-g031.ogg",
+          "sha256": "ececddbbd25f9f40811ed5a6f0da76f8e5cf4e714da290caf502a59bf65ac163"
+        },
+        "formal": {
+          "path": "authoring/test-10/questions/Q031/media/audio/formal-groups/test-10/t10-g031.ogg",
+          "sha256": "9efb853ed0284d4169a86722c7e0810f42ad09c8e247bcc69a67769814da2db4"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "answer",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000
+      ],
+      "cueFrames": [
+        52344
+      ],
+      "audioCommit": "d1bd230d3c5c064e772d3a82f442fc8b5cbce1bc",
+      "sourcesUnchangedSinceAudio": true,
+      "itemFirstRunMs": [
+        5570,
+        2840,
+        3135,
+        3375
+      ]
+    },
+    "t10-g038": {
+      "part": 3,
+      "receipt": "qa-checkpoints/test-10/listening-q038-040.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/groups/t10-g038/media/audio/practice-groups/test-10/t10-g038.ogg",
+          "sha256": "c45d8cdf5dca05c5bf072b1c16341cba519d912deff20a182a3a5ad52c4bedcc"
+        },
+        "formal": {
+          "path": "authoring/test-10/groups/t10-g038/media/audio/formal-groups/test-10/t10-g038.ogg",
+          "sha256": "0d8f27674d5ac7b24aad8d047ef7275d75f3d130564c1f8187fac0e0d7b7c8fc"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "stem-38",
+        "answer-38",
+        "stem-39",
+        "answer-39",
+        "stem-40",
+        "answer-40",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000,
+        384000,
+        384000
+      ],
+      "cueFrames": [
+        206400
+      ],
+      "audioCommit": "44e313b143abd455507c3d027fec01111e84fe92",
+      "sourcesUnchangedSinceAudio": true,
+      "rangeCue": {
+        "lockedLine": "Questions 38 through 40 refer to the following conversation.",
+        "suffixMatch": "conversation",
+        "corr": 0.915,
+        "matchEndsMsBeforeCueEnd": 10
+      }
+    },
+    "t10-g044": {
+      "part": 3,
+      "receipt": "qa-checkpoints/test-10/listening-q044-046.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/groups/t10-g044/media/audio/practice-groups/test-10/t10-g044.ogg",
+          "sha256": "770a1ef17b8101a22c5108e06a12d7dab6d25ec1c595ede8142a7a1369f656a8"
+        },
+        "formal": {
+          "path": "authoring/test-10/groups/t10-g044/media/audio/formal-groups/test-10/t10-g044.ogg",
+          "sha256": "892db262e1e6ec20a9c148e5aa4fd4be19638c150b825b83b6de486c5d000472"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "stem-44",
+        "answer-44",
+        "stem-45",
+        "answer-45",
+        "stem-46",
+        "answer-46",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000,
+        384000,
+        384000
+      ],
+      "cueFrames": [
+        227032
+      ],
+      "audioCommit": "b2d9fade40f215208bc40976c5604ab705bd33f5",
+      "sourcesUnchangedSinceAudio": true,
+      "rangeCue": {
+        "lockedLine": "Questions 44 through 46 refer to the following conversation.",
+        "suffixMatch": "conversation",
+        "corr": 0.736,
+        "matchEndsMsBeforeCueEnd": 10
+      }
+    },
+    "t10-g047": {
+      "part": 3,
+      "receipt": "qa-checkpoints/test-10/listening-q047-049.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/groups/t10-g047/media/audio/practice-groups/test-10/t10-g047.ogg",
+          "sha256": "fc917bba0987cc9ed50ed9363e302749e2e6eb824fd50d5fe69b55cf61535029"
+        },
+        "formal": {
+          "path": "authoring/test-10/groups/t10-g047/media/audio/formal-groups/test-10/t10-g047.ogg",
+          "sha256": "79114eeb653c5876f144c4a3ad068302bc248e99dd35e54da3eb1d7aa1f14b69"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "stem-47",
+        "answer-47",
+        "stem-48",
+        "answer-48",
+        "stem-49",
+        "answer-49",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000,
+        384000,
+        384000
+      ],
+      "cueFrames": [
+        227032
+      ],
+      "audioCommit": "f5e980e2fc08137ea6797573f72d4f6d2a67d61e",
+      "sourcesUnchangedSinceAudio": true,
+      "rangeCue": {
+        "lockedLine": "Questions 47 through 49 refer to the following conversation.",
+        "suffixMatch": "conversation",
+        "corr": 0.943,
+        "matchEndsMsBeforeCueEnd": 10
+      }
+    },
+    "t10-g074": {
+      "part": 4,
+      "receipt": "qa-checkpoints/test-10/listening-q074-076.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/groups/t10-g074/media/audio/practice-groups/test-10/t10-g074.ogg",
+          "sha256": "4c96c0775b2ec4efbb0817ccc8a8e08a68dec5c35e02009a95a993a7e7937799"
+        },
+        "formal": {
+          "path": "authoring/test-10/groups/t10-g074/media/audio/formal-groups/test-10/t10-g074.ogg",
+          "sha256": "7a7afabe5685fdfe765ada28c9ebbac6c1c32e11bd958c46cbc607000f5d20fd"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "stem-74",
+        "answer-74",
+        "stem-75",
+        "answer-75",
+        "stem-76",
+        "answer-76",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000,
+        384000,
+        384000
+      ],
+      "cueFrames": [
+        213600
+      ],
+      "audioCommit": "f969368961c6c0ff00d7a0ae2d9e0358afcddbfe",
+      "sourcesUnchangedSinceAudio": true,
+      "rangeCue": {
+        "lockedLine": "Questions 74 through 76 refer to the following talk.",
+        "suffixMatch": "talk",
+        "corr": 0.767,
+        "matchEndsMsBeforeCueEnd": 0
+      }
+    },
+    "t10-g077": {
+      "part": 4,
+      "receipt": "qa-checkpoints/test-10/listening-q077-079.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/groups/t10-g077/media/audio/practice-groups/test-10/t10-g077.ogg",
+          "sha256": "d24127386f8d4bbc6375b3a89e9f604763f1e2238286f63872c19eae53837b96"
+        },
+        "formal": {
+          "path": "authoring/test-10/groups/t10-g077/media/audio/formal-groups/test-10/t10-g077.ogg",
+          "sha256": "7fa34f032bb22bcfc3ff83a330880cf00ad54e03ffa01c46f4733dd6bd70c6f7"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "stem-77",
+        "answer-77",
+        "stem-78",
+        "answer-78",
+        "stem-79",
+        "answer-79",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000,
+        384000,
+        384000
+      ],
+      "cueFrames": [
+        213600
+      ],
+      "audioCommit": "ab3ffb6945daf2e2e1e83d0b7b972f430d3d0988",
+      "sourcesUnchangedSinceAudio": true,
+      "rangeCue": {
+        "lockedLine": "Questions 77 through 79 refer to the following talk.",
+        "suffixMatch": "talk",
+        "corr": 0.817,
+        "matchEndsMsBeforeCueEnd": 0
+      }
+    },
+    "t10-g080": {
+      "part": 4,
+      "receipt": "qa-checkpoints/test-10/listening-q080-082.json",
+      "media": {
+        "practice": {
+          "path": "authoring/test-10/groups/t10-g080/media/audio/practice-groups/test-10/t10-g080.ogg",
+          "sha256": "a489ab15176e298e0c31fe13514c1db1b6d9916cb049cc3b53966f773f282593"
+        },
+        "formal": {
+          "path": "authoring/test-10/groups/t10-g080/media/audio/formal-groups/test-10/t10-g080.ogg",
+          "sha256": "5c042c87b07fd94ebe611b247c09b5610477c75de7afbfb81ccf4bca7522ab68"
+        }
+      },
+      "formalRoles": [
+        "edge-lead",
+        "cue",
+        "gap",
+        "passage",
+        "stem-80",
+        "answer-80",
+        "stem-81",
+        "answer-81",
+        "stem-82",
+        "answer-82",
+        "edge-tail"
+      ],
+      "edgeFrames": [
+        96000,
+        96000
+      ],
+      "cueGapFrames": [
+        16800
+      ],
+      "answerFrames": [
+        384000,
+        384000,
+        384000
+      ],
+      "cueFrames": [
+        182400
+      ],
+      "audioCommit": "465383e9fd97d0082ec38dd47a347da274b0d6a0",
+      "sourcesUnchangedSinceAudio": true,
+      "rangeCue": {
+        "lockedLine": "Questions 80 through 82 refer to the following talk.",
+        "suffixMatch": "talk",
+        "corr": 0.95,
+        "matchEndsMsBeforeCueEnd": 10
+      }
+    }
+  },
+  "rebuilt": {
+    "t10-g001": {
+      "finding": "Lock adds the new opening, Part 1 direction and unscored example; the old file began with older intro, direction and example audio and had no 2 s lead.",
+      "replaced": {
+        "practice": "65302b9386f96d3a3936f7c50c56d6b644fdee40aed244ac741ac5c3701e6d73",
+        "formal": "5690a6379fc2fb1c735599b44f8e635ef3778e85bad3038869c64d5b0f68c1f6"
+      },
+      "now": {
+        "practice": "459731b09bbbdd5988ca3837f567d23922f6ad16695d2b1b97e3a2489d2b79ef",
+        "formal": "42e62290b6dc36edc3adf9f3af03134dd05f0274df50c6cd4e1f783f1ecfc777"
+      }
+    },
+    "t10-g005": {
+      "finding": "Old recording read \"Option A.\" ... \"Option D.\"; the locked lines read \"A.\" ... \"D.\".",
+      "replaced": {
+        "practice": "9bbe453d05b2ff90d41bf7defeb5198a279269504c5c61f2032e7f7dd0798850",
+        "formal": "b38c5b77752440ea814c84761c1313caa90880be01b0807c7749eb2411f50f9a"
+      },
+      "now": {
+        "practice": "b6e5f707f70d74354ff2e776555437d3255fcd008510e4942b673101ca79439a",
+        "formal": "13355fd57cf69cab72f7425871c969e785f93f714062a1356235ac4471ec187e"
+      }
+    },
+    "t10-g006": {
+      "finding": "Old recording read \"Option A.\" ... \"Option D.\"; the locked lines read \"A.\" ... \"D.\".",
+      "replaced": {
+        "practice": "fc37de73f05f31f2981423a1b8e1319ca70f4fa07d1b8fd0b72a610acfea849d",
+        "formal": "2b5f52587f12fe44bedce2390085228c958fecfa2bca91d4ffd17d5edf114cbd"
+      },
+      "now": {
+        "practice": "f98922cc69707fbf50041aebca6dac35472334bd7b041afb27cf962efe880b67",
+        "formal": "222b11a4d445d5ee4d1831301adec34a497449fe2df546c32fb799d7913b26b5"
+      }
+    },
+    "t10-g007": {
+      "finding": "Lock has a new Part 2 direction.",
+      "replaced": {
+        "practice": "3c818542632a448134d23fe4b5d3c1f0bc418c7c9be98c78508041ada3ecc4f9",
+        "formal": "44b2cc1d4d870de96814e96a265b6a614161ef1f961ef6988c5f47bee468262e"
+      },
+      "now": {
+        "practice": "bdac08e5cc854e6ef46fb10965dc749f0286d2167d65ad6846b5d14ea0b819d1",
+        "formal": "a1cf738bd9f841de1ec87635b59f9812a6ef4c5e2b39ed557fb473fd8564935b"
+      }
+    },
+    "t10-g032": {
+      "finding": "Lock has a new Part 3 direction; the old file had no 2 s lead.",
+      "replaced": {
+        "practice": "260b8460133658ae9ea8194e4dbccefe90655c75ab1c156bbbce569abf195c9b",
+        "formal": "1253e771f35f9adac48d76a7c62213ab7ebab5a912b0d3ddcba699fa31d7abb2"
+      },
+      "now": {
+        "practice": "80749e787d7585b19147903adad05d4b25746194436e4c67c8e7446349c9fb06",
+        "formal": "6a4d1efb47a7ee3bf6c909a7c5595fa81ec19d23fdfad3929c4a619df0e5d5b1"
+      }
+    },
+    "t10-g035": {
+      "finding": "Locked range line ends \"conversation and graphic.\"; the old cue ended \"conversation.\".",
+      "replaced": {
+        "practice": "0edae31b60d7ec1f5a4fe16a5df9bcf790ae232459f198faaf88b523c69d08ce",
+        "formal": "0c5f41d04e76e32dcee4fac210ccb7a0793b7d51ba1e0ce5c81f9b8ac3c5cde9"
+      },
+      "now": {
+        "practice": "74f7535d60ed2acfb0e995d92db215f227792ab7e945f0db7f41ee64ba5309e8",
+        "formal": "67894b7af9b99ad5268728b447954ff1fc51ba838d6b0cbfdcd85e2f13c31b36"
+      }
+    },
+    "t10-g041": {
+      "finding": "Locked range line ends \"conversation and graphic.\"; the old cue ended \"conversation.\".",
+      "replaced": {
+        "practice": "5edf058ce4023f6bc8fe9164ca87dbede127ad0ccb15f1bd702cc1c758802be8",
+        "formal": "9876e4052e6e93c7b00f4fa94afdc84cd2086db82ca1fe6f2073acb8a0e4dea6"
+      },
+      "now": {
+        "practice": "fd6c617fe2916351741d7faa6469b46d8baa82ebebc122fb6b97468f259b6ebe",
+        "formal": "d0d929e34fb5e167a5b3398ce6feec39068202a0b309985b634da528a84b30a1"
+      }
+    },
+    "t10-g050": {
+      "finding": "Recovery recipe: no group-range line and a 1 s gap after the shared speech.",
+      "replaced": {
+        "practice": "93fb6a9d773cd6f50ec6a04975390846a1aa68f91d83ac13d637d8561682c350",
+        "formal": "b32e09261e68ecf59fae2cca217ab4e1fe04d40fffa58d14f3bd33599e2998a7"
+      },
+      "now": {
+        "practice": "dd003e832ce6a7fe463db11138b3131d5717eb7d7d1651040691364767d28840",
+        "formal": "4311aba58334f67a7f5828cfb6298696f4d417d62186bbdfd1b4b87f83911bfe"
+      }
+    },
+    "t10-g056": {
+      "finding": "Recovery recipe: no group-range line and a 1 s gap after the shared speech.",
+      "replaced": {
+        "practice": "33b175c2f7579c4d691db9ff7fc036541263ab81b5f4321b704ff3c5d3ee90b7",
+        "formal": "f9978cba13ba0397ef1c9ca4fde1f5e4bd553ea2761c431bbca665e6129653ef"
+      },
+      "now": {
+        "practice": "a51b2b58279a7850980622d1dc52e5b4c309ed1cb66ea5d1c1281a8d1747b5c0",
+        "formal": "058d58fc4fa18b80bcd06474dcad74866f2edef55a2070e6fce1bfc5099ec0a6"
+      }
+    },
+    "t10-g059": {
+      "finding": "Recovery recipe: no group-range line and a 1 s gap after the shared speech.",
+      "replaced": {
+        "practice": "f742ad15efd8c572ef2208829694d5066cd220750997bd6336dc37e852ee7fe3",
+        "formal": "d72d8fa5f1aa8f998b0dcafa7c0685a479b7a941de1de1c774aad454c169e06c"
+      },
+      "now": {
+        "practice": "02ba223802f0d023849887a41ea8451752fd991ca7d5b935befc10a287f643aa",
+        "formal": "f288e2a3771dcd6a1c22b1e0d5ee1bc6675fe51ee3608f504f6dfbb4c6c4be54"
+      }
+    },
+    "t10-g071": {
+      "finding": "Lock has a new Part 4 direction; the old file had no 2 s lead.",
+      "replaced": {
+        "practice": "4347074c606b543f8c7923ce7a49d8754c4531917806ffc45289c27d2ca3713b",
+        "formal": "47ea0a39d30045616d57f8ca3c877b53291e6e9f34757c3997e4d07b9965589e"
+      },
+      "now": {
+        "practice": "3090538f1e25e951e831881de0ddbecf1b48fb11a75f9724a13a7cb44f09ca55",
+        "formal": "f85eaf91e01c50b98228773bd1e8886834789a52b034ec835d7a8c61b7e6a7b9"
+      }
+    }
+  }
+}
