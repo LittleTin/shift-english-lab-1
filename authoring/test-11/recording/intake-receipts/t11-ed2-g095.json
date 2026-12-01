@@ -1,5 +1,5 @@
 {
-  "testId": "test-11",
+  "testId": "test-11v2",
   "edition": "t11-ed2",
   "lockVersion": "t11-ed2-q-lock-v1",
   "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
@@ -18,7 +18,7 @@
   "method": {
     "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
     "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
-    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; every row except the last ends with a 350 ms break, the lock's ownerAudioDelivery.normalInterLineSilenceSamples48k (16800); xml:lang of the first row. Part 4 talks are single rows.",
     "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
     "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
     "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
@@ -27,16 +27,16 @@
   },
   "sources": {
     "shared": {
-      "ssmlSha256": "cadf92f98e5f0c9a6135dc6b3d53c884e44b854597f10bb9723871f9a24c9272",
-      "wavSha256": "235fb60b6c483fc37ac83a3d03d9efab8841422069f69c5cd35dede88e670d40",
-      "pcmSha256": "c4d7ad4e6f92e54aff195f48b66d347c59a066e722a44eb4ef109b58623bcab4",
-      "samples": 2976000,
+      "ssmlSha256": "6caff9a4cb291123784734fc634168de5c860050b6b74953acbf2d741b0c3fd3",
+      "wavSha256": "dfd5e81c0f903efb78f9cc4d19f50a979d7d4be93fc605be89e66e98f52860ff",
+      "pcmSha256": "6f0deb30ddad0317ce8e755291b1c6022f9ebd1bb512968eee3ef45571c5a10c",
+      "samples": 2978400,
       "attempt": 1
     },
     "stems": {
-      "ssmlSha256": "d6baa6e900416ad53e8c917abda5b6aa2f18018af63b52dbe0a918f3058e2dde",
-      "wavSha256": "602d5c391c687e41dd4399954f69628f857f2c8ba01935c0b7af56c0c15c6e03",
-      "pcmSha256": "7209b24839809786fe96ec601714c5449e9e50f3b8ebb3d9449d24962772fc38",
+      "ssmlSha256": "03ad8cd36eddc27fdfe902fb8e7f6373a7fe06aa0a808f3419251102ad93e6e0",
+      "wavSha256": "6fa8585d50ba214f294b26911fc5e7a1f42085bfb2c1a0086f35a783fb8064ce",
+      "pcmSha256": "58a1f77b430744158c304de990722e695e69b5224758a9019799302e0972efd8",
       "samples": 1842480,
       "attempt": 1
     },
@@ -72,15 +72,15 @@
     {
       "phase": "shared",
       "startFrame48k": 96000,
-      "endFrame48k": 3072000,
-      "pcmSha256": "c4d7ad4e6f92e54aff195f48b66d347c59a066e722a44eb4ef109b58623bcab4",
+      "endFrame48k": 3074400,
+      "pcmSha256": "6f0deb30ddad0317ce8e755291b1c6022f9ebd1bb512968eee3ef45571c5a10c",
       "speechLeadFrames": 10040,
       "speechTrailFrames": 39880
     },
     {
       "phase": "edge-tail",
-      "startFrame48k": 3072000,
-      "endFrame48k": 3168000,
+      "startFrame48k": 3074400,
+      "endFrame48k": 3170400,
       "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
     }
   ],
@@ -109,17 +109,17 @@
     {
       "phase": "shared",
       "startFrame48k": 334800,
-      "endFrame48k": 3310800,
-      "pcmSha256": "c4d7ad4e6f92e54aff195f48b66d347c59a066e722a44eb4ef109b58623bcab4",
+      "endFrame48k": 3313200,
+      "pcmSha256": "6f0deb30ddad0317ce8e755291b1c6022f9ebd1bb512968eee3ef45571c5a10c",
       "speechLeadFrames": 10040,
       "speechTrailFrames": 39880
     },
     {
       "phase": "question-stem",
       "question": 95,
-      "startFrame48k": 3310800,
-      "endFrame48k": 3585536,
-      "pcmSha256": "d3a02bcb2352382d3491185c567e07ff2d3e4b08e75b0d81dfe8da5d7e10ab1c",
+      "startFrame48k": 3313200,
+      "endFrame48k": 3587936,
+      "pcmSha256": "1f528cfb41b2329b66f16018645adccb4064f52d2f67405c815c4e81d6795569",
       "speechLeadFrames": 6881,
       "speechTrailFrames": 17108,
       "text": "Number 95. What does the speaker mean by “don’t let the title do all the work”?"
@@ -127,16 +127,16 @@
     {
       "phase": "response",
       "question": 95,
-      "startFrame48k": 3585536,
-      "endFrame48k": 3969536,
+      "startFrame48k": 3587936,
+      "endFrame48k": 3971936,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "question-stem",
       "question": 96,
-      "startFrame48k": 3969536,
-      "endFrame48k": 4960684,
-      "pcmSha256": "12ad9c9e0ea7729aa6873c62883875f4ba362fdf14d449235300048dc1692998",
+      "startFrame48k": 3971936,
+      "endFrame48k": 4963084,
+      "pcmSha256": "f67549b3f0d22aaa0455ef450210a84d0af8080bbd7e4c5b3320fa1c1b1b94ee",
       "speechLeadFrames": 16978,
       "speechTrailFrames": 17067,
       "text": "Number 96. A visitor finds a green-banded River Waltz score with two player parts. The solo tray is empty, but someone offers a loose page with the right title and no edition number. The visitor needs the duet and a solo sheet that matches the exchange’s solo master. What is the best plan?"
@@ -144,58 +144,84 @@
     {
       "phase": "response",
       "question": 96,
-      "startFrame48k": 4960684,
-      "endFrame48k": 5344684,
+      "startFrame48k": 4963084,
+      "endFrame48k": 5347084,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "question-stem",
       "question": 97,
-      "startFrame48k": 5344684,
-      "endFrame48k": 5688351,
-      "pcmSha256": "3425ada362fa7c4ede61fcc57c0740d4e34dee8780218ad0b137bb555c988533",
+      "startFrame48k": 5347084,
+      "endFrame48k": 5690751,
+      "pcmSha256": "56c52a19337325233f49de843e8b4ce2dd953b37bdcd482d6f5611b1da617c40",
       "speechLeadFrames": 17068,
-      "speechTrailFrames": 39635,
+      "speechTrailFrames": 39390,
       "text": "Number 97. What concern is behind the speaker’s final instruction about loose pages?"
     },
     {
       "phase": "response",
       "question": 97,
-      "startFrame48k": 5688351,
-      "endFrame48k": 6072351,
+      "startFrame48k": 5690751,
+      "endFrame48k": 6074751,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "edge-tail",
-      "startFrame48k": 6072351,
-      "endFrame48k": 6168351,
+      "startFrame48k": 6074751,
+      "endFrame48k": 6170751,
       "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
     }
   ],
   "media": {
     "formal": {
       "path": "authoring/test-11/groups/t11-ed2-g095/media/audio/formal-groups/test-11/t11-ed2-g095.ogg",
-      "pcmSamples": 6168351,
-      "pcmSha256": "8eb3bb1e528fd46a00ed4e8024455ee2ac841098373462bef1820d6ed8ccbdf0",
-      "decodedSamples": 6168351,
+      "pcmSamples": 6170751,
+      "pcmSha256": "e2249330599391c2f51f791aefae48f2f58fa1bdea5557a5a5b9696a117fb43a",
+      "decodedSamples": 6170751,
       "leadingQuietSamples": 103363,
       "trailingQuietSamples": 518463,
-      "bytes": 727236,
-      "sha256": "7236907e726eab78d437a51ecb96c7eb8c0b53713f29e87fcc3a1eebd3b7daeb",
-      "averageKbps": 45.3,
+      "bytes": 726689,
+      "sha256": "209c0ebf0e1f9657db617cd13deff195659e4486c9a630d2ec5e817543abe7d2",
+      "averageKbps": 45.2,
       "maxAbsInZeroPhasesDecoded": 0
     },
     "practice": {
       "path": "authoring/test-11/groups/t11-ed2-g095/media/audio/practice-groups/test-11/t11-ed2-g095.ogg",
-      "pcmSamples": 3168000,
-      "pcmSha256": "d0bd7533eff6dbec4d0ca84243c59eb8f9bdcbde6b50770a265fc1eba4d00199",
-      "decodedSamples": 3168000,
+      "pcmSamples": 3170400,
+      "pcmSha256": "84168f009d0e83578cf652dfc421090bb958494a95f8fd63cf011f650e1ed5e4",
+      "decodedSamples": 3170400,
       "leadingQuietSamples": 105938,
-      "trailingQuietSamples": 135490,
-      "bytes": 440044,
-      "sha256": "2b033fc59baca9301bf271470f18cddfdc920bb3ab0065ae8b904fefbabb8232",
-      "averageKbps": 53.3,
+      "trailingQuietSamples": 135480,
+      "bytes": 440698,
+      "sha256": "f8481a4aeed902f12b49877a867b11a486daeb557b0c36d08adaf396d022c6f6",
+      "averageKbps": 53.4,
       "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "\\bedition\\b",
+        "<phoneme alphabet=\"ipa\" ph=\"ɪˈdɪʃən\">edition</phoneme>"
+      ]
+    ],
+    "stems": [
+      [
+        "\\bedition\\b",
+        "<phoneme alphabet=\"ipa\" ph=\"ɪˈdɪʃən\">edition</phoneme>"
+      ]
+    ]
+  },
+  "replaces": {
+    "deliveryCommit": "06e34a4aebdeaba350790c4ac7c9d152af264971",
+    "formal": {
+      "sha256": "7236907e726eab78d437a51ecb96c7eb8c0b53713f29e87fcc3a1eebd3b7daeb",
+      "pcmSha256": "8eb3bb1e528fd46a00ed4e8024455ee2ac841098373462bef1820d6ed8ccbdf0"
+    },
+    "practice": {
+      "sha256": "2b033fc59baca9301bf271470f18cddfdc920bb3ab0065ae8b904fefbabb8232",
+      "pcmSha256": "d0bd7533eff6dbec4d0ca84243c59eb8f9bdcbde6b50770a265fc1eba4d00199"
     }
   }
 }
