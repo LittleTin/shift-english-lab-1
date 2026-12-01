@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g038",
+  "questionNumbers": [
+    38,
+    39,
+    40
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g038/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "4a791b7502cd2c8c5d14c2900bfbf06d206aff139a1eb9b0ecc26ff19bf3bd8a",
+      "wavSha256": "5b94c814851308339f313e20a43808a71d107b800cfc63fb18934dc2ad5ffc6e",
+      "pcmSha256": "e0497b285e2df141e31bde7145c1b3d69aba395937666aa39d5834ccc1b2138f",
+      "samples": 2599080,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3a972b5c0d54dbb517aa55596f96ea5931e07b34c4bc065fc7ecefe39cf742c2",
+      "wavSha256": "9258ab5e4e8013cd7b4c40dc0431b1e1199a630b31a2ac92b26783059b9ff890",
+      "pcmSha256": "6db1fd8904499084604a911ad72f760053f6a667e5208835be3180c1c88eb121",
+      "samples": 1073880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "73ee7d37a70966869133df85a78d799b33c0eaafe7a9f9c88e15dcbb50ac2290",
+      "wavSha256": "0427209306687452dcf7d8054613052816367e417dc8624f624c64fb6d65b53d",
+      "pcmSha256": "c2d1b26280f322939db13cb023dce83afe2e5425739bfa149dd82ec4a03380e0",
+      "samples": 216000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      227869
+    ],
+    [
+      344232,
+      661272
+    ],
+    [
+      777502,
+      1073880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2695080,
+      "pcmSha256": "e0497b285e2df141e31bde7145c1b3d69aba395937666aa39d5834ccc1b2138f",
+      "speechLeadFrames": 6623,
+      "speechTrailFrames": 39720
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2695080,
+      "endFrame48k": 2791080,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 312000,
+      "pcmSha256": "c2d1b26280f322939db13cb023dce83afe2e5425739bfa149dd82ec4a03380e0",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 38 through 40 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 312000,
+      "endFrame48k": 328800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 328800,
+      "endFrame48k": 2927880,
+      "pcmSha256": "e0497b285e2df141e31bde7145c1b3d69aba395937666aa39d5834ccc1b2138f",
+      "speechLeadFrames": 6623,
+      "speechTrailFrames": 39720
+    },
+    {
+      "phase": "question-stem",
+      "question": 38,
+      "startFrame48k": 2927880,
+      "endFrame48k": 3155749,
+      "pcmSha256": "7fb1f653a556a29c36f0d35907eb2a95c5b25c2604e75b3b2523c33a736cafab",
+      "speechLeadFrames": 7040,
+      "speechTrailFrames": 16834,
+      "text": "Number 38. Why is the man concerned about the quotation?"
+    },
+    {
+      "phase": "response",
+      "question": 38,
+      "startFrame48k": 3155749,
+      "endFrame48k": 3539749,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 39,
+      "startFrame48k": 3539749,
+      "endFrame48k": 3856789,
+      "pcmSha256": "9cff832093351070ff4b5fb2da49ae258d3e16828fa966afdd8ece6e39c2f819",
+      "speechLeadFrames": 17075,
+      "speechTrailFrames": 16951,
+      "text": "Number 39. Why would having the evening crew write their notes earlier not fix the problem?"
+    },
+    {
+      "phase": "response",
+      "question": 39,
+      "startFrame48k": 3856789,
+      "endFrame48k": 4240789,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 40,
+      "startFrame48k": 4240789,
+      "endFrame48k": 4537167,
+      "pcmSha256": "e8f3980f6555e6b019f28b4d66d2543e3c63378b669f2e11c028d3704104f9ec",
+      "speechLeadFrames": 17219,
+      "speechTrailFrames": 38888,
+      "text": "Number 40. Which way of collecting suggestions meets the staff’s needs?"
+    },
+    {
+      "phase": "response",
+      "question": 40,
+      "startFrame48k": 4537167,
+      "endFrame48k": 4921167,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4921167,
+      "endFrame48k": 5017167,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g038/media/audio/formal-groups/test-11/t11-ed2-g038.ogg",
+      "pcmSamples": 5017167,
+      "pcmSha256": "bb31ee4d2249bf8aa423d2caa667a426d018148a3a9b8d9a1d465f30be563ddb",
+      "decodedSamples": 5017167,
+      "leadingQuietSamples": 103353,
+      "trailingQuietSamples": 518793,
+      "bytes": 534440,
+      "sha256": "4ce2aa186689065da922e0f2e9187dea0f57c198375a12ccac58c5ae009ccc80",
+      "averageKbps": 40.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g038/media/audio/practice-groups/test-11/t11-ed2-g038.ogg",
+      "pcmSamples": 2791080,
+      "pcmSha256": "bc0a9bb57e8425e086968253938333a39bc1b4db7bce8d63c5d3d7754260bd90",
+      "decodedSamples": 2791080,
+      "leadingQuietSamples": 101345,
+      "trailingQuietSamples": 133881,
+      "bytes": 368056,
+      "sha256": "7894823c19719e1746829d1d45f95e4d1a0c026fa64f7ebeba20d8a0fb41f0b1",
+      "averageKbps": 50.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

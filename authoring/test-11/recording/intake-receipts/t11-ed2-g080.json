@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "c6d5b0ef82ef99d8d9122108a47125d9a37bfaa3a410c0d4ce8d4e42a4583145",
+      "wavSha256": "d5792a1f4d8cd9176e56af3d5fade24c79eba992c043f2cbda042faa716f24c1",
+      "pcmSha256": "2eece58383fc0d5d945a6ddf46c4c5fffefbff5fbc44834dceba294ec21981ca",
+      "samples": 5142650,
+      "attempt": 2
+    },
+    "stems": {
+      "ssmlSha256": "ea23e6dbf0905fa1fe490d1bd29e2cde887d0c86bd143217818085f03291491a",
+      "wavSha256": "119ccfeea584dba65b8afbceaa7625179acad0646687f93e2592956570e3b5f4",
+      "pcmSha256": "b029ac7d0b034fe14f412cf52a7526dae3277e3932c0eea08d52eb13ea0a89b2",
+      "samples": 1562280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "833dadca650e99a44d7ce9161b2f949308554915489eea16b1dbe85225a712ec",
+      "wavSha256": "0531724327365ae06d62f8588a27e9ef9dc2738d1f74193838cb6c11ba551aeb",
+      "pcmSha256": "7481a2d5df79e4f3e3fd22d84563c1b279da541800f93546d1c0c536f2da5b0b",
+      "samples": 195600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      254837
+    ],
+    [
+      371061,
+      665460
+    ],
+    [
+      781693,
+      1562280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5238650,
+      "pcmSha256": "2eece58383fc0d5d945a6ddf46c4c5fffefbff5fbc44834dceba294ec21981ca",
+      "speechLeadFrames": 6773,
+      "speechTrailFrames": 41275
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5238650,
+      "endFrame48k": 5334650,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 291600,
+      "pcmSha256": "7481a2d5df79e4f3e3fd22d84563c1b279da541800f93546d1c0c536f2da5b0b",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 80 through 82 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 291600,
+      "endFrame48k": 308400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 308400,
+      "endFrame48k": 5451050,
+      "pcmSha256": "2eece58383fc0d5d945a6ddf46c4c5fffefbff5fbc44834dceba294ec21981ca",
+      "speechLeadFrames": 6773,
+      "speechTrailFrames": 41275
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 5451050,
+      "endFrame48k": 5705887,
+      "pcmSha256": "e65e16b354fbdf73fed9a7aa035a3ab2667d4aa951836ff059326e9dfd2f1bda",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 17301,
+      "text": "Number 80. Why does the speaker mention pouring water off the flat tray?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 5705887,
+      "endFrame48k": 6089887,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 6089887,
+      "endFrame48k": 6384286,
+      "pcmSha256": "6229605607dfb3193ebe7dbecf1024358b8bcc1e3f611641d1d3e4f22a136c69",
+      "speechLeadFrames": 17220,
+      "speechTrailFrames": 17105,
+      "text": "Number 81. What distinction is the speaker making between the two soap samples?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 6384286,
+      "endFrame48k": 6768286,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 6768286,
+      "endFrame48k": 7548873,
+      "pcmSha256": "6c0481859ec17ccdcc95c5d67b55f323927062cd2db400ff2bc549a7941c70fc",
+      "speechLeadFrames": 16809,
+      "speechTrailFrames": 39483,
+      "text": "Number 82. While stopping on a trip, a guest can use only the tin and its parts to dry a wet bar. The shelf must stay dry. Which setup will let air reach the bottom of the bar without letting water drip onto the shelf?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 7548873,
+      "endFrame48k": 7932873,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7932873,
+      "endFrame48k": 8028873,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g080/media/audio/formal-groups/test-11/t11-ed2-g080.ogg",
+      "pcmSamples": 8028873,
+      "pcmSha256": "2e27f9e4c940d8ef336cb8a2e0e97b142422d21056150287fcca9c557ba78531",
+      "decodedSamples": 8028873,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518555,
+      "bytes": 954147,
+      "sha256": "22edb7c31aaa9f9e970f4fc31e28889d6ec95bf9d6e234da4810c6d0d710cc87",
+      "averageKbps": 45.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g080/media/audio/practice-groups/test-11/t11-ed2-g080.ogg",
+      "pcmSamples": 5334650,
+      "pcmSha256": "c4db6ae3bd2188b0c228c8b4a20eec7ea2f35d16f367c842d4d97f68a6b860ae",
+      "decodedSamples": 5334650,
+      "leadingQuietSamples": 102526,
+      "trailingQuietSamples": 135946,
+      "bytes": 714703,
+      "sha256": "02de56bf5ddbb0d42fc36e744024b150374b36268a5ab416ff6c22a19e57e7ea",
+      "averageKbps": 51.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

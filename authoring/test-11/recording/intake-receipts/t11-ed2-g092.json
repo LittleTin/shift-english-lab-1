@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g092",
+  "questionNumbers": [
+    92,
+    93,
+    94
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g092/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "fa100de9257505e98bd2534a6e568f0e160cf9ab39499370b6a1a49e834848c4",
+      "wavSha256": "b59e52c6bcba94f9c7b18c7bcd84780340b0f08142ce30e3a5c3214e9b1391b3",
+      "pcmSha256": "78c4fef09f5164452b4a89700c48c9070510a1d686835c236d00234349b5f30c",
+      "samples": 3516600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "c52057a17e8e0403f608f172a7badf11f658f6bac630d77bbb34707595bad7db",
+      "wavSha256": "7a9d547191c98d945fc3eeba846d84a87d7a82adb076c4656960dce1a92745b8",
+      "pcmSha256": "fc6ffce65ea0d76e4e54b275b105a872d40435c33bb8f9f08e2d010cca8adf4e",
+      "samples": 1458480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+      "wavSha256": "314080d3ce29a6b24b145ef249c94ce7e6f28168c5c04ef517145f4839456983",
+      "pcmSha256": "ee9e574a9400863d3ee95ef184945dd6c5f5898c5caa73ef56715bd703c15171",
+      "samples": 217200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      300627
+    ],
+    [
+      417245,
+      689783
+    ],
+    [
+      805903,
+      1458480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3612600,
+      "pcmSha256": "78c4fef09f5164452b4a89700c48c9070510a1d686835c236d00234349b5f30c",
+      "speechLeadFrames": 7405,
+      "speechTrailFrames": 41154
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3612600,
+      "endFrame48k": 3708600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 313200,
+      "pcmSha256": "ee9e574a9400863d3ee95ef184945dd6c5f5898c5caa73ef56715bd703c15171",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 92 through 94 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 313200,
+      "endFrame48k": 330000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 330000,
+      "endFrame48k": 3846600,
+      "pcmSha256": "78c4fef09f5164452b4a89700c48c9070510a1d686835c236d00234349b5f30c",
+      "speechLeadFrames": 7405,
+      "speechTrailFrames": 41154
+    },
+    {
+      "phase": "question-stem",
+      "question": 92,
+      "startFrame48k": 3846600,
+      "endFrame48k": 4147227,
+      "pcmSha256": "8ee60f1355ecd21d224ecfe435ee35c982fa471e19b8dbb3d545b691f96f14f5",
+      "speechLeadFrames": 6622,
+      "speechTrailFrames": 17390,
+      "text": "Number 92. What assumption did the first layout carry over from more typical displays?"
+    },
+    {
+      "phase": "response",
+      "question": 92,
+      "startFrame48k": 4147227,
+      "endFrame48k": 4531227,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 93,
+      "startFrame48k": 4531227,
+      "endFrame48k": 4803765,
+      "pcmSha256": "f993dceb661a19003a21f586eaffa9dde5927e47bf820c9bffd223653572b819",
+      "speechLeadFrames": 16815,
+      "speechTrailFrames": 17823,
+      "text": "Number 93. What is the purpose of checking the tank at the height of the benches?"
+    },
+    {
+      "phase": "response",
+      "question": 93,
+      "startFrame48k": 4803765,
+      "endFrame48k": 5187765,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 94,
+      "startFrame48k": 5187765,
+      "endFrame48k": 5840342,
+      "pcmSha256": "2444e10b8f9e573ab45fbb451c96f4aae3a722531c008bd91992476a3e413851",
+      "speechLeadFrames": 16824,
+      "speechTrailFrames": 39146,
+      "text": "Number 94. A lamp is now at the left end of the tank, and the smallest plant stays in the middle. Which layout leaves the view open from both benches and keeps the floating leaf from shading that plant?"
+    },
+    {
+      "phase": "response",
+      "question": 94,
+      "startFrame48k": 5840342,
+      "endFrame48k": 6224342,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6224342,
+      "endFrame48k": 6320342,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g092/media/audio/formal-groups/test-11/t11-ed2-g092.ogg",
+      "pcmSamples": 6320342,
+      "pcmSha256": "b2aed41f39f468fe3503deb8a9ed476f86e14f9726d8731e0c1a1701d754d044",
+      "decodedSamples": 6320342,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518892,
+      "bytes": 763739,
+      "sha256": "739e9ced72da07a1ef0353c11af742fc6d08f1c0b94e40cb7d286177b56118c8",
+      "averageKbps": 46.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g092/media/audio/practice-groups/test-11/t11-ed2-g092.ogg",
+      "pcmSamples": 3708600,
+      "pcmSha256": "303666773f3304d4a0d6ab60011d9bc7a20c3a20b0d154898434894c2e73d849",
+      "decodedSamples": 3708600,
+      "leadingQuietSamples": 103340,
+      "trailingQuietSamples": 136713,
+      "bytes": 535856,
+      "sha256": "63b2860cead4c40c239f7571ab62be13e281ae4dabf94ddab4a9833364e0a073",
+      "averageKbps": 55.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

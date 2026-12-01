@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g083",
+  "questionNumbers": [
+    83,
+    84,
+    85
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g083/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "1e1fd3aa2eb4ec00f90d0632bc31f4ce8b2561d84a5b00cbe98889cd3426b70a",
+      "wavSha256": "bc5e8fd0fd9e96ff1d63c1e0bc96b484282a87037dce39455e534a0345045ca1",
+      "pcmSha256": "9c7ecd4b83f1f8d03957ec2535134311afaa9bada8e9e144227223de800b3843",
+      "samples": 2641800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "1a2f7c6303ddf6d5ebcf09887f5d1813c7fec762fd6b602ae2c7d01e5329dc31",
+      "wavSha256": "5201bc033edd5a3a16091c464cc5e1583c94b70b0ed746b2b87e61aedfb4f319",
+      "pcmSha256": "4bb2be3fd95fa888aeb5f92829006c590eec2f3c4415294860769c90e4f7e4f9",
+      "samples": 2349480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "22454bde11abb36e3d11291c7e27063d75bad73e85b1af8bae66d2b318aa54f1",
+      "wavSha256": "945f748dc920552c6205109ae71dd244111546faeeb897187259bed1659d844a",
+      "pcmSha256": "ec5859a8cabe5e65e0a616a1f3d7d13597c37a271a67f6d02a0d9522e2c4dbaf",
+      "samples": 213000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      295329
+    ],
+    [
+      412462,
+      1342609
+    ],
+    [
+      1459200,
+      2349480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2737800,
+      "pcmSha256": "9c7ecd4b83f1f8d03957ec2535134311afaa9bada8e9e144227223de800b3843",
+      "speechLeadFrames": 7615,
+      "speechTrailFrames": 39178
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2737800,
+      "endFrame48k": 2833800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 309000,
+      "pcmSha256": "ec5859a8cabe5e65e0a616a1f3d7d13597c37a271a67f6d02a0d9522e2c4dbaf",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39686,
+      "text": "Questions 83 through 85 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 309000,
+      "endFrame48k": 325800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 325800,
+      "endFrame48k": 2967600,
+      "pcmSha256": "9c7ecd4b83f1f8d03957ec2535134311afaa9bada8e9e144227223de800b3843",
+      "speechLeadFrames": 7615,
+      "speechTrailFrames": 39178
+    },
+    {
+      "phase": "question-stem",
+      "question": 83,
+      "startFrame48k": 2967600,
+      "endFrame48k": 3262929,
+      "pcmSha256": "9fd1bb759a6da1531ae475d71405b2368b7a724d156c09f7ac3351a2957d81af",
+      "speechLeadFrames": 7033,
+      "speechTrailFrames": 17118,
+      "text": "Number 83. What does the speaker infer from the way some customers use their fingers?"
+    },
+    {
+      "phase": "response",
+      "question": 83,
+      "startFrame48k": 3262929,
+      "endFrame48k": 3646929,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 84,
+      "startFrame48k": 3646929,
+      "endFrame48k": 4577076,
+      "pcmSha256": "31e44be61d0b2b6c32347e029ac721cfe6c69afa7e22cc26edcfc6e79564154f",
+      "speechLeadFrames": 17199,
+      "speechTrailFrames": 17280,
+      "text": "Number 84. A customer can display a reproduction of a borrowed print, but must use a standard frame they already own. The original print fills the frame, with no room to slide it. The date printed right at the edge must still be visible. What layout should staff propose?"
+    },
+    {
+      "phase": "response",
+      "question": 84,
+      "startFrame48k": 4577076,
+      "endFrame48k": 4961076,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 85,
+      "startFrame48k": 4961076,
+      "endFrame48k": 5851356,
+      "pcmSha256": "9393163270f2017fdd1f6be5978b9e2478ade9fc4500a92ac2e1252dafcf5fe7",
+      "speechLeadFrames": 17147,
+      "speechTrailFrames": 38807,
+      "text": "Number 85. A customer wants to compare two samples, one of which covers an edge. Staff find two copies: one is smaller than the original, and the other is full size but too dark to show a detail the customer wants to check. What should staff do?"
+    },
+    {
+      "phase": "response",
+      "question": 85,
+      "startFrame48k": 5851356,
+      "endFrame48k": 6235356,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6235356,
+      "endFrame48k": 6331356,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g083/media/audio/formal-groups/test-11/t11-ed2-g083.ogg",
+      "pcmSamples": 6331356,
+      "pcmSha256": "b9542fff1a9b561a0d6111759526931e6c1057ee792f9a13632348581627388b",
+      "decodedSamples": 6331356,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518438,
+      "bytes": 761763,
+      "sha256": "4e85bddc4a56b485c3f3c4b9af5d505b97bafdbd457a171a5a76b5ce68ff0d65",
+      "averageKbps": 46.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g083/media/audio/practice-groups/test-11/t11-ed2-g083.ogg",
+      "pcmSamples": 2833800,
+      "pcmSha256": "deeea8da80c4dc788902099c64027bf6a78b2fa3123a0f1487612b20ce7055c4",
+      "decodedSamples": 2833800,
+      "leadingQuietSamples": 103437,
+      "trailingQuietSamples": 134830,
+      "bytes": 396532,
+      "sha256": "fccfdc24d11131381e6e26b74df14dda7ba11be52ab70e66b527518966394b15",
+      "averageKbps": 53.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

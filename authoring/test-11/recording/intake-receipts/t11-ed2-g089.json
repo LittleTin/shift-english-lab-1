@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "1c77847e321c2c3d96b148ef41bde7d79706922a1659ebad4cd4b91fa4e550ce",
+      "wavSha256": "fbc310672f5ffca588bb4430b9bef6605f2d3c363c67b0e3d2c540bf09f70262",
+      "pcmSha256": "6c29255adcd89b627fd3715ea8dfc59cb27f06e906bf07e275e50987e469193a",
+      "samples": 3124920,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "df4f9ff0e01d45ebcab5c6108f9fd6d08a0ce83b95f97d0089f84a315f82cf7e",
+      "wavSha256": "a837088b6647c4d32d56d5b7cee699d7af8d656f2f64af1f1a6bfb88edf81841",
+      "pcmSha256": "b12ac131c40c1478fc0e0e502e94fccbd1452d78e27ec5e585954946a2166540",
+      "samples": 2103480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "888291b013ba113acbab630aecd773167d02018bce3cb2277fd0b643237dddd9",
+      "wavSha256": "df2b633c0a2b4df42da3480e812128ce274e7dc908ac5652f6b2f8703009ca8c",
+      "pcmSha256": "931a40330bcd163885d876085a2b269ef925d454d85bb524cf45b97b3916e23e",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      573615
+    ],
+    [
+      690248,
+      1229257
+    ],
+    [
+      1345694,
+      2103480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3220920,
+      "pcmSha256": "6c29255adcd89b627fd3715ea8dfc59cb27f06e906bf07e275e50987e469193a",
+      "speechLeadFrames": 8599,
+      "speechTrailFrames": 42868
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3220920,
+      "endFrame48k": 3316920,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "931a40330bcd163885d876085a2b269ef925d454d85bb524cf45b97b3916e23e",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39144,
+      "text": "Questions 89 through 91 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 3477720,
+      "pcmSha256": "6c29255adcd89b627fd3715ea8dfc59cb27f06e906bf07e275e50987e469193a",
+      "speechLeadFrames": 8599,
+      "speechTrailFrames": 42868
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 3477720,
+      "endFrame48k": 4051335,
+      "pcmSha256": "d873b04ebc581a4e15cb5dcb0f5653402e968f8dea77ad570ddfdca8fdcb716e",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17302,
+      "text": "Number 89. Two closed cases have the same measurements printed inside, but a handle on one sticks out farther. Why might the carrier calculate different size-based weights?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 4051335,
+      "endFrame48k": 4435335,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 4435335,
+      "endFrame48k": 4974344,
+      "pcmSha256": "8055d124f6138818ef33579191ee35f7ab97ab5cceea4ab53d64e0c8bb568448",
+      "speechLeadFrames": 16812,
+      "speechTrailFrames": 17242,
+      "text": "Number 90. Look at the graphic. Which single change would reduce the charge on the case compared with shipping it as packed, and what weight would the carrier use to bill it?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 4974344,
+      "endFrame48k": 5358344,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 5358344,
+      "endFrame48k": 6116130,
+      "pcmSha256": "41c887ae6809e2f8228a848e7f25a52cbf199d6a92d9a047005fa78ad6c3fe6d",
+      "speechLeadFrames": 17000,
+      "speechTrailFrames": 39311,
+      "text": "Number 91. The demo kit’s two weight figures are now equal. It still contains a stand, but the venue already has a spare. Which plan could lower its quote while protecting the glass and keeping the return arrangement?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 6116130,
+      "endFrame48k": 6500130,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6500130,
+      "endFrame48k": 6596130,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g089/media/audio/formal-groups/test-11/t11-ed2-g089.ogg",
+      "pcmSamples": 6596130,
+      "pcmSha256": "0c88937458dfaaff338caa6e1a627b7e15ff6999ddbaa42d72d84e769f4ef5a1",
+      "decodedSamples": 6596130,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518893,
+      "bytes": 816245,
+      "sha256": "2e70be576cfa868aa42b90b800212fdb528581e9bed77bf4ea49b8378c9a802c",
+      "averageKbps": 47.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g089/media/audio/practice-groups/test-11/t11-ed2-g089.ogg",
+      "pcmSamples": 3316920,
+      "pcmSha256": "ceb6025388906f57368b54dc8c27d5899f9657956f5f4c0e6ead775085c933bf",
+      "decodedSamples": 3316920,
+      "leadingQuietSamples": 103989,
+      "trailingQuietSamples": 138699,
+      "bytes": 486848,
+      "sha256": "7ead80bd94024af542fd3ba4135630cc67f8fc1259ad4d91447bcf0a38314ee9",
+      "averageKbps": 56.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g056",
+  "questionNumbers": [
+    56,
+    57,
+    58
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g056/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "b62417324051689ce42e2a0dc4e6505914d8ddbfb9fd1bd151440d74a0ca6a7b",
+      "wavSha256": "c15e7f89ad4822f619d924bed17e5e3a457617281298e0d6d91181ee768ae065",
+      "pcmSha256": "8758c6186af13853485257665661da57be1ef5c3a431844c093725c7430de90f",
+      "samples": 2518200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "e41d8783b92b5aa7c3d32456a868bfe03b1c0bf6035d2dd461ff5bebbbb8372d",
+      "wavSha256": "7aeaee7edb55121fe8ab5ea203f2a5d92d45a252774b5625188b20bdbfa10333",
+      "pcmSha256": "95ba0970edd065a557a2301f5b4609362d9298cb12abd414f806ad672525a3ff",
+      "samples": 1987680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "e96730ce48a9b14f5aabbb99348af51dd01c4da2c3b6b2df63f37b1771283cbb",
+      "wavSha256": "c6304c728586b1e26b41e771bfbaa0d55cfc8d9cef244a602900710204a1e799",
+      "pcmSha256": "72a5cde9e71db08e03e8f43edc91b2ac94760c6e787eeefb28cd865d55a62ecd",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      271267
+    ],
+    [
+      387402,
+      1176969
+    ],
+    [
+      1293654,
+      1987680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2614200,
+      "pcmSha256": "8758c6186af13853485257665661da57be1ef5c3a431844c093725c7430de90f",
+      "speechLeadFrames": 6644,
+      "speechTrailFrames": 40403
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2614200,
+      "endFrame48k": 2710200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330000,
+      "pcmSha256": "72a5cde9e71db08e03e8f43edc91b2ac94760c6e787eeefb28cd865d55a62ecd",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38864,
+      "text": "Questions 56 through 58 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330000,
+      "endFrame48k": 346800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 346800,
+      "endFrame48k": 2865000,
+      "pcmSha256": "8758c6186af13853485257665661da57be1ef5c3a431844c093725c7430de90f",
+      "speechLeadFrames": 6644,
+      "speechTrailFrames": 40403
+    },
+    {
+      "phase": "question-stem",
+      "question": 56,
+      "startFrame48k": 2865000,
+      "endFrame48k": 3136267,
+      "pcmSha256": "05ebcdd1ea859f043ca894850f7ca78d348bd32f970958038daedbe0c3d8bbb8",
+      "speechLeadFrames": 6994,
+      "speechTrailFrames": 17323,
+      "text": "Number 56. Why is the approval on the board not enough to start printing?"
+    },
+    {
+      "phase": "response",
+      "question": 56,
+      "startFrame48k": 3136267,
+      "endFrame48k": 3520267,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 57,
+      "startFrame48k": 3520267,
+      "endFrame48k": 4309834,
+      "pcmSha256": "ac6f8dd4b6c75c5b194a074a8b434536369c6e7028f8a880ed03c987b9fac5d7",
+      "speechLeadFrames": 17040,
+      "speechTrailFrames": 17074,
+      "text": "Number 57. The printer sends a proof for each size. Both have crop marks in the right places, but the large proof is still version five. The small proof is version six. Which instruction should go on the job ticket?"
+    },
+    {
+      "phase": "response",
+      "question": 57,
+      "startFrame48k": 4309834,
+      "endFrame48k": 4693834,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 58,
+      "startFrame48k": 4693834,
+      "endFrame48k": 5387860,
+      "pcmSha256": "883c33a818198e17aee52d7eea6261874f52b4f33ea6df4f0370d45844127a6b",
+      "speechLeadFrames": 17083,
+      "speechTrailFrames": 39233,
+      "text": "Number 58. The printer reports that the large posters are being printed. It also says the small proof has cleared review and will go on press tomorrow. How should the woman handle the shelter team’s date?"
+    },
+    {
+      "phase": "response",
+      "question": 58,
+      "startFrame48k": 5387860,
+      "endFrame48k": 5771860,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5771860,
+      "endFrame48k": 5867860,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g056/media/audio/formal-groups/test-11/t11-ed2-g056.ogg",
+      "pcmSamples": 5867860,
+      "pcmSha256": "e46b7450c7014c652c5ea9a08e472d39c62d2b275fd466593173ab8125b52f8e",
+      "decodedSamples": 5867860,
+      "leadingQuietSamples": 103369,
+      "trailingQuietSamples": 519054,
+      "bytes": 673561,
+      "sha256": "df9582dc69ff993ce719e0fe85c657626aaa661d2369b064ed62477487575e04",
+      "averageKbps": 44.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g056/media/audio/practice-groups/test-11/t11-ed2-g056.ogg",
+      "pcmSamples": 2710200,
+      "pcmSha256": "ccd15ba63bac2bf4d625aa66d2c82359c16e8fe7d490e698b4fa1c70a692d5ce",
+      "decodedSamples": 2710200,
+      "leadingQuietSamples": 102439,
+      "trailingQuietSamples": 135866,
+      "bytes": 365283,
+      "sha256": "cc31751e366566ca4a1e07eeadabe2a6623f83c754295032b7a1fe7831387796",
+      "averageKbps": 51.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

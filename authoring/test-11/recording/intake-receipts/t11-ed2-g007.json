@@ -1,0 +1,151 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g007",
+  "questionNumbers": [
+    7
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-001-031.json",
+    "sha256": "ed0265431c718a735d6a1b816bd58b1c0912b0dd23a0745e046278e559d9fd76"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g007/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8a050c0ebfd2301533d6b47b82fc83b372466ffe9318490154430ed9ea54c5d9",
+      "wavSha256": "4463d6e2dd736c1b7fa167def4d0f6b6954f094e57aa5083643db5fd6a5226bb",
+      "pcmSha256": "2e09e55e8a6ad08c7a6a322528608bd72f0dbd211ce10f72d78df0333f0296fe",
+      "samples": 632400,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "a6b7ae880496448717f0b3a068e3b6b93e12cfadd081fc314ff8f599f3df2d96",
+      "wavSha256": "6636ebca27e345691220a0c2b6e9bf401aa77c27bc0cd8729c72266938c55106",
+      "pcmSha256": "bf62851adfbfabf517bb51532688b73e3457dfcb7f7c0981bbfdb42f7665bf5a",
+      "samples": 540600,
+      "attempt": 1
+    },
+    "question-number": {
+      "ssmlSha256": "2824f0228931775601cfd151495a4e443fec5c29f782b544fc0b9910de80b3f1",
+      "wavSha256": "b7921e96490bb81f394cc0ac62aac026caf464d5062d23e3e1d41d2ad89d8e41",
+      "pcmSha256": "056a00dfa76051011e30bb090e077630c4ee909e5c83ea23618fcf5929b0ceb1",
+      "samples": 87360,
+      "attempt": 1
+    }
+  },
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 728400,
+      "pcmSha256": "2e09e55e8a6ad08c7a6a322528608bd72f0dbd211ce10f72d78df0333f0296fe",
+      "speechLeadFrames": 7678,
+      "speechTrailFrames": 40630
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 728400,
+      "endFrame48k": 824400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 636600,
+      "pcmSha256": "bf62851adfbfabf517bb51532688b73e3457dfcb7f7c0981bbfdb42f7665bf5a",
+      "speechLeadFrames": 7035,
+      "speechTrailFrames": 38864,
+      "text": "Part Two. Listen to a question or statement and then three responses. Choose the best response. The responses are not printed on the screen."
+    },
+    {
+      "phase": "question-number",
+      "question": 7,
+      "startFrame48k": 636600,
+      "endFrame48k": 723960,
+      "pcmSha256": "056a00dfa76051011e30bb090e077630c4ee909e5c83ea23618fcf5929b0ceb1",
+      "speechLeadFrames": 7066,
+      "speechTrailFrames": 39395,
+      "text": "Number 7."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 723960,
+      "endFrame48k": 740760,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 740760,
+      "endFrame48k": 1373160,
+      "pcmSha256": "2e09e55e8a6ad08c7a6a322528608bd72f0dbd211ce10f72d78df0333f0296fe",
+      "speechLeadFrames": 7678,
+      "speechTrailFrames": 40630
+    },
+    {
+      "phase": "response",
+      "question": 7,
+      "startFrame48k": 1373160,
+      "endFrame48k": 1757160,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 1757160,
+      "endFrame48k": 1853160,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/questions/Q007/media/audio/formal-groups/test-11/t11-ed2-g007.ogg",
+      "pcmSamples": 1853160,
+      "pcmSha256": "a9f11880c7c0ce9b06d993f2deea9bc92beda48d63a71404724c37ad8eda5680",
+      "decodedSamples": 1853160,
+      "leadingQuietSamples": 102980,
+      "trailingQuietSamples": 519422,
+      "bytes": 171673,
+      "sha256": "f449e7f5706d45a3361ff8723d52fb88ad5d4c2d476071f92a2a4aa491012968",
+      "averageKbps": 35.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/questions/Q007/media/audio/practice-groups/test-11/t11-ed2-g007.ogg",
+      "pcmSamples": 824400,
+      "pcmSha256": "731ac171a7684b45248ca2ca4d7e7c464c60b36781f367a7c40b4e1dbd65e0ce",
+      "decodedSamples": 824400,
+      "leadingQuietSamples": 103594,
+      "trailingQuietSamples": 135344,
+      "bytes": 80680,
+      "sha256": "f40a3f7495dcb44de552e2891faa2e9cd1b5c5a9714dff4c83c442c3991e634c",
+      "averageKbps": 37.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

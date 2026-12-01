@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g041",
+  "questionNumbers": [
+    41,
+    42,
+    43
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g041/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "3a6ebd0c3b52f78dc0f82028b865010c3b5ac3df4feb2eab365ecebe3bf98d3b",
+      "wavSha256": "cfe826989e52b1955a17f86b95a2f5a3d77cb9278d726f4d47d6471a0a0c30be",
+      "pcmSha256": "dd2af73691e4e02c3baecc194e1dc64b5a9f54499dd604c65e0707de2e8cb177",
+      "samples": 2495880,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "b909b26491c7f81ad66eb7a03faaab5bc430b0819b16ec079c6ccd36063a5109",
+      "wavSha256": "e6b74aad58c5b252e7388168fdb2476436b04a1c0892f767d22ac1b3df85bcac",
+      "pcmSha256": "00f2e3d40075aed6e7fdd26a656910e033ca223c2b9a8d32459b1569378136c1",
+      "samples": 1022880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "14f12e7942297d1a8fda8c0c1635857968cbfaa18c05d7cda3ec814323c58119",
+      "wavSha256": "765e2f434e48f63872c34fbf660313dfb9db3c4312b27a3fb4f0aa50e807a87c",
+      "pcmSha256": "bb8e3ec9c02c3b6001b7b5ed17851c39df6a97a24652b41f68a934416986b22d",
+      "samples": 232200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      290337
+    ],
+    [
+      406564,
+      658445
+    ],
+    [
+      775213,
+      1022880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2591880,
+      "pcmSha256": "dd2af73691e4e02c3baecc194e1dc64b5a9f54499dd604c65e0707de2e8cb177",
+      "speechLeadFrames": 7048,
+      "speechTrailFrames": 41137
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2591880,
+      "endFrame48k": 2687880,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 328200,
+      "pcmSha256": "bb8e3ec9c02c3b6001b7b5ed17851c39df6a97a24652b41f68a934416986b22d",
+      "speechLeadFrames": 7370,
+      "speechTrailFrames": 39158,
+      "text": "Questions 41 through 43 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 328200,
+      "endFrame48k": 345000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 345000,
+      "endFrame48k": 2840880,
+      "pcmSha256": "dd2af73691e4e02c3baecc194e1dc64b5a9f54499dd604c65e0707de2e8cb177",
+      "speechLeadFrames": 7048,
+      "speechTrailFrames": 41137
+    },
+    {
+      "phase": "question-stem",
+      "question": 41,
+      "startFrame48k": 2840880,
+      "endFrame48k": 3131217,
+      "pcmSha256": "a6ff6e55adf0bda53266d3d4f5622e642aa28fd700e834a67bce0ed77713a915",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 17573,
+      "text": "Number 41. What did the man most likely misunderstand on his previous visit?"
+    },
+    {
+      "phase": "response",
+      "question": 41,
+      "startFrame48k": 3131217,
+      "endFrame48k": 3515217,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 42,
+      "startFrame48k": 3515217,
+      "endFrame48k": 3767098,
+      "pcmSha256": "78ba5a5c4946e7f9fb43cdaa13bd8fefb3180ecdc46963978cb886830231f63a",
+      "speechLeadFrames": 16958,
+      "speechTrailFrames": 16982,
+      "text": "Number 42. Which lead should the man set out before his visit?"
+    },
+    {
+      "phase": "response",
+      "question": 42,
+      "startFrame48k": 3767098,
+      "endFrame48k": 4151098,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 43,
+      "startFrame48k": 4151098,
+      "endFrame48k": 4398765,
+      "pcmSha256": "8c9801feb37d00c65d65f80b189d4d6af395aa1e31ae8377b5e8b4b607dc22a2",
+      "speechLeadFrames": 16929,
+      "speechTrailFrames": 39563,
+      "text": "Number 43. What does the woman imply about the deck?"
+    },
+    {
+      "phase": "response",
+      "question": 43,
+      "startFrame48k": 4398765,
+      "endFrame48k": 4782765,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4782765,
+      "endFrame48k": 4878765,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g041/media/audio/formal-groups/test-11/t11-ed2-g041.ogg",
+      "pcmSamples": 4878765,
+      "pcmSha256": "e4affe9e8dad95fef33c5357418688f614c99df6b331fef6126c1551f1c3d5af",
+      "decodedSamples": 4878765,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518766,
+      "bytes": 506893,
+      "sha256": "06a77d7291d443c82089b2d115224b8cfb168e06ce8491079c11e67f855b9e37",
+      "averageKbps": 39.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g041/media/audio/practice-groups/test-11/t11-ed2-g041.ogg",
+      "pcmSamples": 2687880,
+      "pcmSha256": "a52941a86aaafd9975ea21aa12708bddd29d2b5f0e0e8fc863cf9b39e389c1cd",
+      "decodedSamples": 2687880,
+      "leadingQuietSamples": 102730,
+      "trailingQuietSamples": 136595,
+      "bytes": 351873,
+      "sha256": "48597834de85d0c32c815a1bba7656c1666e0c5a7fed201bc8b3eb9e5cf4f3b4",
+      "averageKbps": 50.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

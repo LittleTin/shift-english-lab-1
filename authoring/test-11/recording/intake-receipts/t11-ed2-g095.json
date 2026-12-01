@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "cadf92f98e5f0c9a6135dc6b3d53c884e44b854597f10bb9723871f9a24c9272",
+      "wavSha256": "235fb60b6c483fc37ac83a3d03d9efab8841422069f69c5cd35dede88e670d40",
+      "pcmSha256": "c4d7ad4e6f92e54aff195f48b66d347c59a066e722a44eb4ef109b58623bcab4",
+      "samples": 2976000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d6baa6e900416ad53e8c917abda5b6aa2f18018af63b52dbe0a918f3058e2dde",
+      "wavSha256": "602d5c391c687e41dd4399954f69628f857f2c8ba01935c0b7af56c0c15c6e03",
+      "pcmSha256": "7209b24839809786fe96ec601714c5449e9e50f3b8ebb3d9449d24962772fc38",
+      "samples": 1842480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d2e5e8c1fb9582783b3a6e04565e21119ce1e4924e40cce1906eb1c38d252df8",
+      "wavSha256": "ae1165ccab941af75e3e1c4082a5fc0f135cfd1f2b6c7adbd59972272fc3d671",
+      "pcmSha256": "3bce7b5d590fc80a002d5e56129a7e9d7e805fa4c43e18982669063da2bd442f",
+      "samples": 222000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      274736
+    ],
+    [
+      391454,
+      1382602
+    ],
+    [
+      1498813,
+      1842480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3072000,
+      "pcmSha256": "c4d7ad4e6f92e54aff195f48b66d347c59a066e722a44eb4ef109b58623bcab4",
+      "speechLeadFrames": 10040,
+      "speechTrailFrames": 39880
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3072000,
+      "endFrame48k": 3168000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318000,
+      "pcmSha256": "3bce7b5d590fc80a002d5e56129a7e9d7e805fa4c43e18982669063da2bd442f",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 39863,
+      "text": "Questions 95 through 97 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318000,
+      "endFrame48k": 334800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 334800,
+      "endFrame48k": 3310800,
+      "pcmSha256": "c4d7ad4e6f92e54aff195f48b66d347c59a066e722a44eb4ef109b58623bcab4",
+      "speechLeadFrames": 10040,
+      "speechTrailFrames": 39880
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 3310800,
+      "endFrame48k": 3585536,
+      "pcmSha256": "d3a02bcb2352382d3491185c567e07ff2d3e4b08e75b0d81dfe8da5d7e10ab1c",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17108,
+      "text": "Number 95. What does the speaker mean by “don’t let the title do all the work”?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 3585536,
+      "endFrame48k": 3969536,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 3969536,
+      "endFrame48k": 4960684,
+      "pcmSha256": "12ad9c9e0ea7729aa6873c62883875f4ba362fdf14d449235300048dc1692998",
+      "speechLeadFrames": 16978,
+      "speechTrailFrames": 17067,
+      "text": "Number 96. A visitor finds a green-banded River Waltz score with two player parts. The solo tray is empty, but someone offers a loose page with the right title and no edition number. The visitor needs the duet and a solo sheet that matches the exchange’s solo master. What is the best plan?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 4960684,
+      "endFrame48k": 5344684,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 5344684,
+      "endFrame48k": 5688351,
+      "pcmSha256": "3425ada362fa7c4ede61fcc57c0740d4e34dee8780218ad0b137bb555c988533",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 39635,
+      "text": "Number 97. What concern is behind the speaker’s final instruction about loose pages?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 5688351,
+      "endFrame48k": 6072351,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6072351,
+      "endFrame48k": 6168351,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g095/media/audio/formal-groups/test-11/t11-ed2-g095.ogg",
+      "pcmSamples": 6168351,
+      "pcmSha256": "8eb3bb1e528fd46a00ed4e8024455ee2ac841098373462bef1820d6ed8ccbdf0",
+      "decodedSamples": 6168351,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518463,
+      "bytes": 727236,
+      "sha256": "7236907e726eab78d437a51ecb96c7eb8c0b53713f29e87fcc3a1eebd3b7daeb",
+      "averageKbps": 45.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g095/media/audio/practice-groups/test-11/t11-ed2-g095.ogg",
+      "pcmSamples": 3168000,
+      "pcmSha256": "d0bd7533eff6dbec4d0ca84243c59eb8f9bdcbde6b50770a265fc1eba4d00199",
+      "decodedSamples": 3168000,
+      "leadingQuietSamples": 105938,
+      "trailingQuietSamples": 135490,
+      "bytes": 440044,
+      "sha256": "2b033fc59baca9301bf271470f18cddfdc920bb3ab0065ae8b904fefbabb8232",
+      "averageKbps": 53.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

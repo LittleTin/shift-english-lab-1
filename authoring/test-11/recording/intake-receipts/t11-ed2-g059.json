@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g059",
+  "questionNumbers": [
+    59,
+    60,
+    61
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g059/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "76395989753524218205cf7d957d137b5e419eff674498a4aa7efda7a8d7e302",
+      "wavSha256": "aec1eb98132515c43605f2397d3f647c15ef51a17fa782f2a8deb119ff9e9fa7",
+      "pcmSha256": "2f5fdacdc5754f7274c091699aeffc1915c06b2710678d676743686ee44a02db",
+      "samples": 2884200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "addbbd07b19734654d56152c0c2bc48327d3d4a34531312ca637573151309b2e",
+      "wavSha256": "d01d913a2e7cc355b49a5e17a2169bfdf75cb314a38b585fc8a8b15fac1cbf72",
+      "pcmSha256": "2d6eedc987cc66a1e4baeff12dff51a35d664469bc81d5013122a1672ad51339",
+      "samples": 1317480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a24498237947cadc58499b7333ef0578040626c81ff173f6f17f1ef5b3344553",
+      "wavSha256": "c33a2d5be62e578435ac557245df1a456f4de068e05dfb6b822505a4b11b122c",
+      "pcmSha256": "74ed35a3b0069d9dc2ff6908718ebdad02bc45e75d2d5adea4301590077f50af",
+      "samples": 265800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      251943
+    ],
+    [
+      368060,
+      668508
+    ],
+    [
+      784802,
+      1317480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2980200,
+      "pcmSha256": "2f5fdacdc5754f7274c091699aeffc1915c06b2710678d676743686ee44a02db",
+      "speechLeadFrames": 8063,
+      "speechTrailFrames": 39267
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2980200,
+      "endFrame48k": 3076200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 361800,
+      "pcmSha256": "74ed35a3b0069d9dc2ff6908718ebdad02bc45e75d2d5adea4301590077f50af",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 38785,
+      "text": "Questions 59 through 61 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 361800,
+      "endFrame48k": 378600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 378600,
+      "endFrame48k": 3262800,
+      "pcmSha256": "2f5fdacdc5754f7274c091699aeffc1915c06b2710678d676743686ee44a02db",
+      "speechLeadFrames": 8063,
+      "speechTrailFrames": 39267
+    },
+    {
+      "phase": "question-stem",
+      "question": 59,
+      "startFrame48k": 3262800,
+      "endFrame48k": 3514743,
+      "pcmSha256": "d4c2fac20bf47668f9fbc02e91e1bd340aecc7abfe69d49e269d032f54a45669",
+      "speechLeadFrames": 7049,
+      "speechTrailFrames": 16806,
+      "text": "Number 59. What does the woman correct about the posted standings?"
+    },
+    {
+      "phase": "response",
+      "question": 59,
+      "startFrame48k": 3514743,
+      "endFrame48k": 3898743,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 60,
+      "startFrame48k": 3898743,
+      "endFrame48k": 4199191,
+      "pcmSha256": "8f2fcbbec6f665e14d046f1682113b6405c99aae069d1ff81b034b718ee2b1b4",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 16835,
+      "text": "Number 60. What does the woman mean when she says, “The books don’t have to do the talking”?"
+    },
+    {
+      "phase": "response",
+      "question": 60,
+      "startFrame48k": 4199191,
+      "endFrame48k": 4583191,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 61,
+      "startFrame48k": 4583191,
+      "endFrame48k": 5115869,
+      "pcmSha256": "33e2ca1eedffe140c6fc1ffd1469d5c279bd0d01cd3de36ae75acd9e8d4b4d52",
+      "speechLeadFrames": 17058,
+      "speechTrailFrames": 39310,
+      "text": "Number 61. Look at the graphic. If the organizer adds the result on the slip and nothing else changes, what happens to the final standings?"
+    },
+    {
+      "phase": "response",
+      "question": 61,
+      "startFrame48k": 5115869,
+      "endFrame48k": 5499869,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5499869,
+      "endFrame48k": 5595869,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g059/media/audio/formal-groups/test-11/t11-ed2-g059.ogg",
+      "pcmSamples": 5595869,
+      "pcmSha256": "29c1bfbe0255b0b27482a8b1afe83f107584cc7a9708234f7093bfcef022d7c9",
+      "decodedSamples": 5595869,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 519151,
+      "bytes": 600998,
+      "sha256": "60ab1f88a3fe695b763bfe8da653a9562e1dd0e24090b1285931854f633e07a1",
+      "averageKbps": 41.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g059/media/audio/practice-groups/test-11/t11-ed2-g059.ogg",
+      "pcmSamples": 3076200,
+      "pcmSha256": "b3f3aa9161112d9eccb56255ed26559b2bbfd951ecfee6dec8df20981f3cde14",
+      "decodedSamples": 3076200,
+      "leadingQuietSamples": 103757,
+      "trailingQuietSamples": 134507,
+      "bytes": 391094,
+      "sha256": "b720cda0b4d814def5a234e80ef6e751e48654052a54dee650fd76e843343c0e",
+      "averageKbps": 48.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

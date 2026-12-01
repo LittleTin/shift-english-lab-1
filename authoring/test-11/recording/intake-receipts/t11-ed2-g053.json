@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g053",
+  "questionNumbers": [
+    53,
+    54,
+    55
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g053/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "5ae24ac9e372a9acdac09224e3c6e9bf6f1e4105c06e5793bde79ef6836907c2",
+      "wavSha256": "f535c8cfd18a3e8b37c53dee2218614a213be126005ec9f8982f45181e7ff4fe",
+      "pcmSha256": "f8c9be00dcb8a68ec32e9fcfc4ea1141159ce71aa80aa88b3a46e63917ed396c",
+      "samples": 2559960,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "0d74a9d25c5f5ddbc6609f790a05c2869b952c3f2b109d5e219da58156a2fcb1",
+      "wavSha256": "86ab9f2feb4fdfe6c7b1d0874b07e9faa8139de0edb3b881e67bf361de9cca38",
+      "pcmSha256": "98a35c231ac2b06dd515f9489eb7ea534201b62c689e4f83d6a1ea22d859cdaf",
+      "samples": 2156280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6719a5c54f95f86e7cb6b5e528decb3c4bfeb6ef0b7338d3353c7bd0fe33438d",
+      "wavSha256": "cd09cd7bc133a0bef2f5079c67290c836918c0c61953b6013f1aa1f77bfe484f",
+      "pcmSha256": "6ab04746807d2e70171cd747dc3f6bb0cb7cae1d18fb7b1219a926ddca7a21f7",
+      "samples": 238200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      333602
+    ],
+    [
+      449814,
+      1240208
+    ],
+    [
+      1356637,
+      2156280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2655960,
+      "pcmSha256": "f8c9be00dcb8a68ec32e9fcfc4ea1141159ce71aa80aa88b3a46e63917ed396c",
+      "speechLeadFrames": 5929,
+      "speechTrailFrames": 15578
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2655960,
+      "endFrame48k": 2751960,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334200,
+      "pcmSha256": "6ab04746807d2e70171cd747dc3f6bb0cb7cae1d18fb7b1219a926ddca7a21f7",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39022,
+      "text": "Questions 53 through 55 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334200,
+      "endFrame48k": 351000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351000,
+      "endFrame48k": 2910960,
+      "pcmSha256": "f8c9be00dcb8a68ec32e9fcfc4ea1141159ce71aa80aa88b3a46e63917ed396c",
+      "speechLeadFrames": 5929,
+      "speechTrailFrames": 15578
+    },
+    {
+      "phase": "question-stem",
+      "question": 53,
+      "startFrame48k": 2910960,
+      "endFrame48k": 3244562,
+      "pcmSha256": "8ff0f23b974cfd4f9d61fa8a26c8f9da8f5a167bc90869f23b61812be5f986ae",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17266,
+      "text": "Number 53. What is the father most likely suggesting when he points out where his daughter learned to sew?"
+    },
+    {
+      "phase": "response",
+      "question": 53,
+      "startFrame48k": 3244562,
+      "endFrame48k": 3628562,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 54,
+      "startFrame48k": 3628562,
+      "endFrame48k": 4418956,
+      "pcmSha256": "13c6f2669414e32239c9ceb380e0a9ceeadab41c4a03005b3eafb1bf9bdf3e3a",
+      "speechLeadFrames": 16964,
+      "speechTrailFrames": 16878,
+      "text": "Number 54. Dad wants to start fastening the cuff, but the blue button is too big for the hole. There’s an empty decorative spot on the other sleeve, with a tear in the fabric. What plan would respect his earlier reaction and make the cuff usable?"
+    },
+    {
+      "phase": "response",
+      "question": 54,
+      "startFrame48k": 4418956,
+      "endFrame48k": 4802956,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 55,
+      "startFrame48k": 4802956,
+      "endFrame48k": 5602599,
+      "pcmSha256": "c7792756833c24edb8e6bd54fb654fe0f9cb71f8a31e3b1075ec25e6de5540a8",
+      "speechLeadFrames": 16924,
+      "speechTrailFrames": 38864,
+      "text": "Number 55. A winter exhibit wants an object visitors can handle to learn how a family member learned to sew. The organizer can accept a replica, but not a picture. Which contribution best suits both the exhibit and the father?"
+    },
+    {
+      "phase": "response",
+      "question": 55,
+      "startFrame48k": 5602599,
+      "endFrame48k": 5986599,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5986599,
+      "endFrame48k": 6082599,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g053/media/audio/formal-groups/test-11/t11-ed2-g053.ogg",
+      "pcmSamples": 6082599,
+      "pcmSha256": "dba5ce3b7e6e373b1d3581026c04bebfe3b2e59d0cee094bdc0a3547c16834bd",
+      "decodedSamples": 6082599,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518460,
+      "bytes": 751402,
+      "sha256": "ae9b04a1db925954b60f0c9f3caae303883397c48984578b1233bafa7630377c",
+      "averageKbps": 47.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g053/media/audio/practice-groups/test-11/t11-ed2-g053.ogg",
+      "pcmSamples": 2751960,
+      "pcmSha256": "e24f040efa88409e00ddb3171acc8d42a7bdf5c7b83a1f61881b67fcfd6cfdfe",
+      "decodedSamples": 2751960,
+      "leadingQuietSamples": 101461,
+      "trailingQuietSamples": 111507,
+      "bytes": 419614,
+      "sha256": "cdde9f9cb93b9d955f72fa2766622ae6570ab759baf712dc3d598fdfe9e4937b",
+      "averageKbps": 58.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

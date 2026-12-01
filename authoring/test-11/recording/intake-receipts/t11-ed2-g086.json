@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g086",
+  "questionNumbers": [
+    86,
+    87,
+    88
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g086/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "7345025fbf43b5ec1ff81b72b10c482fe63acfd70a29cedbfee952e951e20af7",
+      "wavSha256": "a20dd92a5ce96c4808655c148c169b9e3587bd11db62670776aa523e09d82d6e",
+      "pcmSha256": "6b1a010eeba7945ffb89857a98302d44043b103ece7087347edc25c5391b79fe",
+      "samples": 2587800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3de8100498a549fab84dd2547c19a780af94bcdad1d3ec990d64b2e3fa4e9c8d",
+      "wavSha256": "870789c69446bc8e8d8ee4e2606575059f4738e06571166438c848a9e9d8d9e9",
+      "pcmSha256": "b3028624b3fa1d9094b64434711b2c4696079e9cb5b1ac711ce2e3c8f93b4583",
+      "samples": 1654080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "81ab37dbd21b6802714b44506e955aa44be2503ec0ea567aa11789d16ce955a3",
+      "wavSha256": "dc6ee5d70a9570b262061f5a0e468c8f7c82c02a51d6caa6766db52d442f5e8e",
+      "pcmSha256": "1c85ad2ac27229545d7ec56ed58d14d61f0911a18859334bd407cba0765ddd09",
+      "samples": 207600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      315455
+    ],
+    [
+      432116,
+      686307
+    ],
+    [
+      802909,
+      1654080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2683800,
+      "pcmSha256": "6b1a010eeba7945ffb89857a98302d44043b103ece7087347edc25c5391b79fe",
+      "speechLeadFrames": 7327,
+      "speechTrailFrames": 39306
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2683800,
+      "endFrame48k": 2779800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 303600,
+      "pcmSha256": "1c85ad2ac27229545d7ec56ed58d14d61f0911a18859334bd407cba0765ddd09",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 86 through 88 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 303600,
+      "endFrame48k": 320400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 320400,
+      "endFrame48k": 2908200,
+      "pcmSha256": "6b1a010eeba7945ffb89857a98302d44043b103ece7087347edc25c5391b79fe",
+      "speechLeadFrames": 7327,
+      "speechTrailFrames": 39306
+    },
+    {
+      "phase": "question-stem",
+      "question": 86,
+      "startFrame48k": 2908200,
+      "endFrame48k": 3223655,
+      "pcmSha256": "bcb59db8ade4f0c799ff5563e488121036d1fb99408fdda8100e5ac6488a1ef3",
+      "speechLeadFrames": 6859,
+      "speechTrailFrames": 17518,
+      "text": "Number 86. Which two locations does the speaker give as examples of stops on the walk?"
+    },
+    {
+      "phase": "response",
+      "question": 86,
+      "startFrame48k": 3223655,
+      "endFrame48k": 3607655,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 87,
+      "startFrame48k": 3607655,
+      "endFrame48k": 3861846,
+      "pcmSha256": "1b63f9caac0574051119baea8da36739231b477d80f99c23cd8f611fcdb38605",
+      "speechLeadFrames": 15598,
+      "speechTrailFrames": 17127,
+      "text": "Number 87. Why does the speaker mention the label ‘find in book’?"
+    },
+    {
+      "phase": "response",
+      "question": 87,
+      "startFrame48k": 3861846,
+      "endFrame48k": 4245846,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 88,
+      "startFrame48k": 4245846,
+      "endFrame48k": 5097017,
+      "pcmSha256": "616004eea6fd046c99f361f61edf61239cb4176380d21352c43326bdf335ff08",
+      "speechLeadFrames": 17331,
+      "speechTrailFrames": 38862,
+      "text": "Number 88. Two friends will pick one of two shortlisted stops after they lose reception. Their phone can store both short chapters, but not the complete audio edition. They need to find the chosen stop by its heading. What should they do?"
+    },
+    {
+      "phase": "response",
+      "question": 88,
+      "startFrame48k": 5097017,
+      "endFrame48k": 5481017,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5481017,
+      "endFrame48k": 5577017,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g086/media/audio/formal-groups/test-11/t11-ed2-g086.ogg",
+      "pcmSamples": 5577017,
+      "pcmSha256": "8b5e488bda40693bec0fc8dd4a3ded443613b8e3f344220ce6c93e78d00744e3",
+      "decodedSamples": 5577017,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518578,
+      "bytes": 659572,
+      "sha256": "d56c84abdae76c53235ed8b3c0e8a1cf28682b98f84c6846723d661800b1fb5d",
+      "averageKbps": 45.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g086/media/audio/practice-groups/test-11/t11-ed2-g086.ogg",
+      "pcmSamples": 2779800,
+      "pcmSha256": "304fea5c9b4f1f314a4074cadd6add0f4858ece05e98aae5189ce087379def1f",
+      "decodedSamples": 2779800,
+      "leadingQuietSamples": 102819,
+      "trailingQuietSamples": 135127,
+      "bytes": 408992,
+      "sha256": "46b9d8b99af83e6d04fc38ac1d8db3af27f9b6d47da6e04ae2b8faef48f2e689",
+      "averageKbps": 56.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

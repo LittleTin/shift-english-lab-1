@@ -1,0 +1,217 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g032",
+  "questionNumbers": [
+    32,
+    33,
+    34
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g032/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "54f900c8b3f863eaa8c8380b6dd0bff9f2fe24896f0f59f4b320aa522285a435",
+      "wavSha256": "f913c58967add60d8126343391897ebeb8e6783695ebdf42bc71d0025dc4111a",
+      "pcmSha256": "35edf77115c83daf03de2eaed1ec2a7fb27c90c5c2305bcd56d8c4f59db5ffab",
+      "samples": 2284080,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "fbfa9d1253c141dc383f9037ce8a16b8ed73dfda24463239a479329e5fc69c3a",
+      "wavSha256": "dc2e961810dc5626124fd7a4d91d7e91844f63e1f2e77ef1442eb82517e117c5",
+      "pcmSha256": "a08b98dd43831f1710c82a55ddf414f28231dff9dc177426a735e4e1fd561cbd",
+      "samples": 1086480,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "07061416870aba24ae092e170099de57ce3618ce161d66406843d3a07417475e",
+      "wavSha256": "4185c33af075329d82f1c7d013aea284702879d1ad2664bd2c9354143f1c0fc4",
+      "pcmSha256": "0e682c20c884629a97070f68ffcc97125a07f9b7409b2c7087dc6e0812c27c61",
+      "samples": 580800,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "2f250dfcdf9f97d1ae5a0eca17f17a3292ab10e9f23d6b469f912da2f74336b6",
+      "wavSha256": "4a58ee5865112bff731273e1111e998a83787ecdfff6cd8150b7adb0bd668f6d",
+      "pcmSha256": "c916b78a15704657b8b8cfc40a949e728478028723663af759bc8b67241fedce",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      305320
+    ],
+    [
+      421317,
+      669472
+    ],
+    [
+      786072,
+      1086480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2380080,
+      "pcmSha256": "35edf77115c83daf03de2eaed1ec2a7fb27c90c5c2305bcd56d8c4f59db5ffab",
+      "speechLeadFrames": 7028,
+      "speechTrailFrames": 38873
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2380080,
+      "endFrame48k": 2476080,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 676800,
+      "pcmSha256": "0e682c20c884629a97070f68ffcc97125a07f9b7409b2c7087dc6e0812c27c61",
+      "speechLeadFrames": 7061,
+      "speechTrailFrames": 38708,
+      "text": "Part Three. Listen to each conversation and answer three questions about it. For a question that refers to a graphic, use what you heard together with the graphic on the screen."
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 676800,
+      "endFrame48k": 910800,
+      "pcmSha256": "c916b78a15704657b8b8cfc40a949e728478028723663af759bc8b67241fedce",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38864,
+      "text": "Questions 32 through 34 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 910800,
+      "endFrame48k": 927600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 927600,
+      "endFrame48k": 3211680,
+      "pcmSha256": "35edf77115c83daf03de2eaed1ec2a7fb27c90c5c2305bcd56d8c4f59db5ffab",
+      "speechLeadFrames": 7028,
+      "speechTrailFrames": 38873
+    },
+    {
+      "phase": "question-stem",
+      "question": 32,
+      "startFrame48k": 3211680,
+      "endFrame48k": 3517000,
+      "pcmSha256": "02d5fe6865ca0218685654d5a0f8293007823e55d1347365204c44399d7ef5ac",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 16831,
+      "text": "Number 32. What does the man imply about a guest who accepted the original invitation?"
+    },
+    {
+      "phase": "response",
+      "question": 32,
+      "startFrame48k": 3517000,
+      "endFrame48k": 3901000,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 33,
+      "startFrame48k": 3901000,
+      "endFrame48k": 4149155,
+      "pcmSha256": "bcc66d3150e0ae82f0f503c47fb64024ae91d88e291750b56f083ba1665f3fa6",
+      "speechLeadFrames": 15599,
+      "speechTrailFrames": 17176,
+      "text": "Number 33. Which room should the woman ask the desk to hold?"
+    },
+    {
+      "phase": "response",
+      "question": 33,
+      "startFrame48k": 4149155,
+      "endFrame48k": 4533155,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 34,
+      "startFrame48k": 4533155,
+      "endFrame48k": 4833563,
+      "pcmSha256": "66650b54731791c9648fdcf73838ef04661161a4bfdeb7c59e2b20556c563652",
+      "speechLeadFrames": 17080,
+      "speechTrailFrames": 38535,
+      "text": "Number 34. Why does the man mention that the desk isn’t on the invitation?"
+    },
+    {
+      "phase": "response",
+      "question": 34,
+      "startFrame48k": 4833563,
+      "endFrame48k": 5217563,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5217563,
+      "endFrame48k": 5313563,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g032/media/audio/formal-groups/test-11/t11-ed2-g032.ogg",
+      "pcmSamples": 5313563,
+      "pcmSha256": "aad0ac8dae76cec16784f455e0a2b70e8cb5f20c541ef4854be620d925ba53fb",
+      "decodedSamples": 5313563,
+      "leadingQuietSamples": 102986,
+      "trailingQuietSamples": 518395,
+      "bytes": 562881,
+      "sha256": "13ba30c281177dbdccaeade42652e637fbfa7762736cbb80576d0ab49665cbfb",
+      "averageKbps": 40.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g032/media/audio/practice-groups/test-11/t11-ed2-g032.ogg",
+      "pcmSamples": 2476080,
+      "pcmSha256": "3c4d05b1ab22abcdc39a158f46a2bef7ddbd92e8ac8691e6b73bc0c9a6e7d46c",
+      "decodedSamples": 2476080,
+      "leadingQuietSamples": 102000,
+      "trailingQuietSamples": 133899,
+      "bytes": 309769,
+      "sha256": "9795c93b23447ad3a50271bdf678060fbd24803729cedb2c815d1be19d23ee95",
+      "averageKbps": 48.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

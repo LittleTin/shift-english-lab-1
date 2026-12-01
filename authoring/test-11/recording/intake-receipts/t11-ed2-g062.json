@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "bc6d8fcac720f20f1b63fd779eaca1c97726ef7add8bcf43f3ed1dbc7b189d0a",
+      "wavSha256": "a5f1bb5df8bf5e5f88148a94a4736ab33e261043b782f4f8182585e4f99f8fa7",
+      "pcmSha256": "81edcc1ee76d3f4a2605a0cf45b26398ca68608fa31703e979f2702f867ff74f",
+      "samples": 3225360,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "2cada0856f50c94313e50a3e19ae1dcf78ed142e2b9145f8a54db6f75a2d707a",
+      "wavSha256": "63fda6a256f245eb93df66838f2fe282a797a44f2099e0d03759c4de12a30736",
+      "pcmSha256": "5454138694c519c75833e1bf241524866761e28b7a490ddb66b9cf7f367c678c",
+      "samples": 2234880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "7bc2803233251e4d4b69670761860491356ef3a7fd9020effc479f8c674968ef",
+      "pcmSha256": "7306deefcdad1366df9ce710679f3d1f22b8848697a674b132b8c2914eb2f9bc",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      318233
+    ],
+    [
+      434475,
+      1248805
+    ],
+    [
+      1365001,
+      2234880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3321360,
+      "pcmSha256": "81edcc1ee76d3f4a2605a0cf45b26398ca68608fa31703e979f2702f867ff74f",
+      "speechLeadFrames": 7473,
+      "speechTrailFrames": 40190
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3321360,
+      "endFrame48k": 3417360,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "7306deefcdad1366df9ce710679f3d1f22b8848697a674b132b8c2914eb2f9bc",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 3578160,
+      "pcmSha256": "81edcc1ee76d3f4a2605a0cf45b26398ca68608fa31703e979f2702f867ff74f",
+      "speechLeadFrames": 7473,
+      "speechTrailFrames": 40190
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 3578160,
+      "endFrame48k": 3896393,
+      "pcmSha256": "dc2319a6b462db51ef8288b15b82261a2864dd2cd1478587914b29a48ffbc8ec",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17143,
+      "text": "Number 62. What is the owner most likely suggesting by mentioning what happened last time?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 3896393,
+      "endFrame48k": 4280393,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 4280393,
+      "endFrame48k": 5094723,
+      "pcmSha256": "d1017b2b48a3cf2d3c335b53f8adf00ea61219df4a4f67897f69308a1bdbc8a0",
+      "speechLeadFrames": 17156,
+      "speechTrailFrames": 17555,
+      "text": "Number 63. The clear window is available, but the printer says it can reverse the words and arrow only as a single block. The arrow on the approved paper proof points the right way when seen from the pavement. Which instruction should staff give the printer?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 5094723,
+      "endFrame48k": 5478723,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 5478723,
+      "endFrame48k": 6348602,
+      "pcmSha256": "02056fe3b3e79e57a9ffc4acbd400fc5da324f274719526851bf23b04cbccf52",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 39312,
+      "text": "Number 64. The only place for an outside card holder is directly over the arrow in the current design. It would hide the arrow. The staff member who changes the card before opening will not have a key. How can the sign still do all its jobs?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 6348602,
+      "endFrame48k": 6732602,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6732602,
+      "endFrame48k": 6828602,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g062/media/audio/formal-groups/test-11/t11-ed2-g062.ogg",
+      "pcmSamples": 6828602,
+      "pcmSha256": "c788c952e37a2d29bfb400d1c42a6d22799cf2129bdf4ca7a7dd10ea972c8268",
+      "decodedSamples": 6828602,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518809,
+      "bytes": 855012,
+      "sha256": "f68397c4d94f02850a1a918b44f21fbf019ed59312b0a39780ced7244046bafd",
+      "averageKbps": 48.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g062/media/audio/practice-groups/test-11/t11-ed2-g062.ogg",
+      "pcmSamples": 3417360,
+      "pcmSha256": "ba8621072ba616b8cc97f6d8a5086be1cf52688ba675b9c24b2f0d72c6388478",
+      "decodedSamples": 3417360,
+      "leadingQuietSamples": 103212,
+      "trailingQuietSamples": 135579,
+      "bytes": 509377,
+      "sha256": "d86efc30e7780dbad357e87fc4f7086bc0581b17170473afedc62719f69b5706",
+      "averageKbps": 57.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

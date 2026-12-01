@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g047",
+  "questionNumbers": [
+    47,
+    48,
+    49
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g047/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8b1793f3ce1f482b36bed0d37a0a6d58280c36ebd84dbe7cceec7ae17f6d4afa",
+      "wavSha256": "d81884b4f5b36ebdfc02ea6ca24e2052a480f43353b5b5ca7f98a18faf15d62d",
+      "pcmSha256": "a8899898986e44ddd33c23875c4ecfff38362cfb242a7c61d4484fd5bf106fa4",
+      "samples": 2403480,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "dcba72646984871bbf362fa87f48d669723a9b40c8dcf844c5a4ddddcef58891",
+      "wavSha256": "11185568b8a3292f5fc0a074a5067f84892ff191b1044c5480a8421102ba1321",
+      "pcmSha256": "9899d6e3be80f4b33c0b718fd8a208b1c0c3c19dbd680100b01476c3a12b8956",
+      "samples": 1231680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d56b4de4e3658db573c87410c19afbef0b4c06253e0fb4dc0db0cef92a4d86e4",
+      "wavSha256": "d99f39aa08a904a4cc09a92ef3b33222257ee8a78941c0b4752c855b16008e9c",
+      "pcmSha256": "eb67b28fc0050f0107fbe4c55ebe3c3e94c150d01b72f985c95edc3aef8917f0",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      259031
+    ],
+    [
+      375250,
+      840841
+    ],
+    [
+      956904,
+      1231680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2499480,
+      "pcmSha256": "a8899898986e44ddd33c23875c4ecfff38362cfb242a7c61d4484fd5bf106fa4",
+      "speechLeadFrames": 6957,
+      "speechTrailFrames": 38581
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2499480,
+      "endFrame48k": 2595480,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "eb67b28fc0050f0107fbe4c55ebe3c3e94c150d01b72f985c95edc3aef8917f0",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38852,
+      "text": "Questions 47 through 49 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2755080,
+      "pcmSha256": "a8899898986e44ddd33c23875c4ecfff38362cfb242a7c61d4484fd5bf106fa4",
+      "speechLeadFrames": 6957,
+      "speechTrailFrames": 38581
+    },
+    {
+      "phase": "question-stem",
+      "question": 47,
+      "startFrame48k": 2755080,
+      "endFrame48k": 3014111,
+      "pcmSha256": "461917b9996809c7867f6402bb374f5ddd3cd9eecc498e956b5cf96936b8dc7b",
+      "speechLeadFrames": 7003,
+      "speechTrailFrames": 17100,
+      "text": "Number 47. What does the man imply about the starter since bedtime?"
+    },
+    {
+      "phase": "response",
+      "question": 47,
+      "startFrame48k": 3014111,
+      "endFrame48k": 3398111,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 48,
+      "startFrame48k": 3398111,
+      "endFrame48k": 3863702,
+      "pcmSha256": "8bdcdc2b43b01f202dc7231b13be303c19792fd70984b548c15849be965f7f48",
+      "speechLeadFrames": 16810,
+      "speechTrailFrames": 17261,
+      "text": "Number 48. Suppose the starter is back near the ring, but the salt is already in the empty mixing bowl. What should the woman do?"
+    },
+    {
+      "phase": "response",
+      "question": 48,
+      "startFrame48k": 3863702,
+      "endFrame48k": 4247702,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 49,
+      "startFrame48k": 4247702,
+      "endFrame48k": 4522478,
+      "pcmSha256": "cb52ac5914abce506c9e8ccc7f0dd06aad7cd6631df8548fc5a9b280c290fd1f",
+      "speechLeadFrames": 17232,
+      "speechTrailFrames": 39976,
+      "text": "Number 49. What should the woman do when she marks the wider jar?"
+    },
+    {
+      "phase": "response",
+      "question": 49,
+      "startFrame48k": 4522478,
+      "endFrame48k": 4906478,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4906478,
+      "endFrame48k": 5002478,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g047/media/audio/formal-groups/test-11/t11-ed2-g047.ogg",
+      "pcmSamples": 5002478,
+      "pcmSha256": "e7c1552ce071ca9feb749ef3e9b4a99da004c92b4df35bcf705d3f5fd9f08c87",
+      "decodedSamples": 5002478,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518462,
+      "bytes": 529000,
+      "sha256": "6e3856d4ae43c56a0960a6c7fffaabd1f4217b93adfb6ce00000a4507839c765",
+      "averageKbps": 40.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g047/media/audio/practice-groups/test-11/t11-ed2-g047.ogg",
+      "pcmSamples": 2595480,
+      "pcmSha256": "b1a7bdb842ddee72fb30ca31f31fffab3b4d915e535d2de791745590ffe63c11",
+      "decodedSamples": 2595480,
+      "leadingQuietSamples": 102902,
+      "trailingQuietSamples": 133385,
+      "bytes": 338234,
+      "sha256": "6daffe77c90a2fb24c8808fa3ec2d2606f27bd2afc89f27683f4f850e11acb46",
+      "averageKbps": 50.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

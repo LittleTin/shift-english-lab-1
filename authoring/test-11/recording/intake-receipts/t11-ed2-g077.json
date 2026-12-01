@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g077",
+  "questionNumbers": [
+    77,
+    78,
+    79
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g077/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "fd56a092e8a9d3fc3a66d4016cad629fccbb39b8480966dcfa3f5c647ad37d33",
+      "wavSha256": "78981d64e2f530ecb12b07d8536ba81574770e63c0372f19463b07f5cbdf53fc",
+      "pcmSha256": "fb3133796263fa30b3ebba318f4928197afe8049bd150c25b8f8d50d40445f04",
+      "samples": 3228000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "83733489dd6a2deee2594bae2246333d5039037d5caa90628828edb7d4f19628",
+      "wavSha256": "628a4ded3730ff930b4d47a12bc458f08957f411ffe032263f7ec36566792e1d",
+      "pcmSha256": "8ce367f24cc6c9eb79eafaeee04ba6dd9cb22fec09cbcc8904d242107b4d788c",
+      "samples": 1678080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fbc23794c765d74aa0d83f6b1e0ffe582d99f7930c6f60ba3c4373951c732f22",
+      "wavSha256": "ac5a8ca7e20e54155e17defd44471686717e636989fde54500cca052c7d6adc9",
+      "pcmSha256": "99c8bb89acaa52a424068d0a019507d7a5571aabcf7c9bbfaf22fcb61e44513b",
+      "samples": 226200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      295573
+    ],
+    [
+      412453,
+      732555
+    ],
+    [
+      850243,
+      1678080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3324000,
+      "pcmSha256": "fb3133796263fa30b3ebba318f4928197afe8049bd150c25b8f8d50d40445f04",
+      "speechLeadFrames": 7162,
+      "speechTrailFrames": 38488
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3324000,
+      "endFrame48k": 3420000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 322200,
+      "pcmSha256": "99c8bb89acaa52a424068d0a019507d7a5571aabcf7c9bbfaf22fcb61e44513b",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39686,
+      "text": "Questions 77 through 79 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 322200,
+      "endFrame48k": 339000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 339000,
+      "endFrame48k": 3567000,
+      "pcmSha256": "fb3133796263fa30b3ebba318f4928197afe8049bd150c25b8f8d50d40445f04",
+      "speechLeadFrames": 7162,
+      "speechTrailFrames": 38488
+    },
+    {
+      "phase": "question-stem",
+      "question": 77,
+      "startFrame48k": 3567000,
+      "endFrame48k": 3862573,
+      "pcmSha256": "b10dc7fe629b2bacc02d74edd0be256156655deb4ef31d9077a4db5f14a07e42",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17532,
+      "text": "Number 77. Why has the speaker marked one sample for the store representative?"
+    },
+    {
+      "phase": "response",
+      "question": 77,
+      "startFrame48k": 3862573,
+      "endFrame48k": 4246573,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 78,
+      "startFrame48k": 4246573,
+      "endFrame48k": 4566675,
+      "pcmSha256": "b1c3cd7706864b844467c695b25c48dd32fed8856beb39bd64a3371263b6490e",
+      "speechLeadFrames": 17071,
+      "speechTrailFrames": 17050,
+      "text": "Number 78. What does the first rack suggest about the bare patches on the broad faces?"
+    },
+    {
+      "phase": "response",
+      "question": 78,
+      "startFrame48k": 4566675,
+      "endFrame48k": 4950675,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 79,
+      "startFrame48k": 4950675,
+      "endFrame48k": 5778512,
+      "pcmSha256": "9fd7ce5ab58f6d9dfb96f9008bd5513e685368c43d71e38bf62a4ac33a71ae8f",
+      "speechLeadFrames": 17093,
+      "speechTrailFrames": 39193,
+      "text": "Number 79. One housing has bare patches on its broad faces but a well-coated corner. Another has even faces but a thin corner. Only one can be turned toward the spray in the next run. Which plan addresses both defects?"
+    },
+    {
+      "phase": "response",
+      "question": 79,
+      "startFrame48k": 5778512,
+      "endFrame48k": 6162512,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6162512,
+      "endFrame48k": 6258512,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g077/media/audio/formal-groups/test-11/t11-ed2-g077.ogg",
+      "pcmSamples": 6258512,
+      "pcmSha256": "87a95631c19d4bcbfeed3182222976b69a9490af5ce93b916069c9f46642aa89",
+      "decodedSamples": 6258512,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518965,
+      "bytes": 740457,
+      "sha256": "f71a69078da47764e8793134cac95c75c44fe5166e4c886a2d5dc318bd24da6b",
+      "averageKbps": 45.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g077/media/audio/practice-groups/test-11/t11-ed2-g077.ogg",
+      "pcmSamples": 3420000,
+      "pcmSha256": "9791f40167552c4e0f934087022bfaedca348878ec7574ff2d586e8a23a0022a",
+      "decodedSamples": 3420000,
+      "leadingQuietSamples": 103011,
+      "trailingQuietSamples": 134170,
+      "bytes": 488448,
+      "sha256": "75b21626828685d57ff3812f2934aae7583582801bf25f84a625614304f0715d",
+      "averageKbps": 54.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g098",
+  "questionNumbers": [
+    98,
+    99,
+    100
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g098/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "17dda838e57f91ce13ad9f518813521600231fcbc5378c9284698a59f0a41f25",
+      "wavSha256": "1f615ed52f2b6badf1b67db44bc8fdb4a7b94e41c46de4be60246c4b55fe977f",
+      "pcmSha256": "d1e9f58ef94ebfe5d135b470f5dba9f148156105a0aa9690c33ee75b5f363a00",
+      "samples": 2448000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "fe45b3c3838256695e87617984adb96baba1574ba06372890fade510ccb1e722",
+      "wavSha256": "a0dd099ceb317f58f4e377caec4f77b7e1e1eb456f1a6d124788186482c8c338",
+      "pcmSha256": "f5e658d087e26d7ece3387ab49e624ae256aae2b22c6869dc6a89ebec266ba0b",
+      "samples": 2644680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fedfb5b04d14ba84d2b6d19a027b7fe0fbecfbdc69e323bad6bc65dea77de995",
+      "wavSha256": "79c858f5dcbbc593384e1e1465d29f087fcc365309613d899bdf484412355eb8",
+      "pcmSha256": "bc79a9297fc76941399ef61474bc065b45cf9f22618a5a1974d41b10ba8b2bdc",
+      "samples": 209400,
+      "attempt": 1
+    },
+    "closing": {
+      "ssmlSha256": "f55168ea52c86ca63f635310933e34269801c8a1e7d77567055c85e4553b1249",
+      "wavSha256": "813fd2c9182ec07704ffa4d37e5c44b02c571ebdb205c9202b560e2a6bba2012",
+      "pcmSha256": "299127c0636b04c8adc42269ace62051e330257c0aa51708b6194f76ea2d777a",
+      "samples": 278400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      472496
+    ],
+    [
+      588853,
+      1373264
+    ],
+    [
+      1490293,
+      2644680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2544000,
+      "pcmSha256": "d1e9f58ef94ebfe5d135b470f5dba9f148156105a0aa9690c33ee75b5f363a00",
+      "speechLeadFrames": 7334,
+      "speechTrailFrames": 39668
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2544000,
+      "endFrame48k": 2640000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 305400,
+      "pcmSha256": "bc79a9297fc76941399ef61474bc065b45cf9f22618a5a1974d41b10ba8b2bdc",
+      "speechLeadFrames": 7314,
+      "speechTrailFrames": 39372,
+      "text": "Questions 98 through 100 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 305400,
+      "endFrame48k": 322200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 322200,
+      "endFrame48k": 2770200,
+      "pcmSha256": "d1e9f58ef94ebfe5d135b470f5dba9f148156105a0aa9690c33ee75b5f363a00",
+      "speechLeadFrames": 7334,
+      "speechTrailFrames": 39668
+    },
+    {
+      "phase": "question-stem",
+      "question": 98,
+      "startFrame48k": 2770200,
+      "endFrame48k": 3242696,
+      "pcmSha256": "ae399ef1a7412246ef2827c414289fbd5f780502f61f693aba04d4184586e529",
+      "speechLeadFrames": 6624,
+      "speechTrailFrames": 17999,
+      "text": "Number 98. A driver brings back a signed slip, but leaves with the empty totes still in the truck. What should the dispatch worker record?"
+    },
+    {
+      "phase": "response",
+      "question": 98,
+      "startFrame48k": 3242696,
+      "endFrame48k": 3626696,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 99,
+      "startFrame48k": 3626696,
+      "endFrame48k": 4411107,
+      "pcmSha256": "2ebab18859ca2164ee90c276537a5bc2d33d7805f61875ff2b724dbba87728ba",
+      "speechLeadFrames": 17239,
+      "speechTrailFrames": 17014,
+      "text": "Number 99. One returned tote has an intact lid, but its label will not scan. Another has a cracked lid and its label scans normally. Which handoff preserves both returns without making the damaged tote available to packers?"
+    },
+    {
+      "phase": "response",
+      "question": 99,
+      "startFrame48k": 4411107,
+      "endFrame48k": 4795107,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 100,
+      "startFrame48k": 4795107,
+      "endFrame48k": 5949494,
+      "pcmSha256": "a2e2953a37d54433257fdc2467047faa4c5813688cc7245088a05d976174aa4a",
+      "speechLeadFrames": 17227,
+      "speechTrailFrames": 39645,
+      "text": "Number 100. The packing team needs six totes now. Four are on the clean-spares rack. The driver has just unloaded two clean totes, one with a scannable label and the other with a readable number that won’t scan. The lead is at the desk. There is also a scanned tote on the red shelf. How can the team make up the shortage?"
+    },
+    {
+      "phase": "response",
+      "question": 100,
+      "startFrame48k": 5949494,
+      "endFrame48k": 6429494,
+      "pcmSha256": "b9163d03c43083a18e6101539b555cb5e363eed61fa4b3a3b54f50ae60eb5b52"
+    },
+    {
+      "phase": "closing",
+      "startFrame48k": 6429494,
+      "endFrame48k": 6707894,
+      "pcmSha256": "299127c0636b04c8adc42269ace62051e330257c0aa51708b6194f76ea2d777a",
+      "speechLeadFrames": 6921,
+      "speechTrailFrames": 38572,
+      "text": "This is the end of the listening section. Please continue to the reading section."
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6707894,
+      "endFrame48k": 6803894,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g098/media/audio/formal-groups/test-11/t11-ed2-g098.ogg",
+      "pcmSamples": 6803894,
+      "pcmSha256": "43ddb3289492a8a15287c57803c11b19b855e97640283d5b121875aebe1f8e36",
+      "decodedSamples": 6803894,
+      "leadingQuietSamples": 103128,
+      "trailingQuietSamples": 134524,
+      "bytes": 802359,
+      "sha256": "3236b0bc661da0c77bb99d22932b4c9965927f4b8727c0c6f34d68773dd6ea07",
+      "averageKbps": 45.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g098/media/audio/practice-groups/test-11/t11-ed2-g098.ogg",
+      "pcmSamples": 2640000,
+      "pcmSha256": "2f58145808d180ffbd25b3cd0a160b6fe484245f9713f1178a20a6b8fd8f07a0",
+      "decodedSamples": 2640000,
+      "leadingQuietSamples": 103065,
+      "trailingQuietSamples": 135528,
+      "bytes": 371982,
+      "sha256": "bd80e9813196019c626c8161347551424721b70de033331c6bcc40b90d7bbbc6",
+      "averageKbps": 54.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

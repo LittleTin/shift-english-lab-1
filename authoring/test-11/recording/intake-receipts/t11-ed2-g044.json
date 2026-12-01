@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "f7f849294525b605c5b09bc95d022df1ec41aae7b6a1e9eb3457b1f020bf38cd",
+      "wavSha256": "afac13637a8cc1612a9aa62bf0956aadca3458ce593856f197824b9c40068e32",
+      "pcmSha256": "db725e698941a1e0ec13fdd4870fba1f677c4720d137cb0acc9e4b3e71297085",
+      "samples": 2842703,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "9ec243a721fb4082716fd0ec50b0c29aa71755742be3cc46f3409b1a6277bc0f",
+      "wavSha256": "731fa3cfc0b29a4f39b221dbaa1751357591889639c91e3ba5d38e36caaa22e1",
+      "pcmSha256": "a0f3f32fc10b16d45d7c2e8eaf5f3c355f2f23bf4ec1d253c50814d80f0e88cc",
+      "samples": 1096680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "b887ed064faed0e834df4ea343997f685040395ec2e653260ecad8ce8720ddb6",
+      "pcmSha256": "0afffba4d01a79b44c7df52184771f84e68e7b329bdbb59e9f92b82da48b7e94",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      227440
+    ],
+    [
+      343551,
+      661480
+    ],
+    [
+      777501,
+      1096680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2938703,
+      "pcmSha256": "db725e698941a1e0ec13fdd4870fba1f677c4720d137cb0acc9e4b3e71297085",
+      "speechLeadFrames": 8057,
+      "speechTrailFrames": 45880
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2938703,
+      "endFrame48k": 3034703,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "0afffba4d01a79b44c7df52184771f84e68e7b329bdbb59e9f92b82da48b7e94",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 3190103,
+      "pcmSha256": "db725e698941a1e0ec13fdd4870fba1f677c4720d137cb0acc9e4b3e71297085",
+      "speechLeadFrames": 8057,
+      "speechTrailFrames": 45880
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 3190103,
+      "endFrame48k": 3417543,
+      "pcmSha256": "23fb664e08416d499b94ccf4b9a56d05ba1eb07b5ae0349844123f2ebffd3a03",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17008,
+      "text": "Number 44. What does the woman imply about the waived fee?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 3417543,
+      "endFrame48k": 3801543,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 3801543,
+      "endFrame48k": 4119472,
+      "pcmSha256": "4abfff10fb3e3817deff04f2fe893620c785bc13aa513e4c6e9793a4cfb76b2a",
+      "speechLeadFrames": 16964,
+      "speechTrailFrames": 16983,
+      "text": "Number 45. How should the man arrange the information for people who have not joined the queue?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 4119472,
+      "endFrame48k": 4503472,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 4503472,
+      "endFrame48k": 4822651,
+      "pcmSha256": "d728cd5769aba45845db772c755c5e1346007a93df810368b65e83238b33b814",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 38567,
+      "text": "Number 46. How should the man account for the cash refund in the plant-sale total?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 4822651,
+      "endFrame48k": 5206651,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5206651,
+      "endFrame48k": 5302651,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g044/media/audio/formal-groups/test-11/t11-ed2-g044.ogg",
+      "pcmSamples": 5302651,
+      "pcmSha256": "aa6570d0a785c103899b929cfdd30c7db7e70e789734e378025982eb91a2f2b0",
+      "decodedSamples": 5302651,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518536,
+      "bytes": 576781,
+      "sha256": "4ff31620dda330d37fdb2cf0e4ee068a738be6177015b9cbacfb948153259d89",
+      "averageKbps": 41.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g044/media/audio/practice-groups/test-11/t11-ed2-g044.ogg",
+      "pcmSamples": 3034703,
+      "pcmSha256": "5063c05f37ac8bbabd775aa96ddd829905c6419e285b23bfcda97fa089585f21",
+      "decodedSamples": 3034703,
+      "leadingQuietSamples": 104013,
+      "trailingQuietSamples": 141450,
+      "bytes": 409150,
+      "sha256": "e62daf6f826cb4654d6d47b304e2cfbe4442911bd709fec9503d86b61e795996",
+      "averageKbps": 51.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

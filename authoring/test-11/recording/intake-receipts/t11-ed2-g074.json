@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g074",
+  "questionNumbers": [
+    74,
+    75,
+    76
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-071-100.json",
+    "sha256": "a5c034cffc24d720b7844f6ee1626d8713247ec666ada0c2691e0c924c6d0651"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g074/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "bb555d74d42c8dba09ade663b55b484efe1c6f405a2e7cff87d39c38f164c9da",
+      "wavSha256": "b6b9ca290bf3b31696488af0f1bc153388d9eabe450c4f9fdf1f45a5f4f41009",
+      "pcmSha256": "d9ccde9621c285c58417b786ee3e0537562bc461adc5b6904c5b96d5cadb97ef",
+      "samples": 2849400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "343acfd3953df48f93ee7c2f3ad9b528f0de11ad5772481f5db6e1b48fae3936",
+      "wavSha256": "8a149da028fdce49cf30520760ec5579fabf14f114885381eab9078cb28bd4d3",
+      "pcmSha256": "92cadbdc080f56430b53994ffc4a6ddc13391a5bdbb8713e11aed0f32d1fb6c8",
+      "samples": 1348680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0fe47d6b8e2bdff5557ee9c6bc4d1b04e6fbf3b0a223a1715f08c3088f86d4c0",
+      "wavSha256": "6e0840cabdb7bd68dd7ef306a6eba956ad368de62b9a5640d6b2557400b72b27",
+      "pcmSha256": "619b20c434a2873065520b294a46c9b3d066db18f7e3892e3ca41be957a1893d",
+      "samples": 225600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      303920
+    ],
+    [
+      421157,
+      691288
+    ],
+    [
+      805957,
+      1348680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2945400,
+      "pcmSha256": "d9ccde9621c285c58417b786ee3e0537562bc461adc5b6904c5b96d5cadb97ef",
+      "speechLeadFrames": 9264,
+      "speechTrailFrames": 39850
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2945400,
+      "endFrame48k": 3041400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 321600,
+      "pcmSha256": "619b20c434a2873065520b294a46c9b3d066db18f7e3892e3ca41be957a1893d",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 74 through 76 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 321600,
+      "endFrame48k": 338400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 338400,
+      "endFrame48k": 3187800,
+      "pcmSha256": "d9ccde9621c285c58417b786ee3e0537562bc461adc5b6904c5b96d5cadb97ef",
+      "speechLeadFrames": 9264,
+      "speechTrailFrames": 39850
+    },
+    {
+      "phase": "question-stem",
+      "question": 74,
+      "startFrame48k": 3187800,
+      "endFrame48k": 3491720,
+      "pcmSha256": "80b322fac52899e4e6cad06e232bb31c8ac14c07af8e8d72c3a72af4780fc831",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17056,
+      "text": "Number 74. What do the two fern prints suggest about the first print’s blurred edges?"
+    },
+    {
+      "phase": "response",
+      "question": 74,
+      "startFrame48k": 3491720,
+      "endFrame48k": 3875720,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 75,
+      "startFrame48k": 3875720,
+      "endFrame48k": 4145851,
+      "pcmSha256": "18f62514d55af13de0a74bd95d713a0c8022142a03c7f5cfdb067d2fc88efc81",
+      "speechLeadFrames": 16983,
+      "speechTrailFrames": 17112,
+      "text": "Number 75. Why does the speaker consider the key print acceptable?"
+    },
+    {
+      "phase": "response",
+      "question": 75,
+      "startFrame48k": 4145851,
+      "endFrame48k": 4529851,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 76,
+      "startFrame48k": 4529851,
+      "endFrame48k": 5072574,
+      "pcmSha256": "4ada66cb0155d9cba35742771df0aebfdd80570cd34023bea2c4b4bf9eee88f7",
+      "speechLeadFrames": 16893,
+      "speechTrailFrames": 39331,
+      "text": "Number 76. A guest wants one print to show crisp fern leaves and a readable date formed by shadows. How should the guest prepare the objects?"
+    },
+    {
+      "phase": "response",
+      "question": 76,
+      "startFrame48k": 5072574,
+      "endFrame48k": 5456574,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5456574,
+      "endFrame48k": 5552574,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g074/media/audio/formal-groups/test-11/t11-ed2-g074.ogg",
+      "pcmSamples": 5552574,
+      "pcmSha256": "cf03d8e2b0856bd254dea752855a95fc24ca82dd682851074e88b07f8e27c03f",
+      "decodedSamples": 5552574,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518626,
+      "bytes": 651238,
+      "sha256": "e6fac0648470e74da5c3da663ab66a5b79cf699a838a5a34ebcdba1333341c81",
+      "averageKbps": 45.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g074/media/audio/practice-groups/test-11/t11-ed2-g074.ogg",
+      "pcmSamples": 3041400,
+      "pcmSha256": "b5dd6e58274087bab08c1c21d82ac6da047583953f451cc9d83b1c6317768d72",
+      "decodedSamples": 3041400,
+      "leadingQuietSamples": 105229,
+      "trailingQuietSamples": 134680,
+      "bytes": 440152,
+      "sha256": "7ad416645a46c72b2f0b5599c732629d438af42ae8937e0cd7297908902da70a",
+      "averageKbps": 55.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

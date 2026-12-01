@@ -1,0 +1,201 @@
+{
+  "testId": "test-11",
+  "edition": "t11-ed2",
+  "lockVersion": "t11-ed2-q-lock-v1",
+  "questionLockCommit": "a02e5123f2923961c787b26f69c71980a7469c06",
+  "groupId": "t11-ed2-g035",
+  "questionNumbers": [
+    35,
+    36,
+    37
+  ],
+  "manuscript": {
+    "file": "authoring/test-11/recording/manuscript-032-070.json",
+    "sha256": "1dc75fe082f26001a78fd10f179306275607f1854ed046b0cfc190ab91e61e27"
+  },
+  "lockedGroupSource": "authoring/test-11/groups/t11-ed2-g035/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Consecutive rows of one voice share a voice element; rows end with a 550 ms (Part 1/2) or 390 ms (Part 3/4) break; no break after the last row; xml:lang of the first row (dot's Speech Studio conventions, hash-verified for Test 10).",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "b34393c1eb696460aa95604697f1a04429662f51d38259e03be54235f95f7de0",
+      "wavSha256": "6939be7f41f3e50efe6ebc41448e9bbef95de45d36051d49c044a21d5da6f49c",
+      "pcmSha256": "d5c3dea3b76851ca810f1e3937e207925fff82be14e5ce00853bdeabb18c24b7",
+      "samples": 2033353,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "afd96e94c6ee15443e8ab04707854f1ec632c38d0b1afcf2bedc67856c5eb8ec",
+      "wavSha256": "b21f5be3a67b78f91b942c475012b5d4afef032d14c7c75e2b78f4372d6f208f",
+      "pcmSha256": "abfd0ee4c4e884883934b82d29bbfd6253f6a0303ee8bb972c254ad1c948076b",
+      "samples": 1102080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "df98e014ce5d47df3c5e5455ec5f014b066eaaa25867177ecf8e3e91e261f127",
+      "wavSha256": "8dba6e0da91dbcac7d592cb8940785a4d5111e873d531124bccf2548936c6b37",
+      "pcmSha256": "9de6927e5a3fb215d66ad1a7ffbc115a2297a9f2619c88a1fcf9499c11746058",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      250992
+    ],
+    [
+      367461,
+      643555
+    ],
+    [
+      760229,
+      1102080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2129353,
+      "pcmSha256": "d5c3dea3b76851ca810f1e3937e207925fff82be14e5ce00853bdeabb18c24b7",
+      "speechLeadFrames": 8803,
+      "speechTrailFrames": 39927
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2129353,
+      "endFrame48k": 2225353,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "9de6927e5a3fb215d66ad1a7ffbc115a2297a9f2619c88a1fcf9499c11746058",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 35 through 37 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2384953,
+      "pcmSha256": "d5c3dea3b76851ca810f1e3937e207925fff82be14e5ce00853bdeabb18c24b7",
+      "speechLeadFrames": 8803,
+      "speechTrailFrames": 39927
+    },
+    {
+      "phase": "question-stem",
+      "question": 35,
+      "startFrame48k": 2384953,
+      "endFrame48k": 2635945,
+      "pcmSha256": "6b60310ffbdf67140299a073014ef03f2df8046ac6ad37e0220ceb6dd4e29b5d",
+      "speechLeadFrames": 7052,
+      "speechTrailFrames": 17694,
+      "text": "Number 35. What advantage would a spoken command have for the man?"
+    },
+    {
+      "phase": "response",
+      "question": 35,
+      "startFrame48k": 2635945,
+      "endFrame48k": 3019945,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 36,
+      "startFrame48k": 3019945,
+      "endFrame48k": 3296039,
+      "pcmSha256": "0f41dd9b23feef8645abdbaa360f1fd5cf67acf0f07825556560f3bded98a0fe",
+      "speechLeadFrames": 17136,
+      "speechTrailFrames": 17227,
+      "text": "Number 36. Why does the woman suggest turning the sound down first?"
+    },
+    {
+      "phase": "response",
+      "question": 36,
+      "startFrame48k": 3296039,
+      "endFrame48k": 3680039,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 37,
+      "startFrame48k": 3680039,
+      "endFrame48k": 4021890,
+      "pcmSha256": "d72eb39e1205eddcb5b4c6a34cb9f1df44db3cea6fb675dd31e44c6644b21948",
+      "speechLeadFrames": 17053,
+      "speechTrailFrames": 38741,
+      "text": "Number 37. What does the man suggest by saying, “I think I’ll wait till you’re done, then”?"
+    },
+    {
+      "phase": "response",
+      "question": 37,
+      "startFrame48k": 4021890,
+      "endFrame48k": 4405890,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4405890,
+      "endFrame48k": 4501890,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-11/groups/t11-ed2-g035/media/audio/formal-groups/test-11/t11-ed2-g035.ogg",
+      "pcmSamples": 4501890,
+      "pcmSha256": "f10f41a58a061eeb1f4c840fe5feda303855f6405f12378a4ef8d65677912975",
+      "decodedSamples": 4501890,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518413,
+      "bytes": 459637,
+      "sha256": "c322b92f384e7257440c162af9f08dae9514540dc033d0af1a687a56dea6f2c8",
+      "averageKbps": 39.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-11/groups/t11-ed2-g035/media/audio/practice-groups/test-11/t11-ed2-g035.ogg",
+      "pcmSamples": 2225353,
+      "pcmSha256": "18b6b271a3f26d9043a68864b29758367a2383850a2987ce05118cd52293ab4d",
+      "decodedSamples": 2225353,
+      "leadingQuietSamples": 104779,
+      "trailingQuietSamples": 134777,
+      "bytes": 286980,
+      "sha256": "2b6db5f915980f84d4394784ae5faeb2c8cd21febf2bd18d7a80c84c070747fd",
+      "averageKbps": 49.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
