@@ -188,10 +188,19 @@ function stopAudio(){
 async function enterReading(){const s=state.active;if(!formal(s)||s.examPhase==='reading')return;stopAudio();const idx=s.questionIds.findIndex(id=>Q.get(id)?.part>=5);if(idx<0)return finishSession(true);s.examPhase='reading';s.index=idx;s.sectionDeadline=now()+75*60000;s.deadline=s.sectionDeadline;await persist();if(route==='quiz')render();notify('Listening is complete. Reading lasts 75 minutes. You cannot return to Listening.')}
 function questionCard(q,s){const selected=s.answers[q.id],hidden=q.part<=2;return '<article class="question-panel grouped-question" data-question-id="'+q.id+'"><div class="panel-head"><span>Part '+q.part+' · Q'+q.number+'</span><span class="tag">'+(selected?'Answered':'Unanswered')+'</span></div><div class="panel-body"><div class="question-top"><span class="question-number">Question '+(s.questionIds.indexOf(q.id)+1)+' of '+s.questionIds.length+'</span><button class="icon-button '+(state.stars[q.id]?'starred':'')+'" data-action="star" data-id="'+q.id+'" aria-label="Save question">'+icon('star')+'</button></div><h2 class="question-text">'+(q.part===2?'Listen to the question and three responses, then choose the best answer.':q.part===1?'Look at the picture, listen to four statements, and choose the best answer.':esc(q.prompt))+'</h2><div class="options" role="group" aria-label="Question '+q.number+' answer options">'+q.options.map(o=>'<button class="option '+(o.id===selected?'selected':'')+'" data-action="answer" data-question="'+q.id+'" data-option="'+o.id+'" aria-pressed="'+(o.id===selected)+'"><span class="option-letter">'+o.id+'</span><span class="option-text">'+(hidden?'Choose '+o.id:esc(o.text))+'</span></button>').join('')+'</div><p class="hint">'+(selected?'Selected '+selected+'. You can change this answer before leaving the page.':'Answers, translations, and explanations are hidden until submission.')+'</p>'+(!formal(s)?'<details class="note-box"><summary>My Notes</summary><textarea class="group-note" data-id="'+q.id+'" maxlength="20000" aria-label="Question '+q.number+' notes">'+esc(state.notes[q.id]||'')+'</textarea><div class="word-count" data-note-status="'+q.id+'">'+esc(noteStatusText(q.id))+'</div></details>':'')+'</div></article>'}
 
+function formalExampleImage(g,s){
+ const example=formalPlan(g,s)?.formalExample;
+ if(example&&safeMedia(example.image)&&example.image.startsWith('assets/')&&/\.(svg|png|jpe?g|webp)$/.test(example.image)){
+  const alt=typeof example.alt==='string'&&example.alt.trim()?example.alt.trim().slice(0,200):'Photograph for the unscored example';
+  return {src:example.image,alt};
+ }
+ return {src:'assets/scenes/formal-example.svg',alt:'Unscored example showing a lamp and mug on a desk'};
+}
+
 function formalStageCard(g,s){
  if(!listening(s)||s.audioEdition!==FORMAL_EDITION)return '';
- const stage=currentFormalStage(g,s);
- return '<div class="formal-stage" '+(stage?'':'hidden')+'><h3 role="status">'+esc(FORMAL_STAGE_TITLES[stage]||'')+'</h3><p class="formal-lead" '+(stage==='example'?'hidden':'')+'>'+esc(stage==='closing'?'The reading section will begin next.':'Listen to the directions before the questions begin.')+'</p><div class="formal-example" '+(stage==='example'?'':'hidden')+'><img class="scene-img" src="assets/scenes/formal-example.svg" alt="Unscored example showing a lamp and mug on a desk"></div></div>';
+ const stage=currentFormalStage(g,s),example=formalExampleImage(g,s);
+ return '<div class="formal-stage" '+(stage?'':'hidden')+'><h3 role="status">'+esc(FORMAL_STAGE_TITLES[stage]||'')+'</h3><p class="formal-lead" '+(stage==='example'?'hidden':'')+'>'+esc(stage==='closing'?'The reading section will begin next.':'Listen to the directions before the questions begin.')+'</p><div class="formal-example" '+(stage==='example'?'':'hidden')+'><img class="scene-img" src="'+esc(example.src)+'" alt="'+esc(example.alt)+'"></div></div>';
 }
 
 function quizPage(){
