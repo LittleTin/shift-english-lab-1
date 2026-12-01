@@ -1,0 +1,289 @@
+{
+  "edition": "test-13",
+  "status": "unlocked-candidate-no-tts",
+  "baseCommit": "2de446e",
+  "baseFile": "q086-094.json",
+  "sourceSha256": "fde392295fcbfa147adc5398a336b4c2b39e51c0b273749b2e7613305a8d8e61",
+  "affectedTurns": [
+    {
+      "turnOrdinal": 1,
+      "before": {
+        "speaker": "F",
+        "voice": "female",
+        "text": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. The western site closed at four for maintenance, while the eastern site closed at six. That means the two closing snapshots have different timestamps.",
+        "zh": "明天的儀表板用兩座倉庫昨天各自關門時的快照來比較。西倉為了維修四點就關了，東倉六點才關，所以兩份關門快照的時間戳不同。"
+      },
+      "after": {
+        "speaker": "F",
+        "voice": "female",
+        "text": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. The western site closed at four for maintenance, while the eastern site closed at six. That means the two closing snapshots have different timestamps. A copy made later is fine if it still shows the inventory as it stood when that site closed.",
+        "zh": "明天的儀表板用兩座倉庫昨天各自關門時的快照來比較。西倉為了維修四點就關了，東倉六點才關，所以兩份關門快照的時間戳不同。 較晚才製作的副本也可以用，只要仍反映該倉實際關門當下的庫存。"
+      },
+      "appendedOnly": true
+    },
+    {
+      "turnOrdinal": 3,
+      "before": {
+        "speaker": "F",
+        "voice": "female",
+        "text": "If the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting.",
+        "zh": "若西倉報表的小箱數較少，要記在備註，不要稱為短缺。儀表板顯示的是現有庫存，不是已承諾給客戶的數量。我們會另外開會審查承諾數量。"
+      },
+      "after": {
+        "speaker": "F",
+        "voice": "female",
+        "text": "If the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting. If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count.",
+        "zh": "若西倉報表的小箱數較少，要記在備註，不要稱為短缺。儀表板顯示的是現有庫存，不是已承諾給客戶的數量。我們會另外開會審查承諾數量。 如果某座倉庫的關門快照無法核實，請先把它的數字標成待確認，不要用較早的盤點估算。"
+      },
+      "appendedOnly": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "t13-g086",
+      "testId": "test-13",
+      "part": 4,
+      "topic": "business",
+      "title": "Using the right inventory snapshot",
+      "titleZh": "選用正確的庫存快照",
+      "passage": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. The western site closed at four for maintenance, while the eastern site closed at six. That means the two closing snapshots have different timestamps. A copy made later is fine if it still shows the inventory as it stood when that site closed.\nThe export called Final isn't necessarily the closing snapshot. At the western site we ran another export as a software test at five. Nothing moved during that test, but the test file includes a demo batch that doesn't exist in the warehouse. Choose by the actual closing times, not by whichever file was created last.\nIf the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting. If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count.",
+      "passageZh": "明天的儀表板用兩座倉庫昨天各自關門時的快照來比較。西倉為了維修四點就關了，東倉六點才關，所以兩份關門快照的時間戳不同。 較晚才製作的副本也可以用，只要仍反映該倉實際關門當下的庫存。\n檔名叫 Final 的匯出檔不一定是關門快照。西倉五點另匯出一份做軟體測試，當時沒有搬貨，但測試檔包含一批倉內並不存在的示範品。請依各自真正的關門時間選檔，不是看哪份最後建立。\n若西倉報表的小箱數較少，要記在備註，不要稱為短缺。儀表板顯示的是現有庫存，不是已承諾給客戶的數量。我們會另外開會審查承諾數量。 如果某座倉庫的關門快照無法核實，請先把它的數字標成待確認，不要用較早的盤點估算。",
+      "audioScript": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. The western site closed at four for maintenance, while the eastern site closed at six. That means the two closing snapshots have different timestamps. A copy made later is fine if it still shows the inventory as it stood when that site closed.\nThe export called Final isn't necessarily the closing snapshot. At the western site we ran another export as a software test at five. Nothing moved during that test, but the test file includes a demo batch that doesn't exist in the warehouse. Choose by the actual closing times, not by whichever file was created last.\nIf the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting. If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count.",
+      "turns": [
+        {
+          "speaker": "F",
+          "voice": "female",
+          "text": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. The western site closed at four for maintenance, while the eastern site closed at six. That means the two closing snapshots have different timestamps. A copy made later is fine if it still shows the inventory as it stood when that site closed.",
+          "zh": "明天的儀表板用兩座倉庫昨天各自關門時的快照來比較。西倉為了維修四點就關了，東倉六點才關，所以兩份關門快照的時間戳不同。 較晚才製作的副本也可以用，只要仍反映該倉實際關門當下的庫存。"
+        },
+        {
+          "speaker": "F",
+          "voice": "female",
+          "text": "The export called Final isn't necessarily the closing snapshot. At the western site we ran another export as a software test at five. Nothing moved during that test, but the test file includes a demo batch that doesn't exist in the warehouse. Choose by the actual closing times, not by whichever file was created last.",
+          "zh": "檔名叫 Final 的匯出檔不一定是關門快照。西倉五點另匯出一份做軟體測試，當時沒有搬貨，但測試檔包含一批倉內並不存在的示範品。請依各自真正的關門時間選檔，不是看哪份最後建立。"
+        },
+        {
+          "speaker": "F",
+          "voice": "female",
+          "text": "If the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting. If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count.",
+          "zh": "若西倉報表的小箱數較少，要記在備註，不要稱為短缺。儀表板顯示的是現有庫存，不是已承諾給客戶的數量。我們會另外開會審查承諾數量。 如果某座倉庫的關門快照無法核實，請先把它的數字標成待確認，不要用較早的盤點估算。"
+        }
+      ],
+      "audioSpeakers": [
+        {
+          "speaker": "F",
+          "role": "distribution analyst",
+          "locale": "en-PH"
+        }
+      ],
+      "spokenWords": 177,
+      "mediaStatus": "awaiting-owner-audio",
+      "tags": [
+        "workplace-context"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "t13-q086-1650-v2",
+      "number": 86,
+      "part": 4,
+      "groupId": "t13-g086",
+      "testId": "test-13",
+      "topic": "business",
+      "difficulty": "advanced",
+      "prompt": "The only verified copy of the west's closing snapshot was exported later that evening. The east file was exported at closing, but its figures come from a count taken before the site closed. What should the dashboard show?",
+      "promptZh": "西倉關門快照唯一經核實的副本，是當晚較晚才匯出的。東倉檔案在關門時匯出，但數字來自關門前的盤點。儀表板應怎麼顯示？",
+      "answer": "D",
+      "evidence": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. / A copy made later is fine if it still shows the inventory as it stood when that site closed. / Choose by the actual closing times, not by whichever file was created last. / If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use both exports because one was verified and the other was created at closing.",
+          "zh": "兩份匯出檔都用，因為一份已核實，另一份在關門時建立。",
+          "whyZh": "西倉可用；東倉匯出時間正確，但數值並非關門時的庫存。"
+        },
+        {
+          "id": "B",
+          "text": "Use only the east export because the west file was made too late.",
+          "zh": "只使用東倉檔案，因為西倉副本太晚匯出。",
+          "whyZh": "西倉較晚產生的副本仍保留正確關門庫存；東倉則是較早的數值。"
+        },
+        {
+          "id": "C",
+          "text": "Mark both sites as pending until files produced exactly at closing can be found.",
+          "zh": "把兩倉都標成待確認，找到正好在關門時產生的檔案才更新。",
+          "whyZh": "東倉要等正確數字，但西倉已有經核實的關門數值，毋須等待同時產生的檔案。"
+        },
+        {
+          "id": "D",
+          "text": "Use the verified west figures and mark the east figures as pending until the actual closing count is available.",
+          "zh": "使用經核實的西倉數值；東倉先標為待確認，等實際關門庫存出來再補。",
+          "whyZh": "關鍵是庫存對應哪個時點，不是匯出時刻。西倉有經核實的關門值，東倉只有較早盤點值，不能當關門數字。"
+        }
+      ],
+      "explanationZh": "關鍵是庫存對應哪個時點，不是匯出時刻。西倉有經核實的關門值，東倉只有較早盤點值，不能當關門數字。",
+      "revision": 2,
+      "vocabulary": [
+        {
+          "term": "as it stood",
+          "zh": "當時的實際狀況",
+          "note": "指資料代表的時間點，不是產生或匯出檔案的時間。"
+        },
+        {
+          "term": "pending",
+          "zh": "待確認的",
+          "note": "暫缺有效數據，不用其他時點的數字暫代。"
+        }
+      ],
+      "tags": [
+        "workplace-context"
+      ],
+      "evidenceSpans": [
+        {
+          "turnOrdinal": 1,
+          "startChar": 0,
+          "endChar": 105,
+          "exactQuote": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday."
+        },
+        {
+          "turnOrdinal": 1,
+          "startChar": 257,
+          "endChar": 349,
+          "exactQuote": "A copy made later is fine if it still shows the inventory as it stood when that site closed."
+        },
+        {
+          "turnOrdinal": 2,
+          "startChar": 243,
+          "endChar": 318,
+          "exactQuote": "Choose by the actual closing times, not by whichever file was created last."
+        },
+        {
+          "turnOrdinal": 3,
+          "startChar": 252,
+          "endChar": 377,
+          "exactQuote": "If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count."
+        }
+      ]
+    },
+    {
+      "id": "t13-q087",
+      "number": 87,
+      "part": 4,
+      "groupId": "t13-g086",
+      "testId": "test-13",
+      "topic": "business",
+      "difficulty": "intermediate",
+      "prompt": "Why is the western five o'clock export unsuitable?",
+      "promptZh": "為什麼西倉五點的匯出檔不適用？",
+      "answer": "B",
+      "evidence": "The export called Final isn't necessarily the closing snapshot. At the western site we ran another export as a software test at five. Nothing moved during that test, but the test file includes a demo batch that doesn't exist in the warehouse. Choose by the actual closing times, not by whichever file was created last.",
+      "options": [
+        {
+          "id": "A",
+          "text": "It excludes a real batch that moved at five.",
+          "zh": "它漏掉五點搬動的真實批次。",
+          "whyZh": "五點測試時未實際搬貨。"
+        },
+        {
+          "id": "B",
+          "text": "It contains a batch created only for a test.",
+          "zh": "它含有只為測試建立的批次。",
+          "whyZh": "這批並不實際存在，會影響數量。"
+        },
+        {
+          "id": "C",
+          "text": "It includes the promised quantities instead of stock on hand.",
+          "zh": "它包含承諾給客戶的數量，而非現有庫存。",
+          "whyZh": "五點檔的具體問題是示範批次，不是改成承諾量。"
+        },
+        {
+          "id": "D",
+          "text": "It could not be exported because the site was closed.",
+          "zh": "倉庫關門所以無法匯出。",
+          "whyZh": "測試匯出有成功產檔，只是不應使用。"
+        }
+      ],
+      "explanationZh": "這批並不實際存在，會影響數量。",
+      "revision": 1,
+      "vocabulary": [
+        {
+          "term": "demo batch",
+          "zh": "示範批次",
+          "note": "這批並不實際存在，會影響數量。"
+        }
+      ],
+      "tags": [
+        "workplace-context"
+      ]
+    },
+    {
+      "id": "t13-q088",
+      "number": 88,
+      "part": 4,
+      "groupId": "t13-g086",
+      "testId": "test-13",
+      "topic": "business",
+      "difficulty": "advanced",
+      "prompt": "How should a lower count of small boxes be described?",
+      "promptZh": "小箱數量較少時，應如何描述？",
+      "answer": "A",
+      "evidence": "If the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Note the count without concluding that orders cannot be filled.",
+          "zh": "記錄數量，不下訂單無法履約的結論。",
+          "whyZh": "現有量低不等於短缺，還沒對照履約承諾。"
+        },
+        {
+          "id": "B",
+          "text": "Publish it as a shortage and schedule a restock.",
+          "zh": "公告短缺並排入補貨。",
+          "whyZh": "講者明確不稱為短缺。"
+        },
+        {
+          "id": "C",
+          "text": "Remove the count until both warehouses close at the same time.",
+          "zh": "等兩倉同時關門才補上數量。",
+          "whyZh": "允許使用各自關門的不同時間。"
+        },
+        {
+          "id": "D",
+          "text": "Replace it with the number promised to customers.",
+          "zh": "改用承諾給客戶的數量。",
+          "whyZh": "承諾量要另行檢視，不能替代現有量。"
+        }
+      ],
+      "explanationZh": "現有量低不等於短缺，還沒對照履約承諾。",
+      "revision": 1,
+      "vocabulary": [
+        {
+          "term": "stock on hand",
+          "zh": "現有庫存",
+          "note": "現有量低不等於短缺，還沒對照履約承諾。"
+        }
+      ],
+      "tags": [
+        "workplace-context"
+      ]
+    }
+  ],
+  "stems": [
+    {
+      "n": 86,
+      "text": "The only verified copy of the west's closing snapshot was exported later that evening. The east file was exported at closing, but its figures come from a count taken before the site closed. What should the dashboard show?",
+      "textZh": "西倉關門快照唯一經核實的副本，是當晚較晚才匯出的。東倉檔案在關門時匯出，但數字來自關門前的盤點。儀表板應怎麼顯示？"
+    },
+    {
+      "n": 87,
+      "text": "Why is the western five o'clock export unsuitable?",
+      "textZh": "為什麼西倉五點的匯出檔不適用？"
+    },
+    {
+      "n": 88,
+      "text": "How should a lower count of small boxes be described?",
+      "textZh": "小箱數量較少時，應如何描述？"
+    }
+  ]
+}
