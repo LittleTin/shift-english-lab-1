@@ -36,7 +36,13 @@
             "replacementExactText": "At eleven, someone from Barton School will come in to sign its proof. If you need the folder, look under B, A, R, T, O, N. The school office has booked a three o’clock pickup. The bakery has already signed off on its carton, but its courier has moved pickup from two in the afternoon to ten thirty in the morning.",
             "historicalNormalizedSha256": "3e5f542288a518cc8a2b2e9d2d7c806d0f624cf1a94afd69422924392fb199f5"
           }
-        ]
+        ],
+        "spokenChartAdaptation": {
+          "scope": "Formal group cue, Q061 formal and displayed stem and named graphic only; shared speech, voices and sibling stems unchanged.",
+          "archivalSpoken": "Number 61. No one has signed Barton’s proof when the transfer labels are printed. There is still time to finish the job, and its pickup appointment has not changed. What should appear on dispatch’s list?",
+          "candidateSpoken": "Number 61. Look at the graphic. The sheet shows the order when the labels are printed, after the signing appointment was due to take place. What should dispatch put on the list for Barton School?",
+          "reasonZh": "保留逐字對話，把決定事實移到本題實際圖表，沒有冒稱以前找回一張圖。"
+        }
       },
       "turns": [
         {
@@ -96,14 +102,31 @@
         {
           "n": 61,
           "narrator": "en-US-AriaNeural",
-          "text": "No one has signed Barton’s proof when the transfer labels are printed. There is still time to finish the job, and its pickup appointment has not changed. What should appear on dispatch’s list?",
-          "archivalSpokenText": "Number 61. No one has signed Barton’s proof when the transfer labels are printed. There is still time to finish the job, and its pickup appointment has not changed. What should appear on dispatch’s list?"
+          "text": "Look at the graphic. The sheet shows the order when the labels are printed, after the signing appointment was due to take place. What should dispatch put on the list for Barton School?",
+          "archivalSpokenText": "Number 61. No one has signed Barton’s proof when the transfer labels are printed. There is still time to finish the job, and its pickup appointment has not changed. What should appear on dispatch’s list?",
+          "proposedFormalSpokenText": "Number 61. Look at the graphic. The sheet shows the order when the labels are printed, after the signing appointment was due to take place. What should dispatch put on the list for Barton School?"
         }
       ],
       "graphicRequirement": {
-        "required": false,
-        "reason": "No visual referred to or required: all decisive routing or playback constraints are spoken.",
-        "legacyGraphicStatus": "none inferred"
+        "required": true,
+        "question": 61,
+        "source": "new data chart backed by original scenario and matched scope"
+      },
+      "graphic": {
+        "path": "qa-checkpoints/test-12-independent-ed2/graphics/Q061/graphic.jpg",
+        "sourceSvg": "qa-checkpoints/test-12-independent-ed2/graphics/Q061/source.svg",
+        "sha256": "3ff1b70838b0084cf6044ea9b8d5725a335cc5f54feefa8a5d3f7d29f9d7ad87",
+        "sourceSvgSha256": "ad25501672213f7c094ad8900dd32c6b630386c236f178d25720902936ee7b5b",
+        "chartWidthPx": 960,
+        "neutralAlt": "Dispatch status at label printing",
+        "neutralAltZh": "列印調撥標籤時的出貨狀態",
+        "imageAlt": "Dispatch status at label printing. Order: Barton School; Proof: Not signed; Production / transfer: On schedule, Release pending; Pickup: No change.",
+        "imageAltZh": "列印調撥標籤時的出貨狀態。訂單：巴頓學校；校樣簽核：尚未簽核；製作／調撥：製作進度如期，尚待放行調撥；取件預約：預約未變。",
+        "questionNumber": 61
+      },
+      "formalGroupDirection": {
+        "en": "Questions 59 through 61 refer to the following conversation and graphic.",
+        "zh": "第 59 至 61 題請參考以下對話和圖表。"
       }
     },
     {
@@ -446,22 +469,22 @@
       "id": "t12-q061-v20261201",
       "testId": "test-12",
       "part": 3,
-      "revision": 1,
+      "revision": 2,
       "groupId": "t12-ed2-g059",
-      "prompt": "No one has signed Barton’s proof when the transfer labels are printed. There is still time to finish the job, and its pickup appointment has not changed. What should appear on dispatch’s list?",
-      "promptZh": "列印調撥標籤時，巴頓的校樣還沒有人簽核。工作仍來得及完成，取件預約也沒變。出貨清單上應該怎麼寫？",
+      "prompt": "Look at the graphic. The sheet shows the order when the labels are printed, after the signing appointment was due to take place. What should dispatch put on the list for Barton School?",
+      "promptZh": "請看圖表。表中是原訂簽核時間已過、列印調撥標籤時的訂單狀態。出貨部門應在清單上如何記錄巴頓學校的訂單？",
       "options": [
         {
           "id": "A",
-          "text": "List the posters as already sent to East so the pickup slot stays open.",
-          "zh": "列為海報已送往東區，以保留取件時段。",
-          "whyZh": "不能把尚未調撥的訂單寫成已送出；保留時段不需要虛報狀態。"
+          "text": "Keep the three o’clock East pickup on the list and mark the order as ready to transfer.",
+          "zh": "保留下午三點在東區的取件預約，並註記訂單已可調撥。",
+          "whyZh": "圖表顯示校樣尚未簽核、仍待放行調撥，不能把這筆訂單標成已可調撥。"
         },
         {
           "id": "B",
-          "text": "Change the pickup to South and take the order off the afternoon list.",
-          "zh": "改到南區取件，並從下午清單移除。",
-          "whyZh": "題幹明說取件預約未改，而且成品預約下午取件仍去東區。"
+          "text": "Keep the three o’clock pickup at South and flag the order as not yet ready to transfer.",
+          "zh": "保留下午三點在南區的取件預約，並註記訂單尚未備妥調撥。",
+          "whyZh": "標成暫不能調撥是對的，但對話說中午後的成品取件改在東區，不是南區；圖表則顯示取件預約未變。"
         },
         {
           "id": "C",
@@ -473,11 +496,11 @@
           "id": "D",
           "text": "Keep the three o’clock East pickup on the list and flag the order as not yet ready to transfer.",
           "zh": "保留下午三點在東區的取件預約，並註記訂單尚未備妥調撥。",
-          "whyZh": "尚未簽核不等於取消取件。保留下午東區預約，並按指示標明暫不能調撥。"
+          "whyZh": "圖表顯示簽核尚未完成、調撥尚待放行，且取件預約未變；對話說下午三點取件應在東區，也要求標示還不能調撥的訂單。"
         }
       ],
       "answer": "D",
-      "explanationZh": "尚未簽核不等於取消取件。保留下午東區預約，並按指示標明暫不能調撥。",
+      "explanationZh": "圖表顯示簽核尚未完成、調撥尚待放行，且取件預約未變；對話說下午三點取件應在東區，也要求標示還不能調撥的訂單。",
       "evidence": [
         "The windows at our South counter are being replaced. New poster orders can still go there, but anyone collecting a finished order after noon has to use East. Before noon, pickups stay at South.",
         "I can move the finished tubes to East, but not the flat proof sheets. Those have to stay in the viewing rack at South until a customer signs one. Should I change every collection message now?",
@@ -523,7 +546,27 @@
           "note": "不是已調撥但遲到，而是該筆訂單暫未達可調撥的狀態。"
         }
       ],
-      "difficulty": "advanced"
+      "difficulty": "advanced",
+      "graphicRequired": true,
+      "graphicOwner": "t12-q061-v20261201",
+      "graphicEvidence": {
+        "title": "Dispatch status at label printing",
+        "header": [
+          "Order",
+          "Proof",
+          "Production / transfer",
+          "Pickup"
+        ],
+        "rows": [
+          [
+            "Barton School",
+            "Not signed",
+            "On schedule\nRelease pending",
+            "No change"
+          ]
+        ],
+        "source": "Independent edition. Re-depicts stated hypothetical facts without claiming an archived image."
+      }
     },
     {
       "number": 62,

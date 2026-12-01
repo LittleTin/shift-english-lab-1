@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "edition": "t12-ed2",
+  "status": "prelock-formal-manuscript-candidate-no-audio",
+  "formalVoice": {
+    "locale": "en-US",
+    "voice": "en-US-AriaNeural"
+  },
+  "directions": [
+    {
+      "phase": "opening",
+      "group": 1,
+      "en": "You are about to begin the listening section. It contains one hundred questions divided into four parts. Each group is played once. Follow the instructions for each part and choose one answer for every question.",
+      "zh": "即將開始聽力測驗，共四部分、一百題。每題組播放一次。請依各部分說明作答，每題選一個答案。"
+    },
+    {
+      "phase": "part1",
+      "group": 1,
+      "en": "Part One. Look at each photograph and listen to four statements. Choose the statement that best describes what you can see. You will see only the answer letters. First, listen to an unscored example.",
+      "zh": "第一部分。請看照片並聽四句敘述，選出最符合畫面的一句。畫面只顯示選項字母。先聽一題不計分示範。"
+    },
+    {
+      "phase": "part2",
+      "group": 7,
+      "en": "Part Two. Listen to a question or statement and three possible replies. Choose the best reply. The replies will not be shown on the screen.",
+      "zh": "第二部分。請聽一個問句或陳述及三個回應，選出最適合的回應。畫面不顯示回應文字。"
+    },
+    {
+      "phase": "part3",
+      "group": 32,
+      "en": "Part Three. Listen to each conversation and answer the three questions about it. When a question refers to a graphic, use the information on the screen together with the conversation.",
+      "zh": "第三部分。請聽每組對話，並回答相關的三題。若題目提到圖表，請綜合畫面與對話的資訊。"
+    },
+    {
+      "phase": "part4",
+      "group": 71,
+      "en": "Part Four. Listen to each talk and answer the three questions about it. For questions that refer to a graphic, use both the talk and the graphic.",
+      "zh": "第四部分。請聽每段短講，回答相關的三題。若題目提到圖表，請將短講和圖表一起使用。"
+    },
+    {
+      "phase": "closing-after-Q100-response",
+      "group": 98,
+      "en": "This is the end of the listening section. Please continue to the reading section.",
+      "zh": "聽力測驗到此結束，請繼續閱讀部分。"
+    }
+  ],
+  "example": {
+    "asset": "qa-checkpoints/test-12-independent-ed2/formal-example/example.jpg",
+    "sha256": "59f827293df74f5ba22cf53bda4d4d82b90adde7b5da660df9a6b72c0f98226a",
+    "git": "4241755c279ef902bde531d91c74c8b76525b1df",
+    "dimensions": [
+      960,
+      720
+    ],
+    "neutralAlt": "A white bowl on a kitchen counter.",
+    "sequence": [
+      "show-unscored-example",
+      "statements-A-D",
+      "unscored-wait-4s",
+      "example-feedback",
+      "hide-unscored-example"
+    ],
+    "answer": "D",
+    "independentWidth": 390,
+    "candidateChoices": [
+      [
+        "A",
+        "The white bowl is empty.",
+        "白碗是空的。"
+      ],
+      [
+        "B",
+        "Someone is cutting an apple.",
+        "有人正在切蘋果。"
+      ],
+      [
+        "C",
+        "Two apples are on separate plates.",
+        "兩顆蘋果分別放在兩個盤子上。"
+      ],
+      [
+        "D",
+        "There are two apples in a white bowl.",
+        "一個白碗裡有兩顆蘋果。"
+      ]
+    ],
+    "feedbackEn": "D is the best answer. There are two apples in the same white bowl.",
+    "feedbackZh": "本示範的最佳答案是 D。兩顆蘋果放在同一個白碗裡。"
+  },
+  "nominalFrames48k": {
+    "fileLeadAndTailEach": 96000,
+    "standardInterLine": 16800,
+    "scoredQ001To099": 384000,
+    "scoredQ100": 480000,
+    "exampleOnly": 192000
+  }
+}
