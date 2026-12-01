@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g092",
+  "questionNumbers": [
+    92,
+    93,
+    94
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-071-100.json",
+    "sha256": "b736ba23389d783cac5b787d9f8ea77368bf6fd9117b46b541a718379776ce3e"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g092/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "16a6f89671f85914ac637795ccc06a57ddc303e282d1e235d571b743d93f8220",
+      "wavSha256": "2542275a500fb68be632da14d90fbc574de722d4b8fe7e2630e16c265e1aba8f",
+      "pcmSha256": "fc343fc322e27d1a920d530dfb761ccf1fa298ca0417a7c9f73bd7c8bf2ee06a",
+      "samples": 2689800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "7bb5d29abb955c017813e08f9ba815c0acc6e7b14d36907e5498a6662a7d5bb1",
+      "wavSha256": "2645fb5155785293bf5d77d5aebe07844339cbebdc0e1cf98143808a45b8ae83",
+      "pcmSha256": "2bc25134bbb0ea6ab21e7742b0ee0146a0aa8a47f6a4fd253d70232229c654e3",
+      "samples": 1972680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+      "wavSha256": "a2d661868ef305291241444012a3a1e109e1a993e5008bc7a65f86a85480d345",
+      "pcmSha256": "fc58f9c5aac2210fcec36c031968f4009c05da3267db5ff3f184ac34d0d4630c",
+      "samples": 217200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      630983
+    ],
+    [
+      747252,
+      1316587
+    ],
+    [
+      1433408,
+      1972680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2785800,
+      "pcmSha256": "fc343fc322e27d1a920d530dfb761ccf1fa298ca0417a7c9f73bd7c8bf2ee06a",
+      "speechLeadFrames": 7323,
+      "speechTrailFrames": 38285
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2785800,
+      "endFrame48k": 2881800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 313200,
+      "pcmSha256": "fc58f9c5aac2210fcec36c031968f4009c05da3267db5ff3f184ac34d0d4630c",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 92 through 94 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 313200,
+      "endFrame48k": 330000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 330000,
+      "endFrame48k": 3019800,
+      "pcmSha256": "fc343fc322e27d1a920d530dfb761ccf1fa298ca0417a7c9f73bd7c8bf2ee06a",
+      "speechLeadFrames": 7323,
+      "speechTrailFrames": 38285
+    },
+    {
+      "phase": "question-stem",
+      "question": 92,
+      "startFrame48k": 3019800,
+      "endFrame48k": 3650783,
+      "pcmSha256": "bb8f1039d9ac13df7b5b4093d0b334eb492d7b1701c66d7b935bbbc436e024fe",
+      "speechLeadFrames": 6622,
+      "speechTrailFrames": 18112,
+      "text": "Number 92. Nina opens and runs the shop; Jon takes over from her for the last hour and closes. Jon qualifies for overtime. How should this arrangement be recorded?"
+    },
+    {
+      "phase": "response",
+      "question": 92,
+      "startFrame48k": 3650783,
+      "endFrame48k": 4034783,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 93,
+      "startFrame48k": 4034783,
+      "endFrame48k": 4604118,
+      "pcmSha256": "57fdca0f7bbf47b90579d667ea006dc9ad545e96d169918695f17ab93b49fe11",
+      "speechLeadFrames": 17016,
+      "speechTrailFrames": 16985,
+      "text": "Number 93. A worker covered a lead’s entire shift on Tuesday. The lead cannot sign until Monday. What should the team do with this Friday’s time sheet?"
+    },
+    {
+      "phase": "response",
+      "question": 93,
+      "startFrame48k": 4604118,
+      "endFrame48k": 4988118,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 94,
+      "startFrame48k": 4988118,
+      "endFrame48k": 5527390,
+      "pcmSha256": "fd2fd87293f9449996bb3b235fa04978fe7ea2da223aa35a5bc484395c1917bb",
+      "speechLeadFrames": 16952,
+      "speechTrailFrames": 38579,
+      "text": "Number 94. Maya told the team lead she can no longer open on Wednesday, but the draft on the wall still has her name. What should the team lead do?"
+    },
+    {
+      "phase": "response",
+      "question": 94,
+      "startFrame48k": 5527390,
+      "endFrame48k": 5911390,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5911390,
+      "endFrame48k": 6007390,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g092/media/audio/formal-groups/test-15/t15-g092.ogg",
+      "pcmSamples": 6007390,
+      "pcmSha256": "e505d632cc5931ebeccd62fd6ebaace3946a6cb9c8d4ee556b32651c7e54133c",
+      "decodedSamples": 6007390,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518539,
+      "bytes": 691473,
+      "sha256": "28e5c234f7c17169fcdcfcb8dd9c28621cc89133fcdc936727d1a5d741ac556f",
+      "averageKbps": 44.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g092/media/audio/practice-groups/test-15/t15-g092.ogg",
+      "pcmSamples": 2881800,
+      "pcmSha256": "b15a1c237dab9099b78068e4fde06721b9353afba0970d9eef0560e220ab27aa",
+      "decodedSamples": 2881800,
+      "leadingQuietSamples": 103323,
+      "trailingQuietSamples": 134014,
+      "bytes": 396584,
+      "sha256": "ab30e8714384c9f6aa803a8ad79e1c97252f142197e093731db452cec36ab82a",
+      "averageKbps": 52.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

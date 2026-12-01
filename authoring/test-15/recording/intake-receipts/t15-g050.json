@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g050",
+  "questionNumbers": [
+    50,
+    51,
+    52
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g050/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "ed08f344fa757e3fff647bf983f0dda079a8ad0d367f47cb97c083fecdb168fc",
+      "wavSha256": "03bca09ecc4e1e004f3940f8bf8a79cf50d9e5c5db02cb8b06d88aba9bc1d6ae",
+      "pcmSha256": "78f34af7662c9ff0044a329e8c02beba06021e3c2ef856d898e270b68033f9e1",
+      "samples": 2786400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3139b8019bfffae6d9ef05ab55d689018de991f7546d466ae59d6d51f10162bc",
+      "wavSha256": "a742d561b0f44f5a22858582b529b74b976a6c588393d3c3fe600243964aa67c",
+      "pcmSha256": "a2f69974953b82d3bf1af59fe40aa5d9d64fca86fb0cd87c0ff5ff44da2167da",
+      "samples": 1116480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6030a48956007a4230824787f8bede294de99e31311056d38e8adbcf10173df8",
+      "wavSha256": "471be8703fbf48bc8dbc2e974ecbc45d0d5f677550f6801fec4d89ba67477939",
+      "pcmSha256": "a6facc8229acc065485b345a2da4b72b334cf0b527492bef0bb1906e837e3197",
+      "samples": 222600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      293856
+    ],
+    [
+      410234,
+      711268
+    ],
+    [
+      827496,
+      1116480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2882400,
+      "pcmSha256": "78f34af7662c9ff0044a329e8c02beba06021e3c2ef856d898e270b68033f9e1",
+      "speechLeadFrames": 9255,
+      "speechTrailFrames": 41089
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2882400,
+      "endFrame48k": 2978400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318600,
+      "pcmSha256": "a6facc8229acc065485b345a2da4b72b334cf0b527492bef0bb1906e837e3197",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39329,
+      "text": "Questions 50 through 52 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318600,
+      "endFrame48k": 335400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 335400,
+      "endFrame48k": 3121800,
+      "pcmSha256": "78f34af7662c9ff0044a329e8c02beba06021e3c2ef856d898e270b68033f9e1",
+      "speechLeadFrames": 9255,
+      "speechTrailFrames": 41089
+    },
+    {
+      "phase": "question-stem",
+      "question": 50,
+      "startFrame48k": 3121800,
+      "endFrame48k": 3415656,
+      "pcmSha256": "208bdb4d8424033b2fc4d4cfe38345d0ebacd72c00987642f5213f321aa7a76d",
+      "speechLeadFrames": 6814,
+      "speechTrailFrames": 17122,
+      "text": "Number 50. Which Tuesday plan makes use of the visit without disrupting the white order?"
+    },
+    {
+      "phase": "response",
+      "question": 50,
+      "startFrame48k": 3415656,
+      "endFrame48k": 3799656,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 51,
+      "startFrame48k": 3799656,
+      "endFrame48k": 4100690,
+      "pcmSha256": "47993a2705f111ec19c9d596803274c0b595673b7a348b795d5dc8866d72e0be",
+      "speechLeadFrames": 15871,
+      "speechTrailFrames": 17217,
+      "text": "Number 51. What is the man most likely doing when he draws attention to the bends?"
+    },
+    {
+      "phase": "response",
+      "question": 51,
+      "startFrame48k": 4100690,
+      "endFrame48k": 4484690,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 52,
+      "startFrame48k": 4484690,
+      "endFrame48k": 4773674,
+      "pcmSha256": "5a96dfdc9e27758dc01127d48397f9d82bda303c702f80eebe96dc9958a76553",
+      "speechLeadFrames": 16822,
+      "speechTrailFrames": 38708,
+      "text": "Number 52. Why does the woman plan to speak to Celia this afternoon?"
+    },
+    {
+      "phase": "response",
+      "question": 52,
+      "startFrame48k": 4773674,
+      "endFrame48k": 5157674,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5157674,
+      "endFrame48k": 5253674,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g050/media/audio/formal-groups/test-15/t15-g050.ogg",
+      "pcmSamples": 5253674,
+      "pcmSha256": "078a266e3573b7722fe1c2a8292d3ca5024b8f29541dfec7c0572b55c09c3ad9",
+      "decodedSamples": 5253674,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518538,
+      "bytes": 618637,
+      "sha256": "c9e39f0f85c04998ee3532a58f81e68416e3ba48c9599dcfd7e160bbc0dd03c7",
+      "averageKbps": 45.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g050/media/audio/practice-groups/test-15/t15-g050.ogg",
+      "pcmSamples": 2978400,
+      "pcmSha256": "8e02c3d9afc303c9026cc080d579fdf693361096c5da5149a11450322e6ca2b5",
+      "decodedSamples": 2978400,
+      "leadingQuietSamples": 105217,
+      "trailingQuietSamples": 136170,
+      "bytes": 447453,
+      "sha256": "fc5795b185e3b7bddfe9b78efe490439a458c3057fa471d1cdbbc46b74da6905",
+      "averageKbps": 57.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

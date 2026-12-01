@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "a43ccfbd5cec666cc8005c16fee5b14af57a821f866d003b8e4872842c62e3bf",
+      "wavSha256": "21ad6c4c66fb394173bb1f76abde45ea6e405203076a4eb43878e69eecc44c36",
+      "pcmSha256": "a3e8cf9387f5ff9e7c11c1c3e31db2ffc91870540734b3068bba2f9b25bdf733",
+      "samples": 3499200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "5dfc7b82d4c4b1c066949287fbd1c4d9a0dc05bdf0a78503dec1b648a71a94e4",
+      "wavSha256": "52d588198799b2688bb050e9e9e2dec9b06ab7e81e0fbe5835687fed3c65d143",
+      "pcmSha256": "afe4c4a12670ebfdf5b4435b5c01b9e79f647076ae8c55b38c8ef9de55f14a2a",
+      "samples": 2176080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "9009af80f4f1cae158d69c503932fa1de60012391b08711c366720b29eb7d8d9",
+      "pcmSha256": "495d52bd78956e536a958ae7222b9e26917b10ac910c21b03151bf7ba87c7cd6",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      376895
+    ],
+    [
+      493602,
+      1312902
+    ],
+    [
+      1429201,
+      2176080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3595200,
+      "pcmSha256": "a3e8cf9387f5ff9e7c11c1c3e31db2ffc91870540734b3068bba2f9b25bdf733",
+      "speechLeadFrames": 7347,
+      "speechTrailFrames": 40509
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3595200,
+      "endFrame48k": 3691200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "495d52bd78956e536a958ae7222b9e26917b10ac910c21b03151bf7ba87c7cd6",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 3852000,
+      "pcmSha256": "a3e8cf9387f5ff9e7c11c1c3e31db2ffc91870540734b3068bba2f9b25bdf733",
+      "speechLeadFrames": 7347,
+      "speechTrailFrames": 40509
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 3852000,
+      "endFrame48k": 4228895,
+      "pcmSha256": "48fcaf4c276c0db32e2807deb11ab51ff54eea11aae264d79b43956cb01f53e8",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17091,
+      "text": "Number 62. If the chair keeps all questions in a single block, which arrangement meets the stated requirements?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 4228895,
+      "endFrame48k": 4612895,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 4612895,
+      "endFrame48k": 5432195,
+      "pcmSha256": "d7630e403a0acc669eb8c461dc5afc64eb98f07549342ac60be42f631b6284bf",
+      "speechLeadFrames": 16897,
+      "speechTrailFrames": 17162,
+      "text": "Number 63. An attendee has arranged for a car to pick her up outside the building at 2:18 that afternoon. She asks for a calendar entry with only the information she can still use. Which entry can the assistant prepare from the previous agenda?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 5432195,
+      "endFrame48k": 5816195,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 5816195,
+      "endFrame48k": 6563074,
+      "pcmSha256": "d0ade4a3755c60c2e5489e79bb30a66cac96ff33cb481677e2f937db49c62144",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 38568,
+      "text": "Number 64. At eleven fifty, the client confirms that the later booking is acceptable and says a listening receiver is essential. The assistant will be in meetings between noon and two. What should the assistant do now?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 6563074,
+      "endFrame48k": 6947074,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6947074,
+      "endFrame48k": 7043074,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g062/media/audio/formal-groups/test-15/t15-g062.ogg",
+      "pcmSamples": 7043074,
+      "pcmSha256": "6327d92e20f3ffaae17ee33e7123992cdc786db49a65715b9014a0758e1df05b",
+      "decodedSamples": 7043074,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518451,
+      "bytes": 873748,
+      "sha256": "c0afd4dc510fbb0ceb29303f439aaf700a35e02bf1eb558ed99ee006604523ac",
+      "averageKbps": 47.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g062/media/audio/practice-groups/test-15/t15-g062.ogg",
+      "pcmSamples": 3691200,
+      "pcmSha256": "5176393830c85329325b0ab7c85f5a6bc9b41024d988c481160f8fdb7d56fd7f",
+      "decodedSamples": 3691200,
+      "leadingQuietSamples": 103239,
+      "trailingQuietSamples": 135116,
+      "bytes": 542043,
+      "sha256": "12198b9da3a065bf1de37e976b870e085d60005ae9b9fcb3189963e19e671536",
+      "averageKbps": 56.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

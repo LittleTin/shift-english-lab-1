@@ -1,0 +1,144 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g013",
+  "questionNumbers": [
+    13
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-001-031.json",
+    "sha256": "95cb1225ce824acf4189c73ae64cc4776479f7e34c98759e996ae174352640af"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g013/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "690a52a3eda5d4174be98e3b3d703dad68332a284f4d334da3799396cd5cd0b8",
+      "wavSha256": "032442c3a9cf2b7ed6507c4a87a0bf02161aa8208dda98440c15fc93b6409ee9",
+      "pcmSha256": "fc72aeb954e046398ea66e70ea032f1668e6f6bc23e6401292a30b701e464c05",
+      "samples": 1453200,
+      "attempt": 1
+    },
+    "question-number": {
+      "ssmlSha256": "a952a8b3d1e2805d347c6748ba865deb5cc82a6f8f575ad377341183c4a1f82f",
+      "wavSha256": "f0b4552a9d50e2161feff289f01141a0793553a38523a68bff784d62dbf73544",
+      "pcmSha256": "76e942ae751edddeb38a2a85c065baee8f78fa7e5955c76b3f141dd32f5843cb",
+      "samples": 102000,
+      "attempt": 1
+    }
+  },
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 1549200,
+      "pcmSha256": "fc72aeb954e046398ea66e70ea032f1668e6f6bc23e6401292a30b701e464c05",
+      "speechLeadFrames": 8215,
+      "speechTrailFrames": 38701
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 1549200,
+      "endFrame48k": 1645200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "question-number",
+      "question": 13,
+      "startFrame48k": 96000,
+      "endFrame48k": 198000,
+      "pcmSha256": "76e942ae751edddeb38a2a85c065baee8f78fa7e5955c76b3f141dd32f5843cb",
+      "speechLeadFrames": 6793,
+      "speechTrailFrames": 38710,
+      "text": "Number 13."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 198000,
+      "endFrame48k": 214800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 214800,
+      "endFrame48k": 1668000,
+      "pcmSha256": "fc72aeb954e046398ea66e70ea032f1668e6f6bc23e6401292a30b701e464c05",
+      "speechLeadFrames": 8215,
+      "speechTrailFrames": 38701
+    },
+    {
+      "phase": "response",
+      "question": 13,
+      "startFrame48k": 1668000,
+      "endFrame48k": 2052000,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2052000,
+      "endFrame48k": 2148000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/questions/Q013/media/audio/formal-groups/test-15/t15-g013.ogg",
+      "pcmSamples": 2148000,
+      "pcmSha256": "8e1066113ef8f06f8e1e59380e12402b7bbddf0c3907f3eb979c0cf4aef5a907",
+      "decodedSamples": 2148000,
+      "leadingQuietSamples": 102620,
+      "trailingQuietSamples": 518529,
+      "bytes": 221526,
+      "sha256": "97795b86575f2d99e2aff4ad8ed62fa0e87b81087566ec3a0d298455c7574848",
+      "averageKbps": 39.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/questions/Q013/media/audio/practice-groups/test-15/t15-g013.ogg",
+      "pcmSamples": 1645200,
+      "pcmSha256": "a5b52ed19e3d58b66be752122b85716a56e3223ac30326ea9ba399ab72dd62c6",
+      "decodedSamples": 1645200,
+      "leadingQuietSamples": 103994,
+      "trailingQuietSamples": 134528,
+      "bytes": 205530,
+      "sha256": "afbb0e03d4be31c6d2421dcf79f47d59672bf8f2640ba48c0c05270863f1d9c3",
+      "averageKbps": 48.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "^([ABC])\\.(?= )",
+        "<say-as interpret-as=\"characters\">\\1</say-as>."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g059",
+  "questionNumbers": [
+    59,
+    60,
+    61
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g059/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "e915be3a08cbd58af549ebfd17e5b9199dbb0dd37de3d6a28cf82d9dc6a4b6af",
+      "wavSha256": "d1461ad1043bd3121eda97922735c82842f605ee23c7ef5770639855dfdf2d14",
+      "pcmSha256": "c02f5e14ca8935377a642ac40807f9db53a4ceab230c18764e413efba4000aa4",
+      "samples": 2310771,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "26f34d3460c483208f93195d6d7968b67ad58fe00d1f160972c3dae0f4f3fc9b",
+      "wavSha256": "4197d5ab4e5be03c5ba8e59907141fc13f5f25b6e69dccd492368ea2d319d6ee",
+      "pcmSha256": "232e6c5749994e72ee35651f4a60e1c8cc649bb362175e88a08c3cea3893eb87",
+      "samples": 2002680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "88c1dfe16d1217d33a85b5aedc020b66f7226a28c5806a2c3a83ae1abaef1adb",
+      "wavSha256": "983c448929b1d28598edf8c8632e4bd8ab3baad73ea775dcf435eb967f207b66",
+      "pcmSha256": "6c215339a4979c762b8cc6cab1d9bc66029619990388c730af749dd6f739eba9",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      455212
+    ],
+    [
+      571460,
+      1121071
+    ],
+    [
+      1237802,
+      2002680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2406771,
+      "pcmSha256": "c02f5e14ca8935377a642ac40807f9db53a4ceab230c18764e413efba4000aa4",
+      "speechLeadFrames": 10322,
+      "speechTrailFrames": 16326
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2406771,
+      "endFrame48k": 2502771,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "6c215339a4979c762b8cc6cab1d9bc66029619990388c730af749dd6f739eba9",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38844,
+      "text": "Questions 59 through 61 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2662371,
+      "pcmSha256": "c02f5e14ca8935377a642ac40807f9db53a4ceab230c18764e413efba4000aa4",
+      "speechLeadFrames": 10322,
+      "speechTrailFrames": 16326
+    },
+    {
+      "phase": "question-stem",
+      "question": 59,
+      "startFrame48k": 2662371,
+      "endFrame48k": 3117583,
+      "pcmSha256": "4a1a5dcccd5fd1676cb9fda2aa51d25967dd13b21eb8d181be78f347594002c4",
+      "speechLeadFrames": 7049,
+      "speechTrailFrames": 17195,
+      "text": "Number 59. If they try a metal pattern with shallower raised lines, which method best preserves both the image and the finished card’s stiffness?"
+    },
+    {
+      "phase": "response",
+      "question": 59,
+      "startFrame48k": 3117583,
+      "endFrame48k": 3501583,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 60,
+      "startFrame48k": 3501583,
+      "endFrame48k": 4051194,
+      "pcmSha256": "2a5e60f1d875739db757b64494de89ff7766b8a7171372ca2491e3e1bcac8462",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 17576,
+      "text": "Number 60. Someone suggests clamping down the sheet before they repeat the original attempt with no other changes. Why is that unlikely to prevent the dark patch?"
+    },
+    {
+      "phase": "response",
+      "question": 60,
+      "startFrame48k": 4051194,
+      "endFrame48k": 4435194,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 61,
+      "startFrame48k": 4435194,
+      "endFrame48k": 5200072,
+      "pcmSha256": "0ed0113b5ea2aecfa73ef7b5d64817fb2fa36c6523cd5d437a1d68a803afc137",
+      "speechLeadFrames": 17058,
+      "speechTrailFrames": 39645,
+      "text": "Number 61. The family has lifted the finished rubbing, but someone else is using the finishing table. They have a clean, stiff clipboard in their bag. How can they finish right away without going against the attendant’s advice?"
+    },
+    {
+      "phase": "response",
+      "question": 61,
+      "startFrame48k": 5200072,
+      "endFrame48k": 5584072,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5584072,
+      "endFrame48k": 5680072,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g059/media/audio/formal-groups/test-15/t15-g059.ogg",
+      "pcmSamples": 5680072,
+      "pcmSha256": "c223c287e2f47572e354b3d8d9fae68135740a8f1db22531862553ed93990542",
+      "decodedSamples": 5680072,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518805,
+      "bytes": 661521,
+      "sha256": "79cccfd7948162ebf448cd08a3ffbff31c1a9a7fb6a97816b4bf04d77311a0ac",
+      "averageKbps": 44.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g059/media/audio/practice-groups/test-15/t15-g059.ogg",
+      "pcmSamples": 2502771,
+      "pcmSha256": "0eb92770230b1f2f6d65c7c64b40da2bc8ac0db1583a4ac0ad5a43b604e6b5e5",
+      "decodedSamples": 2502771,
+      "leadingQuietSamples": 106296,
+      "trailingQuietSamples": 110993,
+      "bytes": 347048,
+      "sha256": "e6247341779ec25d43e3fd5fc3fedcab80cd419875598d064cd3604c3b830e97",
+      "averageKbps": 53.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

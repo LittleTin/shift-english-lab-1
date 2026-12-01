@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g074",
+  "questionNumbers": [
+    74,
+    75,
+    76
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-071-100.json",
+    "sha256": "b736ba23389d783cac5b787d9f8ea77368bf6fd9117b46b541a718379776ce3e"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g074/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "75a6630386c4b4ade317701e6cca84a18ea8e6ef6cabbc7c4ed1a7fb4222cfce",
+      "wavSha256": "703128d27505456ac59b4d37cfe222152ef2e5968141eae641025fcf2b9fc99a",
+      "pcmSha256": "b3ed45d27911ae578561982171c0ceaf60dc6f8a8bf5a9d8b76091cbe5d51c6a",
+      "samples": 2500800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "2985b3d331bbbbb35d8fa89a98916219246e73986a55375bc69facb01e786875",
+      "wavSha256": "c584c8f49598fb2ca4525ad5bfde668f46a435f1b94d16f6bbb6ce04db7b53cb",
+      "pcmSha256": "a4d93d7784365fb5ab43f07f08e910dea59eba6e8ead50205e32d2aa09c95a3b",
+      "samples": 1264080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0fe47d6b8e2bdff5557ee9c6bc4d1b04e6fbf3b0a223a1715f08c3088f86d4c0",
+      "wavSha256": "639d760d3315ced6b48c0cc7acfa7db1162135761549f6b01f5aa78fd299f364",
+      "pcmSha256": "e55f1b01a66d88f58d440b9aff5b0a5615306cfc99876e2243ffd80f8066f5c5",
+      "samples": 225600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      355057
+    ],
+    [
+      471362,
+      852197
+    ],
+    [
+      968300,
+      1264080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2596800,
+      "pcmSha256": "b3ed45d27911ae578561982171c0ceaf60dc6f8a8bf5a9d8b76091cbe5d51c6a",
+      "speechLeadFrames": 7134,
+      "speechTrailFrames": 16319
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2596800,
+      "endFrame48k": 2692800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 321600,
+      "pcmSha256": "e55f1b01a66d88f58d440b9aff5b0a5615306cfc99876e2243ffd80f8066f5c5",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 74 through 76 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 321600,
+      "endFrame48k": 338400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 338400,
+      "endFrame48k": 2839200,
+      "pcmSha256": "b3ed45d27911ae578561982171c0ceaf60dc6f8a8bf5a9d8b76091cbe5d51c6a",
+      "speechLeadFrames": 7134,
+      "speechTrailFrames": 16319
+    },
+    {
+      "phase": "question-stem",
+      "question": 74,
+      "startFrame48k": 2839200,
+      "endFrame48k": 3194257,
+      "pcmSha256": "00dcc5d9639af276c39d00e1fecaf0b7e67441645d86243b74ccc9aa3a3e65fd",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 16863,
+      "text": "Number 74. Which edit would let visitors verify the order of events and also see the shape of the reel?"
+    },
+    {
+      "phase": "response",
+      "question": 74,
+      "startFrame48k": 3194257,
+      "endFrame48k": 3578257,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 75,
+      "startFrame48k": 3578257,
+      "endFrame48k": 3959092,
+      "pcmSha256": "8ffef69bcbc17fbe886ac200da03380249679da48d8bd0481d959072264f9975",
+      "speechLeadFrames": 16953,
+      "speechTrailFrames": 16961,
+      "text": "Number 75. The editor has only Wednesday free this week. What can the editor finish then?"
+    },
+    {
+      "phase": "response",
+      "question": 75,
+      "startFrame48k": 3959092,
+      "endFrame48k": 4343092,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 76,
+      "startFrame48k": 4343092,
+      "endFrame48k": 4638872,
+      "pcmSha256": "80e8dc43aed6fa1b225df07619b3ab196ca9aaa07698dbf2bde0d8cfbccc68c3",
+      "speechLeadFrames": 17168,
+      "speechTrailFrames": 39981,
+      "text": "Number 76. What does the speaker want to avoid by muting the clips?"
+    },
+    {
+      "phase": "response",
+      "question": 76,
+      "startFrame48k": 4638872,
+      "endFrame48k": 5022872,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5022872,
+      "endFrame48k": 5118872,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g074/media/audio/formal-groups/test-15/t15-g074.ogg",
+      "pcmSamples": 5118872,
+      "pcmSha256": "249939d2b19369523f321c6c2821e7459c9ad6e75d73d07459f76ccfa3f3458e",
+      "decodedSamples": 5118872,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518696,
+      "bytes": 622580,
+      "sha256": "f66b2acd366bdac8be1694e95591110897295548d49c5f029b6de23d6640bb91",
+      "averageKbps": 46.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g074/media/audio/practice-groups/test-15/t15-g074.ogg",
+      "pcmSamples": 2692800,
+      "pcmSha256": "051d35b35106ff0d6ef45b1d31bcbbc972160bf7d7fb0d4a407ef498e5761ed2",
+      "decodedSamples": 2692800,
+      "leadingQuietSamples": 102937,
+      "trailingQuietSamples": 112241,
+      "bytes": 432392,
+      "sha256": "5d6b1466fe8cb4e7bc64e197ff07a235080463d58ce4cd2700ef60c2c6d78394",
+      "averageKbps": 61.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

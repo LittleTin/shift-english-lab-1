@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-071-100.json",
+    "sha256": "b736ba23389d783cac5b787d9f8ea77368bf6fd9117b46b541a718379776ce3e"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "7656ae706f81755c609d310dcf3a0e5a9b17e497d506b528e620280067ff9768",
+      "wavSha256": "f51e2a23cd68db7e9186267b274002c433fedfab9f55e94fd6c4345e4b12d27b",
+      "pcmSha256": "35c5036b925005a19c2afff060911f325bfc29cb14c008e1ab29e942c7b5f844",
+      "samples": 2669400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "6974bfd02b73b62fa0b71fd7526fbe3e5da76611050695c35a00d937599baa0e",
+      "wavSha256": "2d20abeb5289120bd739286a0dc0c541e06318ba439a35454df89d48783141a5",
+      "pcmSha256": "1e6d5af77c2806fab6b73f5911f879dc0d16dc6af6c558395773c2c8c540b7f6",
+      "samples": 1544280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "9c375768ccbcb298b1fd82128a9025e25d61559301a4a7670994be5917d0b25a",
+      "wavSha256": "85eec8cfa731f020c34d6e5cac291f681b325eea4dd0c683456925412828106b",
+      "pcmSha256": "5f79efacbdbdce62e82b6c2213011592c08df955cb56dab4b627dfd63b1e721f",
+      "samples": 221400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      320014
+    ],
+    [
+      436458,
+      912019
+    ],
+    [
+      1028847,
+      1544280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2765400,
+      "pcmSha256": "35c5036b925005a19c2afff060911f325bfc29cb14c008e1ab29e942c7b5f844",
+      "speechLeadFrames": 7161,
+      "speechTrailFrames": 39235
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2765400,
+      "endFrame48k": 2861400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 317400,
+      "pcmSha256": "5f79efacbdbdce62e82b6c2213011592c08df955cb56dab4b627dfd63b1e721f",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38785,
+      "text": "Questions 80 through 82 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 317400,
+      "endFrame48k": 334200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 334200,
+      "endFrame48k": 3003600,
+      "pcmSha256": "35c5036b925005a19c2afff060911f325bfc29cb14c008e1ab29e942c7b5f844",
+      "speechLeadFrames": 7161,
+      "speechTrailFrames": 39235
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 3003600,
+      "endFrame48k": 3323614,
+      "pcmSha256": "4a01826db177247f18578606744630bdf910c4b11399f6651d1bd1004ca97d41",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 17577,
+      "text": "Number 80. Look at the graphic. Where should the crew set up for the first live link?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 3323614,
+      "endFrame48k": 3707614,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 3707614,
+      "endFrame48k": 4183175,
+      "pcmSha256": "88f6aafdb7c62b524a26043085e5ad21c08ad19888111ee361490c082e0790d6",
+      "speechLeadFrames": 17139,
+      "speechTrailFrames": 17224,
+      "text": "Number 81. At the finish, an official offers to give the crew the winner’s phone number. Who would need that information for the planned coverage?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 4183175,
+      "endFrame48k": 4567175,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 4567175,
+      "endFrame48k": 5082608,
+      "pcmSha256": "a6ae3bd99e284990213343ca5c84fd72b7fab0691f6b446e2b6163b755697f0d",
+      "speechLeadFrames": 17041,
+      "speechTrailFrames": 40019,
+      "text": "Number 82. A crew member says they might move but never confirms a destination. Which version of the opening should the host expect to receive?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 5082608,
+      "endFrame48k": 5466608,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5466608,
+      "endFrame48k": 5562608,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g080/media/audio/formal-groups/test-15/t15-g080.ogg",
+      "pcmSamples": 5562608,
+      "pcmSha256": "05816cbb850d3daf1e245c552ed594982c5400c8d6f84dab582502988f11c5ab",
+      "decodedSamples": 5562608,
+      "leadingQuietSamples": 103352,
+      "trailingQuietSamples": 519181,
+      "bytes": 638533,
+      "sha256": "b6aa4d9f804db900f24405d6eac1a781eeb010dd14e8d304541519f0387eae24",
+      "averageKbps": 44.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g080/media/audio/practice-groups/test-15/t15-g080.ogg",
+      "pcmSamples": 2861400,
+      "pcmSha256": "5bdbdd7364186f97c2bc37a6733d1b8c87d604666de2b6ba327392e78fb93396",
+      "decodedSamples": 2861400,
+      "leadingQuietSamples": 103022,
+      "trailingQuietSamples": 134497,
+      "bytes": 408868,
+      "sha256": "5a021f11828986d56988d37961803cac8d584491a98d789c0e348c692e5ccaaf",
+      "averageKbps": 54.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

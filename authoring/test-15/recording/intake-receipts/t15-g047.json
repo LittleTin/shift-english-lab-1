@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g047",
+  "questionNumbers": [
+    47,
+    48,
+    49
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g047/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "c14c5a58929cf6391c8a36f678fa752a0a7b2d5b05df9282196140de154f01aa",
+      "wavSha256": "6153384f7e81866d1eada9d3246bb521c0b9355349cda6192e5f10d398810c03",
+      "pcmSha256": "984916c22ebe19c5dab6caf5e7601339a463eba02a8a8e5b2e67c7405530ee7f",
+      "samples": 3157800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "a5ddf3960e535bc3406063828e647270599c0d537e2b9b36ee34eaf8013d5eeb",
+      "wavSha256": "61e9cfb270c7973866fee8d9726e925a57d1ddaf1907018fafee999ced105846",
+      "pcmSha256": "17f96564289c4a6bca267a019b6a42489a4c55f96d51993c938687a5949a2a6f",
+      "samples": 1498680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d56b4de4e3658db573c87410c19afbef0b4c06253e0fb4dc0db0cef92a4d86e4",
+      "wavSha256": "229c38ad4f2edcf21733b0d263829977ba16fe1c886272cb3e9ffec51a29a2cd",
+      "pcmSha256": "7dbc8cc4314d6f6279f2c03e75551280e9d0fe8c31ef55df074b9558eb3a7339",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      236245
+    ],
+    [
+      352450,
+      1008692
+    ],
+    [
+      1125504,
+      1498680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3253800,
+      "pcmSha256": "984916c22ebe19c5dab6caf5e7601339a463eba02a8a8e5b2e67c7405530ee7f",
+      "speechLeadFrames": 7349,
+      "speechTrailFrames": 39748
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3253800,
+      "endFrame48k": 3349800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "7dbc8cc4314d6f6279f2c03e75551280e9d0fe8c31ef55df074b9558eb3a7339",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38852,
+      "text": "Questions 47 through 49 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 3509400,
+      "pcmSha256": "984916c22ebe19c5dab6caf5e7601339a463eba02a8a8e5b2e67c7405530ee7f",
+      "speechLeadFrames": 7349,
+      "speechTrailFrames": 39748
+    },
+    {
+      "phase": "question-stem",
+      "question": 47,
+      "startFrame48k": 3509400,
+      "endFrame48k": 3745645,
+      "pcmSha256": "f1e36f01b340a669999fe6718135e41092ac7312ae07e5fa38d7c0bc5054e890",
+      "speechLeadFrames": 7003,
+      "speechTrailFrames": 17116,
+      "text": "Number 47. What edit would best address the man’s concern?"
+    },
+    {
+      "phase": "response",
+      "question": 47,
+      "startFrame48k": 3745645,
+      "endFrame48k": 4129645,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 48,
+      "startFrame48k": 4129645,
+      "endFrame48k": 4785887,
+      "pcmSha256": "c4298c6c6fa576a81f6dc1cb4f6f4a95cd1e532dcc372f0140a1ff28d5def139",
+      "speechLeadFrames": 16810,
+      "speechTrailFrames": 18176,
+      "text": "Number 48. Permission comes through. The designer needs to show an example of the author’s pen strokes, not a complete page. Which treatment is most likely to work with the image they have?"
+    },
+    {
+      "phase": "response",
+      "question": 48,
+      "startFrame48k": 4785887,
+      "endFrame48k": 5169887,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 49,
+      "startFrame48k": 5169887,
+      "endFrame48k": 5543063,
+      "pcmSha256": "31b4af66aa0a181d071b6030a99f233b10518757b2cf2f8e2ab23e8a20308dd3",
+      "speechLeadFrames": 17232,
+      "speechTrailFrames": 40018,
+      "text": "Number 49. Which change would make the foldout map usable without asking the printer for a new fold?"
+    },
+    {
+      "phase": "response",
+      "question": 49,
+      "startFrame48k": 5543063,
+      "endFrame48k": 5927063,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5927063,
+      "endFrame48k": 6023063,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g047/media/audio/formal-groups/test-15/t15-g047.ogg",
+      "pcmSamples": 6023063,
+      "pcmSha256": "bc4201eef8d4f27863874a675159f4a3ba6510de91773e2dbca5d5d4f6838942",
+      "decodedSamples": 6023063,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518788,
+      "bytes": 707449,
+      "sha256": "1318a34fc0727431200752221475bcbbb2c056c8c47184c48d53ded330bb7092",
+      "averageKbps": 45.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g047/media/audio/practice-groups/test-15/t15-g047.ogg",
+      "pcmSamples": 3349800,
+      "pcmSha256": "4787af9503f7b995590cf7d63c5f2def756ef9555535eec8329acb148fddfaa8",
+      "decodedSamples": 3349800,
+      "leadingQuietSamples": 102030,
+      "trailingQuietSamples": 134145,
+      "bytes": 469719,
+      "sha256": "bd4942d9318e4d57782bffee1e6d37759719af1fc2881173e5188ca655b49dcd",
+      "averageKbps": 53.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

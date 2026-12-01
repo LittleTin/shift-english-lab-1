@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g086",
+  "questionNumbers": [
+    86,
+    87,
+    88
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-071-100.json",
+    "sha256": "b736ba23389d783cac5b787d9f8ea77368bf6fd9117b46b541a718379776ce3e"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g086/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d44e7808472d40b4f917ddbbf457c0aa42aed5033007a0e3fdfa1c2c4fb2b6a8",
+      "wavSha256": "5e5d7761011c6c19f3a299332d7874ae4b7165697f1b694b4507bdafde8a64a4",
+      "pcmSha256": "9ad434d5bb053893737157f8b7d18901eebd78cd76d82d81af9b721fb3b4b7fc",
+      "samples": 2865000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "11033e7439edaf1527e1a2b4a0054a251dcf69624109e7b6c798c1a9608221bd",
+      "wavSha256": "2cc09f17437b4f2b55f8278b5451acb0abfbad510b1167d82db84e3ff665022a",
+      "pcmSha256": "ebb471361750387d8805d972eced9be2b05ffb8106dbbb96bede778d63365994",
+      "samples": 1432680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "81ab37dbd21b6802714b44506e955aa44be2503ec0ea567aa11789d16ce955a3",
+      "wavSha256": "f53a97024959b5ad2b4a5267a02cbf26cf56e5700173f5eda4c56e0f60aa25f1",
+      "pcmSha256": "99c51b6648f358d5214b53464c614bb8320c5f5e56353d0c6fddbce4ce90a34c",
+      "samples": 207600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      267537
+    ],
+    [
+      383823,
+      876202
+    ],
+    [
+      991640,
+      1432680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2961000,
+      "pcmSha256": "9ad434d5bb053893737157f8b7d18901eebd78cd76d82d81af9b721fb3b4b7fc",
+      "speechLeadFrames": 5632,
+      "speechTrailFrames": 38540
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2961000,
+      "endFrame48k": 3057000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 303600,
+      "pcmSha256": "99c51b6648f358d5214b53464c614bb8320c5f5e56353d0c6fddbce4ce90a34c",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 86 through 88 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 303600,
+      "endFrame48k": 320400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 320400,
+      "endFrame48k": 3185400,
+      "pcmSha256": "9ad434d5bb053893737157f8b7d18901eebd78cd76d82d81af9b721fb3b4b7fc",
+      "speechLeadFrames": 5632,
+      "speechTrailFrames": 38540
+    },
+    {
+      "phase": "question-stem",
+      "question": 86,
+      "startFrame48k": 3185400,
+      "endFrame48k": 3452937,
+      "pcmSha256": "3a028cc0dbd1cd902680fad95fcb0323cb3be7083b6fd0676c88cec3ef89a504",
+      "speechLeadFrames": 6859,
+      "speechTrailFrames": 17807,
+      "text": "Number 86. Why does the speaker mention that some street names look alike?"
+    },
+    {
+      "phase": "response",
+      "question": 86,
+      "startFrame48k": 3452937,
+      "endFrame48k": 3836937,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 87,
+      "startFrame48k": 3836937,
+      "endFrame48k": 4329316,
+      "pcmSha256": "49c184f0a2c8c0f2002fa9e0f4236f10d36daf1b752baf8bf7f3c888a12269ca",
+      "speechLeadFrames": 17080,
+      "speechTrailFrames": 16941,
+      "text": "Number 87. A homeowner already has a single-price quote and wants work to begin as soon as it qualifies. What should the homeowner do?"
+    },
+    {
+      "phase": "response",
+      "question": 87,
+      "startFrame48k": 4329316,
+      "endFrame48k": 4713316,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 88,
+      "startFrame48k": 4713316,
+      "endFrame48k": 5154356,
+      "pcmSha256": "7ae9414aa0d08b3a66211405c42ab9409b3b5d5391d67fca4b61044ac80d0f15",
+      "speechLeadFrames": 17653,
+      "speechTrailFrames": 38579,
+      "text": "Number 88. A homeowner submitted the form eight days ago and has not heard anything. What should the homeowner do?"
+    },
+    {
+      "phase": "response",
+      "question": 88,
+      "startFrame48k": 5154356,
+      "endFrame48k": 5538356,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5538356,
+      "endFrame48k": 5634356,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g086/media/audio/formal-groups/test-15/t15-g086.ogg",
+      "pcmSamples": 5634356,
+      "pcmSha256": "a4f12bc4b73d967124c56f350a3b97da270e6000f041709bec87670595bcc302",
+      "decodedSamples": 5634356,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518434,
+      "bytes": 625816,
+      "sha256": "d72a1583a75c8cd6de85afeea2d9a99c9347c41a53074a569ac3679fcfd1ff8e",
+      "averageKbps": 42.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g086/media/audio/practice-groups/test-15/t15-g086.ogg",
+      "pcmSamples": 3057000,
+      "pcmSha256": "af3f0fb8553a9fdfdc3b1f29ff6d05603bf7d024ebda3ad6bb7ba522760fc017",
+      "decodedSamples": 3057000,
+      "leadingQuietSamples": 101503,
+      "trailingQuietSamples": 134440,
+      "bytes": 417807,
+      "sha256": "d8afc3bcffa4a5677dc7cbe308e8a7a8d517f54a8910d2d8ef2444c9d7401cd9",
+      "averageKbps": 52.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

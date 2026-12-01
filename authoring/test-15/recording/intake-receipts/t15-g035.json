@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g035",
+  "questionNumbers": [
+    35,
+    36,
+    37
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g035/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "4e4f2d7afe9dc57d4773b09265abbee5b998371daa01fcc14b9b93f1c679ce77",
+      "wavSha256": "aa4aa3517d017292101645b38bb67f0069646810a3de00b0725809f1a64523bc",
+      "pcmSha256": "ab77cc5f6f6ab436ab20c949986520143600d50a42b95a82c76e542603e49549",
+      "samples": 2538490,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "8b63f6f59c2f141db91c124476071752c2808d30ebaa54a861a7f585ece2ef49",
+      "wavSha256": "fde7ac1ad09109939beb10209eb2700cc47992bf56f32a03a55aca60e5d181c9",
+      "pcmSha256": "af2d433bb683d5e509d61174771b6ba526e822837e9eb35cdaba8a908c06050d",
+      "samples": 1514880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "df98e014ce5d47df3c5e5455ec5f014b066eaaa25867177ecf8e3e91e261f127",
+      "wavSha256": "ee58f92433f6e38265d02b87b9929cc2b5695f589062e87c7591404f53358a3e",
+      "pcmSha256": "86e52ae2effb9139efef232f56c4e083645374aec3623d008167dbaf58600d0e",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      331815
+    ],
+    [
+      448397,
+      966696
+    ],
+    [
+      1083029,
+      1514880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2634490,
+      "pcmSha256": "ab77cc5f6f6ab436ab20c949986520143600d50a42b95a82c76e542603e49549",
+      "speechLeadFrames": 7820,
+      "speechTrailFrames": 40921
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2634490,
+      "endFrame48k": 2730490,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "86e52ae2effb9139efef232f56c4e083645374aec3623d008167dbaf58600d0e",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 35 through 37 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2890090,
+      "pcmSha256": "ab77cc5f6f6ab436ab20c949986520143600d50a42b95a82c76e542603e49549",
+      "speechLeadFrames": 7820,
+      "speechTrailFrames": 40921
+    },
+    {
+      "phase": "question-stem",
+      "question": 35,
+      "startFrame48k": 2890090,
+      "endFrame48k": 3221905,
+      "pcmSha256": "cadfef6e7612dba898d6c972b08e8fb32f3f9fa9c65a3e740cd5bf562235ba54",
+      "speechLeadFrames": 7052,
+      "speechTrailFrames": 17140,
+      "text": "Number 35. What would best show whether moving the shelf itself reduced requests for directions?"
+    },
+    {
+      "phase": "response",
+      "question": 35,
+      "startFrame48k": 3221905,
+      "endFrame48k": 3605905,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 36,
+      "startFrame48k": 3605905,
+      "endFrame48k": 4124204,
+      "pcmSha256": "eeb876542cda16180cc7b15e30aa1f679437259da5835b7a36053d73f90dd7b8",
+      "speechLeadFrames": 16953,
+      "speechTrailFrames": 17104,
+      "text": "Number 36. A customer shows an order on their phone but has no collection code. What should staff do if the bag they hand over contains the wrong meal?"
+    },
+    {
+      "phase": "response",
+      "question": 36,
+      "startFrame48k": 4124204,
+      "endFrame48k": 4508204,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 37,
+      "startFrame48k": 4508204,
+      "endFrame48k": 4940055,
+      "pcmSha256": "c17e872bb4b37e4a353bdbc4d913161dcfb2b0ebd50e0e401b6777c27a4c5097",
+      "speechLeadFrames": 17053,
+      "speechTrailFrames": 40005,
+      "text": "Number 37. A lunch order is packed at ten past two. Why might the customer go to the wrong place first?"
+    },
+    {
+      "phase": "response",
+      "question": 37,
+      "startFrame48k": 4940055,
+      "endFrame48k": 5324055,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5324055,
+      "endFrame48k": 5420055,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g035/media/audio/formal-groups/test-15/t15-g035.ogg",
+      "pcmSamples": 5420055,
+      "pcmSha256": "36c831446f86dd7d17c31d63d2d28ab5f9e4e6df91a12242ab90132ac87f4ab2",
+      "decodedSamples": 5420055,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518787,
+      "bytes": 591846,
+      "sha256": "16f21772f16277dbd0734342b146348260b48651c000dfd5f653e3dbb29813ba",
+      "averageKbps": 41.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g035/media/audio/practice-groups/test-15/t15-g035.ogg",
+      "pcmSamples": 2730490,
+      "pcmSha256": "149d47dcc4567a17a2fdad340a6623bc31ab83e19a64b47d7c749ab81159748b",
+      "decodedSamples": 2730490,
+      "leadingQuietSamples": 103643,
+      "trailingQuietSamples": 135579,
+      "bytes": 363467,
+      "sha256": "0fdf92f948000196301645a3a89456c8b114da8dd26a8330ea5d3ad8de0d994a",
+      "averageKbps": 51.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

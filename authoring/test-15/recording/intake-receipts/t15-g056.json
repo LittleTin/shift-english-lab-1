@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g056",
+  "questionNumbers": [
+    56,
+    57,
+    58
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g056/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "157fe58ab463ec5fd61f88837539503a4a6e542465ad9ca541957f800b5fe963",
+      "wavSha256": "4d9363f20ddfdd66cf97003fcc6ae8aa166beea88b5a4817c832bca8eb3b6b73",
+      "pcmSha256": "51848ceb5267d21a173e87edf9f0bee3a7a77c7ce409f9daff3b434d9167635e",
+      "samples": 3045000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "58aeb2051ec692a662310b007adb73a16833294a78c9de3d323aa5629883b104",
+      "wavSha256": "d9d7823dfa597526051a5f905b8a495404bceb86453ba05f9a7697af6c06a92e",
+      "pcmSha256": "1ebffccf648eda8830f7d4f3c5001b965f5f771335d5b2f16ca263365768f90c",
+      "samples": 1382880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "e96730ce48a9b14f5aabbb99348af51dd01c4da2c3b6b2df63f37b1771283cbb",
+      "wavSha256": "911f6a068a3e364c52763886037dd137d162f07eaf7f11960f14f3af1e40fcfe",
+      "pcmSha256": "a4f90af4ce980095197270c254aaa330ccd08a5124566f8f7b40ebd5bd580983",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      328148
+    ],
+    [
+      443854,
+      785290
+    ],
+    [
+      901854,
+      1382880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3141000,
+      "pcmSha256": "51848ceb5267d21a173e87edf9f0bee3a7a77c7ce409f9daff3b434d9167635e",
+      "speechLeadFrames": 9278,
+      "speechTrailFrames": 40179
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3141000,
+      "endFrame48k": 3237000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330000,
+      "pcmSha256": "a4f90af4ce980095197270c254aaa330ccd08a5124566f8f7b40ebd5bd580983",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38864,
+      "text": "Questions 56 through 58 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330000,
+      "endFrame48k": 346800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 346800,
+      "endFrame48k": 3391800,
+      "pcmSha256": "51848ceb5267d21a173e87edf9f0bee3a7a77c7ce409f9daff3b434d9167635e",
+      "speechLeadFrames": 9278,
+      "speechTrailFrames": 40179
+    },
+    {
+      "phase": "question-stem",
+      "question": 56,
+      "startFrame48k": 3391800,
+      "endFrame48k": 3719948,
+      "pcmSha256": "9108a53a77f61f7af5c6fdeddce5484fdcc93a30cd38ff1b97e52363ebe067bd",
+      "speechLeadFrames": 6994,
+      "speechTrailFrames": 18202,
+      "text": "Number 56. Which edit would leave listeners with a misleading answer about access to the shop?"
+    },
+    {
+      "phase": "response",
+      "question": 56,
+      "startFrame48k": 3719948,
+      "endFrame48k": 4103948,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 57,
+      "startFrame48k": 4103948,
+      "endFrame48k": 4445384,
+      "pcmSha256": "0816a9c363420c6e7dc3247ef6d74f5db6ee606f2fb6c8f10018e9f4940ed4bc",
+      "speechLeadFrames": 16919,
+      "speechTrailFrames": 17440,
+      "text": "Number 57. What does the reporter imply by saying the stallholders had to hand back their keys?"
+    },
+    {
+      "phase": "response",
+      "question": 57,
+      "startFrame48k": 4445384,
+      "endFrame48k": 4829384,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 58,
+      "startFrame48k": 4829384,
+      "endFrame48k": 5310410,
+      "pcmSha256": "e02e1074590bbd6aebf5e23255376f56f54bac1a7750e4402ecce8ba4f0cf825",
+      "speechLeadFrames": 17083,
+      "speechTrailFrames": 38692,
+      "text": "Number 58. A new timing check finds that only two seconds of the pause can be removed. What does that mean for the editing plan?"
+    },
+    {
+      "phase": "response",
+      "question": 58,
+      "startFrame48k": 5310410,
+      "endFrame48k": 5694410,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5694410,
+      "endFrame48k": 5790410,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g056/media/audio/formal-groups/test-15/t15-g056.ogg",
+      "pcmSamples": 5790410,
+      "pcmSha256": "6842fc846438694924e75bf6eef741a70a6d5653679062bb03bf50d94b7067d2",
+      "decodedSamples": 5790410,
+      "leadingQuietSamples": 103369,
+      "trailingQuietSamples": 518400,
+      "bytes": 700264,
+      "sha256": "b4e957da51e1eeeb08c9370b3523150e7a0c95880f234392e54b4ee0f0ae9c30",
+      "averageKbps": 46.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g056/media/audio/practice-groups/test-15/t15-g056.ogg",
+      "pcmSamples": 3237000,
+      "pcmSha256": "d05948b0227000561606bbcd7ba0b30feda1d4fb4d8bddba47f7a26bd9cdd3ca",
+      "decodedSamples": 3237000,
+      "leadingQuietSamples": 105175,
+      "trailingQuietSamples": 135936,
+      "bytes": 485493,
+      "sha256": "ce4b3969b0b4a852260cfb3519edfaf427330a2a7214f61bfb963cb3d196c22d",
+      "averageKbps": 57.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

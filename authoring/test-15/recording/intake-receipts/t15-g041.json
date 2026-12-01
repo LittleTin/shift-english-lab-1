@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g041",
+  "questionNumbers": [
+    41,
+    42,
+    43
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g041/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d04c7fad5096449cee89841ba289970ee2c1b8eb516f8a41b16c9c9509981d3a",
+      "wavSha256": "9c5c1162802e9f7e934abb4b299e52ace3c698a22d258258c530e64b071eb92a",
+      "pcmSha256": "d9221c02d44c2ac4e1bd4355f4cbf0d038b55052ebf79772e5c1a7847f26479a",
+      "samples": 2319044,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "cef321fb54ee1faacebe957805a5e89843622002e7109d140a61fc45ef4ac54f",
+      "wavSha256": "575eb2ae90f05273366e1bf0f32428a424994ea23d696ca2bf4e3088889f0eb6",
+      "pcmSha256": "cbccc57ebce2657134c428abd925508e8dde95b9c2988aa7966890f9bf878a1f",
+      "samples": 1566480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "14f12e7942297d1a8fda8c0c1635857968cbfaa18c05d7cda3ec814323c58119",
+      "wavSha256": "a3a5a8d2fb868e404da6d70844f0f618416587c294923218a6f5a55017c48b49",
+      "pcmSha256": "8b11f250bd54c8ddb60469ae378832d7b3665f6fadc59abd6f9e8ebba9b6b553",
+      "samples": 232200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      541634
+    ],
+    [
+      657964,
+      1173864
+    ],
+    [
+      1290013,
+      1566480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2415044,
+      "pcmSha256": "d9221c02d44c2ac4e1bd4355f4cbf0d038b55052ebf79772e5c1a7847f26479a",
+      "speechLeadFrames": 7987,
+      "speechTrailFrames": 38269
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2415044,
+      "endFrame48k": 2511044,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 328200,
+      "pcmSha256": "8b11f250bd54c8ddb60469ae378832d7b3665f6fadc59abd6f9e8ebba9b6b553",
+      "speechLeadFrames": 7370,
+      "speechTrailFrames": 39158,
+      "text": "Questions 41 through 43 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 328200,
+      "endFrame48k": 345000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 345000,
+      "endFrame48k": 2664044,
+      "pcmSha256": "d9221c02d44c2ac4e1bd4355f4cbf0d038b55052ebf79772e5c1a7847f26479a",
+      "speechLeadFrames": 7987,
+      "speechTrailFrames": 38269
+    },
+    {
+      "phase": "question-stem",
+      "question": 41,
+      "startFrame48k": 2664044,
+      "endFrame48k": 3205678,
+      "pcmSha256": "d4fc03480c23ee0ef5a2dfed582a484f9d9703751a318e72c1a3f629aac93029",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 17469,
+      "text": "Number 41. At the next test, the square still widens at the top, while the beak just clears the doorway. How should the artist adjust the image without shrinking it?"
+    },
+    {
+      "phase": "response",
+      "question": 41,
+      "startFrame48k": 3205678,
+      "endFrame48k": 3589678,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 42,
+      "startFrame48k": 3589678,
+      "endFrame48k": 4105578,
+      "pcmSha256": "44131b6ca854a9ddb88933619bfd5de4672aff57519579a1b68b155580438015",
+      "speechLeadFrames": 16958,
+      "speechTrailFrames": 17614,
+      "text": "Number 42. A volunteer offers to move the flowerpot while the projector stand waits by the doorway. What is the third speaker most likely to say?"
+    },
+    {
+      "phase": "response",
+      "question": 42,
+      "startFrame48k": 4105578,
+      "endFrame48k": 4489578,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 43,
+      "startFrame48k": 4489578,
+      "endFrame48k": 4766045,
+      "pcmSha256": "7dda0b91c701bb5f518a8f9ca8f91c9b97fd64cfb283cfe4f8d72a94e52b6d3d",
+      "speechLeadFrames": 16929,
+      "speechTrailFrames": 39563,
+      "text": "Number 43. What will the artist use to make a temporary mark?"
+    },
+    {
+      "phase": "response",
+      "question": 43,
+      "startFrame48k": 4766045,
+      "endFrame48k": 5150045,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5150045,
+      "endFrame48k": 5246045,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g041/media/audio/formal-groups/test-15/t15-g041.ogg",
+      "pcmSamples": 5246045,
+      "pcmSha256": "fdd71e4713e8f2b9f66e70a4e232953d9201de2a000560617ee47371ce98a8b8",
+      "decodedSamples": 5246045,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518785,
+      "bytes": 565394,
+      "sha256": "20629c373fa70955dae95fbceb14f65467e8bca2a740e0c93d0f326eb57f5379",
+      "averageKbps": 41.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g041/media/audio/practice-groups/test-15/t15-g041.ogg",
+      "pcmSamples": 2511044,
+      "pcmSha256": "e010cc359eaf83461e55f145ad73446d16142cf0a756b30330f742bf0abae490",
+      "decodedSamples": 2511044,
+      "leadingQuietSamples": 103227,
+      "trailingQuietSamples": 134217,
+      "bytes": 319833,
+      "sha256": "e557cfa7f4ac39efee49cd4eb89defec3b69c629d30c854903f41042be7c27e0",
+      "averageKbps": 48.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

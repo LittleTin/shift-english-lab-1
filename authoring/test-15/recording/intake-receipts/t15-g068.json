@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g068",
+  "questionNumbers": [
+    68,
+    69,
+    70
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g068/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2ded2df14d408dc0afaa9e9e30af78f71b4d35f961852ecd8c69423898cfaba9",
+      "wavSha256": "a313d0b4421b1a0778820fd74c295846edff66962586db7821f583cbfccf3c81",
+      "pcmSha256": "5c439b134c6ad853bb9a6a9895d5496d2c324bf851a472399230ea3439fc4851",
+      "samples": 3682800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "eb86b973cf95f8dedced975a037771791703c8c185683b61514849d542428aec",
+      "wavSha256": "45bbc5522e16bd503cfdcbdb52a2b71268ef0b5633135ce4d77b759f392b324d",
+      "pcmSha256": "a5e1f7b2e3b27952cdd8886b7f8e98b0f7d7f907d1ab90654a42b316a0260d1b",
+      "samples": 2299080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "87d0c6920334f216a36de131c592ea496e921e520c381521e51042cdf126e3f6",
+      "wavSha256": "61b3c23bb940f9f1a6ab65e09ef5bf07041ea772a06d0a7fca876fd1bc907b64",
+      "pcmSha256": "d7b7166faa47c9373ef52b2048661c0e5dfedf17cd4be21cb82c65b96fcfaa2c",
+      "samples": 224400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      418489
+    ],
+    [
+      535589,
+      1295925
+    ],
+    [
+      1411819,
+      2299080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3778800,
+      "pcmSha256": "5c439b134c6ad853bb9a6a9895d5496d2c324bf851a472399230ea3439fc4851",
+      "speechLeadFrames": 6544,
+      "speechTrailFrames": 39009
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3778800,
+      "endFrame48k": 3874800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 320400,
+      "pcmSha256": "d7b7166faa47c9373ef52b2048661c0e5dfedf17cd4be21cb82c65b96fcfaa2c",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38697,
+      "text": "Questions 68 through 70 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 320400,
+      "endFrame48k": 337200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 337200,
+      "endFrame48k": 4020000,
+      "pcmSha256": "5c439b134c6ad853bb9a6a9895d5496d2c324bf851a472399230ea3439fc4851",
+      "speechLeadFrames": 6544,
+      "speechTrailFrames": 39009
+    },
+    {
+      "phase": "question-stem",
+      "question": 68,
+      "startFrame48k": 4020000,
+      "endFrame48k": 4438489,
+      "pcmSha256": "60081fcf5ffecc1824a2fe6ca7b8a2f9e75fae64d7f0bff8e39202f5165ced7e",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 16875,
+      "text": "Number 68. What announcement plan best helps riders going to the clinic without removing the existing information for later riders?"
+    },
+    {
+      "phase": "response",
+      "question": 68,
+      "startFrame48k": 4438489,
+      "endFrame48k": 4822489,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 69,
+      "startFrame48k": 4822489,
+      "endFrame48k": 5582825,
+      "pcmSha256": "ecbe1e3973a9adcaf37ff2fc664713bd5c522344d8a4ee3610bce7ee7e40364d",
+      "speechLeadFrames": 16931,
+      "speechTrailFrames": 17295,
+      "text": "Number 69. The first driver needs a replacement sign. A courier can stop at both dispatch and the riverside, but the driver says the damaged board is still at the old stop. What instruction should the driver give the courier?"
+    },
+    {
+      "phase": "response",
+      "question": 69,
+      "startFrame48k": 5582825,
+      "endFrame48k": 5966825,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 70,
+      "startFrame48k": 5966825,
+      "endFrame48k": 6854086,
+      "pcmSha256": "cf46dca0ec0aa659129904194606b4c8b25f95b2c3c3c79ab6fe9450d791b8d4",
+      "speechLeadFrames": 17449,
+      "speechTrailFrames": 39970,
+      "text": "Number 70. Before tomorrow’s departure, one employee will operate the microphone and the other will listen from a chosen location. If the usual microphone passes at the front but fails at the rear, which plan would let them verify a working replacement for the area where people board?"
+    },
+    {
+      "phase": "response",
+      "question": 70,
+      "startFrame48k": 6854086,
+      "endFrame48k": 7238086,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7238086,
+      "endFrame48k": 7334086,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g068/media/audio/formal-groups/test-15/t15-g068.ogg",
+      "pcmSamples": 7334086,
+      "pcmSha256": "be30b81f47a97325cbb136b9ed45af89f67e2fc6ed4d163cd0ff9a736e0a9d2b",
+      "decodedSamples": 7334086,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 519219,
+      "bytes": 879556,
+      "sha256": "88c75ef00c1a96784947b5fd20b0ec79e4145d4f22d95173e28ef78490cbcb8e",
+      "averageKbps": 46.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g068/media/audio/practice-groups/test-15/t15-g068.ogg",
+      "pcmSamples": 3874800,
+      "pcmSha256": "f41a5679125bab42f63b396a3b296c05d56bf7ee0264e9e652a42f8244b62f89",
+      "decodedSamples": 3874800,
+      "leadingQuietSamples": 100912,
+      "trailingQuietSamples": 134433,
+      "bytes": 519757,
+      "sha256": "941f8e59d54447a172da785246dcb04dcca7bb4b61f875af620090eba8cad6c4",
+      "averageKbps": 51.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

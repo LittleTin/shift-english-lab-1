@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g038",
+  "questionNumbers": [
+    38,
+    39,
+    40
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g038/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "3d6eeb96983831a1593a2743e0d39a56f0c9c8e6fc41bda6263da32d4aab735c",
+      "wavSha256": "799876d056c6e55578856991eb10b510a18ebeee5b8f23d06ae245acc2442243",
+      "pcmSha256": "7844f63da3691385a07bbd5c420805610e4de7c9b9e430047561e07b64eaf508",
+      "samples": 2815200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "fdf407c40ccca9cb3a61c29efb7f6432a31f08bf5df3a4d3faa9f84d478e2e6e",
+      "wavSha256": "3a76039c8c1aff833bbaf669879f958f12e4a178d42307b69ae567462e1cb854",
+      "pcmSha256": "66d28291b46e5ce0ee6950ba5aba425db36c20a1ee7816c6a885c59b48db727e",
+      "samples": 1107480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "5b2af336c6d9f61ea8c9b9ac72119e61b92d2f41113d30d9b7103aef943f57d9",
+      "wavSha256": "455a21f62b4c26da45fd71e93b2173c990729c3600c4189bd03793922e227562",
+      "pcmSha256": "81dbc2988064c26103ed07436e0264ab9c47956d24f48ed51ef500a9c11d9fff",
+      "samples": 247800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      328787
+    ],
+    [
+      445323,
+      707471
+    ],
+    [
+      823653,
+      1107480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2911200,
+      "pcmSha256": "7844f63da3691385a07bbd5c420805610e4de7c9b9e430047561e07b64eaf508",
+      "speechLeadFrames": 4894,
+      "speechTrailFrames": 39181
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2911200,
+      "endFrame48k": 3007200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 343800,
+      "pcmSha256": "81dbc2988064c26103ed07436e0264ab9c47956d24f48ed51ef500a9c11d9fff",
+      "speechLeadFrames": 7368,
+      "speechTrailFrames": 38785,
+      "text": "Questions 38 through 40 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 343800,
+      "endFrame48k": 360600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 360600,
+      "endFrame48k": 3175800,
+      "pcmSha256": "7844f63da3691385a07bbd5c420805610e4de7c9b9e430047561e07b64eaf508",
+      "speechLeadFrames": 4894,
+      "speechTrailFrames": 39181
+    },
+    {
+      "phase": "question-stem",
+      "question": 38,
+      "startFrame48k": 3175800,
+      "endFrame48k": 3504587,
+      "pcmSha256": "dec110e340391da5e912d0538fcc23f94fbe9657c51821e11706cecc6bf55647",
+      "speechLeadFrames": 7040,
+      "speechTrailFrames": 17023,
+      "text": "Number 38. Look at the graphic. Which case should the woman collect for this shipment?"
+    },
+    {
+      "phase": "response",
+      "question": 38,
+      "startFrame48k": 3504587,
+      "endFrame48k": 3888587,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 39,
+      "startFrame48k": 3888587,
+      "endFrame48k": 4150735,
+      "pcmSha256": "17416b01c0b34857d5fdf7fedb7bf337e4f82f2fa623a86f51af2b9ec99ad9e3",
+      "speechLeadFrames": 17118,
+      "speechTrailFrames": 18228,
+      "text": "Number 39. How should the woman prepare the paperwork for the transfer?"
+    },
+    {
+      "phase": "response",
+      "question": 39,
+      "startFrame48k": 4150735,
+      "endFrame48k": 4534735,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 40,
+      "startFrame48k": 4534735,
+      "endFrame48k": 4818562,
+      "pcmSha256": "86eab8ae0a168856c1caaa2694d57b86dee1e2bf6ef2974a425122c952bceb01",
+      "speechLeadFrames": 16041,
+      "speechTrailFrames": 38864,
+      "text": "Number 40. Why does the dispatcher ask the woman to cross out a number?"
+    },
+    {
+      "phase": "response",
+      "question": 40,
+      "startFrame48k": 4818562,
+      "endFrame48k": 5202562,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5202562,
+      "endFrame48k": 5298562,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g038/media/audio/formal-groups/test-15/t15-g038.ogg",
+      "pcmSamples": 5298562,
+      "pcmSha256": "e96d0cfc77eee75ab2c5cd41baf0beb6e82231b17c33a33307ccd01f5574e5dc",
+      "decodedSamples": 5298562,
+      "leadingQuietSamples": 103352,
+      "trailingQuietSamples": 518563,
+      "bytes": 578762,
+      "sha256": "681e749f6919fe36c527db9f6cb8d8c2a878b2dab70456f63f36a76b8aeddce6",
+      "averageKbps": 41.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g038/media/audio/practice-groups/test-15/t15-g038.ogg",
+      "pcmSamples": 3007200,
+      "pcmSha256": "85ac0c75a815ed0b57821cdc340a899e82a911c878f2171871393eafd44153f9",
+      "decodedSamples": 3007200,
+      "leadingQuietSamples": 100847,
+      "trailingQuietSamples": 133984,
+      "bytes": 410812,
+      "sha256": "0bc4499d2d901bf1b83c81a013f978d78f2965399b8f33637dab21686dc77ab7",
+      "averageKbps": 52.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

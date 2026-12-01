@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "e30e91935fb20f926361f0d3b5145de16af1d5d370003687d67c42e031aa8c0e",
+      "wavSha256": "eb63c59a5ae50258904334f74e53e0b7f4c11bc6d59dd8371dfa068de3b64508",
+      "pcmSha256": "057f628be8fa8caeefb857f80efd696df2ad7ec4b491fbeb536ae3c4b400a7d1",
+      "samples": 2847600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "48aa2bb498fd5880a52e7380545023ee0ec11bcb50de98d6e20609ef47905ec2",
+      "wavSha256": "d75fabc122ce8fa314760ccccb97e717870d99dcfe3bbe024ceebb0bb8ac5bbc",
+      "pcmSha256": "b55d029bd7096f8461caedd90fa762e1920283905de8cd5fefbb0b65600ed7d4",
+      "samples": 1231680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "cd492c7cb25dc618c5acf42701934e1e24b64bd1c3f3a4703b881ac10d09c3e4",
+      "pcmSha256": "28a49c8ad3ff9044acd0cbd2537d48f6fcfd91c2cc8e4db61b8358efe800a589",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      295211
+    ],
+    [
+      411276,
+      680440
+    ],
+    [
+      795173,
+      1231680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2943600,
+      "pcmSha256": "057f628be8fa8caeefb857f80efd696df2ad7ec4b491fbeb536ae3c4b400a7d1",
+      "speechLeadFrames": 7318,
+      "speechTrailFrames": 16622
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2943600,
+      "endFrame48k": 3039600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "28a49c8ad3ff9044acd0cbd2537d48f6fcfd91c2cc8e4db61b8358efe800a589",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 3195000,
+      "pcmSha256": "057f628be8fa8caeefb857f80efd696df2ad7ec4b491fbeb536ae3c4b400a7d1",
+      "speechLeadFrames": 7318,
+      "speechTrailFrames": 16622
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 3195000,
+      "endFrame48k": 3490211,
+      "pcmSha256": "0fc9d53976784fff259be7f454ca707a0567b270ae7811a290be403e9fd4278a",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17903,
+      "text": "Number 44. Where will the added bicycle spaces be most useful, and why?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 3490211,
+      "endFrame48k": 3874211,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 3874211,
+      "endFrame48k": 4143375,
+      "pcmSha256": "a3ba91fff8d290cf560fc61d1ba8849028902f30d58ff8960c47673ad03c00a9",
+      "speechLeadFrames": 17033,
+      "speechTrailFrames": 17230,
+      "text": "Number 45. Which handout would address the problem the woman mentions?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 4143375,
+      "endFrame48k": 4527375,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 4527375,
+      "endFrame48k": 4963882,
+      "pcmSha256": "74738cb5a324a6a46b1293acdc2b709f09f0a240098a4056a42e0567e7b409db",
+      "speechLeadFrames": 18031,
+      "speechTrailFrames": 39310,
+      "text": "Number 46. A supplier has several heavy crates to deliver before noon. What should the supplier arrange?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 4963882,
+      "endFrame48k": 5347882,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5347882,
+      "endFrame48k": 5443882,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g044/media/audio/formal-groups/test-15/t15-g044.ogg",
+      "pcmSamples": 5443882,
+      "pcmSha256": "0a4903af3c3d06b4ad166241992bd7e7573a1b692d3fc7d2cb86588a011a7919",
+      "decodedSamples": 5443882,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518809,
+      "bytes": 641321,
+      "sha256": "a38ae8ce501cb0a5e836f7592cfd128840efe3c7717a954da31227574242d377",
+      "averageKbps": 45.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g044/media/audio/practice-groups/test-15/t15-g044.ogg",
+      "pcmSamples": 3039600,
+      "pcmSha256": "0bf9e26fc49802d216d37e97757a134f1ee30ef10de235d0c8522999bea51827",
+      "decodedSamples": 3039600,
+      "leadingQuietSamples": 103213,
+      "trailingQuietSamples": 112179,
+      "bytes": 457575,
+      "sha256": "70e6f561d6b87361e1a6f8cdee32dd3037f72d09cb15b49dc37c382bd4483ad1",
+      "averageKbps": 57.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

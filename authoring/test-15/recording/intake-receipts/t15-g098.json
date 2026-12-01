@@ -1,0 +1,217 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g098",
+  "questionNumbers": [
+    98,
+    99,
+    100
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-071-100.json",
+    "sha256": "b736ba23389d783cac5b787d9f8ea77368bf6fd9117b46b541a718379776ce3e"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g098/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "9b96a01b5c253e8b1b5277037ced1441b90fe27992740fae402b047a4fbaebd6",
+      "wavSha256": "7044ac4aee90e400eba8b91442195f168eef0eaad6eedee89621896c483cce04",
+      "pcmSha256": "ef3138fe45f847fee0d35a3e02b8d6a82b6587dce3c0cfd63ee4017a1218e447",
+      "samples": 3286432,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "e210d6136858df4c0ae2773202bda3a49774b421c88cfa259ecdfad0e1e07cd5",
+      "wavSha256": "3d655f51e72ee8dad889b2083ea5b98a035c3dea5c1c40df673d8fdab39c7bd4",
+      "pcmSha256": "3b3492bcb0451d5a2b30b1556dca243c8ac6988f60906f44af98fad108069b3a",
+      "samples": 1607880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fedfb5b04d14ba84d2b6d19a027b7fe0fbecfbdc69e323bad6bc65dea77de995",
+      "wavSha256": "00b32a4d06e82f012a46068f6d72caed28aa3f6cdb6dd256f05599e0cd70793a",
+      "pcmSha256": "5e8bb1ec41c85585d848cc225ad3f219b81d40beba719caa0e0ccdbcf243c2cf",
+      "samples": 209400,
+      "attempt": 1
+    },
+    "closing": {
+      "ssmlSha256": "f55168ea52c86ca63f635310933e34269801c8a1e7d77567055c85e4553b1249",
+      "wavSha256": "842c71accec9b579c3c5d036b2f1020062d5d0d2f867a1a1e7ac4ce8a9db4f5b",
+      "pcmSha256": "33dd514ec526a7da9f660d122d138f192be680f9804a863a4c26d3f27e071cdc",
+      "samples": 278400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      316307
+    ],
+    [
+      432854,
+      913306
+    ],
+    [
+      1030029,
+      1607880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3382432,
+      "pcmSha256": "ef3138fe45f847fee0d35a3e02b8d6a82b6587dce3c0cfd63ee4017a1218e447",
+      "speechLeadFrames": 5948,
+      "speechTrailFrames": 41618
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3382432,
+      "endFrame48k": 3478432,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 305400,
+      "pcmSha256": "5e8bb1ec41c85585d848cc225ad3f219b81d40beba719caa0e0ccdbcf243c2cf",
+      "speechLeadFrames": 7314,
+      "speechTrailFrames": 39372,
+      "text": "Questions 98 through 100 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 305400,
+      "endFrame48k": 322200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 322200,
+      "endFrame48k": 3608632,
+      "pcmSha256": "ef3138fe45f847fee0d35a3e02b8d6a82b6587dce3c0cfd63ee4017a1218e447",
+      "speechLeadFrames": 5948,
+      "speechTrailFrames": 41618
+    },
+    {
+      "phase": "question-stem",
+      "question": 98,
+      "startFrame48k": 3608632,
+      "endFrame48k": 3924939,
+      "pcmSha256": "4450f0f2fb1be48a7361ed7b424b1a29e451b809959808a105bece78881ed4b7",
+      "speechLeadFrames": 6624,
+      "speechTrailFrames": 17145,
+      "text": "Number 98. Which finding would justify putting “Miller’s Crossing” into the broadcast script?"
+    },
+    {
+      "phase": "response",
+      "question": 98,
+      "startFrame48k": 3924939,
+      "endFrame48k": 4308939,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 99,
+      "startFrame48k": 4308939,
+      "endFrame48k": 4789391,
+      "pcmSha256": "d835fe0022898692bcdd115fc38d960768ce6a4c2a6da39214069d8ba830c100",
+      "speechLeadFrames": 17237,
+      "speechTrailFrames": 17321,
+      "text": "Number 99. An editor has access to the production folder but not the archive. What can the editor check without requesting access?"
+    },
+    {
+      "phase": "response",
+      "question": 99,
+      "startFrame48k": 4789391,
+      "endFrame48k": 5173391,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 100,
+      "startFrame48k": 5173391,
+      "endFrame48k": 5751242,
+      "pcmSha256": "a4572ce941374bdcedabbaecc8d8ba27dd43620d57fbe4e68ac30ca34f36992e",
+      "speechLeadFrames": 16822,
+      "speechTrailFrames": 38866,
+      "text": "Number 100. A resident lets the station use her words but refuses permission to play her voice and asks not to be identified. What can the producer put on air?"
+    },
+    {
+      "phase": "response",
+      "question": 100,
+      "startFrame48k": 5751242,
+      "endFrame48k": 6231242,
+      "pcmSha256": "b9163d03c43083a18e6101539b555cb5e363eed61fa4b3a3b54f50ae60eb5b52"
+    },
+    {
+      "phase": "closing",
+      "startFrame48k": 6231242,
+      "endFrame48k": 6509642,
+      "pcmSha256": "33dd514ec526a7da9f660d122d138f192be680f9804a863a4c26d3f27e071cdc",
+      "speechLeadFrames": 6921,
+      "speechTrailFrames": 38572,
+      "text": "This is the end of the listening section. Please continue to the reading section."
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6509642,
+      "endFrame48k": 6605642,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g098/media/audio/formal-groups/test-15/t15-g098.ogg",
+      "pcmSamples": 6605642,
+      "pcmSha256": "1a5648ecad95defafc3c7e045e8b86368e761df8b3f2b0a027f8fbe923dd310c",
+      "decodedSamples": 6605642,
+      "leadingQuietSamples": 103128,
+      "trailingQuietSamples": 134526,
+      "bytes": 761170,
+      "sha256": "38334c22057930ad9a2956c00fff771445291539dd1275d3c98367f79b02f741",
+      "averageKbps": 44.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g098/media/audio/practice-groups/test-15/t15-g098.ogg",
+      "pcmSamples": 3478432,
+      "pcmSha256": "42dacb0ff33e2cdef8261e3999624f3a48240a1fc0e4f6105f9c4b7fa631bad7",
+      "decodedSamples": 3478432,
+      "leadingQuietSamples": 101645,
+      "trailingQuietSamples": 136537,
+      "bytes": 478404,
+      "sha256": "a4dff7d9e154fb052119b72a133338903c6e89499497120e82c87a608c8727cc",
+      "averageKbps": 52.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

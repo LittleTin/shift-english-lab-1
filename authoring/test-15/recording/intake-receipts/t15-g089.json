@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-071-100.json",
+    "sha256": "b736ba23389d783cac5b787d9f8ea77368bf6fd9117b46b541a718379776ce3e"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "dd4fb67abfd24f3c58d9163528f15791264dab09e2e385148c8198580daf96cd",
+      "wavSha256": "0ddd4afcd82310c44a581a92ae9f3b46347205e98fb86fbbf9ac1c9fe2ef3d44",
+      "pcmSha256": "cabac43a9b1569012302ab19a1c857c8295ce85b96579ac43eeb6bfd76f4379c",
+      "samples": 2463000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3f43f36ca656a54855c32e16e4cdd29ffce31c3871932684a4077935131d4259",
+      "wavSha256": "51288199655f4d09fb2cce21707585e75669d0fa95daecb6694c07fcd5cafe9d",
+      "pcmSha256": "e70c3e38ae89d869168a5a4c3cef99557aff2a22c9a42df3e2ec1b5681dbcc46",
+      "samples": 1551480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d0a70bff7b9e493963d27a274cad64dc02d77b871ed29c4ec6b01a6008ca9e8f",
+      "wavSha256": "687a2555942a62cff2bbc1a2ac1c47b7090bdd90504d9252822ec976f0d119e4",
+      "pcmSha256": "e5a0fb403ddc4fb1849a07d9c7382e2f501b8a22a445898ea154f0b7c9835835",
+      "samples": 214800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      465708
+    ],
+    [
+      582248,
+      931477
+    ],
+    [
+      1047494,
+      1551480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2559000,
+      "pcmSha256": "cabac43a9b1569012302ab19a1c857c8295ce85b96579ac43eeb6bfd76f4379c",
+      "speechLeadFrames": 7279,
+      "speechTrailFrames": 39122
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2559000,
+      "endFrame48k": 2655000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 310800,
+      "pcmSha256": "e5a0fb403ddc4fb1849a07d9c7382e2f501b8a22a445898ea154f0b7c9835835",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 89 through 91 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 310800,
+      "endFrame48k": 327600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 327600,
+      "endFrame48k": 2790600,
+      "pcmSha256": "cabac43a9b1569012302ab19a1c857c8295ce85b96579ac43eeb6bfd76f4379c",
+      "speechLeadFrames": 7279,
+      "speechTrailFrames": 39122
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 2790600,
+      "endFrame48k": 3256308,
+      "pcmSha256": "16e9998174d804b9fa0e1163ccb9bb574b129683a32e265929314563859a323d",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17212,
+      "text": "Number 89. A grower by the river hears that the hilltop is warmer. What would make a stronger case for running a wind machine in that orchard?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 3256308,
+      "endFrame48k": 3640308,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 3640308,
+      "endFrame48k": 3989537,
+      "pcmSha256": "50cbb1db132c307d63a9b99ed804bde1ca3a3f690f99c0af4c827ae07363b5a7",
+      "speechLeadFrames": 16812,
+      "speechTrailFrames": 17004,
+      "text": "Number 90. Why might two growers near the river interpret the same ten o’clock station reading differently?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 3989537,
+      "endFrame48k": 4373537,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 4373537,
+      "endFrame48k": 4877523,
+      "pcmSha256": "dde113c5401c52f242205e26376b94445856cce75ee9771be291c74661a47c3a",
+      "speechLeadFrames": 17000,
+      "speechTrailFrames": 38864,
+      "text": "Number 91. At dawn, a grower photographs frost on the grass between the rows of trees. What does that photo alone fail to show?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 4877523,
+      "endFrame48k": 5261523,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5261523,
+      "endFrame48k": 5357523,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g089/media/audio/formal-groups/test-15/t15-g089.ogg",
+      "pcmSamples": 5357523,
+      "pcmSha256": "a9f70f8bde1e47ed9c71861962440a4442a0ec2bfe07db061a4282f7478be2bb",
+      "decodedSamples": 5357523,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518401,
+      "bytes": 622287,
+      "sha256": "d54e82e4c665c50e0c032ac1f0c374d8924f90c96c45edcc26a5a5a21c108bc8",
+      "averageKbps": 44.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g089/media/audio/practice-groups/test-15/t15-g089.ogg",
+      "pcmSamples": 2655000,
+      "pcmSha256": "ad572d3f8abc9ac237072f960ace41760fbc3fee699c276fa8ce3a52fe0b0a48",
+      "decodedSamples": 2655000,
+      "leadingQuietSamples": 103242,
+      "trailingQuietSamples": 134379,
+      "bytes": 379023,
+      "sha256": "78b8b9087efdd0248d6b204e42cd2e7d20f032178efd15af39021fe5f0504c23",
+      "averageKbps": 54.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

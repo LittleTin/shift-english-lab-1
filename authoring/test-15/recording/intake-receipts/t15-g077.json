@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g077",
+  "questionNumbers": [
+    77,
+    78,
+    79
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-071-100.json",
+    "sha256": "b736ba23389d783cac5b787d9f8ea77368bf6fd9117b46b541a718379776ce3e"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g077/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "0ddc99f9b86d6dd3692df0dfbdd4f26a36603a2894c2406d790a1b0e45dfd3f9",
+      "wavSha256": "716ec87191f5fab3fe49d8754f571295d352a162643acba742e6d045ac6cc9b6",
+      "pcmSha256": "09ce92f4cf1959e5b109ec6dbaaf153b2fbd444121722c9a63d3b74452696a61",
+      "samples": 2353800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "07cecfbc09873360db4fbb6cdfe2fb46683aa23001411f1e9862ba69003363aa",
+      "wavSha256": "9bb533a6ae4a8c002a996837f45b4f0223d49a9183578b9704c90e12d5355fe5",
+      "pcmSha256": "28612fc3ce4d02e294aba3e2fca1436c6067e200ab146264544ff71b09debcac",
+      "samples": 1567680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fbc23794c765d74aa0d83f6b1e0ffe582d99f7930c6f60ba3c4373951c732f22",
+      "wavSha256": "a163bb1df267459830e83fa75d6049c61a34f124972a7a8036080a15594ac026",
+      "pcmSha256": "b1239f724c8cbff1236ca7179ca32340907db85101c2a6d662a553934611a3aa",
+      "samples": 226200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      362438
+    ],
+    [
+      479057,
+      989468
+    ],
+    [
+      1105843,
+      1567680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2449800,
+      "pcmSha256": "09ce92f4cf1959e5b109ec6dbaaf153b2fbd444121722c9a63d3b74452696a61",
+      "speechLeadFrames": 7772,
+      "speechTrailFrames": 16004
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2449800,
+      "endFrame48k": 2545800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 322200,
+      "pcmSha256": "b1239f724c8cbff1236ca7179ca32340907db85101c2a6d662a553934611a3aa",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39686,
+      "text": "Questions 77 through 79 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 322200,
+      "endFrame48k": 339000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 339000,
+      "endFrame48k": 2692800,
+      "pcmSha256": "09ce92f4cf1959e5b109ec6dbaaf153b2fbd444121722c9a63d3b74452696a61",
+      "speechLeadFrames": 7772,
+      "speechTrailFrames": 16004
+    },
+    {
+      "phase": "question-stem",
+      "question": 77,
+      "startFrame48k": 2692800,
+      "endFrame48k": 3055238,
+      "pcmSha256": "98c9350c3fb04ccf54f9378f7939bf9e9517fb74ea155e3f45126c1bd93e6140",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17216,
+      "text": "Number 77. Which plan reliably gives Lena’s daughter an instrument that meets the school’s concert rules?"
+    },
+    {
+      "phase": "response",
+      "question": 77,
+      "startFrame48k": 3055238,
+      "endFrame48k": 3439238,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 78,
+      "startFrame48k": 3439238,
+      "endFrame48k": 3949649,
+      "pcmSha256": "07cf3e72ac940dfc518a78ad0b8ab647f41c2e15da22b869ebeeaa8e45d8acd4",
+      "speechLeadFrames": 17052,
+      "speechTrailFrames": 17539,
+      "text": "Number 78. Lena’s partner offers to sign the loan form while she goes home for the repair slip. What change would avoid an unnecessary charge?"
+    },
+    {
+      "phase": "response",
+      "question": 78,
+      "startFrame48k": 3949649,
+      "endFrame48k": 4333649,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 79,
+      "startFrame48k": 4333649,
+      "endFrame48k": 4795486,
+      "pcmSha256": "1252ceae447130a0a480c376b543b8873e7d27060b93fff37fabcbaa675eb8f3",
+      "speechLeadFrames": 17093,
+      "speechTrailFrames": 39236,
+      "text": "Number 79. Lena calls at half past five and wants the shop to hold the loan flute for her. What can she arrange?"
+    },
+    {
+      "phase": "response",
+      "question": 79,
+      "startFrame48k": 4795486,
+      "endFrame48k": 5179486,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5179486,
+      "endFrame48k": 5275486,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g077/media/audio/formal-groups/test-15/t15-g077.ogg",
+      "pcmSamples": 5275486,
+      "pcmSha256": "f5854c76975a5b8922cc10953207b196a53165a3da802ca0f4d1bffe2cb0c04e",
+      "decodedSamples": 5275486,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518662,
+      "bytes": 654619,
+      "sha256": "3fe38918f04c58e4515c1d4ab9e4ec7e1ff088bb7c234d770ce129757608d5c4",
+      "averageKbps": 47.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g077/media/audio/practice-groups/test-15/t15-g077.ogg",
+      "pcmSamples": 2545800,
+      "pcmSha256": "1fff523d41d4713e8234c438adcd7a9101134ab5a2cba9830eca00e5b097caaf",
+      "decodedSamples": 2545800,
+      "leadingQuietSamples": 103712,
+      "trailingQuietSamples": 110972,
+      "bytes": 413014,
+      "sha256": "b44e5c2abdd6cff2626a448907665b5c8f63f9da641b020f23901bab0f47d932",
+      "averageKbps": 62.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

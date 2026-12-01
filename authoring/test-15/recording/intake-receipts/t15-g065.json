@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g065",
+  "questionNumbers": [
+    65,
+    66,
+    67
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-032-070.json",
+    "sha256": "2e4cf509cb5e8d3d1ac1ca3dd871305fd7b3d4004fd0810dc57149804dd1c928"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g065/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8f97b91e1e6d311065478d4e26b866a4fccd82dc0f802c64b285bf7cc56e411a",
+      "wavSha256": "342bff4b246bca0a5527b534b899a31b3fb1ca4d09a8554797b639a17db04862",
+      "pcmSha256": "aaabb38a1bad40820d902d276ee83dfd9edca790acd7b62518839ef4383edd63",
+      "samples": 2598000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "2ec9a1784f60b98b2d5afa229cb0415f49b9c551ea31f9db55da92c269536615",
+      "wavSha256": "9191dd41393e6d300eb16033b12ecf72c84f863e84df4d6a6e5f2ff8676b5902",
+      "pcmSha256": "f189ec4a94feb1598054dbce0d93fc73fe172d342be38dca95f723b7310bd9ee",
+      "samples": 1750080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "01141a8d977c82422a1cab0e20dd0bda9bb973570a334e66a8b48533b46f4488",
+      "wavSha256": "e6dcfbf332f24f572de804fe3c07b0953294f080c59da64da8cd8d8bdffa9be8",
+      "pcmSha256": "63d5c4609debbe791804bd67ab40668c3df5c12634a42e646fdf79bd9d0b1b0c",
+      "samples": 246000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      358929
+    ],
+    [
+      475460,
+      988219
+    ],
+    [
+      1104642,
+      1750080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2694000,
+      "pcmSha256": "aaabb38a1bad40820d902d276ee83dfd9edca790acd7b62518839ef4383edd63",
+      "speechLeadFrames": 7433,
+      "speechTrailFrames": 37745
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2694000,
+      "endFrame48k": 2790000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 342000,
+      "pcmSha256": "63d5c4609debbe791804bd67ab40668c3df5c12634a42e646fdf79bd9d0b1b0c",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38852,
+      "text": "Questions 65 through 67 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 342000,
+      "endFrame48k": 358800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 358800,
+      "endFrame48k": 2956800,
+      "pcmSha256": "aaabb38a1bad40820d902d276ee83dfd9edca790acd7b62518839ef4383edd63",
+      "speechLeadFrames": 7433,
+      "speechTrailFrames": 37745
+    },
+    {
+      "phase": "question-stem",
+      "question": 65,
+      "startFrame48k": 2956800,
+      "endFrame48k": 3315729,
+      "pcmSha256": "be671e04733742feac24ede279a732bc03b2801737e4750f4aaa409b20a18551",
+      "speechLeadFrames": 7001,
+      "speechTrailFrames": 17241,
+      "text": "Number 65. If the caretaker finds a complete checkout record, how should the tenant’s bill be worked out?"
+    },
+    {
+      "phase": "response",
+      "question": 65,
+      "startFrame48k": 3315729,
+      "endFrame48k": 3699729,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 66,
+      "startFrame48k": 3699729,
+      "endFrame48k": 4212488,
+      "pcmSha256": "db3877fb69e6319c432e6febc2e7c5354fa28159ecf911b8c2c59d9173f6d8ec",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 18375,
+      "text": "Number 66. Suppose the checkout sheet shows a reading but not the meter number. Which record would meet the accountant’s stated evidence requirements?"
+    },
+    {
+      "phase": "response",
+      "question": 66,
+      "startFrame48k": 4212488,
+      "endFrame48k": 4596488,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 67,
+      "startFrame48k": 4596488,
+      "endFrame48k": 5241926,
+      "pcmSha256": "af171456ebf16ca6251fe4f9edf92669f656e83dda0bf6a476a8e044c7c5a3d5",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 39370,
+      "text": "Number 67. The tenant has a transfer set for tonight and can only call tomorrow at three. Which plan keeps him from paying the disputed amount or incurring a late charge if there’s no update?"
+    },
+    {
+      "phase": "response",
+      "question": 67,
+      "startFrame48k": 5241926,
+      "endFrame48k": 5625926,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5625926,
+      "endFrame48k": 5721926,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g065/media/audio/formal-groups/test-15/t15-g065.ogg",
+      "pcmSamples": 5721926,
+      "pcmSha256": "c1861d36b64d24f8b18bcbc74df8ebb3f891d33369d82a6bd88e1e14b7a5c7b5",
+      "decodedSamples": 5721926,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 518473,
+      "bytes": 656215,
+      "sha256": "8b51c556db1f2bf657fadce332025690a2a491df5b9a779e75206207fbf6461d",
+      "averageKbps": 44.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g065/media/audio/practice-groups/test-15/t15-g065.ogg",
+      "pcmSamples": 2790000,
+      "pcmSha256": "5ae12c59069718a2cf10817997987a755d2a6c884555288a4d9b9cd668a61079",
+      "decodedSamples": 2790000,
+      "leadingQuietSamples": 103407,
+      "trailingQuietSamples": 133741,
+      "bytes": 380730,
+      "sha256": "04b5506bc5d77cb9a6fb870cfc04d1189b9cf05ee4057ed4a5b7e387b8fe0aff",
+      "averageKbps": 52.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

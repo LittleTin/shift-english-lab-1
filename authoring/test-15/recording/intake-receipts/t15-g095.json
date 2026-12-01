@@ -1,0 +1,201 @@
+{
+  "testId": "test-15",
+  "edition": "t15",
+  "lockVersion": "t15-q-lock-v1",
+  "questionLockCommit": "d62be8d90bf40e10bbb906676d6704ef41bc93e5",
+  "groupId": "t15-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-15/recording/manuscript-071-100.json",
+    "sha256": "b736ba23389d783cac5b787d9f8ea77368bf6fd9117b46b541a718379776ce3e"
+  },
+  "lockedGroupSource": "authoring/test-15/groups/t15-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "57adc0b7a4f40b9ed3c184bad77c12394cc3f4ca77e3da326119a80801f69fc3",
+      "wavSha256": "f4400b40f0d0a6c24012573e500a52b34d911f33b7f56dc0e001685f3bb298ba",
+      "pcmSha256": "da6278fe828aeee29a40beab8257440e8173885ae9164810feacc28d4f941be4",
+      "samples": 2014200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "845d43451ab4e83a6a5d94b2a0d6704a4cf54daead778d5114de34d5a163d8a5",
+      "wavSha256": "a8e8ffa5fc9437a235ed8b060f5f8caeeea400ff8dd27cfb5d3e76ad5628f9d0",
+      "pcmSha256": "02f0a0370364e0a46be834050082c560883cef237e71461b1d780eb997320494",
+      "samples": 1364880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d2e5e8c1fb9582783b3a6e04565e21119ce1e4924e40cce1906eb1c38d252df8",
+      "wavSha256": "970c2945bb049427c1807ecb73a067b9b778e629d8eb9ac23223e601c6e98da7",
+      "pcmSha256": "45a032859c7354f2bb5a3e17cad8bd1b4ba4b6879185c415973f46acee8fcc08",
+      "samples": 222000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      535235
+    ],
+    [
+      651854,
+      949354
+    ],
+    [
+      1066213,
+      1364880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2110200,
+      "pcmSha256": "da6278fe828aeee29a40beab8257440e8173885ae9164810feacc28d4f941be4",
+      "speechLeadFrames": 7314,
+      "speechTrailFrames": 16221
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2110200,
+      "endFrame48k": 2206200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318000,
+      "pcmSha256": "45a032859c7354f2bb5a3e17cad8bd1b4ba4b6879185c415973f46acee8fcc08",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 39863,
+      "text": "Questions 95 through 97 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318000,
+      "endFrame48k": 334800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 334800,
+      "endFrame48k": 2349000,
+      "pcmSha256": "da6278fe828aeee29a40beab8257440e8173885ae9164810feacc28d4f941be4",
+      "speechLeadFrames": 7314,
+      "speechTrailFrames": 16221
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 2349000,
+      "endFrame48k": 2884235,
+      "pcmSha256": "7edb0ad0e6cebaa8d16dfb30dd8596b84252ad2ac1f7691aa34176d0c5e9a767",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17634,
+      "text": "Number 95. An office needs four chairs, all covered for repairs, and wants Saturday delivery without a fee. Which order would meet those requirements?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 2884235,
+      "endFrame48k": 3268235,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 3268235,
+      "endFrame48k": 3565735,
+      "pcmSha256": "611aef293f4d2ce1d143a20bd59f2cc910189e6dc7f2a64adffb1eb27ddf29a9",
+      "speechLeadFrames": 16978,
+      "speechTrailFrames": 17721,
+      "text": "Number 96. Why does the advertiser ask shoppers to bring a desk measurement?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 3565735,
+      "endFrame48k": 3949735,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 3949735,
+      "endFrame48k": 4248402,
+      "pcmSha256": "e5dad190d94d166fca2c6fe11fdda8cd14bc6cabd0ff46f2f7f8c72f2163d1d2",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 39666,
+      "text": "Number 97. What does “sold as they are” suggest about the display chairs?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 4248402,
+      "endFrame48k": 4632402,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4632402,
+      "endFrame48k": 4728402,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-15/groups/t15-g095/media/audio/formal-groups/test-15/t15-g095.ogg",
+      "pcmSamples": 4728402,
+      "pcmSha256": "b8654a413de60aaabf5c48c5b5291c5a11bdf176fcd8d67a142214e0d868d408",
+      "decodedSamples": 4728402,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518618,
+      "bytes": 563554,
+      "sha256": "4a8c27172060348726d6696f0b41e4e60193735374e62e860d854735c0305d48",
+      "averageKbps": 45.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-15/groups/t15-g095/media/audio/practice-groups/test-15/t15-g095.ogg",
+      "pcmSamples": 2206200,
+      "pcmSha256": "ef87c28db3b2093a78ee185ab19c543dd99b4ff56cd8d17d2a6fb84704a0a2b2",
+      "decodedSamples": 2206200,
+      "leadingQuietSamples": 103192,
+      "trailingQuietSamples": 111585,
+      "bytes": 357259,
+      "sha256": "88f1e50e31d34fa8d47ea1cbf6708121b0e56e4baa34d62a66e83777b749837b",
+      "averageKbps": 62.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
