@@ -1,0 +1,44 @@
+{
+  "packetSha256": "f3bf82c3721249360bc02e3458d94ea5c048ba1b7d15099599e0c16e19737c1c",
+  "scope": "Independent cold solve of anonymized typed English only; no audio review.",
+  "keys": ["B", "A", "A"],
+  "items": [
+    {
+      "item": "item1",
+      "key": "B",
+      "grade": "Foundation",
+      "evidence": "The scale weighs five bottles together, so even a leaking bottle can pass.",
+      "assessment": "Direct paraphrase. No serious foil: A contradicts the function of the scale, and C/D lack support."
+    },
+    {
+      "item": "item2",
+      "key": "A",
+      "grade": "Foundation",
+      "evidence": "I'll try the clean nozzle from the maintenance drawer first.",
+      "assessment": "Direct retrieval. B is the only mentioned competing nozzle, but is still drying; C/D are unsupported."
+    },
+    {
+      "item": "item3",
+      "key": "A",
+      "grade": "Advanced",
+      "unique": true,
+      "requiredEvidence": [
+        "Turn 1: If [the ring] comes back, the bottle's leaking. The test result in the stem is not already labelled a leak; the group weight pass does not cancel the positive leak diagnosis.",
+        "Turn 2: If a bottle still leaks, keep the line stopped and leave the new nozzle fitted. This settles hardware handling separately from the label.",
+        "Turn 4: If the line has to stay stopped, tag the tray for the next shift. Red denotes a continuing leak; blue denotes waiting only for another weight reading. The diagnosed leak plus shutdown triggers the red handover."
+      ],
+      "closestFoil": "D: correctly identifies the continuing leak and red tag but makes the opposite hardware choice. If turn 2 instead prescribed removing the replacement upon a continuing leak, D would become correct without changing the diagnosis or tag policy.",
+      "otherCounterfactuals": [
+        "Independently swap the red/blue code assignments in turn 4: C would become correct, without changing the diagnosis or fitted-nozzle rule.",
+        "Change the observed result so the wiped area stays dry with the same passing weight: the proper disposition reverses to restart without a tag. B would be closest but its extra wipe is not then strictly required."
+      ],
+      "distractors": {
+        "B": "Plausible mistaken use of the passing aggregate weight as clearance, or treating the ring as rinse residue. The extra wipe does not undo an already observed recurrence.",
+        "C": "Preserves the nozzle instruction and models a category confusion. Weaker than D because the already passed weight is not pending, although the meaning of blue itself is only learned from the dialogue.",
+        "D": "Strong partial solution; assumed mechanical intervention is conceivable when a replacement fails, but contradicts the explicit preserve-for-inspection instruction."
+      },
+      "stemAndTerminology": "No internal contradiction. 'Wet ring returns' restates an observation rather than disclosing its classification, the nozzle action, or either tag color; it does make the relevant diagnostic line easy to locate. 'Has left the floor' places the decision in the handover scenario rather than adding an independent new rule.",
+      "siblingImpact": "Item 1 supplies a partial warning against relying on the weight pass (and may help eliminate B); item 2 identifies the original replacement source, not whether it is to remain fitted or which tag to apply. Neither sibling, alone or together, resolves A versus D or supplies the red code."
+    }
+  ]
+}
