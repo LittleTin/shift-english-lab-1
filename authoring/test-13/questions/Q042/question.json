@@ -1,0 +1,65 @@
+{
+  "id": "t13-q042-v2",
+  "number": 42,
+  "part": 3,
+  "groupId": "t13-g041",
+  "testId": "test-13",
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "prompt": "Which extra comparison would answer the maintenance team’s question?",
+  "promptZh": "哪個額外比較能回答維修部的問題？",
+  "answer": "C",
+  "evidence": "does opening the third outlet lower the pressure at the first? / Keep the first two outlets open if you run the extra test. In either test, wait for the pump speed to settle after you change an outlet.",
+  "options": [
+    {
+      "id": "A",
+      "text": "Compare outlet one with outlet three after all three have stabilized.",
+      "zh": "三處都穩定後，比較第一處和第三處。",
+      "whyZh": "可比較同一條件下不同出口，不能判斷開第三處對第一處的影響。"
+    },
+    {
+      "id": "B",
+      "text": "Track outlet three while outlet one is closed and then opened, letting the pump settle each time.",
+      "zh": "每次都等泵浦穩定，再比較第一處關閉和開啟時第三處的數值。",
+      "whyZh": "等穩定是對的，但把操作端與觀測端對調，問的是第一處受第三處影響。"
+    },
+    {
+      "id": "C",
+      "text": "Measure outlet one with the first two open, then measure it again after opening the third, letting the pump settle each time.",
+      "zh": "前兩處開著時先量第一處，再開第三處後重測第一處，每次都等泵浦轉速穩定。",
+      "whyZh": "固定量測位置、保持前兩處開著，只切換第三處且都等穩定，才能看它對第一處的影響。"
+    },
+    {
+      "id": "D",
+      "text": "Measure outlet one before and immediately after opening outlet three, keeping outlet two open.",
+      "zh": "第二處保持開著，開第三處前先量第一處，開完立刻重測。",
+      "whyZh": "比較對象正確，但立刻量可能混入轉速未穩定的壓降。"
+    }
+  ],
+  "explanationZh": "固定量測位置、保持前兩處開著，只切換第三處且都等穩定，才能看它對第一處的影響。",
+  "revision": 2,
+  "vocabulary": [
+    {
+      "term": "settle",
+      "zh": "趨於穩定",
+      "note": "wait for the pump speed to settle：等泵浦轉速不再變動。"
+    }
+  ],
+  "tags": [
+    "workplace-context"
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 124,
+      "endChar": 186,
+      "exactQuote": "does opening the third outlet lower the pressure at the first?"
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 0,
+      "endChar": 136,
+      "exactQuote": "Keep the first two outlets open if you run the extra test. In either test, wait for the pump speed to settle after you change an outlet."
+    }
+  ]
+}
