@@ -1,0 +1,82 @@
+{
+  "id": "t13-q086-v2",
+  "number": 86,
+  "part": 4,
+  "groupId": "t13-g086",
+  "testId": "test-13",
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "The only verified copy of the west's closing snapshot was exported later that evening. The east file was exported at closing, but its figures come from a count taken before the site closed. What should the dashboard show?",
+  "promptZh": "西倉關門快照唯一經核實的副本，是當晚較晚才匯出的。東倉檔案在關門時匯出，但數字來自關門前的盤點。儀表板應怎麼顯示？",
+  "answer": "D",
+  "evidence": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. / A copy made later is fine if it still shows the inventory as it stood when that site closed. / Choose by the actual closing times, not by whichever file was created last. / If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count.",
+  "options": [
+    {
+      "id": "A",
+      "text": "Use both exports because one was verified and the other was created at closing.",
+      "zh": "兩份匯出檔都用，因為一份已核實，另一份在關門時建立。",
+      "whyZh": "西倉可用；東倉匯出時間正確，但數值並非關門時的庫存。"
+    },
+    {
+      "id": "B",
+      "text": "Use only the east export because the west file was made too late.",
+      "zh": "只使用東倉檔案，因為西倉副本太晚匯出。",
+      "whyZh": "西倉較晚產生的副本仍保留正確關門庫存；東倉則是較早的數值。"
+    },
+    {
+      "id": "C",
+      "text": "Mark both sites as pending until files produced exactly at closing can be found.",
+      "zh": "把兩倉都標成待確認，找到正好在關門時產生的檔案才更新。",
+      "whyZh": "東倉要等正確數字，但西倉已有經核實的關門數值，毋須等待同時產生的檔案。"
+    },
+    {
+      "id": "D",
+      "text": "Use the verified west figures and mark the east figures as pending until the actual closing count is available.",
+      "zh": "使用經核實的西倉數值；東倉先標為待確認，等實際關門庫存出來再補。",
+      "whyZh": "關鍵是庫存對應哪個時點，不是匯出時刻。西倉有經核實的關門值，東倉只有較早盤點值，不能當關門數字。"
+    }
+  ],
+  "explanationZh": "關鍵是庫存對應哪個時點，不是匯出時刻。西倉有經核實的關門值，東倉只有較早盤點值，不能當關門數字。",
+  "revision": 2,
+  "vocabulary": [
+    {
+      "term": "as it stood",
+      "zh": "當時的實際狀況",
+      "note": "指資料代表的時間點，不是產生或匯出檔案的時間。"
+    },
+    {
+      "term": "pending",
+      "zh": "待確認的",
+      "note": "暫缺有效數據，不用其他時點的數字暫代。"
+    }
+  ],
+  "tags": [
+    "workplace-context"
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 105,
+      "exactQuote": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 257,
+      "endChar": 349,
+      "exactQuote": "A copy made later is fine if it still shows the inventory as it stood when that site closed."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 75,
+      "exactQuote": "Choose by the actual closing times, not by whichever file was created last."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 76,
+      "endChar": 201,
+      "exactQuote": "If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count."
+    }
+  ]
+}
