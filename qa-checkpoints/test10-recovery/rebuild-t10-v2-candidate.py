@@ -58,6 +58,12 @@ shutil.copytree(base,out,ignore=shutil.ignore_patterns('.git'))
 for patch in (snap['priorExamplePatch'],snap['playbackDisplayPatch']):
  subprocess.run(['patch','-p1','--batch','--forward','--input',str(src/patch)],cwd=out,check=True)
 app_sha=sha((out/'assets/app.js').read_bytes()); assert app_sha==snap['candidateAppSha256']
+fix=qa/'t10-v2-resume-clock.patch'
+if fix.is_file():
+ assert sha(fix.read_bytes())=='319c981fe061ef27913e35a5f4dca39e37a730665d29852f84d905196a132464'
+ subprocess.run(['patch','-p1','--batch','--forward','--input',str(fix)],cwd=out,check=True)
+ app_sha=sha((out/'assets/app.js').read_bytes())
+ assert app_sha=='2ba5120de5782a35673d61af0a11f8895106ee3fa726d560baeb8e0d8d3ac6e6'
 head=(base/'index.html').read_bytes()
 head=re.sub(rb'assets/app\.js\?v=[^"]+',b'assets/app.js?v=app-'+app_sha[:15].encode(),head)
 head=re.sub(rb'data/catalog\.js\?v=[^"]+',b'data/catalog.js?v=cat-'+sha(catalog)[:15].encode(),head)
