@@ -209,8 +209,9 @@
         {
           "n": 92,
           "narrator": "en-US-AriaNeural",
-          "text": "The employee who only watched the video was put on a downtown follow-up list because the trainer works there. What should Riverside’s manager ask the dashboard team to do?",
-          "archivalSpokenText": "Number 92. The employee who only watched the video was put on a downtown follow-up list because the trainer works there. What should Riverside’s manager ask the dashboard team to do?"
+          "text": "On a later report day, Evan demonstrates at three twenty, but the trainer confirms it at four ten. Nadia demonstrates at three fifty and the trainer confirms hers at three fifty-five. Both are on the same branch’s list. Which completion should staff enter today?",
+          "archivalSpokenText": "Number 92. The employee who only watched the video was put on a downtown follow-up list because the trainer works there. What should Riverside’s manager ask the dashboard team to do?",
+          "proposedFormalSpokenText": "Number 92. On a later report day, Evan demonstrates at three twenty, but the trainer confirms it at four ten. Nadia demonstrates at three fifty and the trainer confirms hers at three fifty-five. Both are on the same branch’s list. Which completion should staff enter today?"
         },
         {
           "n": 93,
@@ -693,65 +694,65 @@
       "id": "t12-q092-v20261201",
       "testId": "test-12",
       "part": 4,
-      "revision": 1,
+      "revision": 2,
       "groupId": "t12-ed2-g092",
-      "prompt": "The employee who only watched the video was put on a downtown follow-up list because the trainer works there. What should Riverside’s manager ask the dashboard team to do?",
-      "promptZh": "只看影片的員工因訓練員在市中心分店，被放在市中心的待追蹤名單上。河畔分店主管應請儀表板團隊如何處理？",
+      "prompt": "On a later report day, Evan demonstrates at three twenty, but the trainer confirms it at four ten. Nadia demonstrates at three fifty and the trainer confirms hers at three fifty-five. Both are on the same branch’s list. Which completion should staff enter today?",
+      "promptZh": "另一次發週報當天，伊凡於下午 3:20 示範，訓練員到 4:10 才確認。娜迪雅於 3:50 示範，訓練員在 3:55 確認她的示範。兩人都在同一分店的名單上。工作人員今天應登錄哪一筆完成紀錄？",
       "options": [
         {
           "id": "A",
-          "text": "Leave the employee under Downtown with a hollow dot because the video was watched there.",
-          "zh": "因影片是在市中心看的，員工留在市中心分店並標空心圓。",
-          "whyZh": "狀態選對，但歸到提出需求的河畔分店，不是上課地點。"
+          "text": "Enter both completions today, because each person demonstrated before four.",
+          "zh": "兩筆完成都登在今天，因為兩人都在 4:00 前做了示範。",
+          "whyZh": "兩人實際示範都未逾時，但伊凡要到 4:10 才獲確認。是否能登在今天，不能只看示範發生時刻。"
         },
         {
           "id": "B",
-          "text": "Move the employee to Riverside with a solid dot because watching the video satisfies training.",
-          "zh": "把員工移到河畔分店並標實心圓，因看過影片就算完成。",
-          "whyZh": "分店選對，但觀看不等於完成示範。"
+          "text": "Hold both completions until tomorrow, because the trainer did not confirm both before the lock.",
+          "zh": "兩筆都留到明天，因為儀表板鎖定前，訓練員未確認兩筆。",
+          "whyZh": "伊凡的確認要等隔天登沒錯，但娜迪雅已在鎖定前獲確認。不必等同分店的兩筆都齊全才做登錄。"
         },
         {
           "id": "C",
-          "text": "Leave the employee under Downtown and mark the training completed there.",
-          "zh": "留市中心分店，並在該店標為已完成。",
-          "whyZh": "分店和完成狀態都錯。"
+          "text": "Enter only Evan’s completion today, because his was the first demonstration.",
+          "zh": "今天只登伊凡的完成紀錄，因為他先做示範。",
+          "whyZh": "伊凡確實先做示範，卻較晚才獲確認，且確認時儀表板已鎖定；不能依示範先後決定今天要登哪一筆。"
         },
         {
           "id": "D",
-          "text": "Record the employee under Riverside with a hollow dot and keep the demonstration pending.",
-          "zh": "登在河畔分店，標空心圓，保留待示範狀態。",
-          "whyZh": "河畔提出培訓需求；影片已看、尚未示範，應用空心圓追蹤，不計完成。"
+          "text": "Enter Nadia’s completion today and leave Evan’s for tomorrow, even though he demonstrated first.",
+          "zh": "今天登錄娜迪雅的完成紀錄，伊凡的明天再登，儘管他先做示範。",
+          "whyZh": "娜迪雅在 3:55 獲確認，當時儀表板未鎖定，可以今天登錄。伊凡雖先示範，4:10 才獲確認，須依規則到隔天再登錄。"
         }
       ],
       "answer": "D",
-      "explanationZh": "河畔提出培訓需求；影片已看、尚未示範，應用空心圓追蹤，不計完成。",
+      "explanationZh": "娜迪雅在 3:55 獲確認，當時儀表板未鎖定，可以今天登錄。伊凡雖先示範，4:10 才獲確認，須依規則到隔天再登錄。",
       "evidence": [
-        "A hollow dot means they watched the video and still need to demonstrate it.",
-        "We count people under the branch that asked for their training, even if another branch hosted the session."
+        "The dashboard locks when the weekly report goes out at four.",
+        "If the trainer confirms a demonstration after that, enter the new dot tomorrow."
       ],
       "evidenceTurnOrdinals": [
-        1,
-        2
+        3,
+        3
       ],
       "evidenceSpans": [
         {
-          "turnOrdinal": 1,
-          "startChar": 162,
-          "endChar": 237,
-          "exactQuote": "A hollow dot means they watched the video and still need to demonstrate it."
+          "turnOrdinal": 3,
+          "startChar": 0,
+          "endChar": 60,
+          "exactQuote": "The dashboard locks when the weekly report goes out at four."
         },
         {
-          "turnOrdinal": 2,
-          "startChar": 0,
-          "endChar": 106,
-          "exactQuote": "We count people under the branch that asked for their training, even if another branch hosted the session."
+          "turnOrdinal": 3,
+          "startChar": 61,
+          "endChar": 140,
+          "exactQuote": "If the trainer confirms a demonstration after that, enter the new dot tomorrow."
         }
       ],
       "vocabulary": [
         {
-          "term": "follow-up list",
-          "zh": "待追蹤名單",
-          "note": "用於後續安排尚未完成的示範。"
+          "term": "locks",
+          "zh": "鎖定",
+          "note": "表示儀表板停止接受本期登錄；週報送出後才確認的示範，隔天再補登。"
         }
       ],
       "difficulty": "intermediate"
