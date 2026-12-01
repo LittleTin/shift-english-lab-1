@@ -1,3 +1,3 @@
 # Test 14 reading text draft recovery copy
 
-**Not locked, independently reviewed, or approved for use.** 46 author-prechecked questions: Part 5 Q101–130; Part 6 Q131–146. Coverage, one key per item, bilingual options and reasons verified structurally. Draft-only backup and not a runtime source. Missing Part 7 Q147–200; verify unique best answers, difficulty and whole-text/topic balance independently before acceptance. No listening audio generated.
+**Not locked, independently reviewed, or approved for use.** 55 author-prechecked questions: Q101–130 (Part 5), Q131–146 (Part 6), Q147–155 (Part 7). Bilingual text, options, keys, evidence and rationale fields checked. This backup is not a runtime source. Still need Q156–200 and independent review of answers, difficulty and scenario mix. No listening audio generated.
