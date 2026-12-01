@@ -1,51 +1,70 @@
 {
-  "id": "t13-q115-r2-2561ec812dfa",
+  "id": "t13-q115-r3-21252eab8cfe",
   "testId": "test-13",
   "number": 115,
   "part": 5,
-  "revision": 2,
+  "revision": 3,
   "topic": "business",
-  "difficulty": "intermediate",
+  "difficulty": "foundation",
   "tags": [
     "incomplete-sentence",
     "business"
   ],
-  "prompt": "For this return carton, either end of the insert can take the shipping strap, but the courier must read the barcode without lifting the strap. The insert’s lined face belongs against the glass; write the return number on the rough face, not on the temporary strap. The right strap channel would cross the barcode, so the packer should _____.",
-  "promptZh": "這個退貨紙箱的內襯兩端都可穿束帶，但快遞必須不用掀起束帶就能讀取條碼。內襯加墊的一面要貼玻璃，退貨編號須寫在粗糙面，不可寫在臨時束帶上。右側穿束帶處會橫過條碼，因此包裝人員應_____。",
+  "prompt": "To save electricity, please _____ the conference room lights when the last meeting ends.",
+  "promptZh": "為了節省用電，最後一場會議結束時，請關掉會議室的燈。",
   "options": [
     {
       "id": "A",
-      "text": "turn the rough face toward the glass, pass the strap through the left channel, and write on the rough face",
-      "zh": "讓粗糙面貼玻璃，束帶走左側，編號寫粗糙面",
-      "whyZh": "束帶與書寫位置正確，但貼玻璃的應是加墊面。"
+      "text": "turn on",
+      "zh": "打開（電器、燈）",
+      "whyZh": "turn on 表示開啟。最後一場會議結束後再開燈，不符合句首的省電目的。"
     },
     {
       "id": "B",
-      "text": "turn the lined face toward the glass, pass the strap through the left channel, and write on the rough face",
-      "zh": "讓加墊的一面貼玻璃，束帶走左側，編號寫粗糙面",
-      "whyZh": "加墊面貼玻璃，左束帶保持右邊條碼可讀，並把退貨編號寫在粗糙面。"
+      "text": "turn off",
+      "zh": "關掉（電器、燈）",
+      "whyZh": "turn off the lights 是「關燈」；會議結束後關燈正好符合省電的目的。"
     },
     {
       "id": "C",
-      "text": "turn the lined face toward the glass, pass the strap through the right channel, and write on the rough face",
-      "zh": "讓加墊的一面貼玻璃，束帶走右側，編號寫粗糙面",
-      "whyZh": "接觸面和書寫位置正確，但右束帶會遮住條碼。"
+      "text": "look for",
+      "zh": "尋找",
+      "whyZh": "look for 表示尋找物品；句子說的是會後怎麼處理燈，不是找燈在哪裡。"
     },
     {
       "id": "D",
-      "text": "turn the lined face toward the glass, pass the strap through the left channel, and write on the strap",
-      "zh": "讓加墊的一面貼玻璃，束帶走左側，編號寫束帶",
-      "whyZh": "接觸面與左側束帶都正確；退貨編號應寫在粗糙面，而非臨時束帶。"
+      "text": "set aside",
+      "zh": "把……留在一旁；預留",
+      "whyZh": "set aside 常指預留時間或把東西先放在一旁，不表示切斷會議室照明。"
     }
   ],
   "answer": "B",
-  "explanationZh": "加墊面貼玻璃，左束帶保持右邊條碼可讀，並把退貨編號寫在粗糙面。",
-  "evidence": "without lifting the strap / lined face belongs against the glass / The right strap channel would cross the barcode / write the return number on the rough face, not on the temporary strap.",
+  "explanationZh": "turn off the lights 是「關燈」；會議結束後關燈正好符合省電的目的。",
+  "evidence": "To save electricity, please […] the conference room lights when the last meeting ends.",
   "vocabulary": [
     {
-      "term": "lined face",
-      "zh": "有襯層的一面",
-      "note": "face 可指零件的其中一個表面；lined 表示覆有內襯或保護層。"
+      "term": "turn off",
+      "zh": "關掉；關閉",
+      "note": "可和 lights、a fan 等需要電力的物品搭配；turn off the lights 就是關燈。"
+    },
+    {
+      "term": "save electricity",
+      "zh": "節省用電",
+      "note": "在辦公室告示中用來交代關燈等節電措施的目的。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "sourceField": "prompt",
+      "startChar": 0,
+      "endChar": 27,
+      "exactQuote": "To save electricity, please"
+    },
+    {
+      "sourceField": "prompt",
+      "startChar": 34,
+      "endChar": 88,
+      "exactQuote": "the conference room lights when the last meeting ends."
     }
   ]
 }
