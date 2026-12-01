@@ -1,6 +1,6 @@
 {
   "edition": "t11-ed2",
-  "status": "editorial-draft-awaiting-independent-review-not-for-recording",
+  "status": "independent-answer-review-passed-pending-whole-edition-gates",
   "sourceCommit": "c6864c1a878ad29b2e3309ceff074485ee3fe60a",
   "part": 2,
   "questions": [
@@ -319,11 +319,17 @@
         "name": "shift-test11-p2-q030-031-explicit-labels",
         "sha256": "4eb4bcadba1101967c6d2c35a8b9c160d9339aa37abb0c272700a7006dce3dfa",
         "blockOrdinal": 1,
-        "selectedVersion": "t11-ed2-g030-script-r1",
-        "decision": "採唯一對應完整基礎稿，保留該題台詞與說話者，重新審題不承接既有正解聲明。"
+        "selectedVersion": "t11-ed2-g030-script-r2",
+        "decision": "保留匯出水箱／泵浦情境、A/C 原文及兩位聲線；改寫提問與 B，以避免與第 13 回 Q074 的燈號、供電但未證明流通推理重合。新判斷重點是區分玻璃外側與室內側的清潔用水。原稿保留做追溯。",
+        "originalHold": {
+          "spokenPrompt": "The green light is on. Does that mean water is getting into the tank?",
+          "optionB": "The light tells us the motor has power. It doesn’t tell us whether the valve is open.",
+          "overlap": "Test 13 draft Q074",
+          "reason": "兩題皆用亮燈只證明供電、不能證明流體通過來判斷同一種錯誤推論。表面題材不同但考點與決策結構高度重合，鎖前須修正並盲複審。"
+        }
       },
-      "spokenPrompt": "The green light is on. Does that mean water is getting into the tank?",
-      "spokenPromptZh": "綠燈亮了。這就表示有水流進水箱嗎？",
+      "spokenPrompt": "Can I use the rainwater in this tank to rinse the lobby windows?",
+      "spokenPromptZh": "我可以用這個水箱裡的雨水沖洗大廳的窗戶嗎？",
       "voices": {
         "prompt": "en-US-GuyNeural",
         "options": "en-US-AriaNeural"
@@ -333,35 +339,31 @@
           "id": "A",
           "text": "We replaced the tank last month.",
           "zh": "我們上個月換了水箱。",
-          "whyZh": "換水箱的日期沒有證明此刻在進水。"
+          "whyZh": "只說什麼時候更換水箱，沒有回答雨水可否用來洗窗。"
         },
         {
           "id": "B",
-          "text": "The light tells us the motor has power. It doesn’t tell us whether the valve is open.",
-          "zh": "燈表示馬達有電，但看不出閥門是否開著。",
-          "whyZh": "有電的訊號不能證明閥門開著，因此不能確認進水。"
+          "text": "Use it for the outside glass, but fill a separate bucket at the tap for the inside.",
+          "zh": "外側玻璃可以用雨水，但內側請另外用水龍頭接一桶水。",
+          "whyZh": "它說清楚雨水只能用在玻璃外側；洗內側時要另用水龍頭的水。"
         },
         {
           "id": "C",
           "text": "That’s the pump we ordered from the new supplier.",
           "zh": "那就是我們向新供應商訂的泵浦。",
-          "whyZh": "指出泵浦來源，不代表目前有水流。"
+          "whyZh": "指出泵浦來源，沒回答什麼水可用來洗窗。"
         }
       ],
       "answer": "B",
-      "explanationZh": "有電的訊號不能證明閥門開著，因此不能確認進水。",
+      "explanationZh": "它說清楚雨水只能用在玻璃外側；洗內側時要另用水龍頭的水。",
       "vocabulary": [
         {
-          "term": "has power",
-          "zh": "有電；已收到供電",
-          "note": "設備有電不等於它已完成某個操作。"
+          "term": "rinse",
+          "zh": "沖洗",
+          "note": "指用水沖掉灰塵、殘留物等，不一定包含用刷子刷洗。"
         }
       ],
-      "difficulty": "intermediate",
-      "noveltyHold": {
-        "overlap": "Test 13 draft Q074",
-        "reason": "兩題皆用亮燈只證明供電、不能證明流體通過來判斷同一種錯誤推論。表面題材不同但考點與決策結構高度重合，鎖前須修正並盲複審。"
-      }
+      "difficulty": "intermediate"
     },
     {
       "number": 31,
@@ -371,11 +373,12 @@
         "name": "shift-test11-p2-q030-031-explicit-labels",
         "sha256": "4eb4bcadba1101967c6d2c35a8b9c160d9339aa37abb0c272700a7006dce3dfa",
         "blockOrdinal": 2,
-        "selectedVersion": "t11-ed2-g031-script-r1",
-        "decision": "採唯一對應完整基礎稿，保留該題台詞與說話者，重新審題不承接既有正解聲明。"
+        "selectedVersion": "t11-ed2-g031-script-r2",
+        "decision": "保留原台詞來源和原提問、選項 A/C，B 只移除 Yes；原版 Yes 也完整回答是非問句，會造成雙解。",
+        "initialOptionB": "Yes, the fitting room was open."
       },
       "spokenPrompt": "Did you ask the tailor to shorten both sleeves by the same amount?",
-      "spokenPromptZh": "你有請裁縫把兩邊袖子都改短一樣的長度嗎？",
+      "spokenPromptZh": "你有請裁縫把兩邊袖子各縮短相同的長度嗎？",
       "voices": {
         "prompt": "en-US-JennyNeural",
         "options": "en-US-DavisNeural"
@@ -389,9 +392,9 @@
         },
         {
           "id": "B",
-          "text": "Yes, the fitting room was open.",
-          "zh": "有，試衣間開著。",
-          "whyZh": "雖有 Yes，但試衣間開不開並不能說明裁縫收到哪種要求。"
+          "text": "The fitting room was open.",
+          "zh": "試衣間開著。",
+          "whyZh": "只交代試衣間開放，沒有回答是否請裁縫讓兩袖各縮短相同長度。"
         },
         {
           "id": "C",
