@@ -1,0 +1,109 @@
+{
+  "id": "t11-q190-v20261201",
+  "testId": "test-11",
+  "number": 190,
+  "part": 7,
+  "revision": 2,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "triple-passage",
+    "daily"
+  ],
+  "prompt": "What should Isaac expect to happen to his second-box reservation?",
+  "promptZh": "艾薩克的第二箱預約接下來應會怎麼處理？",
+  "options": [
+    {
+      "id": "A",
+      "text": "It can be collected the next day because the completed check made it eligible after Monday’s list closed.",
+      "zh": "第一箱清點完成時，週一名冊已截止；第二箱預約將改到隔天領取。",
+      "whyZh": "4:42 只是領臨時收據；4:57 才符合第二箱領取條件，比 4:55 晚，因此保留預約並順延。"
+    },
+    {
+      "id": "B",
+      "text": "It stays on Monday’s active list because the provisional receipt was issued at 4:42.",
+      "zh": "因 4:42 已發臨時收據，預約仍留在週一可領名冊。",
+      "whyZh": "臨時收據不是歸還完成的憑證，不能在 4:55 前使第二箱轉為可領。"
+    },
+    {
+      "id": "C",
+      "text": "It can be collected Monday because the contents check finished before the branch’s 5:00 closure.",
+      "zh": "因清點在分館 5 點閉館前完成，第二箱週一可以領。",
+      "whyZh": "名冊作業在 4:55 先截止，不能用 5 點的閉館時間判斷。"
+    },
+    {
+      "id": "D",
+      "text": "It is canceled automatically because the first box’s check missed the Monday list cutoff.",
+      "zh": "第一箱未趕上週一名冊截止，因此第二箱自動取消。",
+      "whyZh": "清點過了名冊截止才完成，規則是晚一日領取而不是取消。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "4:42 只是領臨時收據；4:57 才符合第二箱領取條件，比 4:55 晚，因此保留預約並順延。",
+  "groupId": "t11-r-p7-01-12-v20261201",
+  "evidence": "While staff are checking a workshop box, they can issue a provisional receipt, but the complete return confirmation follows the contents check. / A provisional receipt alone does not release the next reservation. / the Monday distribution list closes at 4:55 / a hold that becomes eligible after that time moves to the next day instead of disappearing. / Isaac at Bridge hands in a complete box, receives a provisional receipt at 4:42 and has its check completed at 4:57. / its eligibility depends solely on the first box’s completed check.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 946,
+      "endChar": 1089,
+      "documentStartChar": 917,
+      "documentEndChar": 1060,
+      "exactQuote": "While staff are checking a workshop box, they can issue a provisional receipt, but the complete return confirmation follows the contents check."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1090,
+      "endChar": 1156,
+      "documentStartChar": 1061,
+      "documentEndChar": 1127,
+      "exactQuote": "A provisional receipt alone does not release the next reservation."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2301,
+      "endChar": 2344,
+      "documentStartChar": 1109,
+      "documentEndChar": 1152,
+      "exactQuote": "the Monday distribution list closes at 4:55"
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2346,
+      "endChar": 2437,
+      "documentStartChar": 1154,
+      "documentEndChar": 1245,
+      "exactQuote": "a hold that becomes eligible after that time moves to the next day instead of disappearing."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 3803,
+      "endChar": 3919,
+      "documentStartChar": 1317,
+      "documentEndChar": 1433,
+      "exactQuote": "Isaac at Bridge hands in a complete box, receives a provisional receipt at 4:42 and has its check completed at 4:57."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 3973,
+      "endChar": 4039,
+      "documentStartChar": 1487,
+      "documentEndChar": 1553,
+      "exactQuote": "its eligibility depends solely on the first box’s completed check."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "distribution list",
+      "zh": "領取名冊",
+      "note": "週一名冊有獨立截止時間，用來決定已符合資格的預約哪天可領。"
+    }
+  ]
+}

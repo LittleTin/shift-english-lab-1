@@ -1,0 +1,73 @@
+{
+  "id": "t11-q132-v20261201",
+  "testId": "test-11",
+  "number": 132,
+  "part": 6,
+  "revision": 2,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "tags": [
+    "text-completion",
+    "manufacturing",
+    "sentence-insertion"
+  ],
+  "prompt": "Choose the best word or sentence for blank [132].",
+  "promptZh": "請選出最適合填入第 132 題空格的字詞或句子。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Let the training team borrow gauge 14 for its demonstration.",
+      "zh": "讓訓練部門借用 14 號量規來示範。",
+      "whyZh": "限制允許示範操作，而訓練用的是不出貨廢料，符合借用條件。出貨的尺寸要作為放行依據，須另用合格備品。"
+    },
+    {
+      "id": "B",
+      "text": "Let shipping borrow gauge 14 because it needs final measurements.",
+      "zh": "讓出貨部門借用 14 號量規，因為它需要最終量測。",
+      "whyZh": "此需求正涉及出貨的最終尺寸，與「不得把讀數記入放行報告」相衝突。"
+    },
+    {
+      "id": "C",
+      "text": "Give both teams gauge 14 as long as they reserve different times.",
+      "zh": "只要安排不同時段，就把 14 號量規借給兩個部門。",
+      "whyZh": "限制依用途而非借用時段，錯開時間不會使出貨報告用讀數變得可用。"
+    },
+    {
+      "id": "D",
+      "text": "Keep both teams from handling gauge 14 until Friday.",
+      "zh": "讓兩個部門都等到週五才能操作 14 號量規。",
+      "whyZh": "限制明文允許用於操作示範，沒有禁止訓練部門借用。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "限制允許示範操作，而訓練用的是不出貨廢料，符合借用條件。出貨的尺寸要作為放行依據，須另用合格備品。",
+  "groupId": "t11-r-p6-01-v20261201",
+  "evidence": "shipping asked to borrow gauge 14 for the final dimensions on customer orders. / using scrap parts that will not be shipped / staff may use the gauge to demonstrate handling, but they may not record its readings in a release report.",
+  "evidenceSpans": [
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 485,
+      "endChar": 563,
+      "exactQuote": "shipping asked to borrow gauge 14 for the final dimensions on customer orders."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 628,
+      "endChar": 670,
+      "exactQuote": "using scrap parts that will not be shipped"
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 700,
+      "endChar": 806,
+      "exactQuote": "staff may use the gauge to demonstrate handling, but they may not record its readings in a release report."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "release report",
+      "zh": "放行報告",
+      "note": "指記錄產品是否能放行的正式文件，不是操作訓練筆記。"
+    }
+  ]
+}

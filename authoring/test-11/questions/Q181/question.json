@@ -1,0 +1,118 @@
+{
+  "id": "t11-q181-v20261201",
+  "testId": "test-11",
+  "number": 181,
+  "part": 7,
+  "revision": 2,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "double-passage",
+    "business"
+  ],
+  "prompt": "Which set of lines is supported for the extra items and services on the Friday mentor invoice?",
+  "promptZh": "週五導師活動的發票中，下列哪組加餐和服務費有依據？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Four extra meals and a $12 upstairs fee, but no $8 trip fee.",
+      "zh": "四份加餐和 12 美元上樓費，不列 8 美元分趟費。",
+      "whyZh": "加餐可收，但實際另趟在出車前已核准；供應商止於門廳，反而不可收上樓費。"
+    },
+    {
+      "id": "B",
+      "text": "Both service fees but no extra meals, since the food amendment arrived after the cutoff.",
+      "zh": "兩筆服務費都收，但因更改逾時，不收額外餐費。",
+      "whyZh": "逾時增加經供應商確認仍可收；第二趟可收，但搬上樓的是導師，不是供應商。"
+    },
+    {
+      "id": "C",
+      "text": "Four extra meals, with neither service fee because the last handover happened at the lobby.",
+      "zh": "四份加餐、兩筆服務費都不列，因最後在門廳交接。",
+      "whyZh": "門廳交接只排除由供應商執行的上樓費，不能排除預先核准且實際派車的分趟費。"
+    },
+    {
+      "id": "D",
+      "text": "Four extra meals and the $8 separate-trip fee, but no $12 upstairs fee.",
+      "zh": "四份加餐及 8 美元分趟費，不列 12 美元上樓費。",
+      "whyZh": "供應商確認加入四份；11:12 的核准早於 11:18 出車；員工未送上樓，故三項分別判為收、收、不收。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "供應商確認加入四份；11:12 的核准早於 11:18 出車；員工未送上樓，故三項分別判為收、收、不收。",
+  "groupId": "t11-r-p7-01-11-v20261201",
+  "evidence": "a later increase is billed if the supplier confirms it. / A truly separate second trip costs $8 if our coordinator confirms the new trip before dispatch. / If the buyer collects upstairs trays from the lobby, only the trip fee is possible. / For the Friday mentor session, the supplier confirmed four additional meals after the cutoff. / Its departure log is 11:18 / our coordinator confirmed that new trip in writing at 11:12. / The replacement van’s driver left the trays at the lobby and two mentors carried them upstairs.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 317,
+      "endChar": 372,
+      "documentStartChar": 280,
+      "documentEndChar": 335,
+      "exactQuote": "a later increase is billed if the supplier confirms it."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1122,
+      "endChar": 1217,
+      "documentStartChar": 1085,
+      "documentEndChar": 1180,
+      "exactQuote": "A truly separate second trip costs $8 if our coordinator confirms the new trip before dispatch."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1459,
+      "endChar": 1542,
+      "documentStartChar": 1422,
+      "documentEndChar": 1505,
+      "exactQuote": "If the buyer collects upstairs trays from the lobby, only the trip fee is possible."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3247,
+      "endChar": 3340,
+      "documentStartChar": 1603,
+      "documentEndChar": 1696,
+      "exactQuote": "For the Friday mentor session, the supplier confirmed four additional meals after the cutoff."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3416,
+      "endChar": 3442,
+      "documentStartChar": 1772,
+      "documentEndChar": 1798,
+      "exactQuote": "Its departure log is 11:18"
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3444,
+      "endChar": 3504,
+      "documentStartChar": 1800,
+      "documentEndChar": 1860,
+      "exactQuote": "our coordinator confirmed that new trip in writing at 11:12."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3505,
+      "endChar": 3600,
+      "documentStartChar": 1861,
+      "documentEndChar": 1956,
+      "exactQuote": "The replacement van’s driver left the trays at the lobby and two mentors carried them upstairs."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "replacement van",
+      "zh": "另行出車的廂型車",
+      "note": "用於週五導師活動的加餐，出車紀錄和實際交貨各自影響不同費用。"
+    }
+  ]
+}

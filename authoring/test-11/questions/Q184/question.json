@@ -1,0 +1,109 @@
+{
+  "id": "t11-q184-v20261201",
+  "testId": "test-11",
+  "number": 184,
+  "part": 7,
+  "revision": 2,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "double-passage",
+    "business"
+  ],
+  "prompt": "Which lines should survive a review of the evening seminar order, based on what actually happened?",
+  "promptZh": "依實際交貨經過，晚間講座的請款經查核後應保留哪些項目？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Twelve meals and an $8 second-trip fee, but no $12 fee.",
+      "zh": "十二份餐費及 8 美元分趟費，不收 12 美元上樓費。",
+      "whyZh": "總餐數是十二，但第二趟已取消；供應商確實搬上樓，服務費項目正好反過來。"
+    },
+    {
+      "id": "B",
+      "text": "Ten meals and a $12 upstairs fee, but no fee for the second trip.",
+      "zh": "十份餐費及 12 美元上樓費，不收第二趟。",
+      "whyZh": "兩項服務費的處理正確，但晚到的加餐已確認且送達，不能只收原十份。"
+    },
+    {
+      "id": "C",
+      "text": "Twelve meals and a $12 upstairs fee, with no $8 second-trip line.",
+      "zh": "十二份餐費及 12 美元上樓費，不列 8 美元分趟費。",
+      "whyZh": "兩份增量獲確認，可連原十份計費；供應商負責搬上樓，第二趟卻已取消且加餐併入第一趟。"
+    },
+    {
+      "id": "D",
+      "text": "Twelve meals and both service fees because approval came before the scheduled second run.",
+      "zh": "十二份餐費和兩項服務費，因第二趟原已預先核准。",
+      "whyZh": "事先核准只是必要條件之一，已取消且未出車的趟次仍不可收。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "兩份增量獲確認，可連原十份計費；供應商負責搬上樓，第二趟卻已取消且加餐併入第一趟。",
+  "groupId": "t11-r-p7-01-11-v20261201",
+  "evidence": "a later increase is billed if the supplier confirms it. / Moving the trays to an upper floor costs $12 only when a supplier employee takes them upstairs. / A voided trip is not payable, even if originally approved. / In the evening seminar order, ten original meals and two late additional meals arrived at the lobby on the first van. / A second run had been approved in advance but was marked void / The supplier confirmed the extras and its worker carried all twelve trays upstairs.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 317,
+      "endChar": 372,
+      "documentStartChar": 280,
+      "documentEndChar": 335,
+      "exactQuote": "a later increase is billed if the supplier confirms it."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 424,
+      "endChar": 519,
+      "documentStartChar": 387,
+      "documentEndChar": 482,
+      "exactQuote": "Moving the trays to an upper floor costs $12 only when a supplier employee takes them upstairs."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1543,
+      "endChar": 1601,
+      "documentStartChar": 1506,
+      "documentEndChar": 1564,
+      "exactQuote": "A voided trip is not payable, even if originally approved."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2930,
+      "endChar": 3047,
+      "documentStartChar": 1286,
+      "documentEndChar": 1403,
+      "exactQuote": "In the evening seminar order, ten original meals and two late additional meals arrived at the lobby on the first van."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3048,
+      "endChar": 3109,
+      "documentStartChar": 1404,
+      "documentEndChar": 1465,
+      "exactQuote": "A second run had been approved in advance but was marked void"
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3163,
+      "endChar": 3246,
+      "documentStartChar": 1519,
+      "documentEndChar": 1602,
+      "exactQuote": "The supplier confirmed the extras and its worker carried all twelve trays upstairs."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "marked void",
+      "zh": "標記為已取消",
+      "note": "第二趟雖已獲事先同意，但取消紀錄代表它沒有實際出車。"
+    }
+  ]
+}

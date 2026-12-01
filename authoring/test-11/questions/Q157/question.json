@@ -1,0 +1,79 @@
+{
+  "id": "t11-q157-v20261201",
+  "testId": "test-11",
+  "number": 157,
+  "part": 7,
+  "revision": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "business"
+  ],
+  "prompt": "At noon a supervisor sees one blue row with the wrong shop code and one yellow row with the right shop code. What is the best reason to withhold Apply?",
+  "promptZh": "中午主管看到一筆標成藍色的資料的門市代碼錯誤，以及一列黃色資料的門市代碼正確。暫不按下「套用」最合理的原因是什麼？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The code can route the blue row to the wrong stock record, and the yellow row’s name still needs checking.",
+      "zh": "錯誤代碼可能把藍列資料歸入錯的門市庫存紀錄，而黃列仍須查核品名。",
+      "whyZh": "庫存按列中的門市代碼篩選，所以藍色本身雖非錯誤，代碼錯仍會造成問題；黃色列的代碼正確也不會消除品名不符。"
+    },
+    {
+      "id": "B",
+      "text": "The code can route the blue row to the wrong stock record, but the correct code makes the yellow row safe.",
+      "zh": "錯誤代碼可能把藍列資料歸入錯的門市庫存紀錄，但代碼正確就表示黃列無誤。",
+      "whyZh": "正確代碼只表示門市正確，黃色仍顯示品名不符須查證。"
+    },
+    {
+      "id": "C",
+      "text": "The yellow row’s name still needs checking, but blue is informational regardless of the shop code.",
+      "zh": "黃列仍須查核品名，但藍色無論代碼正不正確都只是資訊提示。",
+      "whyZh": "規定只有代碼正確時才可不處理藍列；這列的門市代碼錯誤。"
+    },
+    {
+      "id": "D",
+      "text": "Both colors indicate that the same kind of product-number mismatch must be corrected.",
+      "zh": "兩種顏色都表示必須修正同一類商品編號不符。",
+      "whyZh": "黃色表示品名不符，藍色只提示編號跨店重複；本例藍列真正的問題在於代碼。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "庫存按列中的門市代碼篩選，所以藍色本身雖非錯誤，代碼錯仍會造成問題；黃色列的代碼正確也不會消除品名不符。",
+  "groupId": "t11-r-p7-01-04-v20261201",
+  "evidence": "stock is filtered by shop code, which is part of each row. / The preview shows mismatched names in yellow, and it shows active product numbers that also occur in a different shop in blue. / leave blue rows alone if their codes are correct. / it increments live stock only after the supervisor presses Apply.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 383,
+      "endChar": 441,
+      "exactQuote": "stock is filtered by shop code, which is part of each row."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 228,
+      "endChar": 354,
+      "exactQuote": "The preview shows mismatched names in yellow, and it shows active product numbers that also occur in a different shop in blue."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 815,
+      "endChar": 864,
+      "exactQuote": "leave blue rows alone if their codes are correct."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 162,
+      "endChar": 227,
+      "exactQuote": "it increments live stock only after the supervisor presses Apply."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "withhold",
+      "zh": "暫不執行",
+      "note": "此處指先不要按下「套用」，不是丟棄整份檔案。"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "t11-q133-v20261201",
+  "testId": "test-11",
+  "number": 133,
+  "part": 6,
+  "revision": 2,
+  "topic": "manufacturing",
+  "difficulty": "intermediate",
+  "tags": [
+    "text-completion",
+    "manufacturing",
+    "event-vs-record"
+  ],
+  "prompt": "Choose the best word or sentence for blank [133].",
+  "promptZh": "請選出最適合填入第 133 題空格的字詞或句子。",
+  "options": [
+    {
+      "id": "A",
+      "text": "which team volunteered to demonstrate the handle",
+      "zh": "哪個部門主動要示範握把",
+      "whyZh": "題幹的測試日期欄用來區分兩種工作，不記錄人員或部門意願。"
+    },
+    {
+      "id": "B",
+      "text": "when the screen was adjusted",
+      "zh": "顯示畫面何時經過調整",
+      "whyZh": "這是重設日期欄負責記載的資訊，the second 指測試日期欄。"
+    },
+    {
+      "id": "C",
+      "text": "whether the spare gauge is available",
+      "zh": "備用量規是否可用",
+      "whyZh": "日期欄是關於 14 號量規本身的校驗，不是備品借用表。"
+    },
+    {
+      "id": "D",
+      "text": "when the gauge was checked against the reference block",
+      "zh": "量規何時對照標準塊完成測試",
+      "whyZh": "the second 對應 testing date，而前段明確定義測試是以標準塊檢驗量規。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "the second 對應 testing date，而前段明確定義測試是以標準塊檢驗量規。",
+  "groupId": "t11-r-p6-01-v20261201",
+  "evidence": "Keep the reset date and the testing date in separate fields. / A blank test field therefore means to wait for a recorded result, not to copy the reset date.",
+  "evidenceSpans": [
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 933,
+      "endChar": 993,
+      "exactQuote": "Keep the reset date and the testing date in separate fields."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 1114,
+      "endChar": 1207,
+      "exactQuote": "A blank test field therefore means to wait for a recorded result, not to copy the reset date."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "reference block",
+      "zh": "標準塊",
+      "note": "用具有已知數值的實體基準檢驗量規。"
+    }
+  ]
+}

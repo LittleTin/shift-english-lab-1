@@ -1,0 +1,67 @@
+{
+  "id": "t11-q141-v20261201",
+  "testId": "test-11",
+  "number": 141,
+  "part": 6,
+  "revision": 2,
+  "topic": "business",
+  "difficulty": "intermediate",
+  "tags": [
+    "text-completion",
+    "business",
+    "sentence-insertion"
+  ],
+  "prompt": "Choose the best word or sentence for blank [141].",
+  "promptZh": "請選出最適合填入第 141 題空格的字詞或句子。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Keep the date in the caption and use the description for the visual details only.",
+      "zh": "把日期留在照片說明，圖片描述只寫畫面細節。",
+      "whyZh": "日期保留在可讀照片說明，畫面描述另外補充圖像資訊，兩者一起朗讀才不會重複日期。"
+    },
+    {
+      "id": "B",
+      "text": "Add the same date at the start of both the description and the caption.",
+      "zh": "在圖片描述與照片說明開頭加上相同日期。",
+      "whyZh": "這會讓兩段都讀出日期，正是下一句要避免的情況。"
+    },
+    {
+      "id": "C",
+      "text": "Remove any dates from both the description and the caption.",
+      "zh": "從圖片描述和照片說明都移除日期。",
+      "whyZh": "如此只能聽到圖像描述，不能聽到日期；也與每張照片說明必須標示時間的要求衝突。"
+    },
+    {
+      "id": "D",
+      "text": "Replace each description with the photograph's filing number.",
+      "zh": "用照片的歸檔編號替換每則描述。",
+      "whyZh": "歸檔號碼不描述畫面，無法達到讓看不到圖片的讀者獲得圖像資訊的目的。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "日期保留在可讀照片說明，畫面描述另外補充圖像資訊，兩者一起朗讀才不會重複日期。",
+  "groupId": "t11-r-p6-03-v20261201",
+  "evidence": "each with a short description for readers who cannot see the image. / a reader using a screen reader will receive the description and the date, instead of hearing the same date twice.",
+  "evidenceSpans": [
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 927,
+      "endChar": 994,
+      "exactQuote": "each with a short description for readers who cannot see the image."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 1088,
+      "endChar": 1201,
+      "exactQuote": "a reader using a screen reader will receive the description and the date, instead of hearing the same date twice."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "screen reader",
+      "zh": "螢幕閱讀器",
+      "note": "把網頁可存取內容朗讀出來的輔助工具；這裡要避免重複聽到同一日期。"
+    }
+  ]
+}

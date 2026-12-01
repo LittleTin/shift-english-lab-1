@@ -1,0 +1,91 @@
+{
+  "id": "t11-q183-v20261201",
+  "testId": "test-11",
+  "number": 183,
+  "part": 7,
+  "revision": 2,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "double-passage",
+    "business"
+  ],
+  "prompt": "How should accounts treat the board meeting’s amended order?",
+  "promptZh": "會計應如何處理董事會的更改後訂單？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pay for the two additional meals, but reject an extra lobby trip charge.",
+      "zh": "支付追加的兩份餐費，但不接受另一趟門廳配送費。",
+      "whyZh": "逾時增加並經供應商確認，可追加餐費；兩份與原訂單同批到，不產生另趟費用。"
+    },
+    {
+      "id": "B",
+      "text": "Reject both the added meals and the delivery line because the request missed the cutoff.",
+      "zh": "因已過截止，追加餐費與配送費一律不付。",
+      "whyZh": "逾時增加與逾時減少的規則不同；已確認的兩份需計價，僅拒絕沒有發生的第二趟。"
+    },
+    {
+      "id": "C",
+      "text": "Pay for a second trip only because a change after 2:00 cannot affect the food count.",
+      "zh": "只付第二趟，因為 2 點後的變更一律不改餐點數量。",
+      "whyZh": "逾時增加經確認仍可收餐費；實際未分趟則不可加配送費。"
+    },
+    {
+      "id": "D",
+      "text": "Pay for both extras and a separate trip because the supplier confirmed the amendment.",
+      "zh": "供應商確認更改，所以加餐及第二趟都付。",
+      "whyZh": "確認加餐不等於實際另跑一趟或取得發車前核准；本案是同批交貨。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "逾時增加並經供應商確認，可追加餐費；兩份與原訂單同批到，不產生另趟費用。",
+  "groupId": "t11-r-p7-01-11-v20261201",
+  "evidence": "a later increase is billed if the supplier confirms it. / Do not add a second lobby charge when an amended order comes in the same delivery as the original. / the supplier confirmed two extra meals at 3:00 Monday. / They sent both extras with the original meals",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 317,
+      "endChar": 372,
+      "documentStartChar": 280,
+      "documentEndChar": 335,
+      "exactQuote": "a later increase is billed if the supplier confirms it."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1023,
+      "endChar": 1121,
+      "documentStartChar": 986,
+      "documentEndChar": 1084,
+      "exactQuote": "Do not add a second lobby charge when an amended order comes in the same delivery as the original."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2438,
+      "endChar": 2492,
+      "documentStartChar": 794,
+      "documentEndChar": 848,
+      "exactQuote": "the supplier confirmed two extra meals at 3:00 Monday."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2493,
+      "endChar": 2538,
+      "documentStartChar": 849,
+      "documentEndChar": 894,
+      "exactQuote": "They sent both extras with the original meals"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "extra meals",
+      "zh": "追加的餐點",
+      "note": "董事會訂單在截止後追加兩份，並收到供應商確認。"
+    }
+  ]
+}

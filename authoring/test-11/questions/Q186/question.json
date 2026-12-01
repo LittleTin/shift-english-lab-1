@@ -1,0 +1,73 @@
+{
+  "id": "t11-q186-v20261201",
+  "testId": "test-11",
+  "number": 186,
+  "part": 7,
+  "revision": 2,
+  "topic": "daily",
+  "difficulty": "intermediate",
+  "tags": [
+    "reading-comprehension",
+    "triple-passage",
+    "daily"
+  ],
+  "prompt": "Why won’t Rowan’s friend’s transfer suggestion work for the workshop box?",
+  "promptZh": "為何羅恩朋友提議的跨館調派，不能用於這箱材料？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The box is already out on loan, and transfer handles holds before collection.",
+      "zh": "材料箱已借出，跨館調派處理的是尚未領取的預約物。",
+      "whyZh": "朋友把可調派的待領預約物與已借出的箱子混為一談；後者須按原館歸還規則。"
+    },
+    {
+      "id": "B",
+      "text": "Lake cannot receive any item borrowed at a different branch.",
+      "zh": "湖區不能收任何從其他分館借出的物品。",
+      "whyZh": "藍色書脊的借閱物可以跨館還，限制不是所有借閱物一概不可。"
+    },
+    {
+      "id": "C",
+      "text": "Bridge transfers boxes only after the late-return slot opens.",
+      "zh": "橋區要等閉館還書口開放後才跨館調派材料箱。",
+      "whyZh": "材料箱本來就不得投入還書口，調派也不是以還書口開放為條件。"
+    },
+    {
+      "id": "D",
+      "text": "The box was reserved by another patron, so any cross-branch hold arrangement is automatically canceled.",
+      "zh": "材料箱被另一人預約，所以所有跨館預約安排都會自動取消。",
+      "whyZh": "有人排隊會影響續借，但使這箱不能調派的原因是它已借出。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "朋友把可調派的待領預約物與已借出的箱子混為一談；後者須按原館歸還規則。",
+  "groupId": "t11-r-p7-01-12-v20261201",
+  "evidence": "A branch transfer applies only to holds waiting for collection, not to items already on loan. / My friend suggested asking Lake to transfer the box back to Bridge the way it transfers collection holds.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 852,
+      "endChar": 945,
+      "documentStartChar": 823,
+      "documentEndChar": 916,
+      "exactQuote": "A branch transfer applies only to holds waiting for collection, not to items already on loan."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 2946,
+      "endChar": 3051,
+      "documentStartChar": 460,
+      "documentEndChar": 565,
+      "exactQuote": "My friend suggested asking Lake to transfer the box back to Bridge the way it transfers collection holds."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "branch transfer",
+      "zh": "跨館調派",
+      "note": "僅適用尚在等候領取的預約物，不適用已借出的材料箱。"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "t11-q182-v20261201",
+  "testId": "test-11",
+  "number": 182,
+  "part": 7,
+  "revision": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "double-passage",
+    "business"
+  ],
+  "prompt": "For the Wednesday language class, which ledger entry preserves the changes that have effect and disregards the one that does not?",
+  "promptZh": "週三語言課程的帳務中，哪一筆正確保留已生效的變更，並排除未生效的那筆？",
+  "options": [
+    {
+      "id": "A",
+      "text": "29 meals: start at 28, add the confirmed three, and then deduct the last two.",
+      "zh": "29 份：從 28 起算，加上已確認的三份，再扣最後兩份。",
+      "whyZh": "前兩筆處理正確，但最後兩份是逾時減量，不能扣。"
+    },
+    {
+      "id": "B",
+      "text": "31 meals: use the reduction received in time, add the confirmed increase, and leave the final reduction unapplied.",
+      "zh": "31 份：使用及時收到的減量，加入已確認的追加，不套用最後一筆減量。",
+      "whyZh": "1:58 到達使 28 成為基準，2:11 的回覆不會把它改成逾時；2:05 的逾時增加經確認，可加三份。2:24 的逾時減量不影響價格。"
+    },
+    {
+      "id": "C",
+      "text": "37 meals: leave the original count unchanged because the first reply was late, then add the confirmed three.",
+      "zh": "37 份：第一筆回覆太晚，所以保留原數，再加上確認的三份。",
+      "whyZh": "增加三份確實可計價，但第一筆以收到時間而非回覆為準，不能從 34 起算。"
+    },
+    {
+      "id": "D",
+      "text": "28 meals: apply the first reduction and ignore both changes that reached the vendor after 2:00.",
+      "zh": "28 份：保留首筆減量，忽略 2 點後送達的兩筆變更。",
+      "whyZh": "第一筆計 28、最後一筆不扣都對，但忽略了逾時的三份增量已獲供應商確認。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "1:58 到達使 28 成為基準，2:11 的回覆不會把它改成逾時；2:05 的逾時增加經確認，可加三份。2:24 的逾時減量不影響價格。",
+  "groupId": "t11-r-p7-01-11-v20261201",
+  "evidence": "A change received by 2:00 p.m. on the day before an event replaces the original count. / A later reduction does not change the price, but a later increase is billed if the supplier confirms it. / The original order was 34 meals. / the vendor received a reduction to 28 at 1:58, although the supplier’s sales team did not reply until 2:11. / At 2:05 the vendor received an increase of three from whatever count was current; it confirmed those three at 2:19. / A second reduction, this time by two, reached the vendor at 2:24.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 181,
+      "endChar": 267,
+      "exactQuote": "A change received by 2:00 p.m. on the day before an event replaces the original count.",
+      "documentId": "doc1",
+      "documentStartChar": 144,
+      "documentEndChar": 230
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 268,
+      "endChar": 372,
+      "exactQuote": "A later reduction does not change the price, but a later increase is billed if the supplier confirms it.",
+      "documentId": "doc1",
+      "documentStartChar": 231,
+      "documentEndChar": 335
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 3681,
+      "endChar": 3713,
+      "exactQuote": "The original order was 34 meals.",
+      "documentId": "doc2",
+      "documentStartChar": 2037,
+      "documentEndChar": 2069
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 3736,
+      "endChar": 3843,
+      "exactQuote": "the vendor received a reduction to 28 at 1:58, although the supplier’s sales team did not reply until 2:11.",
+      "documentId": "doc2",
+      "documentStartChar": 2092,
+      "documentEndChar": 2199
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 3844,
+      "endChar": 3959,
+      "exactQuote": "At 2:05 the vendor received an increase of three from whatever count was current; it confirmed those three at 2:19.",
+      "documentId": "doc2",
+      "documentStartChar": 2200,
+      "documentEndChar": 2315
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 3960,
+      "endChar": 4025,
+      "exactQuote": "A second reduction, this time by two, reached the vendor at 2:24.",
+      "documentId": "doc2",
+      "documentStartChar": 2316,
+      "documentEndChar": 2381
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "reconciled",
+      "zh": "已核對並調整一致",
+      "note": "此處指逐筆對照紀錄和計費規則，不能把畫面上的舊數量當成已確認的結果。"
+    }
+  ]
+}

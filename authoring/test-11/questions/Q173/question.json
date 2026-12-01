@@ -1,0 +1,73 @@
+{
+  "id": "t11-q173-v20261201",
+  "testId": "test-11",
+  "number": 173,
+  "part": 7,
+  "revision": 2,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "manufacturing"
+  ],
+  "prompt": "Which of cart H’s two cartons is eligible to leave the curing area in time for the main truck?",
+  "promptZh": "H 推車上的兩箱中，哪一箱可在主卡車出發前離開養護區？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Only the carton of standard tiles",
+      "zh": "只有標準磁磚那一箱",
+      "whyZh": "標準箱 1:10 下線，5:10 就滿四小時；展示箱 2:25 下線，需等到 6:25，錯過 6:00 發車。"
+    },
+    {
+      "id": "B",
+      "text": "Both cartons, because their labels were printed four hours before departure",
+      "zh": "兩箱皆可，因為標籤都在發車前四小時印好",
+      "whyZh": "四小時是從產品下線而非印標籤算，不能把共同的標籤時間當基準。"
+    },
+    {
+      "id": "C",
+      "text": "Only the display carton, because the insert protects its surface",
+      "zh": "只有展示品那箱，因為箱內有保護印刷面的內襯",
+      "whyZh": "內襯只防磨損，不能免除養護搬運限制；展示箱也較晚下線。"
+    },
+    {
+      "id": "D",
+      "text": "Neither carton, because a shared destination requires them to travel together",
+      "zh": "兩箱皆不可，因為相同目的地的紙箱必須一起運送",
+      "whyZh": "目的地相同不表示必須同車；公告明示不能趕第一輛車的紙箱可改用下一輛。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "標準箱 1:10 下線，5:10 就滿四小時；展示箱 2:25 下線，需等到 6:25，錯過 6:00 發車。",
+  "groupId": "t11-r-p7-01-09-v20261201",
+  "evidence": "No carton may leave the curing area during the first four hours after it comes off the line / the standard tiles came off the line at 1:10, and the display at 2:25. / The main truck leaves at 6:00.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 192,
+      "endChar": 283,
+      "exactQuote": "No carton may leave the curing area during the first four hours after it comes off the line"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1013,
+      "endChar": 1083,
+      "exactQuote": "the standard tiles came off the line at 1:10, and the display at 2:25."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1084,
+      "endChar": 1114,
+      "exactQuote": "The main truck leaves at 6:00."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "comes off the line",
+      "zh": "產品下線",
+      "note": "指產品離開生產線的時點，與印標籤或裝車都不同。"
+    }
+  ]
+}

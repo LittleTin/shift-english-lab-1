@@ -1,0 +1,85 @@
+{
+  "id": "t11-q162-v20261201",
+  "testId": "test-11",
+  "number": 162,
+  "part": 7,
+  "revision": 3,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "daily"
+  ],
+  "prompt": "A borrower has one short case and one long case on a single loan due at 1:15 p.m. The borrower cannot return either before noon but can visit the counter at 11:45 and remain until it reopens. Which arrangement follows both return policies?",
+  "promptZh": "借用人在同一筆借用中有短型箱與長型箱各一個，下午 1 點 15 分到期。兩箱都無法在中午前歸還，但借用人可於上午 11 點 45 分到櫃檯，並留到重新開放。哪一種安排同時符合兩項歸還規則？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Get a written extension for the long case and return both cases to the counter when it reopens.",
+      "zh": "為長型箱取得書面延期許可，並在櫃檯重新營業時一起歸還兩箱。",
+      "whyZh": "長型箱延期不涵蓋同筆借用的短型箱；後者仍應在閉櫃時按原期限歸還。"
+    },
+    {
+      "id": "B",
+      "text": "Put the short case in the locker and leave the long case next to the counter at 1:15.",
+      "zh": "下午 1 點 15 分把短箱放進置物櫃，長箱留在櫃檯旁。",
+      "whyZh": "短型箱使用置物櫃的方向正確，但人員不在時不能把長型箱留在櫃檯旁。"
+    },
+    {
+      "id": "C",
+      "text": "Put the short case in the locker and ask for the long case’s written extension when the counter reopens.",
+      "zh": "短型箱使用置物櫃，等櫃檯重開後才為長型箱申請書面延期許可。",
+      "whyZh": "書面延期許可必須在中午前取得，櫃檯 1 點半重開時已過期限。"
+    },
+    {
+      "id": "D",
+      "text": "At 11:45 get a written extension only for the long case; use the locker and take a receipt for the short case, then return the long case at the reopened counter.",
+      "zh": "上午 11 點 45 分只為長型箱取得書面延期許可；短型箱用置物櫃歸還並領取憑證，再把長型箱還到重新營業的櫃檯。",
+      "whyZh": "原到期日在休息期間，短型箱適用置物櫃及收據規則；長型箱不合尺寸，須在中午前單獨辦妥書面延期許可，再到重開的櫃檯歸還。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "原到期日在休息期間，短型箱適用置物櫃及收據規則；長型箱不合尺寸，須在中午前單獨辦妥書面延期許可，再到重開的櫃檯歸還。",
+  "groupId": "t11-r-p7-01-05-v20261201",
+  "evidence": "the equipment counter closes from noon to 1:30 for staff training. / For any loan ending during the closure, put the equipment in the locker inside the main entrance, and take a receipt before you leave. / Long cases do not fit. / get a written extension for that case before noon and return it when the counter reopens. / The extension does not cover other cases on the same loan.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 147,
+      "endChar": 213,
+      "exactQuote": "the equipment counter closes from noon to 1:30 for staff training."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1220,
+      "endChar": 1354,
+      "exactQuote": "For any loan ending during the closure, put the equipment in the locker inside the main entrance, and take a receipt before you leave."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1461,
+      "endChar": 1483,
+      "exactQuote": "Long cases do not fit."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1552,
+      "endChar": 1641,
+      "exactQuote": "get a written extension for that case before noon and return it when the counter reopens."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1642,
+      "endChar": 1700,
+      "exactQuote": "The extension does not cover other cases on the same loan."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "written extension",
+      "zh": "書面延期許可",
+      "note": "只延長指定箱子的歸還期限。"
+    }
+  ]
+}

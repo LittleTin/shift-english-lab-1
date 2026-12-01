@@ -1,0 +1,127 @@
+{
+  "id": "t11-q185-v20261201",
+  "testId": "test-11",
+  "number": 185,
+  "part": 7,
+  "revision": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "double-passage",
+    "business"
+  ],
+  "prompt": "Which treatment of the Wednesday seminar’s bottles follows the cancellation and handover records and keeps the interviews invoice separate?",
+  "promptZh": "週三講座的飲料應如何入帳，才同時符合取消及交接紀錄，並使面試發票維持獨立？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Exclude the undelivered amber bottles, credit the white bottles on the seminar order, and leave the green bottles billed.",
+      "zh": "不列未交貨的琥珀色瓶，白瓶只沖減講座訂單，綠瓶繼續計費。",
+      "whyZh": "琥珀色瓶準時取消；白瓶雖逾時通知，仍是首交即退未開封品，可本單沖減。綠瓶到第二趟才退，沒有例外。"
+    },
+    {
+      "id": "B",
+      "text": "Exclude the amber bottles and credit both returned colors on the seminar order because both were sealed.",
+      "zh": "不列琥珀色瓶，白、綠兩色都未開封，因此都沖減講座訂單。",
+      "whyZh": "琥珀色及白瓶的處理可成立；綠瓶雖密封，卻不是在首次交貨時收回，不能沖減。"
+    },
+    {
+      "id": "C",
+      "text": "Leave the amber and green bottles billed and credit white on the seminar order, since only an initial return can change a drinks invoice.",
+      "zh": "琥珀色和綠瓶照收，只在講座帳單沖減白瓶，因為只有首交時退回才能改發票。",
+      "whyZh": "白瓶可沖、綠瓶照收都對；琥珀色瓶早已及時取消，無須倚賴首交退回的例外。"
+    },
+    {
+      "id": "D",
+      "text": "Exclude the amber bottles, leave the green bottles billed, and take the white-bottle credit on the interviews invoice.",
+      "zh": "不列琥珀色瓶，綠瓶照付，但把白瓶的折抵放在面試發票。",
+      "whyZh": "前兩項正確，白瓶確實也符合沖減；但符合的折抵不能跨至面試這筆不同訂單。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "琥珀色瓶準時取消；白瓶雖逾時通知，仍是首交即退未開封品，可本單沖減。綠瓶到第二趟才退，沒有例外。",
+  "groupId": "t11-r-p7-01-11-v20261201",
+  "evidence": "A change received by 2:00 p.m. on the day before an event replaces the original count. / For pre-booked drinks, the same deadline applies to cancellations, except sealed spare bottles can be credited later if the driver takes them back at the initial handover. / A credit for returned bottles does not apply to other orders or to opened bottles. / the amber bottles were canceled on Tuesday at 1:50 p.m. and never delivered. / A cancellation for the white and green bottles reached the vendor at 2:16 p.m. Tuesday. / All were sealed at the venue. / the driver took the white bottles back when the drinks were first handed over, but did not collect the green bottles until a later stop. / The supplier suggests subtracting the amount for the returned white bottles from the interview invoice to save one adjustment.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 181,
+      "endChar": 267,
+      "exactQuote": "A change received by 2:00 p.m. on the day before an event replaces the original count.",
+      "documentId": "doc1",
+      "documentStartChar": 144,
+      "documentEndChar": 230
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 768,
+      "endChar": 939,
+      "exactQuote": "For pre-booked drinks, the same deadline applies to cancellations, except sealed spare bottles can be credited later if the driver takes them back at the initial handover.",
+      "documentId": "doc1",
+      "documentStartChar": 731,
+      "documentEndChar": 902
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 940,
+      "endChar": 1022,
+      "exactQuote": "A credit for returned bottles does not apply to other orders or to opened bottles.",
+      "documentId": "doc1",
+      "documentStartChar": 903,
+      "documentEndChar": 985
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 4220,
+      "endChar": 4296,
+      "exactQuote": "the amber bottles were canceled on Tuesday at 1:50 p.m. and never delivered.",
+      "documentId": "doc2",
+      "documentStartChar": 2576,
+      "documentEndChar": 2652
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 4297,
+      "endChar": 4384,
+      "exactQuote": "A cancellation for the white and green bottles reached the vendor at 2:16 p.m. Tuesday.",
+      "documentId": "doc2",
+      "documentStartChar": 2653,
+      "documentEndChar": 2740
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 4385,
+      "endChar": 4414,
+      "exactQuote": "All were sealed at the venue.",
+      "documentId": "doc2",
+      "documentStartChar": 2741,
+      "documentEndChar": 2770
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 4429,
+      "endChar": 4565,
+      "exactQuote": "the driver took the white bottles back when the drinks were first handed over, but did not collect the green bottles until a later stop.",
+      "documentId": "doc2",
+      "documentStartChar": 2785,
+      "documentEndChar": 2921
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 4566,
+      "endChar": 4692,
+      "exactQuote": "The supplier suggests subtracting the amount for the returned white bottles from the interview invoice to save one adjustment.",
+      "documentId": "doc2",
+      "documentStartChar": 2922,
+      "documentEndChar": 3048
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "first handed over",
+      "zh": "首次交付",
+      "note": "對逾時已取消的未開封備品，只有這個交接點收回才符合沖減例外。"
+    }
+  ]
+}

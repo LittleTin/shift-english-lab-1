@@ -1,0 +1,73 @@
+{
+  "id": "t11-q150-v20261201",
+  "testId": "test-11",
+  "number": 150,
+  "part": 7,
+  "revision": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "business"
+  ],
+  "prompt": "Consider two new edits of the team photo. In edit X the faces are no longer recognizable, but the customer names remain readable. In edit Y the names are no longer readable and no other customer details can be identified, but the faces remain recognizable. The photographer approves both edits for publication. What would still have to change to meet the public-use rules?",
+  "promptZh": "考慮團隊照片的兩個新版本。X 版的人臉已無法辨認，但客戶姓名仍可辨讀；Y 版的姓名已無法辨讀，也沒有其他能辨識客戶的資訊，但人臉仍可辨認。攝影師同意公開兩版。要符合公開使用規則，仍各須改變什麼？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Edit X needs public releases from the team, and edit Y needs a different photographer.",
+      "zh": "X 版需要團隊成員同意公開，Y 版需要換攝影師。",
+      "whyZh": "X 版已無可辨認的人臉，障礙是客戶姓名。Y 版是人臉仍可辨認，而且原同意書限內部使用；換攝影師也不會解除限制。"
+    },
+    {
+      "id": "B",
+      "text": "Edit X needs the customer information obscured, and edit Y needs public releases from the recognizable people or further editing to make them unrecognizable.",
+      "zh": "X 版須遮蔽客戶資訊；Y 版須取得可辨認人士的公開同意，或進一步編修使其無法辨認。",
+      "whyZh": "公開版必須同時滿足人物及客戶資料的規則。X 版已解決人物問題而未解決客戶資料；Y 版正好相反。攝影師的同意不代替人物同意，也不使客戶資料匿名。"
+    },
+    {
+      "id": "C",
+      "text": "Edit X needs the customer information obscured, but edit Y is already acceptable because the team signed releases.",
+      "zh": "X 版須遮蔽客戶資訊，但團隊已簽同意書，所以 Y 版已可用。",
+      "whyZh": "X 版的判斷正確；Y 版的同意書僅允許內部使用，不能作為公開刊登仍可辨認的團隊成員的授權。"
+    },
+    {
+      "id": "D",
+      "text": "Edit Y needs the team’s public releases, but edit X is already acceptable because no faces remain recognizable.",
+      "zh": "Y 版需要團隊公開同意，但 X 版沒有可辨認人臉，所以已可用。",
+      "whyZh": "Y 版仍須解決人物公開同意問題；X 版即使看不出臉，仍能從文字辨識客戶。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "公開版必須同時滿足人物及客戶資料的規則。X 版已解決人物問題而未解決客戶資料；Y 版正好相反。攝影師的同意不代替人物同意，也不使客戶資料匿名。",
+  "groupId": "t11-r-p7-01-02-v20261201",
+  "evidence": "We can keep the portrait of the design team in the staff edition because the releases allow internal use. / The cards include customer feedback printed with names. / For public use, an image must contain neither recognizable people without a public release nor identifiable customer material.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 99,
+      "endChar": 204,
+      "exactQuote": "We can keep the portrait of the design team in the staff edition because the releases allow internal use."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 396,
+      "endChar": 451,
+      "exactQuote": "The cards include customer feedback printed with names."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 452,
+      "endChar": 578,
+      "exactQuote": "For public use, an image must contain neither recognizable people without a public release nor identifiable customer material."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "public release",
+      "zh": "同意公開使用的授權",
+      "note": "此處是可辨認人物的公開使用同意，不是攝影師就照片本身所給予的授權。"
+    }
+  ]
+}

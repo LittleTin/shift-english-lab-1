@@ -1,0 +1,67 @@
+{
+  "id": "t11-q172-v20261201",
+  "testId": "test-11",
+  "number": 172,
+  "part": 7,
+  "revision": 2,
+  "topic": "manufacturing",
+  "difficulty": "intermediate",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "manufacturing"
+  ],
+  "prompt": "Before checking the production slips, a crew member sees two white labels with the same destination. What can the crew conclude from the labels alone?",
+  "promptZh": "裝貨人員還沒看生產單，先看到兩張白色標籤寫著同一個目的地。只看標籤能判斷什麼？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Both cartons are ready to leave the curing area at the same time.",
+      "zh": "兩箱可同時離開養護區。",
+      "whyZh": "能否移動要看各自的生產單，不能從相同標籤推出。"
+    },
+    {
+      "id": "B",
+      "text": "Both cartons must contain the same kind of tile and may be stacked together.",
+      "zh": "兩箱必裝同種類的磁磚，可一起堆疊。",
+      "whyZh": "標準磁磚和展示品可能同目的地；不能因此判斷箱型或堆疊許可。"
+    },
+    {
+      "id": "C",
+      "text": "The cartons are going to the same place, but the labels do not say whether either is ready to move.",
+      "zh": "兩箱目的地相同，但標籤沒有說哪箱已可移動。",
+      "whyZh": "白標籤告知送往哪裡；能否移動須另外查證。"
+    },
+    {
+      "id": "D",
+      "text": "A driver must already have scanned both cartons into a vehicle.",
+      "zh": "司機一定已在車內掃描了兩箱。",
+      "whyZh": "白標籤早在離開養護區之前就可能印好，不代表裝車。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "白標籤告知送往哪裡；能否移動須另外查證。",
+  "groupId": "t11-r-p7-01-09-v20261201",
+  "evidence": "The label records the carton's destination, not whether it may be moved. / No carton may leave the curing area during the first four hours after it comes off the line, even if it already has a white label.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 119,
+      "endChar": 191,
+      "exactQuote": "The label records the carton's destination, not whether it may be moved."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 192,
+      "endChar": 322,
+      "exactQuote": "No carton may leave the curing area during the first four hours after it comes off the line, even if it already has a white label."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "production slip",
+      "zh": "生產單",
+      "note": "有產品下線時間，是計算搬運等待期間的依據。"
+    }
+  ]
+}

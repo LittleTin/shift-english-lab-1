@@ -1,0 +1,100 @@
+{
+  "id": "t11-q178-v20261201",
+  "testId": "test-11",
+  "number": 178,
+  "part": 7,
+  "revision": 2,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "double-passage",
+    "daily"
+  ],
+  "prompt": "Which handover plan works for both of Nessa’s pickups without requiring her to return before 1:00?",
+  "promptZh": "哪份交接安排可讓妮莎的兩件物品都依約取走，而不需她提早回家？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Put the screen in the fabric cabinet for 10:35. Put the loudspeaker on the lower shelf and list flat 6F, its code, and the 11:45 handover for the caretaker.",
+      "zh": "屏風放布製品櫃，供 10:35 領取。喇叭放下層架，並登記 6F、對應代碼及 11:45 交接時間。",
+      "whyZh": "屏風乾燥且領取在櫃子關閉前；喇叭是電子用品、晚於上層期限，因此要先放下層，並留足資料讓管理員在上鎖時代移到取件處。"
+    },
+    {
+      "id": "B",
+      "text": "Put the screen on the lower shelf and the loudspeaker in the cabinet; note both names and times for the caretaker.",
+      "zh": "屏風放下層，喇叭放布製品櫃；把兩件物品名稱和時間留給管理員。",
+      "whyZh": "喇叭既不屬布製品，也晚於 10:45 才領；屏風若改由管理員交接，只列物品名稱及時間也不符合層架代移條件。"
+    },
+    {
+      "id": "C",
+      "text": "Put the screen in the cabinet and list the loudspeaker’s full details, but leave the speaker on the upper shelf.",
+      "zh": "屏風放櫃子；喇叭登記完整資料，但放在上層。",
+      "whyZh": "屏風安排合規，但喇叭要等到 11:45 才交接，晚於 11:30，不能使用上層。"
+    },
+    {
+      "id": "D",
+      "text": "Use the cabinet for the screen and the lower shelf for the speaker; on the morning list, leave the flat number and time but hand over the receipt code after 1:00.",
+      "zh": "屏風放櫃內，喇叭放下層；早上只登記戶號與時間，1 點後再交代碼。",
+      "whyZh": "收納位置正確，但沒有及早登記相符代碼，管理員不能在 11:45 交接前代移喇叭。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "屏風乾燥且領取在櫃子關閉前；喇叭是電子用品、晚於上層期限，因此要先放下層，並留足資料讓管理員在上鎖時代移到取件處。",
+  "groupId": "t11-r-p7-01-10-v20261201",
+  "evidence": "A labeled cabinet beside the caretaker’s station is available until 10:45 for dry fabric items only. / Anything that needs to remain until after that time must go on the lower shelf. / only when the flat number, matching receipt code, and collection time are on the morning list. / A furniture carrier is collecting the screen at 10:35, then a relative with a car is collecting the speaker at 11:45. / She has the matching receipt code for the speaker",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1192,
+      "endChar": 1292,
+      "documentStartChar": 1161,
+      "documentEndChar": 1261,
+      "exactQuote": "A labeled cabinet beside the caretaker’s station is available until 10:45 for dry fabric items only."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 681,
+      "endChar": 760,
+      "documentStartChar": 650,
+      "documentEndChar": 729,
+      "exactQuote": "Anything that needs to remain until after that time must go on the lower shelf."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1436,
+      "endChar": 1530,
+      "documentStartChar": 1405,
+      "documentEndChar": 1499,
+      "exactQuote": "only when the flat number, matching receipt code, and collection time are on the morning list."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2757,
+      "endChar": 2874,
+      "documentStartChar": 1130,
+      "documentEndChar": 1247,
+      "exactQuote": "A furniture carrier is collecting the screen at 10:35, then a relative with a car is collecting the speaker at 11:45."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2925,
+      "endChar": 2974,
+      "documentStartChar": 1298,
+      "documentEndChar": 1347,
+      "exactQuote": "She has the matching receipt code for the speaker"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "matching receipt code",
+      "zh": "相符的收據代碼",
+      "note": "管理員靠此代碼核對要代移的層架物品，和戶號及領取時刻一同登記。"
+    }
+  ]
+}

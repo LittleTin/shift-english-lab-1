@@ -1,0 +1,73 @@
+{
+  "id": "t11-q151-v20261201",
+  "testId": "test-11",
+  "number": 151,
+  "part": 7,
+  "revision": 2,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "business"
+  ],
+  "prompt": "Which planned option addresses both the public-use restrictions and the caption without rewriting it?",
+  "promptZh": "哪個規劃方案能同時遵守公開使用限制、符合現有圖說，又不必改寫圖說？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Request the uncropped photograph of the blank cards and tools.",
+      "zh": "申請取得空白卡和工具的未裁切照片。",
+      "whyZh": "該照片獲准公開使用，空白卡不含客戶資料；取用原檔則可補回目前圖說描述的工具。"
+    },
+    {
+      "id": "B",
+      "text": "Keep the staff portrait but remove its caption.",
+      "zh": "保留員工版合照，只移除圖說。",
+      "whyZh": "去掉圖說不會取得公開肖像授權，員工版的許可也不能沿用到公開版。"
+    },
+    {
+      "id": "C",
+      "text": "Use the image in the shared folder exactly as found.",
+      "zh": "直接使用共用資料夾中的照片版本。",
+      "whyZh": "照片獲准公開，但現有版裁掉了圖說提及的工具，不能同時符合圖說。"
+    },
+    {
+      "id": "D",
+      "text": "Use only the dated customer cards from Dev’s crop.",
+      "zh": "只保留戴夫所裁圖中的有日期客戶卡。",
+      "whyZh": "測試卡印了客戶姓名，即使畫面沒有員工，也仍違反對外使用限制。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "該照片獲准公開使用，空白卡不含客戶資料；取用原檔則可補回目前圖說描述的工具。",
+  "groupId": "t11-r-p7-01-02-v20261201",
+  "evidence": "For public use, an image must contain neither recognizable people without a public release nor identifiable customer material. / Its photographer cleared it for both editions, but the crop in the folder cuts off the only tool the caption discusses. / I have permission to access the uncropped original via our asset system.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 452,
+      "endChar": 578,
+      "exactQuote": "For public use, an image must contain neither recognizable people without a public release nor identifiable customer material."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 642,
+      "endChar": 761,
+      "exactQuote": "Its photographer cleared it for both editions, but the crop in the folder cuts off the only tool the caption discusses."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 774,
+      "endChar": 846,
+      "exactQuote": "I have permission to access the uncropped original via our asset system."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "uncropped original",
+      "zh": "未裁切的原始檔",
+      "note": "指素材系統中的原圖，用來補回共用資料夾版本缺少的畫面。"
+    }
+  ]
+}

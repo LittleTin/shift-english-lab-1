@@ -1,0 +1,85 @@
+{
+  "id": "t11-q174-v20261201",
+  "testId": "test-11",
+  "number": 174,
+  "part": 7,
+  "revision": 3,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "manufacturing"
+  ],
+  "prompt": "At 6:05 p.m. the low shelf is full and expected to stay full. The loading chief says the 8:00 vehicle’s floor bay is free. Which plan could still send cart H’s display carton out at 8:00?",
+  "promptZh": "下午 6 點 05 分低架已滿，預計不會有空位。裝車主管說，晚上 8 點那輛車的車廂地板還有一個專用位可用。哪個方案仍可使 H 推車上的展示箱在 8 點運出？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Wait until 6:25 to request the bay and keep the carton unstacked while waiting.",
+      "zh": "到 6 點 25 分才申請車廂地板上的專用位，等候時展示箱不堆疊。",
+      "whyZh": "6 點 25 分才滿四小時養護，但車廂地板上的專用位的申請期限是 6 點 15 分，不能等養護完才申請。"
+    },
+    {
+      "id": "B",
+      "text": "Request the bay by 6:15, leave the carton in curing until it is eligible to move, and load it unstacked in the reserved bay.",
+      "zh": "最晚 6 點 15 分申請車廂地板上的專用位，展示箱留在養護區直到可移動，再以不堆疊方式裝入預留區。",
+      "whyZh": "申請車廂地板上的專用位與移動是兩個不同時間點：位置要最晚在 6 點 15 分提出申請，而展示箱從 2 點 25 分下線起要養護四小時，6 點 25 分才可移動；展示箱須不堆疊裝車。"
+    },
+    {
+      "id": "C",
+      "text": "Request the bay by 6:15 and move the carton immediately after making that request.",
+      "zh": "最晚在 6 點 15 分申請專用位，一提出申請就立刻把展示箱移過去。",
+      "whyZh": "最晚 6:15 就須提出申請，但展示箱到 6:25 才能移出養護區；申請不會縮短養護時間。"
+    },
+    {
+      "id": "D",
+      "text": "Leave the carton in curing until it is eligible and then use the space above a standard carton if no bay was reserved.",
+      "zh": "等養護完再移出；若沒預留車廂地板上的專用位，就利用標準箱上方空間。",
+      "whyZh": "養護完成不代表可堆疊；無車廂地板上的專用位且低層架滿時須等下一輛車。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "申請車廂地板上的專用位與移動是兩個不同時間點：位置要最晚在 6 點 15 分提出申請，而展示箱從 2 點 25 分下線起要養護四小時，6 點 25 分才可移動；展示箱須不堆疊裝車。",
+  "groupId": "t11-r-p7-01-09-v20261201",
+  "evidence": "No carton may leave the curing area during the first four hours after it comes off the line / the standard tiles came off the line at 1:10, and the display at 2:25. / Never stack those cartons / only if a request comes in by 6:15 p.m.; a bay request does not authorize early movement. / If the bay is not reserved and the low shelf is full, leave the display carton in the curing area for the next vehicle.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 192,
+      "endChar": 283,
+      "exactQuote": "No carton may leave the curing area during the first four hours after it comes off the line"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1013,
+      "endChar": 1083,
+      "exactQuote": "the standard tiles came off the line at 1:10, and the display at 2:25."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 710,
+      "endChar": 735,
+      "exactQuote": "Never stack those cartons"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1650,
+      "endChar": 1739,
+      "exactQuote": "only if a request comes in by 6:15 p.m.; a bay request does not authorize early movement."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1740,
+      "endChar": 1859,
+      "exactQuote": "If the bay is not reserved and the low shelf is full, leave the display carton in the curing area for the next vehicle."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "hold that bay",
+      "zh": "保留該裝載區",
+      "note": "此處的保留位置不等於可提前移動貨物。"
+    }
+  ]
+}
