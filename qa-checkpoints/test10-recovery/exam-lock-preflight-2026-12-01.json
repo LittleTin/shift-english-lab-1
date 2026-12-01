@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "testId": "test-10",
+  "questionLockVersion": "t10-q-lock-v1",
+  "questionLockCommit": "64bc544244939c0e35f1615bc70c4eba61c04fbe",
+  "auditedCommit": "a37b6a03ff19e07a0acbd0aa63c287e5d93d6e3e",
+  "ownerAdjudication": {
+    "commit": "a37b6a03ff19e07a0acbd0aa63c287e5d93d6e3e",
+    "path": "qa-checkpoints/test10-recovery/exam-media-stage2-owner-adjudication-2026-12-01.json",
+    "status": "both-audio-findings-closed"
+  },
+  "status": "exam-lock-not-created-candidate-gates-incomplete",
+  "releasePerformed": false,
+  "mainReadOnly": "a9745fd6f4c0250dc221a9e6ae4d0e0acc46718c",
+  "unchangedEvidence": {
+    "pinnedSourceAssetsChecked": 288,
+    "pinnedSourceDiffs": 0,
+    "pinnedRuntimeQuestionsChecked": 200,
+    "pinnedRuntimeQuestionDiffs": 0,
+    "ownerAudioFilesChecked": 108,
+    "audioDifferences": 0,
+    "packSha256": "dd2f1475976da45646a328ae15bae5a80bb6db75a48ab298f68fb2bd58587c67"
+  },
+  "passedSubchecks": {
+    "part7PhysicalDocumentLayout": {
+      "value": 76
+    },
+    "formalTimeline": {
+      "value": 188012426
+    },
+    "formalGeometry": {
+      "value": 54
+    }
+  },
+  "validatorRuns": [
+    {
+      "path": "tools/validate_exam.py",
+      "status": "failed",
+      "firstFailure": "t10-q032.vocabulary 至少需要一個詞彙。"
+    },
+    {
+      "path": "tools/release_qa_v151/exam_lock.py snapshot",
+      "status": "blocked",
+      "firstFailure": "EXAM LOCK BLOCKED: incomplete vocabulary: t10-q032"
+    }
+  ],
+  "remaining": [
+    {
+      "type": "frozen-content-schema",
+      "scope": "Locked source and unchanged native candidate both lack vocabulary entries for these items; existing new-pack and lock validators require at least one entry.",
+      "questionNumbers": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "next": "Do not edit the immutable question source or weaken the validator. Resolve under owner-approved scope before resuming formal lock."
+    },
+    {
+      "type": "derived-playback-plan-contract",
+      "scope": "Preview audio timing geometry passes; the current preview metadata is not yet compatible with the strict candidate validator. No audio change needed for these observations.",
+      "silenceRolesOutsideStrictAllowlist": {
+        "example": 1,
+        "direction": 3,
+        "closing": 1
+      },
+      "spokenStemsNotBoundToQuestionId": 69,
+      "next": "Bring generated metadata into contract while preserving exact audio and sample positions; revalidate and re-run impacted native checks."
+    },
+    {
+      "type": "exact-whole-site-acceptance",
+      "scope": "Existing Chromium receipts cover the Test 10 diagnostic and homepage entry checks. They do not establish whole-site candidate coverage, including real tab visibility, actual Test 10 completion/section practice and old-round regression. Do not infer these passes from diagnostics."
+    }
+  ]
+}
