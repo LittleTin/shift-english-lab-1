@@ -1,0 +1,276 @@
+{
+  "edition": "t12-ed2",
+  "status": "bilingual-draft-awaiting-independent-review",
+  "sourceCommit": "c6864c1a878ad29b2e3309ceff074485ee3fe60a",
+  "part": 2,
+  "questions": [
+    {
+      "number": 27,
+      "id": "t12-q027-v20261201",
+      "groupId": "t12-ed2-g027",
+      "source": {
+        "name": "shift-test12-p2-q027-029-shared-r2",
+        "rawSha256": "c04bb54e15d727e12f8931e0384db6d15b846e8e4c280f1c0e39e874181e1704",
+        "blockOrdinal": 1,
+        "decisionZh": "採完整 R5 前後對照，較明確區分實際收到與事後輸入，並保留總數比較。",
+        "overlay": {
+          "name": "shift-test12-p2-q027-scoped-r5",
+          "rawSha256": "39e848b7c657967bd4ee8b68e66a7ecfaf5e41c3070b5977c4d19a2b88195b47",
+          "scope": "full-one-question-prompt-and-three-choices-same-voices",
+          "previous": [
+            "The client wants to compare this spring’s orders with last spring’s. Last year’s changes were entered after the orders closed. Can we show the final totals without making those changes look as if they came in on time?",
+            "Use the numbers from the day the orders closed, before any of the changes.",
+            "Use the final totals and list the late changes in a separate column.",
+            "Move the closing date on last year’s report to the day the last change came in."
+          ]
+        }
+      },
+      "spokenPrompt": "Finance wants to compare what customers ended up ordering this spring and last spring. Last year, we entered some changes after the deadline, including two the office had received the day before the deadline. The directors also want to see which requests came in late. How should we present last year’s figures?",
+      "spokenPromptZh": "財務部要比較顧客今年春天和去年春天最後實際訂了什麼。去年有些變更在截止後才輸入，其中兩件辦公室在截止前一天就收到了。主管也想看哪些訂單變更逾期送達。去年的數字該怎麼呈現？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Show the final total and mark the changes that staff entered after the deadline.",
+          "zh": "顯示最終總數，並標記員工在截止後輸入的變更。",
+          "whyZh": "截止後輸入不等於逾期收到：有兩件申請在截止前便已送達。"
+        },
+        {
+          "id": "B",
+          "text": "Show the final total and flag the requests we actually received after the cutoff.",
+          "zh": "顯示最終總數，標出截止後才實際收到的申請。",
+          "whyZh": "既反映最後實際訂購的總數，也依收到而不是輸入的時間辨識逾期。"
+        },
+        {
+          "id": "C",
+          "text": "Show the total recorded when orders closed and list late arrivals in a separate column.",
+          "zh": "顯示訂單截止當時記下的總數，另用一欄列出逾期收到的申請。",
+          "whyZh": "另列逾期申請有用，但截止當時的總數並不等於包含後續輸入的最終總數。"
+        }
+      ],
+      "answer": "B",
+      "explanationZh": "既反映最後實際訂購的總數，也依收到而不是輸入的時間辨識逾期。",
+      "vocabulary": [
+        {
+          "term": "cutoff",
+          "zh": "截止時間",
+          "note": "標示所區分的日期界線；此題看的是收到而非輸入。"
+        }
+      ],
+      "difficulty": "advanced"
+    },
+    {
+      "number": 28,
+      "id": "t12-q028-v20261201",
+      "groupId": "t12-ed2-g028",
+      "source": {
+        "name": "shift-test12-p2-q027-029-shared-r2",
+        "rawSha256": "c04bb54e15d727e12f8931e0384db6d15b846e8e4c280f1c0e39e874181e1704",
+        "blockOrdinal": 2,
+        "decisionZh": "採完整 R5，不僅整架或零件區別，還須辨明同型號兩尺寸。",
+        "overlay": {
+          "name": "shift-test12-p2-q028-scoped-r5",
+          "rawSha256": "15d76824dc86cfda1d9baa33bf87c4c9e0e3dad4d3bdbe3458fa5c646b60a86a",
+          "scope": "full-one-question-prompt-and-three-choices-same-voices",
+          "previous": [
+            "Do I have to bring the whole drying rack back just to replace one cracked clip?",
+            "I bought my rack while it was on sale.",
+            "The laundry is already dry.",
+            "Bring the clip by itself. We have to see which size it is."
+          ]
+        }
+      },
+      "spokenPrompt": "The repair desk carries two sizes of clip for my drying rack, and both are listed under the same model. Mine split in two, but the pieces still fit together. The rack is too big to carry in. What should I take so they can tell which size I need?",
+      "spokenPromptZh": "維修櫃檯有兩種尺寸的晾衣架夾子，都列在同一個型號下。我的夾子裂成兩塊，但還能拼在一起。架子太大，沒法整個帶去。我該拿什麼去，讓他們判斷需要哪個尺寸？",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Take a picture of the model label. They can look up the rack in their catalog.",
+          "zh": "拍一張型號標籤的照片，他們就能查型錄。",
+          "whyZh": "同一個型號有兩個尺寸，標籤不能區分原來裝的是哪個。"
+        },
+        {
+          "id": "B",
+          "text": "Take a close-up of the empty slot from the side. They can see how the clip snaps onto the frame.",
+          "zh": "從側面拍一張空卡槽的特寫，讓他們看夾子怎麼扣上架身。",
+          "whyZh": "看得到扣法並不等於量到原夾子的尺寸；兩塊碎片還能直接拼回測量。"
+        },
+        {
+          "id": "C",
+          "text": "Bring both pieces. They can fit them together and measure the old clip.",
+          "zh": "把兩塊都帶去。維修人員可以把它們拼起來，量出舊夾子的尺寸。",
+          "whyZh": "不用搬整個架子；把兩塊拼在一起就能重建舊夾子的尺寸，區分兩款。"
+        }
+      ],
+      "answer": "C",
+      "explanationZh": "不用搬整個架子；把兩塊拼在一起就能重建舊夾子的尺寸，區分兩款。",
+      "vocabulary": [
+        {
+          "term": "fit together",
+          "zh": "拼合在一起",
+          "note": "此處指斷掉的兩部分仍可合回原本形狀。"
+        }
+      ],
+      "difficulty": "advanced"
+    },
+    {
+      "number": 29,
+      "id": "t12-q029-v20261201",
+      "groupId": "t12-ed2-g029",
+      "source": {
+        "name": "shift-test12-p2-q027-029-shared-r2",
+        "rawSha256": "c04bb54e15d727e12f8931e0384db6d15b846e8e4c280f1c0e39e874181e1704",
+        "blockOrdinal": 3,
+        "decisionZh": "採完整 R5，要求警示必須在開門前，而且後排看得見、不使用擴音。",
+        "overlay": {
+          "name": "shift-test12-p2-q029-scoped-r5",
+          "rawSha256": "5662ee9c933de3e9bec262b015a9d140432a0de245bc9d417ba170259cd9a858",
+          "scope": "full-one-question-prompt-and-three-choices-same-voices",
+          "previous": [
+            "A few neighbors want a cue for when the lantern walk is about to start. No amplified sound in the courtyard, and the back row can’t see a signal down by the door.",
+            "Have someone lift a bright flag from the balcony before the walk.",
+            "Put a colored card on the door at eye level when the walk is ready.",
+            "Use the portable speaker so people at the back won’t miss the cue."
+          ]
+        }
+      },
+      "spokenPrompt": "For the lantern walk, the guide will open the gate once everyone has had a chance to get ready. The first group will start moving as soon as the gate opens. The people at the back can see the upstairs windows but not the gate itself, and we’ve promised the neighbors there’ll be no amplified sound. What’s a good warning that we’re about to start?",
+      "spokenPromptZh": "提燈散步活動開始前，導覽員會等大家都有時間準備好再開門。門一開，第一組就會出發。後方的人看得到樓上窗戶但看不到大門，而且我們答應鄰居不用擴音。怎麼提醒大家就快開始？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Have a volunteer raise a bright flag from an upstairs window while the gate is still closed.",
+          "zh": "門還關著時，請志工在樓上窗戶舉起一面鮮豔的旗子。",
+          "whyZh": "後方看得到樓上、舉旗無須擴音，且開門前發出信號才是預告。"
+        },
+        {
+          "id": "B",
+          "text": "Ask the guide to hang a bright card on the gate while people are still getting ready.",
+          "zh": "請導覽員趁大家還在準備時，把鮮豔的卡片掛在大門上。",
+          "whyZh": "時間可當預告，但後方的人看不到門上的卡片。"
+        },
+        {
+          "id": "C",
+          "text": "Have someone signal from an upstairs window as the first group goes through the gate.",
+          "zh": "請人在第一組通過大門時，從樓上窗戶發出信號。",
+          "whyZh": "位置看得見，也不用擴音，但等隊伍通過大門時活動已開始，不是預告。"
+        }
+      ],
+      "answer": "A",
+      "explanationZh": "後方看得到樓上、舉旗無須擴音，且開門前發出信號才是預告。",
+      "vocabulary": [
+        {
+          "term": "amplified sound",
+          "zh": "擴音的聲音",
+          "note": "指經揚聲器等設備提高音量的聲音。"
+        }
+      ],
+      "difficulty": "advanced"
+    },
+    {
+      "number": 30,
+      "id": "t12-q030-v20261201",
+      "groupId": "t12-ed2-g030",
+      "source": {
+        "name": "shift-test12-p2-q030-031-shared-r2",
+        "rawSha256": "354602bba4f518bcbf2257dbe0467db57f44b290b96accbe8a2bc3db468877d6",
+        "blockOrdinal": 1,
+        "decisionZh": "採完整 R2 對應區塊，未見同題其他單稿。"
+      },
+      "spokenPrompt": "The floor is dry now. Can we peel up the tape around the new work area?",
+      "spokenPromptZh": "地板已經乾了，現在可以把新作業區周圍的膠帶撕掉嗎？",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The roll of spare tape is in my locker.",
+          "zh": "備用那卷膠帶在我的置物櫃裡。",
+          "whyZh": "備用膠帶的位置與現有標線能否移除無關。"
+        },
+        {
+          "id": "B",
+          "text": "I cleaned that floor at the end of my shift.",
+          "zh": "我在下班前清過地板。",
+          "whyZh": "清潔過地板沒有回答為何還要保留界線。"
+        },
+        {
+          "id": "C",
+          "text": "Leave it down. It marks the space the technician still needs for the cart.",
+          "zh": "先留著。技術人員還需要膠帶標出的空間放推車。",
+          "whyZh": "膠帶仍標示技術人員要用的空間，不是只為了地板乾燥前的提醒。"
+        }
+      ],
+      "answer": "C",
+      "explanationZh": "膠帶仍標示技術人員要用的空間，不是只為了地板乾燥前的提醒。",
+      "vocabulary": [
+        {
+          "term": "peel up",
+          "zh": "掀起、撕起",
+          "note": "此處是把貼在地面上的膠帶撕起。"
+        }
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 31,
+      "id": "t12-q031-v20261201",
+      "groupId": "t12-ed2-g031",
+      "source": {
+        "name": "shift-test12-p2-q030-031-shared-r2",
+        "rawSha256": "354602bba4f518bcbf2257dbe0467db57f44b290b96accbe8a2bc3db468877d6",
+        "blockOrdinal": 2,
+        "decisionZh": "採完整 R2 對應區塊，未見同題其他單稿。"
+      },
+      "spokenPrompt": "Did you want me to mail the club newsletters?",
+      "spokenPromptZh": "你要我把社團會訊寄出去嗎？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I finished reading the old one last night.",
+          "zh": "我昨晚把上一期看完了。",
+          "whyZh": "讀完上一期，沒有指示怎麼發送這一期的會訊。"
+        },
+        {
+          "id": "B",
+          "text": "Bring them to the meeting instead. Everyone there can take a copy home.",
+          "zh": "改成帶去開會吧。到場的人都能帶一份回家。",
+          "whyZh": "明確以開會時分送代替郵寄，讓出席者自己帶走。"
+        },
+        {
+          "id": "C",
+          "text": "The mailbox lid is a little loose.",
+          "zh": "郵筒蓋有點鬆。",
+          "whyZh": "郵筒有問題沒提供這批會訊該如何發送的指示。"
+        }
+      ],
+      "answer": "B",
+      "explanationZh": "明確以開會時分送代替郵寄，讓出席者自己帶走。",
+      "vocabulary": [
+        {
+          "term": "instead",
+          "zh": "改用另一種做法",
+          "note": "表示以會議分送代替原提議的郵寄。"
+        }
+      ],
+      "difficulty": "intermediate"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "edition": "t12-ed2",
+  "status": "draft-awaiting-independent-review-no-lock-no-tts",
+  "sourceCommit": "c6864c1a",
+  "part": 2,
+  "questions": [
+    {
+      "number": 21,
+      "id": "t12-q021-v20261201",
+      "groupId": "t12-ed2-g021",
+      "source": {
+        "name": "shift-test12-p2-q021-023-shared-labelorder-r3",
+        "rawSha256": "7e689c33d606ecef0e5ab67aca95efe8358061a42fb21c703ca8d4e822fcee9a",
+        "blockOrdinal": 1,
+        "decisionZh": "採完整 R3 底稿，保留同題提問、A/B/C 順序與兩位聲線，不套用改寫。"
+      },
+      "spokenPrompt": "How many songs are on the first side of this record?",
+      "spokenPromptZh": "這張唱片的第一面有幾首歌？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The second song is my favorite.",
+          "zh": "第二首是我最喜歡的。",
+          "whyZh": "指出最喜歡哪一首，沒有說第一面總共有幾首。"
+        },
+        {
+          "id": "B",
+          "text": "There are four.",
+          "zh": "有四首。",
+          "whyZh": "直接回答第一面的歌曲數量是四首。"
+        },
+        {
+          "id": "C",
+          "text": "I turned it over already.",
+          "zh": "我已經把唱片翻面了。",
+          "whyZh": "只交代已經翻面，沒有回答第一面的曲數。"
+        }
+      ],
+      "answer": "B",
+      "explanationZh": "直接回答第一面的歌曲數量是四首。",
+      "vocabulary": [
+        {
+          "term": "first side",
+          "zh": "第一面",
+          "note": "唱片有正反兩面，這裡問的是與第二面相對的第一面。"
+        }
+      ],
+      "difficulty": "foundation"
+    },
+    {
+      "number": 22,
+      "id": "t12-q022-v20261201",
+      "groupId": "t12-ed2-g022",
+      "source": {
+        "name": "shift-test12-p2-q021-023-shared-labelorder-r3",
+        "rawSha256": "7e689c33d606ecef0e5ab67aca95efe8358061a42fb21c703ca8d4e822fcee9a",
+        "blockOrdinal": 2,
+        "decisionZh": "採完整 R3 底稿，保留同題提問、A/B/C 順序與兩位聲線，不套用改寫。"
+      },
+      "spokenPrompt": "Did everyone on the team get the new name badges?",
+      "spokenPromptZh": "團隊裡每個人都拿到新名牌了嗎？",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I printed the team list this morning.",
+          "zh": "我今天早上把團隊名單印出來了。",
+          "whyZh": "列印名單不能說明新名牌發給了誰。"
+        },
+        {
+          "id": "B",
+          "text": "Everyone who was here did. Two people are still on leave.",
+          "zh": "有到場的人都拿到了。還有兩個人在休假。",
+          "whyZh": "這個回答只確認到場人員都領到，並交代還有兩人休假，沒有把到場的人當成全體。"
+        },
+        {
+          "id": "C",
+          "text": "The old badges were a little smaller.",
+          "zh": "舊名牌小了一點。",
+          "whyZh": "名牌尺寸與新名牌的發放情況無關。"
+        }
+      ],
+      "answer": "B",
+      "explanationZh": "這個回答只確認到場人員都領到，並交代還有兩人休假，沒有把到場的人當成全體。",
+      "vocabulary": [
+        {
+          "term": "on leave",
+          "zh": "休假中",
+          "note": "指暫時不在工作崗位；題目沒有說明請假的原因。"
+        }
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 23,
+      "id": "t12-q023-v20261201",
+      "groupId": "t12-ed2-g023",
+      "source": {
+        "name": "shift-test12-p2-q021-023-shared-labelorder-r3",
+        "rawSha256": "7e689c33d606ecef0e5ab67aca95efe8358061a42fb21c703ca8d4e822fcee9a",
+        "blockOrdinal": 3,
+        "decisionZh": "採完整 R3 底稿，保留同題提問、A/B/C 順序與兩位聲線，不套用改寫。"
+      },
+      "spokenPrompt": "Should I put another blanket out for the guest?",
+      "spokenPromptZh": "我需要再替客人準備一條毯子嗎？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The old blanket has a blue stripe.",
+          "zh": "舊毯子上有一道藍色條紋。",
+          "whyZh": "毯子的圖案不能決定要不要多準備一條。"
+        },
+        {
+          "id": "B",
+          "text": "The guest room window faces east.",
+          "zh": "客房的窗戶朝東。",
+          "whyZh": "窗戶朝向未說明客人此刻需不需要額外的毯子。"
+        },
+        {
+          "id": "C",
+          "text": "Let's wait unless she asks. She said the room was already warm.",
+          "zh": "先等等，除非她開口要。她說房間已經夠暖和了。",
+          "whyZh": "客人表示房間已經暖和，所以先不多放一條，等她開口再準備。"
+        }
+      ],
+      "answer": "C",
+      "explanationZh": "客人表示房間已經暖和，所以先不多放一條，等她開口再準備。",
+      "vocabulary": [
+        {
+          "term": "unless",
+          "zh": "除非",
+          "note": "後面接例外條件；這裡是有人開口要毯子才需要行動。"
+        }
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 24,
+      "id": "t12-q024-v20261201",
+      "groupId": "t12-ed2-g024",
+      "source": {
+        "name": "shift-test12-p2-q024-026-shared-labelorder-r3",
+        "rawSha256": "2b1bb1313548c3a220371790c11e7eac99441d2f297f8c1ce882f684558ce284",
+        "blockOrdinal": 1,
+        "decisionZh": "採完整 R3 底稿，保留同題提問、A/B/C 順序與兩位聲線，不套用改寫。"
+      },
+      "spokenPrompt": "The display still needs power while the update runs, but the painter needs the wall behind it clear now. The cord has enough slack to reach the side wall, not the far one.",
+      "spokenPromptZh": "顯示器更新時仍須通電，但油漆師傅現在就需要把顯示器後面那面牆空出來。電源線的餘長足以移到側邊那面牆，卻不夠移到較遠的那面。",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Move the display to the side wall without unplugging it.",
+          "zh": "不拔插頭，把顯示器移到側邊那面牆。",
+          "whyZh": "側邊那面牆在電源線能及的範圍內，既讓更新持續供電，又能立刻空出原本那面牆。"
+        },
+        {
+          "id": "B",
+          "text": "Unplug it and move it to the far wall, where it’s out of the way.",
+          "zh": "拔掉插頭，移到較遠的那面牆，就不會擋路了。",
+          "whyZh": "雖然能空出牆面，但拔插頭會切斷更新所需的電力。"
+        },
+        {
+          "id": "C",
+          "text": "Keep the display where it is until the update finishes, and have the painter come back later.",
+          "zh": "更新完成前先把顯示器留在原處，請油漆師傅晚點再來。",
+          "whyZh": "雖然不會斷電，但油漆師傅現在就需要空出牆面，無法等更新結束。"
+        }
+      ],
+      "answer": "A",
+      "explanationZh": "側邊那面牆在電源線能及的範圍內，既讓更新持續供電，又能立刻空出原本那面牆。",
+      "vocabulary": [
+        {
+          "term": "slack",
+          "zh": "鬆弛的餘長",
+          "note": "這裡指電源線沒有拉緊、可供移動使用的長度。"
+        }
+      ],
+      "difficulty": "advanced"
+    },
+    {
+      "number": 25,
+      "id": "t12-q025-v20261201",
+      "groupId": "t12-ed2-g025",
+      "source": {
+        "name": "shift-test12-p2-q024-026-shared-labelorder-r3",
+        "rawSha256": "2b1bb1313548c3a220371790c11e7eac99441d2f297f8c1ce882f684558ce284",
+        "blockOrdinal": 2,
+        "decisionZh": "採完整 R3 底稿，保留同題提問、A/B/C 順序與兩位聲線，不套用改寫。"
+      },
+      "spokenPrompt": "Could you show me where this trail comes out?",
+      "spokenPromptZh": "可以指給我看這條步道通到哪裡嗎？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The trail was closed for repairs in March.",
+          "zh": "這條步道三月時曾關閉整修。",
+          "whyZh": "說明過去整修的時間，沒有指出步道出口。"
+        },
+        {
+          "id": "B",
+          "text": "I walked the trail when it first opened.",
+          "zh": "這條步道剛開放時我走過。",
+          "whyZh": "提到個人走過的經驗，並未指出出口的位置。"
+        },
+        {
+          "id": "C",
+          "text": "See the footbridge on your map? It ends just past that.",
+          "zh": "看到地圖上那座人行橋了嗎？出口就在那座橋再往前一點。",
+          "whyZh": "用地圖上的人行橋作為地標，說明步道出口就在那座橋再往前不遠。"
+        }
+      ],
+      "answer": "C",
+      "explanationZh": "用地圖上的人行橋作為地標，說明步道出口就在那座橋再往前不遠。",
+      "vocabulary": [
+        {
+          "term": "come out",
+          "zh": "通到、出口位於",
+          "note": "用於步道時，是問走出步道會到哪裡。"
+        }
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 26,
+      "id": "t12-q026-v20261201",
+      "groupId": "t12-ed2-g026",
+      "source": {
+        "name": "shift-test12-p2-q024-026-shared-labelorder-r3",
+        "rawSha256": "2b1bb1313548c3a220371790c11e7eac99441d2f297f8c1ce882f684558ce284",
+        "blockOrdinal": 3,
+        "decisionZh": "採完整 R3 底稿，保留同題提問、A/B/C 順序與兩位聲線，不套用改寫。"
+      },
+      "spokenPrompt": "You can have the window seat if you like. I’m getting off in a minute anyway.",
+      "spokenPromptZh": "你想坐靠窗的位置就坐吧。反正我很快就要下車了。",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Thanks, but this is my stop too.",
+          "zh": "謝謝，不過我也到站了。",
+          "whyZh": "禮貌回應讓座，並說自己也要在這一站下車，所以不需要換位。"
+        },
+        {
+          "id": "B",
+          "text": "This ticket is good for three days.",
+          "zh": "這張票可以用三天。",
+          "whyZh": "車票的有效期限和要不要換坐靠窗位無關。"
+        },
+        {
+          "id": "C",
+          "text": "I get a good view from the footbridge.",
+          "zh": "從那座人行橋上看出去，視野很好。",
+          "whyZh": "談另一個地點的視野，沒有回應這次讓座。"
+        }
+      ],
+      "answer": "A",
+      "explanationZh": "禮貌回應讓座，並說自己也要在這一站下車，所以不需要換位。",
+      "vocabulary": [
+        {
+          "term": "get off",
+          "zh": "下車",
+          "note": "指離開列車、公車等交通工具。"
+        }
+      ],
+      "difficulty": "intermediate"
+    }
+  ]
+}
