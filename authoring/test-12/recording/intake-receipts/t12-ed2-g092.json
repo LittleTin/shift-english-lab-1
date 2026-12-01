@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g092",
+  "questionNumbers": [
+    92,
+    93,
+    94
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g092/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "300c820006a3261841deb815e0859c753a8e961828dfdaed21c05f6b01e75a7c",
+      "wavSha256": "e4bfc9723b4d59a38d34bf5e12215f3228f662c3a0e9925938b6796aa57d2b49",
+      "pcmSha256": "ddc429e9aab77772a81b1ab406dee87fc5175a27260c0ff7557a4958969bdca7",
+      "samples": 2739600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "f8921ad58699de32a9803bb5de77188c85a1d2d38643ec3a5070e6f1031dacdb",
+      "wavSha256": "cacbc08e9ffa52cf77ec2c96800264c03555a04930413804670e909fc3a3c7c7",
+      "pcmSha256": "a5d639bd2f2d792f889acca90791008e45daac3bddaaa10ef5c5f4204973a93a",
+      "samples": 2606880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+      "wavSha256": "390d73bf8d9bb83e1e1f9ed1776b6374b573ff2d844474f21aade37e680f5708",
+      "pcmSha256": "96fd8e453ee624140b1bab9bd80931b9da21fca18272b782e655fcb62354c2f6",
+      "samples": 217200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      947265
+    ],
+    [
+      1063452,
+      1749025
+    ],
+    [
+      1865408,
+      2606880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2835600,
+      "pcmSha256": "ddc429e9aab77772a81b1ab406dee87fc5175a27260c0ff7557a4958969bdca7",
+      "speechLeadFrames": 7284,
+      "speechTrailFrames": 40877
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2835600,
+      "endFrame48k": 2931600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 313200,
+      "pcmSha256": "96fd8e453ee624140b1bab9bd80931b9da21fca18272b782e655fcb62354c2f6",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 92 through 94 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 313200,
+      "endFrame48k": 330000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 330000,
+      "endFrame48k": 3069600,
+      "pcmSha256": "ddc429e9aab77772a81b1ab406dee87fc5175a27260c0ff7557a4958969bdca7",
+      "speechLeadFrames": 7284,
+      "speechTrailFrames": 40877
+    },
+    {
+      "phase": "question-stem",
+      "question": 92,
+      "startFrame48k": 3069600,
+      "endFrame48k": 4016865,
+      "pcmSha256": "bbbb232365c6f52631b2ec355c37bdf6c955a04b2781505fdaaaa0a152b54b0b",
+      "speechLeadFrames": 6622,
+      "speechTrailFrames": 16841,
+      "text": "Number 92. On a later report day, Evan demonstrates at three twenty, but the trainer confirms it at four ten. Nadia demonstrates at three fifty and the trainer confirms hers at three fifty-five. Both are on the same branch’s list. Which completion should staff enter today?"
+    },
+    {
+      "phase": "response",
+      "question": 92,
+      "startFrame48k": 4016865,
+      "endFrame48k": 4400865,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 93,
+      "startFrame48k": 4400865,
+      "endFrame48k": 5086438,
+      "pcmSha256": "bc36a38235278e5cc51d1beacc5a7a9d6d93e73574704e52fc041d50968154d3",
+      "speechLeadFrames": 17016,
+      "speechTrailFrames": 16972,
+      "text": "Number 93. The dashboard already lists both workers under Riverside. Their status symbols are still missing. What should be recorded for the two workers, and how many completions should Riverside add?"
+    },
+    {
+      "phase": "response",
+      "question": 93,
+      "startFrame48k": 5086438,
+      "endFrame48k": 5470438,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 94,
+      "startFrame48k": 5470438,
+      "endFrame48k": 6211910,
+      "pcmSha256": "4af217ac990a0f9f18ab3b958eb70ca49a58b36063a125628519934d8b2f645e",
+      "speechLeadFrames": 16952,
+      "speechTrailFrames": 39326,
+      "text": "Number 94. The report goes out with Tuesday’s demonstration credited to downtown. At four fifteen, the other Riverside employee finally demonstrates the process. What should happen to the two completions?"
+    },
+    {
+      "phase": "response",
+      "question": 94,
+      "startFrame48k": 6211910,
+      "endFrame48k": 6595910,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6595910,
+      "endFrame48k": 6691910,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g092/media/audio/formal-groups/test-12/t12-ed2-g092.ogg",
+      "pcmSamples": 6691910,
+      "pcmSha256": "d5c14c72f9de4aa4211790233a6391fedc3e2e2e67b28faed54cb0cbe9b4a2bb",
+      "decodedSamples": 6691910,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518224,
+      "bytes": 823730,
+      "sha256": "eb6b8ef7e86c0b7c67bd257edab4b0238d987892e5b501c4dca887855708ae2a",
+      "averageKbps": 47.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g092/media/audio/practice-groups/test-12/t12-ed2-g092.ogg",
+      "pcmSamples": 2931600,
+      "pcmSha256": "d10ffb5741b333d01641f5baffd6c6b0a6c3aa940b9bdbc40c4424c1a4a6e7f6",
+      "decodedSamples": 2931600,
+      "leadingQuietSamples": 103252,
+      "trailingQuietSamples": 136577,
+      "bytes": 427794,
+      "sha256": "25fe346d114d2914f8b65e893602f22c0decccd6ae29bc54b883cc5de10ef5a2",
+      "averageKbps": 56.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

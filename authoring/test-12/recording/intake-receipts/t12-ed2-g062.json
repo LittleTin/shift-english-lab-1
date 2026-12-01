@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "750e00738723906f48abbe728e897473fbca9539b5810ed89b3f350ea511585a",
+      "wavSha256": "dd0a63bed7a8e94dbd36f6bbd5667954c3e991e2d730d0252283339a45f574c2",
+      "pcmSha256": "8ef34dd5988d5b4e271f9565555826811ccf6e4a8373d0144271d945c32e4790",
+      "samples": 3064800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "6c29735921a05d035a446e0cdcfe7388a8d604519cc1a2dd9fb14f0cd5d32e73",
+      "wavSha256": "e887b632615cbef407570c4f43a47b91246f8453aaa19f7477b243831014abd8",
+      "pcmSha256": "d68610493a3171f551788a1d556a2f36f192f7faedc806bfeac8ae873b243318",
+      "samples": 2319480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "b36903508c01f6d6adc0a176d3fc96d37b23511942aee72a5f1fed9abe3a13db",
+      "pcmSha256": "69dab271c690448544580462464179af6e3ea2985be2375f8d987258770071d9",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      599355
+    ],
+    [
+      715602,
+      1438452
+    ],
+    [
+      1554601,
+      2319480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3160800,
+      "pcmSha256": "8ef34dd5988d5b4e271f9565555826811ccf6e4a8373d0144271d945c32e4790",
+      "speechLeadFrames": 7175,
+      "speechTrailFrames": 41187
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3160800,
+      "endFrame48k": 3256800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "69dab271c690448544580462464179af6e3ea2985be2375f8d987258770071d9",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 3417600,
+      "pcmSha256": "8ef34dd5988d5b4e271f9565555826811ccf6e4a8373d0144271d945c32e4790",
+      "speechLeadFrames": 7175,
+      "speechTrailFrames": 41187
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 3417600,
+      "endFrame48k": 4016955,
+      "pcmSha256": "0ec89808fc4dc83e84cd17fb5f148f4ca7b90e99b5cf4ece6ec91d20bef23f42",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17226,
+      "text": "Number 62. In the public reply, replacing the driver’s name alone makes it unclear which of two drivers the customer means. What should the editor do if the comment is worth retaining?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 4016955,
+      "endFrame48k": 4400955,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 4400955,
+      "endFrame48k": 5123805,
+      "pcmSha256": "761f2657ff26fc84b727de2382d744f928e84dbdcea1fa460b9eb94a5f1353c6",
+      "speechLeadFrames": 16897,
+      "speechTrailFrames": 16995,
+      "text": "Number 63. The editor has one chart with the missed handover counted and another with it left out. A separate audit copy can keep both the text and the count. What should go to the client, and what should stay with the team?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 5123805,
+      "endFrame48k": 5507805,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 5507805,
+      "endFrame48k": 6272684,
+      "pcmSha256": "deafc6c472cff21ae936a20cc06412bdbf979c66e1a230118028e763ff621e48",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 38788,
+      "text": "Number 64. The two delivery replies are mistakenly swapped in the draft’s quote list. The editor now sees the internal sentence under the heading for the public reply. Which check decides whether that sentence may be quoted?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 6272684,
+      "endFrame48k": 6656684,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6656684,
+      "endFrame48k": 6752684,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g062/media/audio/formal-groups/test-12/t12-ed2-g062.ogg",
+      "pcmSamples": 6752684,
+      "pcmSha256": "a8662a70510acaeb31653acdb0bd067b8625c8c341eaf7081fe0efc1d66eed13",
+      "decodedSamples": 6752684,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518545,
+      "bytes": 793396,
+      "sha256": "657338dfddeaaa03e2d9ecc97d366c5369122566de522a7af979e3a68c5ea764",
+      "averageKbps": 45.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g062/media/audio/practice-groups/test-12/t12-ed2-g062.ogg",
+      "pcmSamples": 3256800,
+      "pcmSha256": "b9753d7cb6bdd930ad30473873dca66a0178f3e3d662ffc5d9727e95af3e97f3",
+      "decodedSamples": 3256800,
+      "leadingQuietSamples": 103137,
+      "trailingQuietSamples": 136701,
+      "bytes": 434866,
+      "sha256": "6fd2710157dd647a7b57e9eb6a3828951beb434f00563a601c52c81c6d1d8975",
+      "averageKbps": 51.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

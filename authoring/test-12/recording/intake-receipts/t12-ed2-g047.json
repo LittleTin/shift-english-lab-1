@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g047",
+  "questionNumbers": [
+    47,
+    48,
+    49
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g047/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "bd11bb42017934ac152189b321780422f75d37a815339b35910fe1690f6ac4c1",
+      "wavSha256": "d90a3e0fdc8c05cbfc0fa47919131722e632eec26d07320b8db1e3d82141fdde",
+      "pcmSha256": "5a99c85963c480333973e6b9999487be1b4f3d39ef8234751fff1eb564dd839c",
+      "samples": 3349800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "ab2daa89e232619c168be004ca7b1b81210abacde834d80a18390fefd6f88f9c",
+      "wavSha256": "88d2ef9a715fafd39bd8432562da804631fbab1c38d7b6a859b203a6767832b7",
+      "pcmSha256": "9e43d8fcca01e922fd9a21ea64ce571f267fd5a1c0b0950df552703d8f48a002",
+      "samples": 1799280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d56b4de4e3658db573c87410c19afbef0b4c06253e0fb4dc0db0cef92a4d86e4",
+      "wavSha256": "1144e700311ffdd92cf24ab9db239f48c901b1cd3ce7ed65247b10a786f66b90",
+      "pcmSha256": "8eb424cb117055e7f300b88d1bace5a42699af23cea316c4fd849e97199b6c96",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      503340
+    ],
+    [
+      619125,
+      960697
+    ],
+    [
+      1076904,
+      1799280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3445800,
+      "pcmSha256": "5a99c85963c480333973e6b9999487be1b4f3d39ef8234751fff1eb564dd839c",
+      "speechLeadFrames": 6942,
+      "speechTrailFrames": 38490
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3445800,
+      "endFrame48k": 3541800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "8eb424cb117055e7f300b88d1bace5a42699af23cea316c4fd849e97199b6c96",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38852,
+      "text": "Questions 47 through 49 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 3701400,
+      "pcmSha256": "5a99c85963c480333973e6b9999487be1b4f3d39ef8234751fff1eb564dd839c",
+      "speechLeadFrames": 6942,
+      "speechTrailFrames": 38490
+    },
+    {
+      "phase": "question-stem",
+      "question": 47,
+      "startFrame48k": 3701400,
+      "endFrame48k": 4204740,
+      "pcmSha256": "879720f1492f0410eb7cb9635ffdd407e23dbf9e1a81d42132608ae9c1102353",
+      "speechLeadFrames": 7003,
+      "speechTrailFrames": 17603,
+      "text": "Number 47. A colleague says that if the four blocks travel straight on their own flat floor, they can close the complaint. What would that trial tell them?"
+    },
+    {
+      "phase": "response",
+      "question": 47,
+      "startFrame48k": 4204740,
+      "endFrame48k": 4588740,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 48,
+      "startFrame48k": 4588740,
+      "endFrame48k": 4930312,
+      "pcmSha256": "4f2a15992ff594178978963259b27dd5c50911fb2598204b943d09a7b0e872b4",
+      "speechLeadFrames": 17137,
+      "speechTrailFrames": 17444,
+      "text": "Number 48. How should the woman use the sample blocks to test the man’s explanation for the problem?"
+    },
+    {
+      "phase": "response",
+      "question": 48,
+      "startFrame48k": 4930312,
+      "endFrame48k": 5314312,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 49,
+      "startFrame48k": 5314312,
+      "endFrame48k": 6036688,
+      "pcmSha256": "60f263a23e36b763fda147de5e1cb02a52bf0cf29c87c8cef41505d61d379542",
+      "speechLeadFrames": 17232,
+      "speechTrailFrames": 39233,
+      "text": "Number 49. The trolley pulls at the far end. In the second run she starts with the blocks by the handle, but the tie comes loose and they slide to the far end before the trolley pulls. What should she do next?"
+    },
+    {
+      "phase": "response",
+      "question": 49,
+      "startFrame48k": 6036688,
+      "endFrame48k": 6420688,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6420688,
+      "endFrame48k": 6516688,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g047/media/audio/formal-groups/test-12/t12-ed2-g047.ogg",
+      "pcmSamples": 6516688,
+      "pcmSha256": "be89a1b6a12fa1bc3f05e5de7a5ed116f4914756e30d26365109c38d6d71535d",
+      "decodedSamples": 6516688,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518764,
+      "bytes": 767884,
+      "sha256": "c98770fccd21060bc5de1c80b16d8f3a66da29f2615e694b32dcba3dedec3f60",
+      "averageKbps": 45.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g047/media/audio/practice-groups/test-12/t12-ed2-g047.ogg",
+      "pcmSamples": 3541800,
+      "pcmSha256": "2b7b9bca85ff301fab52dc40fc7156978a1ba9b02c65bde6dade8f99f791ea03",
+      "decodedSamples": 3541800,
+      "leadingQuietSamples": 102151,
+      "trailingQuietSamples": 134208,
+      "bytes": 492041,
+      "sha256": "6595115cec397528be7ea4cef45cc0bf6838fd1d14b74a564133bb94fcbcea02",
+      "averageKbps": 53.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

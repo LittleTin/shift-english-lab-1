@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g083",
+  "questionNumbers": [
+    83,
+    84,
+    85
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g083/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "514e8ea126490c2c02553b588a9a720ad26bdfb854be2a2428b696810fd1a87f",
+      "wavSha256": "18ef67f5e39e6144cc1b8e0bd62ebc794d3858d3feffaa34baecf80c0a9976a9",
+      "pcmSha256": "7e037ad184b5c0973327f670a6610afbe55d6f944ddbda53dd02c3180fea50a5",
+      "samples": 3758400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "68e5e1208a8c147a34f990eccb051293a3082a1d17b5d46eefca70a907e54e68",
+      "wavSha256": "a7586604e1b172e0e4698bc85c0ad2cc31812785221d819c18da5e69367a5dc2",
+      "pcmSha256": "5e9d86ae71e7b2cb5fd773afe9b87c6a1c39403603d85933877d8b4dd02af9c2",
+      "samples": 2183880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "22454bde11abb36e3d11291c7e27063d75bad73e85b1af8bae66d2b318aa54f1",
+      "wavSha256": "1249190d5d4474fb97b4099e3594dd13332a63267a7fc312fc403a9d9ecae94f",
+      "pcmSha256": "9e484f1ca9e45c3f5316275fb4145ad7427821f20b140e736ff74c1527b89bce",
+      "samples": 213000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      468897
+    ],
+    [
+      585423,
+      926045
+    ],
+    [
+      1042200,
+      2183880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3854400,
+      "pcmSha256": "7e037ad184b5c0973327f670a6610afbe55d6f944ddbda53dd02c3180fea50a5",
+      "speechLeadFrames": 6913,
+      "speechTrailFrames": 39183
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3854400,
+      "endFrame48k": 3950400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 309000,
+      "pcmSha256": "9e484f1ca9e45c3f5316275fb4145ad7427821f20b140e736ff74c1527b89bce",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39686,
+      "text": "Questions 83 through 85 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 309000,
+      "endFrame48k": 325800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 325800,
+      "endFrame48k": 4084200,
+      "pcmSha256": "7e037ad184b5c0973327f670a6610afbe55d6f944ddbda53dd02c3180fea50a5",
+      "speechLeadFrames": 6913,
+      "speechTrailFrames": 39183
+    },
+    {
+      "phase": "question-stem",
+      "question": 83,
+      "startFrame48k": 4084200,
+      "endFrame48k": 4553097,
+      "pcmSha256": "7d62fa75ac307affe004b79c8e4332c94e8a2e17992b6393fddb43f3f47201d5",
+      "speechLeadFrames": 7033,
+      "speechTrailFrames": 17285,
+      "text": "Number 83. Hannah wants to take one of her own pieces now and bring something for serving snacks on the visit. What combination works?"
+    },
+    {
+      "phase": "response",
+      "question": 83,
+      "startFrame48k": 4553097,
+      "endFrame48k": 4937097,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 84,
+      "startFrame48k": 4937097,
+      "endFrame48k": 5277719,
+      "pcmSha256": "25ff91d24be66f15c0ca01928383c0a2b812e108f9e903747659907b47476126",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 16984,
+      "text": "Number 84. Why should Hannah not treat the white slip as confirmation that she can take the low bowl?"
+    },
+    {
+      "phase": "response",
+      "question": 84,
+      "startFrame48k": 5277719,
+      "endFrame48k": 5661719,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 85,
+      "startFrame48k": 5661719,
+      "endFrame48k": 6803399,
+      "pcmSha256": "28785d6c8e70fe9fbb64bea28577f911953705e5a3556736f827f8ce8643b986",
+      "speechLeadFrames": 17147,
+      "speechTrailFrames": 38606,
+      "text": "Number 85. On Monday both bowls have blue tape. Hannah will be away all week. Hannah left a note naming her neighbor as collector. He is meeting her sister on Tuesday, before the sister’s snack party that evening. Hannah wants her to receive the food bowl in time but wants the key bowl kept at the studio. What should happen?"
+    },
+    {
+      "phase": "response",
+      "question": 85,
+      "startFrame48k": 6803399,
+      "endFrame48k": 7187399,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7187399,
+      "endFrame48k": 7283399,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g083/media/audio/formal-groups/test-12/t12-ed2-g083.ogg",
+      "pcmSamples": 7283399,
+      "pcmSha256": "698141f31213d64184e7fe1bd8a88c8820cb40fa014e74577c6608cccd1d1567",
+      "decodedSamples": 7283399,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518489,
+      "bytes": 864042,
+      "sha256": "1dcd46c708956590d8bcfb6686c463cb3124576dbddc861342a2fd959837c7db",
+      "averageKbps": 45.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g083/media/audio/practice-groups/test-12/t12-ed2-g083.ogg",
+      "pcmSamples": 3950400,
+      "pcmSha256": "314fa1d98a3036dd2c55fcda826d989fe2f0eba9bc7f007411ea8df92c356fdb",
+      "decodedSamples": 3950400,
+      "leadingQuietSamples": 102903,
+      "trailingQuietSamples": 134125,
+      "bytes": 540797,
+      "sha256": "91711101fa43ea58b8bc6b50bcb7ecda68c4a7d1a7afcd6b689e9e40c47da716",
+      "averageKbps": 52.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

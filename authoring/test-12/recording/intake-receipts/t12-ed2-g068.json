@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g068",
+  "questionNumbers": [
+    68,
+    69,
+    70
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g068/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2fa9372f40a666d01f0fd6425176a38a47ead9ffb5cbf1ff561007088261878e",
+      "wavSha256": "2ee2d95f62f1cf8ecbe65b668a2ce9aa49be3fc63fd5accce39c6ba86f42ee7c",
+      "pcmSha256": "f39a8c92f6410335961e88fd3215af682bbaff19f6e494a0f4e3890614371e97",
+      "samples": 3416400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "a7774a347f3f7af80c70789f2dd7c375643ce384d4e12c2ad4336e125af84d35",
+      "wavSha256": "848e52e65a10c158ce7019aa1cc8528ae800fcbb3a14ff080a22e7c69ce6e6ce",
+      "pcmSha256": "21b8943b2855188576bec9d329b5f69cdecbbcd7a170afdf837838e92c83e196",
+      "samples": 2298480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "87d0c6920334f216a36de131c592ea496e921e520c381521e51042cdf126e3f6",
+      "wavSha256": "429e2319754c689fdfa518bb1a482d85cd4dec984222870ed446c8da3810231f",
+      "pcmSha256": "d437fd5090daa178446a6d42fd74700cf3c24113755632c26d779d0715003892",
+      "samples": 224400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      275269
+    ],
+    [
+      391589,
+      1490579
+    ],
+    [
+      1606547,
+      2298480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3512400,
+      "pcmSha256": "f39a8c92f6410335961e88fd3215af682bbaff19f6e494a0f4e3890614371e97",
+      "speechLeadFrames": 7291,
+      "speechTrailFrames": 38708
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3512400,
+      "endFrame48k": 3608400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 320400,
+      "pcmSha256": "d437fd5090daa178446a6d42fd74700cf3c24113755632c26d779d0715003892",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38697,
+      "text": "Questions 68 through 70 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 320400,
+      "endFrame48k": 337200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 337200,
+      "endFrame48k": 3753600,
+      "pcmSha256": "f39a8c92f6410335961e88fd3215af682bbaff19f6e494a0f4e3890614371e97",
+      "speechLeadFrames": 7291,
+      "speechTrailFrames": 38708
+    },
+    {
+      "phase": "question-stem",
+      "question": 68,
+      "startFrame48k": 3753600,
+      "endFrame48k": 4028869,
+      "pcmSha256": "d0717207091e73ff4fdb81056e43e22da8af838ee1aca0026d1afeba04a7b991",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17125,
+      "text": "Number 68. What should he put out on the main table for guests other than Mina?"
+    },
+    {
+      "phase": "response",
+      "question": 68,
+      "startFrame48k": 4028869,
+      "endFrame48k": 4412869,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 69,
+      "startFrame48k": 4412869,
+      "endFrame48k": 5511859,
+      "pcmSha256": "13a6eafa89435840e5e3b77ad4eab657435b3a275a7c398d9a8bca6714e02bcd",
+      "speechLeadFrames": 16931,
+      "speechTrailFrames": 17204,
+      "text": "Number 69. Sauce was mixed into Mina’s reserved bowl by mistake. The bowl also has a label listing the seeds that were planned but never added. The cook wants to serve that bowl to everyone at the main table and still give Mina her own serving. Plain noodles and an untouched cup of sauce are available. What should the cook do?"
+    },
+    {
+      "phase": "response",
+      "question": 69,
+      "startFrame48k": 5511859,
+      "endFrame48k": 5895859,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 70,
+      "startFrame48k": 5895859,
+      "endFrame48k": 6587792,
+      "pcmSha256": "da92f226816b8d8b38bbb554d8ed3f929b617ca764ee2bc6243a51d5b536020a",
+      "speechLeadFrames": 16884,
+      "speechTrailFrames": 38566,
+      "text": "Number 70. He puts the unopened seed packet in the same serving basket as the labeled noodle bowl by mistake. He wants to take both to the picnic and serve the noodles as planned. What should he do?"
+    },
+    {
+      "phase": "response",
+      "question": 70,
+      "startFrame48k": 6587792,
+      "endFrame48k": 6971792,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6971792,
+      "endFrame48k": 7067792,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g068/media/audio/formal-groups/test-12/t12-ed2-g068.ogg",
+      "pcmSamples": 7067792,
+      "pcmSha256": "3fd39dfc072e9f0919584ff6e26bef5f756f5d8801af51fc6e835f1e44d0848b",
+      "decodedSamples": 7067792,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 518531,
+      "bytes": 894092,
+      "sha256": "5ad9214666e63b59065cab28e37c2ef0ab67009a202ffa9c6f7d960cc4f6729e",
+      "averageKbps": 48.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g068/media/audio/practice-groups/test-12/t12-ed2-g068.ogg",
+      "pcmSamples": 3608400,
+      "pcmSha256": "1be4313d5c54430b1d8339c34a85fbc83402650cd6aa393c79e1306157549663",
+      "decodedSamples": 3608400,
+      "leadingQuietSamples": 103199,
+      "trailingQuietSamples": 134572,
+      "bytes": 532785,
+      "sha256": "b30d9f1e656ec09fead1fc6f287665a5162c7804e3429abd3bc2c367177ba5c7",
+      "averageKbps": 56.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

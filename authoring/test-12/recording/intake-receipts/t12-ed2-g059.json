@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g059",
+  "questionNumbers": [
+    59,
+    60,
+    61
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g059/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2eb0a4b10968d535726da3c9426b21d1a4674411873c0cf2567235e18bf93594",
+      "wavSha256": "f8d2bff0896d2f97f697c932954660a626a314342b5fa5343e1fb1091717f340",
+      "pcmSha256": "6b8056520c4ec3742e9767aafe34df944e149306c6dee76c5a3f4a4269973343",
+      "samples": 3992400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "16234004fc000bef57925f5a226b9da74f7f593e3233aee3967c6678c5b5c967",
+      "wavSha256": "aca5de97ab3176f3b3f1a41d78d617ec72431ddf1e7334d01710708ceafb870d",
+      "pcmSha256": "1cbbbe709e3c72f26e7435e3a577481eb26f682fe1385c1b3481e371ceb22f45",
+      "samples": 1411080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a24498237947cadc58499b7333ef0578040626c81ff173f6f17f1ef5b3344553",
+      "wavSha256": "573890265e9d4d72b568805963cb1e3d444377ee800b39f3f210af6b76e22f55",
+      "pcmSha256": "d0171b5cbe6d2a3bb6649400327245297039c0088f38043cec099196e09a96a9",
+      "samples": 265800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      268740
+    ],
+    [
+      385460,
+      620423
+    ],
+    [
+      736802,
+      1411080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4088400,
+      "pcmSha256": "6b8056520c4ec3742e9767aafe34df944e149306c6dee76c5a3f4a4269973343",
+      "speechLeadFrames": 7748,
+      "speechTrailFrames": 42545
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4088400,
+      "endFrame48k": 4184400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 361800,
+      "pcmSha256": "d0171b5cbe6d2a3bb6649400327245297039c0088f38043cec099196e09a96a9",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 38785,
+      "text": "Questions 59 through 61 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 361800,
+      "endFrame48k": 378600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 378600,
+      "endFrame48k": 4371000,
+      "pcmSha256": "6b8056520c4ec3742e9767aafe34df944e149306c6dee76c5a3f4a4269973343",
+      "speechLeadFrames": 7748,
+      "speechTrailFrames": 42545
+    },
+    {
+      "phase": "question-stem",
+      "question": 59,
+      "startFrame48k": 4371000,
+      "endFrame48k": 4639740,
+      "pcmSha256": "5c3ef745dff69189c84ac8a1e04ddc88b3eeeec2891d8397ae3698fc821d95ff",
+      "speechLeadFrames": 7049,
+      "speechTrailFrames": 16801,
+      "text": "Number 59. What should staff tell Barton School about its two appointments?"
+    },
+    {
+      "phase": "response",
+      "question": 59,
+      "startFrame48k": 4639740,
+      "endFrame48k": 5023740,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 60,
+      "startFrame48k": 5023740,
+      "endFrame48k": 5258703,
+      "pcmSha256": "e2367e0aadefeae7a885fd7d6dc203a3517523de594725f2db0cb8cc85e06eb2",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 18044,
+      "text": "Number 60. What change should the bakery’s courier receive?"
+    },
+    {
+      "phase": "response",
+      "question": 60,
+      "startFrame48k": 5258703,
+      "endFrame48k": 5642703,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 61,
+      "startFrame48k": 5642703,
+      "endFrame48k": 6316981,
+      "pcmSha256": "3c09347b08d12694f12b2ea819af9873b8a5cf6600d90a8a05baa1f13a6888dd",
+      "speechLeadFrames": 17058,
+      "speechTrailFrames": 39324,
+      "text": "Number 61. Look at the graphic. The sheet shows the order when the labels are printed, after the signing appointment was due to take place. What should dispatch put on the list for Barton School?"
+    },
+    {
+      "phase": "response",
+      "question": 61,
+      "startFrame48k": 6316981,
+      "endFrame48k": 6700981,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6700981,
+      "endFrame48k": 6796981,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g059/media/audio/formal-groups/test-12/t12-ed2-g059.ogg",
+      "pcmSamples": 6796981,
+      "pcmSha256": "f87948799ffbf740aa90ded0874e7227383481fc6ec278213971e815b2d1471b",
+      "decodedSamples": 6796981,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518565,
+      "bytes": 813758,
+      "sha256": "2246a0934d714b0dd38ed80491e278f951455c1f39e0b95b751d6b88c00c2de0",
+      "averageKbps": 46.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g059/media/audio/practice-groups/test-12/t12-ed2-g059.ogg",
+      "pcmSamples": 4184400,
+      "pcmSha256": "6c62634df76a32a554852f44a5467f4cfcd635d422b8e4971d392526925ef3ab",
+      "decodedSamples": 4184400,
+      "leadingQuietSamples": 103709,
+      "trailingQuietSamples": 137242,
+      "bytes": 587076,
+      "sha256": "32d278ab5c59399dc1450b4dee8c25cb877829aa151f78374f69afe8fad81538",
+      "averageKbps": 53.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

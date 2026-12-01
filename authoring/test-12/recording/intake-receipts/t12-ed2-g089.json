@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "314ff0b616c26e41a2ca20468e441e0789e9576daccb5386c2f69edea646bba1",
+      "wavSha256": "ebc578510d4cafa282f105b86c193a8f00d88c5ba5d33951313b6857ee0e1ee1",
+      "pcmSha256": "6d01b63c94d70a6c2e0b342b5a146deddee2940f9de7683c48509849f27bc595",
+      "samples": 3036067,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "30094486e4456dd4ad64cdd2906d95c6b4407a42f9926dbb825a35e759936b44",
+      "wavSha256": "959640ab595bfa9bcd6d09f3573a93858fe8d6949db63b9780d94716d7fe9f30",
+      "pcmSha256": "105c610e85260443118be069b2ded46b059c8c6a4a5bb2eadba06990db408d0a",
+      "samples": 2319480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d0a70bff7b9e493963d27a274cad64dc02d77b871ed29c4ec6b01a6008ca9e8f",
+      "wavSha256": "8bfe6810aa4852d573d134783696107d133b1b3b924a191fdd49dc16aa6b6776",
+      "pcmSha256": "7a29275f682b87c6fd77111f279865af3f71f056b624f775f33dfd6f39f7ee96",
+      "samples": 214800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      278758
+    ],
+    [
+      395048,
+      1285901
+    ],
+    [
+      1401689,
+      2319480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3132067,
+      "pcmSha256": "6d01b63c94d70a6c2e0b342b5a146deddee2940f9de7683c48509849f27bc595",
+      "speechLeadFrames": 6579,
+      "speechTrailFrames": 41968
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3132067,
+      "endFrame48k": 3228067,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 310800,
+      "pcmSha256": "7a29275f682b87c6fd77111f279865af3f71f056b624f775f33dfd6f39f7ee96",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 89 through 91 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 310800,
+      "endFrame48k": 327600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 327600,
+      "endFrame48k": 3363667,
+      "pcmSha256": "6d01b63c94d70a6c2e0b342b5a146deddee2940f9de7683c48509849f27bc595",
+      "speechLeadFrames": 6579,
+      "speechTrailFrames": 41968
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 3363667,
+      "endFrame48k": 3642425,
+      "pcmSha256": "33d05538572dd5a3e87ff531e200973b7e0ceccbb3e4073c9ee12291e1a2d977",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17762,
+      "text": "Number 89. Why should the team keep the old cartons with undamaged corners?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 3642425,
+      "endFrame48k": 4026425,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 4026425,
+      "endFrame48k": 4917278,
+      "pcmSha256": "8a5e5579cc3176f8c1464fcffd23e3aee34fb36ccef7eea8254b4cf58e679f5e",
+      "speechLeadFrames": 16812,
+      "speechTrailFrames": 17618,
+      "text": "Number 90. Both inserts pass their fit checks at eleven. A note on the tester shows the only fresh carton already carried a stack with the square insert, before that insert passed its fit check. No delivery has arrived. What can the team report and do now?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 4917278,
+      "endFrame48k": 5301278,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 5301278,
+      "endFrame48k": 6219069,
+      "pcmSha256": "d86bd6b4c86ffd2c2baf1b4696c84a83bc6cc1c9ec56a0dde3b795cf77c906e9",
+      "speechLeadFrames": 15637,
+      "speechTrailFrames": 39192,
+      "text": "Number 91. The square insert passes its fit check. The folded one fails in an old carton with a crushed corner. The tester still holds an unused fresh carton, and a sound old carton turns up. What should the team do before deciding how to use the tester?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 6219069,
+      "endFrame48k": 6603069,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6603069,
+      "endFrame48k": 6699069,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g089/media/audio/formal-groups/test-12/t12-ed2-g089.ogg",
+      "pcmSamples": 6699069,
+      "pcmSha256": "ad4b1fb960863cdaa81eda9266758b500da7b35b0966f459f8ba96ec2032fc01",
+      "decodedSamples": 6699069,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518392,
+      "bytes": 782619,
+      "sha256": "8c47fe5273a1e9c4800f415df82d15c6166983395d3418465685300b929ad3eb",
+      "averageKbps": 44.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g089/media/audio/practice-groups/test-12/t12-ed2-g089.ogg",
+      "pcmSamples": 3228067,
+      "pcmSha256": "b3c1cea9110149f551e21963ceb2dd1b4894b16f15fe4b6d25f1c8d918344ed1",
+      "decodedSamples": 3228067,
+      "leadingQuietSamples": 101776,
+      "trailingQuietSamples": 136063,
+      "bytes": 430282,
+      "sha256": "e7f78e6a8cd23a2b05ddbc7303058da0e0a62880cc7cc65e986f5e62912e4839",
+      "averageKbps": 51.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

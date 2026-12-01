@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g038",
+  "questionNumbers": [
+    38,
+    39,
+    40
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g038/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "eb2b8bcabd53aadd61e3247d5f0ade9b12520a5381b97a9f733e425ba02774ac",
+      "wavSha256": "c526d8a2d5b407aa276dd82b2a1e8e21837173168a3cdf0e8eef8b12fb147dda",
+      "pcmSha256": "dddb093d28c27f4443b55b7bea065e16e80e2e7d2d1725e0ba29a15bbb0de92d",
+      "samples": 3156600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "bfb099b7ec65724f2a80412bde5c8ea29bd365736a80bf425eb390f9c2dd017f",
+      "wavSha256": "f9ca6ddca9c0170ac9f499207c72515c61d3715e3bec464ac2371dd634c6db50",
+      "pcmSha256": "127adea5860406bc27ee65f398c4777ab09d56425d250fd19e2068f3826a797d",
+      "samples": 1987080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "73ee7d37a70966869133df85a78d799b33c0eaafe7a9f9c88e15dcbb50ac2290",
+      "wavSha256": "ed9ca104ebdfa818a8696d0b7b324c2089a1e4d8863b27a42843fb2e4db2157d",
+      "pcmSha256": "ebb4cb4f53c866fb2f60c3a70a0629dc0cfda12f0d25fef8881699cfb0b126be",
+      "samples": 216000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      670257
+    ],
+    [
+      787032,
+      1558461
+    ],
+    [
+      1675102,
+      1987080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3252600,
+      "pcmSha256": "dddb093d28c27f4443b55b7bea065e16e80e2e7d2d1725e0ba29a15bbb0de92d",
+      "speechLeadFrames": 8749,
+      "speechTrailFrames": 39175
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3252600,
+      "endFrame48k": 3348600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 312000,
+      "pcmSha256": "ebb4cb4f53c866fb2f60c3a70a0629dc0cfda12f0d25fef8881699cfb0b126be",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 38 through 40 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 312000,
+      "endFrame48k": 328800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 328800,
+      "endFrame48k": 3485400,
+      "pcmSha256": "dddb093d28c27f4443b55b7bea065e16e80e2e7d2d1725e0ba29a15bbb0de92d",
+      "speechLeadFrames": 8749,
+      "speechTrailFrames": 39175
+    },
+    {
+      "phase": "question-stem",
+      "question": 38,
+      "startFrame48k": 3485400,
+      "endFrame48k": 4155657,
+      "pcmSha256": "24feca03ef446b6a4ae7d1eda9dee7f1e78545116d8a8a9aab0967f31662710d",
+      "speechLeadFrames": 7040,
+      "speechTrailFrames": 17874,
+      "text": "Number 38. The bench cannot be moved. A volunteer needs to update the board at the bench, while the watchers must stay in the field. Which setup lets the volunteer read and write without lighting the field?"
+    },
+    {
+      "phase": "response",
+      "question": 38,
+      "startFrame48k": 4155657,
+      "endFrame48k": 4539657,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 39,
+      "startFrame48k": 4539657,
+      "endFrame48k": 5311086,
+      "pcmSha256": "808b75887416489143b7dc0e69d41f3f89aa01f2ff836b7b862878f91974daae",
+      "speechLeadFrames": 17075,
+      "speechTrailFrames": 17456,
+      "text": "Number 39. The first group reports a meteor at nine oh three in the east. The second group puts a question mark beside a flash at nine oh three in the east and another at nine oh three in the west. How should the volunteer combine the reports?"
+    },
+    {
+      "phase": "response",
+      "question": 39,
+      "startFrame48k": 5311086,
+      "endFrame48k": 5695086,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 40,
+      "startFrame48k": 5695086,
+      "endFrame48k": 6007064,
+      "pcmSha256": "3c595b4b76195465e960cbc557a86de143ed0872044368ab4a6e96402a1dde64",
+      "speechLeadFrames": 17219,
+      "speechTrailFrames": 38865,
+      "text": "Number 40. What does the man say children can do without taking a reporting turn?"
+    },
+    {
+      "phase": "response",
+      "question": 40,
+      "startFrame48k": 6007064,
+      "endFrame48k": 6391064,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6391064,
+      "endFrame48k": 6487064,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g038/media/audio/formal-groups/test-12/t12-ed2-g038.ogg",
+      "pcmSamples": 6487064,
+      "pcmSha256": "8d31b6e5e4df362b1f155265251363d7ed0f709f18804ffa184ffbd029ba8023",
+      "decodedSamples": 6487064,
+      "leadingQuietSamples": 103353,
+      "trailingQuietSamples": 518531,
+      "bytes": 786250,
+      "sha256": "b16d08a423c1940d0d7068504c086be69facaeda1cde96f6c924f013b1196393",
+      "averageKbps": 46.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g038/media/audio/practice-groups/test-12/t12-ed2-g038.ogg",
+      "pcmSamples": 3348600,
+      "pcmSha256": "59c24783050d911a6ea17577d35495bf9ed91d258a84effb6639c597e4097847",
+      "decodedSamples": 3348600,
+      "leadingQuietSamples": 104509,
+      "trailingQuietSamples": 134274,
+      "bytes": 483517,
+      "sha256": "590304eed14f00c7ad07860323cbd04b83be2514429072c3c447153b8df7fecd",
+      "averageKbps": 55.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

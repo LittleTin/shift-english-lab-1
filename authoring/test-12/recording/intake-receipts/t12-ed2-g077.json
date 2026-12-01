@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g077",
+  "questionNumbers": [
+    77,
+    78,
+    79
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g077/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "701060e2c89e66a3c4bc357b7327e35f0cec9dbea226c7532479db765f6a205a",
+      "wavSha256": "3defae0755a18f1bf3eef160e9f4eab6ee3fcbb8b3d9defa0acbc86fdac38a63",
+      "pcmSha256": "ea0a0f75df1bbbf3e251916ad45841de20e8e0d57eb1848d6410d2f1069977a8",
+      "samples": 4219200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "4fa3422233bf0b120f06fd1c533cd677c92968add8f8c2ef8b01e688e7d192c8",
+      "wavSha256": "66a35bfc60e8393520fe618c7542046c7bc50fc23201e53a35f12fdadc42a4f5",
+      "pcmSha256": "16fda301d63163c0641c432e19b9cc6fe170f5fd90911e7158f92ea4c8de6252",
+      "samples": 2456880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fbc23794c765d74aa0d83f6b1e0ffe582d99f7930c6f60ba3c4373951c732f22",
+      "wavSha256": "e74c870db0945dacac4a773375946a594eb62c265592f11ae21d2152fde26ecf",
+      "pcmSha256": "866faf72b90b6e53745a3c40e100c5ae241627f761401c3dcccd518782795cb6",
+      "samples": 226200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      317781
+    ],
+    [
+      434053,
+      1425783
+    ],
+    [
+      1542043,
+      2456880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4315200,
+      "pcmSha256": "ea0a0f75df1bbbf3e251916ad45841de20e8e0d57eb1848d6410d2f1069977a8",
+      "speechLeadFrames": 6576,
+      "speechTrailFrames": 38640
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4315200,
+      "endFrame48k": 4411200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 322200,
+      "pcmSha256": "866faf72b90b6e53745a3c40e100c5ae241627f761401c3dcccd518782795cb6",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39686,
+      "text": "Questions 77 through 79 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 322200,
+      "endFrame48k": 339000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 339000,
+      "endFrame48k": 4558200,
+      "pcmSha256": "ea0a0f75df1bbbf3e251916ad45841de20e8e0d57eb1848d6410d2f1069977a8",
+      "speechLeadFrames": 6576,
+      "speechTrailFrames": 38640
+    },
+    {
+      "phase": "question-stem",
+      "question": 77,
+      "startFrame48k": 4558200,
+      "endFrame48k": 4875981,
+      "pcmSha256": "c749598040b8ed92f3802c3e88aad0624db7ab4f346acc50b56b681dca303ee7",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17548,
+      "text": "Number 77. What problem does the viewing spot behind the rope help the volunteers avoid?"
+    },
+    {
+      "phase": "response",
+      "question": 77,
+      "startFrame48k": 4875981,
+      "endFrame48k": 5259981,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 78,
+      "startFrame48k": 5259981,
+      "endFrame48k": 6251711,
+      "pcmSha256": "42279ec4467766e7b8e2cb24a1ece017ce9896129e746b67fb6397255893033b",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 16959,
+      "text": "Number 78. After the demonstration, the lane is empty and the volunteer calls Jo. Jo says she only practised at home. Mia has practised on the small mat and told the volunteer she was ready, but she hasn’t been called. Mia offers to take Jo’s place. What should happen?"
+    },
+    {
+      "phase": "response",
+      "question": 78,
+      "startFrame48k": 6251711,
+      "endFrame48k": 6635711,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 79,
+      "startFrame48k": 6635711,
+      "endFrame48k": 7550548,
+      "pcmSha256": "f9296c83292cf872d1fa04f2ea7b348d161cb009d78b77d3d9cbe818393f6d92",
+      "speechLeadFrames": 17093,
+      "speechTrailFrames": 38848,
+      "text": "Number 79. At the ten-minute cutoff, Niko has tossed a club but paused while a volunteer retrieves it. Lin is waiting at the entrance with a set of clubs and has not tossed one. A yellow flag has just gone up on the small mat. What applies to each person?"
+    },
+    {
+      "phase": "response",
+      "question": 79,
+      "startFrame48k": 7550548,
+      "endFrame48k": 7934548,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7934548,
+      "endFrame48k": 8030548,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g077/media/audio/formal-groups/test-12/t12-ed2-g077.ogg",
+      "pcmSamples": 8030548,
+      "pcmSha256": "f698ef4e444837f417c06f313def69ee2d5639d61b9a948594700d9bd7c0bdef",
+      "decodedSamples": 8030548,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518390,
+      "bytes": 961472,
+      "sha256": "6b6b78cbae9977b738aec9847fb39eb6712467d039b860676554d2ec81977742",
+      "averageKbps": 46.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g077/media/audio/practice-groups/test-12/t12-ed2-g077.ogg",
+      "pcmSamples": 4411200,
+      "pcmSha256": "a6bd6a852a51f3f1e8e9760ca1434cad4131be60d8d0c331df0a85daec8392ed",
+      "decodedSamples": 4411200,
+      "leadingQuietSamples": 101569,
+      "trailingQuietSamples": 133909,
+      "bytes": 597251,
+      "sha256": "afcfa7f8403c71cb20689d854fd835e4ce0786eeefd4cb551c934df396a1d768",
+      "averageKbps": 52.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

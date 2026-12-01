@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "00be3c067fafde37c48fea609e0b461ca9e014d3d51a1af8b27b0aab4587994f",
+      "wavSha256": "7f5000f1162d45c02c8701503248f28dddd2f40d0e97bb4a057f11f2b0f845d5",
+      "pcmSha256": "d5cc76c7fef8727bfacbe9df1669379d762c43acaed5c89bde86ed23a25cf16c",
+      "samples": 2757000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "e253dc009074e29dfcb35d37302e18c893b99b31c6e012460b7ba863419d1239",
+      "wavSha256": "09862657632763a3bf2a2f8f814620092eb68708d07b89bfbc7e8a9ce7bce4da",
+      "pcmSha256": "947a82ea6a84ab4fb44b1c9a2490e52fc8da9b8620fb5620019cea7f0124af4a",
+      "samples": 1995480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "30420cc6360a13922fc17edb01c5fa6e368796dffad7a675664c65ce54f4399e",
+      "wavSha256": "e34d765e8c7fa3e7a3e72b624b8c3cb0412d78f036cbb04df5240f29cdf9701d",
+      "pcmSha256": "979eb25fcf7b7b6c3f78d912c70ee9c5a9aabbd7a9023d5bd73b7843c64f8aa9",
+      "samples": 247800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      493790
+    ],
+    [
+      609348,
+      916673
+    ],
+    [
+      1033246,
+      1995480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2853000,
+      "pcmSha256": "d5cc76c7fef8727bfacbe9df1669379d762c43acaed5c89bde86ed23a25cf16c",
+      "speechLeadFrames": 10009,
+      "speechTrailFrames": 40695
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2853000,
+      "endFrame48k": 2949000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 343800,
+      "pcmSha256": "979eb25fcf7b7b6c3f78d912c70ee9c5a9aabbd7a9023d5bd73b7843c64f8aa9",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 38784,
+      "text": "Questions 95 through 97 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 343800,
+      "endFrame48k": 360600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 360600,
+      "endFrame48k": 3117600,
+      "pcmSha256": "d5cc76c7fef8727bfacbe9df1669379d762c43acaed5c89bde86ed23a25cf16c",
+      "speechLeadFrames": 10009,
+      "speechTrailFrames": 40695
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 3117600,
+      "endFrame48k": 3611390,
+      "pcmSha256": "6a3c47af0b826262f9c03dfe09fec9a8746f58ec9674f36928b02592eecb4ffb",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17252,
+      "text": "Number 95. Someone sets aside a telescope sketch and finishes the evening looking at the Moon directly. How should they record that second view?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 3611390,
+      "endFrame48k": 3995390,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 3995390,
+      "endFrame48k": 4302715,
+      "pcmSha256": "85ebd3c51638cac4620533d18d6a4eaec6b29dd65a94b0633651e55232f45dbe",
+      "speechLeadFrames": 16916,
+      "speechTrailFrames": 18001,
+      "text": "Number 96. Look at the graphic. Which comparison is valid?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 4302715,
+      "endFrame48k": 4686715,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 4686715,
+      "endFrame48k": 5648949,
+      "pcmSha256": "a13b81bb80d0ecf235ad1133d5fd69492f226074bc161deee28eaada1b4a447e",
+      "speechLeadFrames": 16829,
+      "speechTrailFrames": 39312,
+      "text": "Number 97. At nine, Salma starts a telescope sketch, but a cloud hides the bright edge before she can finish. At nine oh three she draws the whole edge by eye. Ishan draws a complete telescope view at nine oh six. How should the organizer handle Salma’s sketches?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 5648949,
+      "endFrame48k": 6032949,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6032949,
+      "endFrame48k": 6128949,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g095/media/audio/formal-groups/test-12/t12-ed2-g095.ogg",
+      "pcmSamples": 6128949,
+      "pcmSha256": "2a1472f4342ec5d2e83ce044227650608755942277826f00e43d2fecebb4acbb",
+      "decodedSamples": 6128949,
+      "leadingQuietSamples": 103323,
+      "trailingQuietSamples": 518976,
+      "bytes": 724573,
+      "sha256": "715a16a7ae9cbf31ed77e54591708d54e9267f34e0ead73cf5dc9628cdbe0bb2",
+      "averageKbps": 45.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g095/media/audio/practice-groups/test-12/t12-ed2-g095.ogg",
+      "pcmSamples": 2949000,
+      "pcmSha256": "27b6853ae5d51269c18a89ff746dd6e28c16db18fd78cb1805e71c0c73ded0fb",
+      "decodedSamples": 2949000,
+      "leadingQuietSamples": 105817,
+      "trailingQuietSamples": 136539,
+      "bytes": 420458,
+      "sha256": "af4f3da4de3824f017da96f005335f921263e635618dbd485f22ba329594daf7",
+      "averageKbps": 54.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

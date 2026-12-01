@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g074",
+  "questionNumbers": [
+    74,
+    75,
+    76
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g074/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "7c8e04d9c6b187d843acc0f92e0785d9e08dbb2f9c55ab4c1276d78b8bcc3707",
+      "wavSha256": "ff015b04c3aca4bbfaade9ad2b66bae0ec253b14e3b213b2acfd61bbfd4b7223",
+      "pcmSha256": "c259a0cc239eefad3c72ede2fc62a30f7618a2c36261d041a08693b6d1f018c0",
+      "samples": 3685927,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "c80ca753f05232b9cf2b5dd8bb137837f6f6813652f85f24cbcf1bcb1282a48b",
+      "wavSha256": "de45d3d3f9f55c0991e141d0bb9f352f173c06edbb3018811766647d2f5c4682",
+      "pcmSha256": "36f17c04c39af75270e6ae0d374f047ae53eca2043f03562cff532b99d7e9476",
+      "samples": 2336880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0fe47d6b8e2bdff5557ee9c6bc4d1b04e6fbf3b0a223a1715f08c3088f86d4c0",
+      "wavSha256": "48e6e1b1d7a0c4b56fe029e4376fa3dee97e20a559417c3c22eba1495e15959f",
+      "pcmSha256": "a28124f4418b70d681c58e7bf81fa9cb3bb46b9ad5ba6d29f8fe7758ebc99110",
+      "samples": 225600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      520168
+    ],
+    [
+      636948,
+      1465449
+    ],
+    [
+      1581435,
+      2336880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3781927,
+      "pcmSha256": "c259a0cc239eefad3c72ede2fc62a30f7618a2c36261d041a08693b6d1f018c0",
+      "speechLeadFrames": 8649,
+      "speechTrailFrames": 44742
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3781927,
+      "endFrame48k": 3877927,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 321600,
+      "pcmSha256": "a28124f4418b70d681c58e7bf81fa9cb3bb46b9ad5ba6d29f8fe7758ebc99110",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 74 through 76 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 321600,
+      "endFrame48k": 338400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 338400,
+      "endFrame48k": 4024327,
+      "pcmSha256": "c259a0cc239eefad3c72ede2fc62a30f7618a2c36261d041a08693b6d1f018c0",
+      "speechLeadFrames": 8649,
+      "speechTrailFrames": 44742
+    },
+    {
+      "phase": "question-stem",
+      "question": 74,
+      "startFrame48k": 4024327,
+      "endFrame48k": 4544495,
+      "pcmSha256": "678ed5f83a2f57d03f89bc9c2c70ae09a7c1f87d49079daece38e17eda9a47f3",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17101,
+      "text": "Number 74. A draft puts “booked appointments only” by the lift and “appointments downstairs” at the entrance. Why should reception swap the messages?"
+    },
+    {
+      "phase": "response",
+      "question": 74,
+      "startFrame48k": 4544495,
+      "endFrame48k": 4928495,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 75,
+      "startFrame48k": 4928495,
+      "endFrame48k": 5756996,
+      "pcmSha256": "cd9303dd9ba591d42e985ef2e465e404dd3f74a121a652b1cd21411ad864f698",
+      "speechLeadFrames": 15714,
+      "speechTrailFrames": 17030,
+      "text": "Number 75. Both panels stop working at two ten. The runner is upstairs, and a booked visitor is about to get out of the lift. Another visitor without a booking is approaching the outside doors. How should reception use its backup?"
+    },
+    {
+      "phase": "response",
+      "question": 75,
+      "startFrame48k": 5756996,
+      "endFrame48k": 6140996,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 76,
+      "startFrame48k": 6140996,
+      "endFrame48k": 6896441,
+      "pcmSha256": "f5d91a139ea1e72fbd58d21f73f44a939fd76a5d8e1f013a6a583516f31627a5",
+      "speechLeadFrames": 16943,
+      "speechTrailFrames": 38570,
+      "text": "Number 76. The walk-in desk announces it has reopened early. The runner saw the last booked visitor get out of the lift, but the floor lead reports that the visitor has not checked in. What should reception change now?"
+    },
+    {
+      "phase": "response",
+      "question": 76,
+      "startFrame48k": 6896441,
+      "endFrame48k": 7280441,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7280441,
+      "endFrame48k": 7376441,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g074/media/audio/formal-groups/test-12/t12-ed2-g074.ogg",
+      "pcmSamples": 7376441,
+      "pcmSha256": "fd94fceba76535279f034d5a5ff175c1bce6b4d6a9e4c6223af66696dd566878",
+      "decodedSamples": 7376441,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518451,
+      "bytes": 894301,
+      "sha256": "efc0581957a542e18adaa7da2b493ac1aee030d7b00fddb515ca423ff98a2c10",
+      "averageKbps": 46.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g074/media/audio/practice-groups/test-12/t12-ed2-g074.ogg",
+      "pcmSamples": 3877927,
+      "pcmSha256": "b83818857dd67d7abf4b49e69f05dae4e25860694bf8c178cdf692863a678a0f",
+      "decodedSamples": 3877927,
+      "leadingQuietSamples": 104641,
+      "trailingQuietSamples": 140386,
+      "bytes": 541948,
+      "sha256": "39d7cc85ed443c3a880c5f1da341cd484fc923ad478b7c8358efc6d1ecf48459",
+      "averageKbps": 53.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

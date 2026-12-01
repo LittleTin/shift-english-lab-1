@@ -1,0 +1,217 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g098",
+  "questionNumbers": [
+    98,
+    99,
+    100
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g098/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "b9c80497d150d02a8c8a4c0f44ea9adc2fac5e1f701e929ffa6ceb39ce2288ab",
+      "wavSha256": "039edf9673c067250114cb0dfb39334009e87813ae0d43f7c2a84f3cf2ffad6f",
+      "pcmSha256": "ee7bc015b43a570c7148a378de5b134c8d6e9bbd547458db688dc64172c0819c",
+      "samples": 2559600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "339928e0fa1dd5e24f5961ce8ff4a5c38a99304d3989038d6f57e2b9af0b6926",
+      "wavSha256": "58ccc6847a6b5c56009c8fe8992711c521aae17278614fb046e175aa973bdaa2",
+      "pcmSha256": "1c1a3347ddc4f386a04c96ab3070a85d4ff361c6a7a92960723ca80a9ccde4d5",
+      "samples": 2672280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fedfb5b04d14ba84d2b6d19a027b7fe0fbecfbdc69e323bad6bc65dea77de995",
+      "wavSha256": "bdc7b619e20eaeb8fd180566da99860b71389f088591fefe27ebb485f0d412f9",
+      "pcmSha256": "ceba62ab6898a4d0d8d6bab2324e1abd4647ff93cdc54c551e906cff6a3dd298",
+      "samples": 209400,
+      "attempt": 1
+    },
+    "closing": {
+      "ssmlSha256": "f55168ea52c86ca63f635310933e34269801c8a1e7d77567055c85e4553b1249",
+      "wavSha256": "af9d6f7eb5a859cdaff83154f3c678bf36df19ffef2c2f9445981c49b55ec0de",
+      "pcmSha256": "f13da7b0a56bf1c158f83ac952a787de3899557eca16da1caea040fa2cef40e4",
+      "samples": 278400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      475663
+    ],
+    [
+      591853,
+      1611683
+    ],
+    [
+      1727893,
+      2672280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2655600,
+      "pcmSha256": "ee7bc015b43a570c7148a378de5b134c8d6e9bbd547458db688dc64172c0819c",
+      "speechLeadFrames": 6744,
+      "speechTrailFrames": 39713
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2655600,
+      "endFrame48k": 2751600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 305400,
+      "pcmSha256": "ceba62ab6898a4d0d8d6bab2324e1abd4647ff93cdc54c551e906cff6a3dd298",
+      "speechLeadFrames": 7314,
+      "speechTrailFrames": 39372,
+      "text": "Questions 98 through 100 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 305400,
+      "endFrame48k": 322200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 322200,
+      "endFrame48k": 2881800,
+      "pcmSha256": "ee7bc015b43a570c7148a378de5b134c8d6e9bbd547458db688dc64172c0819c",
+      "speechLeadFrames": 6744,
+      "speechTrailFrames": 39713
+    },
+    {
+      "phase": "question-stem",
+      "question": 98,
+      "startFrame48k": 2881800,
+      "endFrame48k": 3357463,
+      "pcmSha256": "5f26b784973f0a737f076da0fe4a93d68e1d99c3d6046d7521c05fc27d21762c",
+      "speechLeadFrames": 6624,
+      "speechTrailFrames": 16829,
+      "text": "Number 98. A volunteer is about to carry the bell and card from stand six to stand three for the first piece. What should they do differently?"
+    },
+    {
+      "phase": "response",
+      "question": 98,
+      "startFrame48k": 3357463,
+      "endFrame48k": 3741463,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 99,
+      "startFrame48k": 3741463,
+      "endFrame48k": 4761293,
+      "pcmSha256": "ef4ad548ec990a4c0f3b2fadb85694b0ed4f1511ce7972adff81c0a807b07bf5",
+      "speechLeadFrames": 17239,
+      "speechTrailFrames": 17426,
+      "text": "Number 99. The first piece is before the break and the second is after it. Stand three needs low G in both pieces. Its player proposes using the school bell for the first piece, and then the low G from stand six for the second. No other low G is available. How should the plan change?"
+    },
+    {
+      "phase": "response",
+      "question": 99,
+      "startFrame48k": 4761293,
+      "endFrame48k": 5145293,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 100,
+      "startFrame48k": 5145293,
+      "endFrame48k": 6089680,
+      "pcmSha256": "ecbbbda9debefc3f00be5d06f48be7c8c37243572aaddfdc6a536593f7ba83b5",
+      "speechLeadFrames": 17227,
+      "speechTrailFrames": 39236,
+      "text": "Number 100. The conductor moves the second piece to before the first break. Stand three and stand six now both need low G in that piece. Stand three is already using the bell from six and has put a blue clip on its own stand for the second piece. What is the correct change?"
+    },
+    {
+      "phase": "response",
+      "question": 100,
+      "startFrame48k": 6089680,
+      "endFrame48k": 6569680,
+      "pcmSha256": "b9163d03c43083a18e6101539b555cb5e363eed61fa4b3a3b54f50ae60eb5b52"
+    },
+    {
+      "phase": "closing",
+      "startFrame48k": 6569680,
+      "endFrame48k": 6848080,
+      "pcmSha256": "f13da7b0a56bf1c158f83ac952a787de3899557eca16da1caea040fa2cef40e4",
+      "speechLeadFrames": 6921,
+      "speechTrailFrames": 38572,
+      "text": "This is the end of the listening section. Please continue to the reading section."
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6848080,
+      "endFrame48k": 6944080,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g098/media/audio/formal-groups/test-12/t12-ed2-g098.ogg",
+      "pcmSamples": 6944080,
+      "pcmSha256": "90037e239e79b30c7a6dc7996dcfbd5d0878aa07b5ac8ef6f02342e385b8b655",
+      "decodedSamples": 6944080,
+      "leadingQuietSamples": 103128,
+      "trailingQuietSamples": 134526,
+      "bytes": 846077,
+      "sha256": "a92356f93107798016fad631b95099ef0596e4ecd40292eda3afe5bb53d0e7d3",
+      "averageKbps": 46.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g098/media/audio/practice-groups/test-12/t12-ed2-g098.ogg",
+      "pcmSamples": 2751600,
+      "pcmSha256": "e0b196b27a3ee6e87e6e9c549f0b31b0351bceaa6c162e385a89d81974d212b6",
+      "decodedSamples": 2751600,
+      "leadingQuietSamples": 102607,
+      "trailingQuietSamples": 135456,
+      "bytes": 400488,
+      "sha256": "9bc634636ab5c5b55e68932e6073471eae7088ee13e23167b1bad4af25fd30f7",
+      "averageKbps": 55.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g056",
+  "questionNumbers": [
+    56,
+    57,
+    58
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g056/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "f86b44843f7354b9aeb3ab8714b865a427aa93854ae1bf502688c5031bab1f8b",
+      "wavSha256": "f058dcab60ceeae7630b6b9ab629cbbf17c84536c357c404180bfc08069134b7",
+      "pcmSha256": "2207cec967ada818cac9599bec4a3ae1e8157cc063bdc4fdfa882d452299a06b",
+      "samples": 3646200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "dc45b87fd25336e031c169ad920d7485f69dea535576bfceb38b491aea248259",
+      "wavSha256": "b98a20c9396b2b1ddec53781010c9a62cf5db31a9c84fb51b0c0dbac0898930c",
+      "pcmSha256": "82ec5bd7446d99912fbcbf4be0bdca697abeaa869c617a0055cdd428c424fe1c",
+      "samples": 1648680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "e96730ce48a9b14f5aabbb99348af51dd01c4da2c3b6b2df63f37b1771283cbb",
+      "wavSha256": "c91bb05913e42977eeb791819b16c138fd6c6e6d9f239ebbb0ed28019e4ab615",
+      "pcmSha256": "a44f4493f462efb76fe95e2da6d8bd3f2acab71ff796ac67eca6f841a317ff19",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      382370
+    ],
+    [
+      499002,
+      768110
+    ],
+    [
+      884454,
+      1648680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3742200,
+      "pcmSha256": "2207cec967ada818cac9599bec4a3ae1e8157cc063bdc4fdfa882d452299a06b",
+      "speechLeadFrames": 6676,
+      "speechTrailFrames": 39464
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3742200,
+      "endFrame48k": 3838200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330000,
+      "pcmSha256": "a44f4493f462efb76fe95e2da6d8bd3f2acab71ff796ac67eca6f841a317ff19",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38864,
+      "text": "Questions 56 through 58 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330000,
+      "endFrame48k": 346800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 346800,
+      "endFrame48k": 3993000,
+      "pcmSha256": "2207cec967ada818cac9599bec4a3ae1e8157cc063bdc4fdfa882d452299a06b",
+      "speechLeadFrames": 6676,
+      "speechTrailFrames": 39464
+    },
+    {
+      "phase": "question-stem",
+      "question": 56,
+      "startFrame48k": 3993000,
+      "endFrame48k": 4375370,
+      "pcmSha256": "5bd9f86ca60fa746650d1cf8c7a51dacb6f5f6cf26b625934bbbf58cf22e01b1",
+      "speechLeadFrames": 6994,
+      "speechTrailFrames": 17359,
+      "text": "Number 56. If one of the trays fills up before lunch, where should the volunteers handle the extra loose pieces?"
+    },
+    {
+      "phase": "response",
+      "question": 56,
+      "startFrame48k": 4375370,
+      "endFrame48k": 4759370,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 57,
+      "startFrame48k": 4759370,
+      "endFrame48k": 5028478,
+      "pcmSha256": "c96485c3fc8a07f3bf1f91dd8e85d8285ef290eb36094c0cab5505161169bb17",
+      "speechLeadFrames": 17040,
+      "speechTrailFrames": 16838,
+      "text": "Number 57. Why does the woman want the board to stay flat through the morning?"
+    },
+    {
+      "phase": "response",
+      "question": 57,
+      "startFrame48k": 5028478,
+      "endFrame48k": 5412478,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 58,
+      "startFrame48k": 5412478,
+      "endFrame48k": 6176704,
+      "pcmSha256": "24ab55334077eeaef0f420216d4708d54a4aad69470ee875cfbb009488958f7d",
+      "speechLeadFrames": 17083,
+      "speechTrailFrames": 38553,
+      "text": "Number 58. After lunch the children finish the puzzle, but the volunteers cannot find the clear cover. Several more children have just arrived and want to try the puzzle themselves. How should the volunteers use the stand now?"
+    },
+    {
+      "phase": "response",
+      "question": 58,
+      "startFrame48k": 6176704,
+      "endFrame48k": 6560704,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6560704,
+      "endFrame48k": 6656704,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g056/media/audio/formal-groups/test-12/t12-ed2-g056.ogg",
+      "pcmSamples": 6656704,
+      "pcmSha256": "e1314fb69bc5bbd502f0363f4805b2d43d6844ea0dfcb60479cb8f09fd2a4b89",
+      "decodedSamples": 6656704,
+      "leadingQuietSamples": 103369,
+      "trailingQuietSamples": 518526,
+      "bytes": 763925,
+      "sha256": "40627e176a569918a38b7de82ecf3440e46edac1ba833959876e28dad84a6e07",
+      "averageKbps": 44.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g056/media/audio/practice-groups/test-12/t12-ed2-g056.ogg",
+      "pcmSamples": 3838200,
+      "pcmSha256": "c8749f42e5a5fb780160576c87f88a472c4f8d0f440df870685324390334f662",
+      "decodedSamples": 3838200,
+      "leadingQuietSamples": 102470,
+      "trailingQuietSamples": 134663,
+      "bytes": 515163,
+      "sha256": "9d5dc8a015013cfd18ce8bd8b9bd9bc099500dfac6ae8f6882c8f5bedb9a9700",
+      "averageKbps": 51.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

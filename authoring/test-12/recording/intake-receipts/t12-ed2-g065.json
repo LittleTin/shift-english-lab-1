@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g065",
+  "questionNumbers": [
+    65,
+    66,
+    67
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g065/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8e078161b0f53455949bdbf57c55eb59f9717f6c24447118e49ae6101552e753",
+      "wavSha256": "fad4eeef8197626c19e78656060858cac9ea52aca3de98f7e8ab533c9224b688",
+      "pcmSha256": "34495a03e637aa04364f0d52db348478008b3ee43c47277271d5f37d7839ef2a",
+      "samples": 3252600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "73fe5090a9133ab48e8fb7df1d17b8cdee0b57c7b258a9797ffdefd9ea23e3f4",
+      "wavSha256": "9634c1d56cfbf7d2f72a0ed97478f6651d65c6651806520e2eba7e5016c223e9",
+      "pcmSha256": "864618a44caccb10feef858e05bd0435a17583e9fa9fcd343551c0745d784cf4",
+      "samples": 2246280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "01141a8d977c82422a1cab0e20dd0bda9bb973570a334e66a8b48533b46f4488",
+      "wavSha256": "a9303ddbc43a47b9c23ce0d64ff8ef7ba93ad5043fecafc4644cc25a8ff5a2b5",
+      "pcmSha256": "edc16837ab4ec5bb7f438fe308259badfac6fc1566e030dd4cb2d4290f941b04",
+      "samples": 246000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      331516
+    ],
+    [
+      448652,
+      1456060
+    ],
+    [
+      1571855,
+      2246280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3348600,
+      "pcmSha256": "34495a03e637aa04364f0d52db348478008b3ee43c47277271d5f37d7839ef2a",
+      "speechLeadFrames": 8081,
+      "speechTrailFrames": 40594
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3348600,
+      "endFrame48k": 3444600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 342000,
+      "pcmSha256": "edc16837ab4ec5bb7f438fe308259badfac6fc1566e030dd4cb2d4290f941b04",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38852,
+      "text": "Questions 65 through 67 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 342000,
+      "endFrame48k": 358800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 358800,
+      "endFrame48k": 3611400,
+      "pcmSha256": "34495a03e637aa04364f0d52db348478008b3ee43c47277271d5f37d7839ef2a",
+      "speechLeadFrames": 8081,
+      "speechTrailFrames": 40594
+    },
+    {
+      "phase": "question-stem",
+      "question": 65,
+      "startFrame48k": 3611400,
+      "endFrame48k": 3942916,
+      "pcmSha256": "4468d8506d6a0e14ca05adea5c827c3dd8bc39960838cb98340057482abe3641",
+      "speechLeadFrames": 7001,
+      "speechTrailFrames": 16896,
+      "text": "Number 65. Which pair of copies meets both viewers’ needs without losing anyone at the edges?"
+    },
+    {
+      "phase": "response",
+      "question": 65,
+      "startFrame48k": 3942916,
+      "endFrame48k": 4326916,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 66,
+      "startFrame48k": 4326916,
+      "endFrame48k": 5334324,
+      "pcmSha256": "80ff0c0bf77105c86644ddb6984bccf34d293b88274443bd3cc91fa04c58dd60",
+      "speechLeadFrames": 16921,
+      "speechTrailFrames": 17150,
+      "text": "Number 66. The current copies preserve the full picture, but one family name is misspelled. The only copy with the corrected name is an older export that cropped both side edges. The dialogue captions already work as intended. What should the editor do when repairing the name in both current copies?"
+    },
+    {
+      "phase": "response",
+      "question": 66,
+      "startFrame48k": 5334324,
+      "endFrame48k": 5718324,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 67,
+      "startFrame48k": 5718324,
+      "endFrame48k": 6392749,
+      "pcmSha256": "e2b390541886bd7786e8cdb8a81f706bcd1e3b610dd98b9f297a597c9a98b02c",
+      "speechLeadFrames": 17439,
+      "speechTrailFrames": 39221,
+      "text": "Number 67. The phone preview shows the names and the dialogue, but the dialogue text covers Grandma’s waving hand. The garden version is already fine. What should be changed?"
+    },
+    {
+      "phase": "response",
+      "question": 67,
+      "startFrame48k": 6392749,
+      "endFrame48k": 6776749,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6776749,
+      "endFrame48k": 6872749,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g065/media/audio/formal-groups/test-12/t12-ed2-g065.ogg",
+      "pcmSamples": 6872749,
+      "pcmSha256": "0d071b63cec6be69ac93313188c9057b2b234392e6b98433b6ab95f29ea7a802",
+      "decodedSamples": 6872749,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 518889,
+      "bytes": 814696,
+      "sha256": "0ee2c9fde453907155a345acdf4486911aa50e8e40e32ef33efdcd42239983c0",
+      "averageKbps": 45.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g065/media/audio/practice-groups/test-12/t12-ed2-g065.ogg",
+      "pcmSamples": 3444600,
+      "pcmSha256": "47b20c2afb35005ac0d6b6b731414ae642b58328a667bf201e8107a2ca156f96",
+      "decodedSamples": 3444600,
+      "leadingQuietSamples": 103878,
+      "trailingQuietSamples": 136175,
+      "bytes": 465451,
+      "sha256": "a6fa7752bd89a4cf4c1a4f695ba9942f6a4a1ca6625a534af400ff2a242275ed",
+      "averageKbps": 51.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g071",
+  "questionNumbers": [
+    71,
+    72,
+    73
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g071/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "34b6d9433e295d20b7be918d7b7d3250443443e4090ddbd34c3c3f0830bc1a46",
+      "wavSha256": "c588932b493126fe079a3e6ce4f2b60871c0f302104780d33e7133ff9b865bad",
+      "pcmSha256": "099a12374b448bc38219d0b416c28da8b93f6a0af0f0063a79173869c4cb512e",
+      "samples": 3353400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "f963950139bed8a2e11e3eb29c2c831f091a05785f8b7d50e6a69eeaa7bb8f88",
+      "wavSha256": "56ec19acce448f86e0a7202217bec0b4ec44f96ecf7b2cdbb54a1be6c6436b8e",
+      "pcmSha256": "e0aaea18315c6a6e5050984362aa46727e65c2251d04f8bfc87966c78b8d1cea",
+      "samples": 2569680,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "4a62f7f422c2159c238fbdc902a398e4401f739ffb8a9aacba88b189308cee3b",
+      "wavSha256": "7147deddebf82064cea09ef384c0cd7c45ec87ec0c3d9b7ec3b284e64324e25e",
+      "pcmSha256": "e71a1a5af7b348b2dd7c1d762b38b373a0336b00427fa851e446003405f373dc",
+      "samples": 503400,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "1ad9a7484bf7fe46d3202a1f22c545f84cd11465b9cf37633636a4e4039a42e2",
+      "wavSha256": "f4b810e847963bb98f3b37d0ce342b799d302fe4337512a640edda3105314e02",
+      "pcmSha256": "72ac2824ebef75838544841e55c9e1096d354f3f73a007f2281f37dea6c3f764",
+      "samples": 220200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      597215
+    ],
+    [
+      713659,
+      1533105
+    ],
+    [
+      1649443,
+      2569680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3449400,
+      "pcmSha256": "099a12374b448bc38219d0b416c28da8b93f6a0af0f0063a79173869c4cb512e",
+      "speechLeadFrames": 7772,
+      "speechTrailFrames": 39022
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3449400,
+      "endFrame48k": 3545400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 599400,
+      "pcmSha256": "e71a1a5af7b348b2dd7c1d762b38b373a0336b00427fa851e446003405f373dc",
+      "speechLeadFrames": 7136,
+      "speechTrailFrames": 39240,
+      "text": "Part Four. Listen to each talk and answer the three questions about it. For questions that refer to a graphic, use both the talk and the graphic."
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 599400,
+      "endFrame48k": 819600,
+      "pcmSha256": "72ac2824ebef75838544841e55c9e1096d354f3f73a007f2281f37dea6c3f764",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 39686,
+      "text": "Questions 71 through 73 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 819600,
+      "endFrame48k": 836400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 836400,
+      "endFrame48k": 4189800,
+      "pcmSha256": "099a12374b448bc38219d0b416c28da8b93f6a0af0f0063a79173869c4cb512e",
+      "speechLeadFrames": 7772,
+      "speechTrailFrames": 39022
+    },
+    {
+      "phase": "question-stem",
+      "question": 71,
+      "startFrame48k": 4189800,
+      "endFrame48k": 4787015,
+      "pcmSha256": "fc7acaad3200d5fd81a1a9f75af8fea09eb43fdfc825372c343aeceea9e57e58",
+      "speechLeadFrames": 6979,
+      "speechTrailFrames": 18021,
+      "text": "Number 71. A road named in the recording has now reopened. The web update is posted, but the road remains on the live list. Why isn’t the desk’s work finished?"
+    },
+    {
+      "phase": "response",
+      "question": 71,
+      "startFrame48k": 4787015,
+      "endFrame48k": 5171015,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 72,
+      "startFrame48k": 5171015,
+      "endFrame48k": 5990461,
+      "pcmSha256": "a37af46c23752fe57527fa92f345f43a067df79a258ca7d8dc3e40f6166032ad",
+      "speechLeadFrames": 17050,
+      "speechTrailFrames": 16871,
+      "text": "Number 72. The three o’clock recording correctly lists Alder Road and Birch Road as closed. Both reopen and are noted online. Only Alder Road is confirmed closed again before four. What should the desk leave in each channel?"
+    },
+    {
+      "phase": "response",
+      "question": 72,
+      "startFrame48k": 5990461,
+      "endFrame48k": 6374461,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 73,
+      "startFrame48k": 6374461,
+      "endFrame48k": 7294698,
+      "pcmSha256": "4d4be65baf08d3f564609a404bdc6e46fe696575696fa3361d39cd93d7684a02",
+      "speechLeadFrames": 17088,
+      "speechTrailFrames": 38537,
+      "text": "Number 73. The recording correctly says that Reed Road was closed, but also names Lime Road when it meant Pine Road. Reed Road has now reopened. Lime Road is open, and Pine Road is still closed. What should staff do before the live bulletin?"
+    },
+    {
+      "phase": "response",
+      "question": 73,
+      "startFrame48k": 7294698,
+      "endFrame48k": 7678698,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7678698,
+      "endFrame48k": 7774698,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g071/media/audio/formal-groups/test-12/t12-ed2-g071.ogg",
+      "pcmSamples": 7774698,
+      "pcmSha256": "31093b75bcd7d9f3eb2d0663a7ed8afc45aa6655a227f34bb7210c5abf6c758b",
+      "decodedSamples": 7774698,
+      "leadingQuietSamples": 103085,
+      "trailingQuietSamples": 518361,
+      "bytes": 970204,
+      "sha256": "ec83fdee3be9b6f39b650494442029239bb7e6ae3f02f947b2e31ea7b9300a11",
+      "averageKbps": 47.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g071/media/audio/practice-groups/test-12/t12-ed2-g071.ogg",
+      "pcmSamples": 3545400,
+      "pcmSha256": "3baaa0b2476e5c83b96f5daa3ad5188d7a5b9df6494c09ce9f1b500a272cbcd8",
+      "decodedSamples": 3545400,
+      "leadingQuietSamples": 103443,
+      "trailingQuietSamples": 134725,
+      "bytes": 496200,
+      "sha256": "f0eaa09e3d5259b0c0febe2ca75b5bd676a6a69d96968f1b2e5dcbe13c4169c3",
+      "averageKbps": 53.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

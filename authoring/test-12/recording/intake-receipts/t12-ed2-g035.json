@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g035",
+  "questionNumbers": [
+    35,
+    36,
+    37
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g035/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2f2aaa9881015ceeb1070ca3d5f89a3988f91343afa1fc01d314b5e3b6879c0f",
+      "wavSha256": "123d597c3116189fe88314b250cb2f248568c469587619d4acabcdb2c6e86e61",
+      "pcmSha256": "a88bded7975ef1ac667dc4d21f5fe05a8884ee357c0739697746f7ca7f09c90e",
+      "samples": 3119400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "20a61c1be9740abcd58ce4ad23adb8169bd616463adbb773ec62164482e7f98e",
+      "wavSha256": "ecb314e7ea1af27c6cfba0b5bd8585ab448860683b6a7686ffb43f6cd94ebe6c",
+      "pcmSha256": "7e6fb76d3bc3c22c680ad33de98bcf3b6b469b55b173dcc63df517ba9f3c2b2f",
+      "samples": 1719480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "df98e014ce5d47df3c5e5455ec5f014b066eaaa25867177ecf8e3e91e261f127",
+      "wavSha256": "c0cee1576fa773235076a9e7866dbf87a7d39a9bc3fed89f4150982b793313b0",
+      "pcmSha256": "8fdd0165e4a3770ef9957eb4bcd122e9ccd9755744f39e77402cc1a8fff719d2",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      215164
+    ],
+    [
+      332061,
+      1027405
+    ],
+    [
+      1143629,
+      1719480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3215400,
+      "pcmSha256": "a88bded7975ef1ac667dc4d21f5fe05a8884ee357c0739697746f7ca7f09c90e",
+      "speechLeadFrames": 9890,
+      "speechTrailFrames": 16437
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3215400,
+      "endFrame48k": 3311400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "8fdd0165e4a3770ef9957eb4bcd122e9ccd9755744f39e77402cc1a8fff719d2",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 35 through 37 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 3471000,
+      "pcmSha256": "a88bded7975ef1ac667dc4d21f5fe05a8884ee357c0739697746f7ca7f09c90e",
+      "speechLeadFrames": 9890,
+      "speechTrailFrames": 16437
+    },
+    {
+      "phase": "question-stem",
+      "question": 35,
+      "startFrame48k": 3471000,
+      "endFrame48k": 3686164,
+      "pcmSha256": "1f7155b60d8073f09ad0a86fbb9a7e1be3d4051b58dd91a04518eb126e503e7c",
+      "speechLeadFrames": 7052,
+      "speechTrailFrames": 17127,
+      "text": "Number 35. What did the man initially overlook?"
+    },
+    {
+      "phase": "response",
+      "question": 35,
+      "startFrame48k": 3686164,
+      "endFrame48k": 4070164,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 36,
+      "startFrame48k": 4070164,
+      "endFrame48k": 4765508,
+      "pcmSha256": "3a09d3cc53b113c26e34bb27475fe6339eb9dbb759fa97c3da1917969044b632",
+      "speechLeadFrames": 17136,
+      "speechTrailFrames": 17824,
+      "text": "Number 36. The packing-screen printer stops as the niece arrives. The books have to be marked picked up before she leaves. Which plan protects Mrs. Park's number and lets the automatic text go through?"
+    },
+    {
+      "phase": "response",
+      "question": 36,
+      "startFrame48k": 4765508,
+      "endFrame48k": 5149508,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 37,
+      "startFrame48k": 5149508,
+      "endFrame48k": 5725359,
+      "pcmSha256": "a31ab48b3ed94b276aa75ac76834c1afc217a622d35b2a3c3b98a6e28f5a2863",
+      "speechLeadFrames": 17053,
+      "speechTrailFrames": 39334,
+      "text": "Number 37. The niece returns with a handwritten collection card and one volume from a boxed set. What should the clerk use to check how that book was originally sold?"
+    },
+    {
+      "phase": "response",
+      "question": 37,
+      "startFrame48k": 5725359,
+      "endFrame48k": 6109359,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6109359,
+      "endFrame48k": 6205359,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g035/media/audio/formal-groups/test-12/t12-ed2-g035.ogg",
+      "pcmSamples": 6205359,
+      "pcmSha256": "ef74d617e79ba923f69e5d5f7ac6d2791b1286dff61d53598e58ebe0da3bcbb9",
+      "decodedSamples": 6205359,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 519008,
+      "bytes": 783599,
+      "sha256": "e8e66752006c72c515594c9787f75a24fdfef36b512688c59af517f38117e9de",
+      "averageKbps": 48.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g035/media/audio/practice-groups/test-12/t12-ed2-g035.ogg",
+      "pcmSamples": 3311400,
+      "pcmSha256": "49794de56092cc6e07438295105e90359e46cb4147af87715f8ef6a05ef6e954",
+      "decodedSamples": 3311400,
+      "leadingQuietSamples": 105886,
+      "trailingQuietSamples": 112215,
+      "bytes": 516915,
+      "sha256": "b8092f0afaf4b70f9a131853de85782a5fa85b92336392a82d6775f6b9b425d5",
+      "averageKbps": 59.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

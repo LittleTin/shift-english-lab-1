@@ -1,0 +1,135 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g004",
+  "questionNumbers": [
+    4
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-001-031.json",
+    "sha256": "bf6c517fa442e052090cabd79e0904493fa4fc97964a46bbeb09182469ca6ad1"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g004/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "155f377f8c2161361602ca314110bbb7fdddfd89be8ef053eb5b2b5e64a97e52",
+      "wavSha256": "04bf13ba65471b8e1dec5386857c4c0c4850c679be309f648547c1a39c0d9fd5",
+      "pcmSha256": "3293849f1f3bd9d56d4843a90500447dc58fe2a6f267135eb5e4c04e05201f2e",
+      "samples": 1009200,
+      "attempt": 1
+    },
+    "question-number": {
+      "ssmlSha256": "003ea95c476d0b392b59885d88cdcf32bb9a8e9fdcc0e7808f9d88164d6716e7",
+      "wavSha256": "80c3ff781de099f88617512a23bccf92e2bfcbba1b1703adda535e1239f48cea",
+      "pcmSha256": "878329f527318a676e2567e5c69e3545007fc0d7ebb216508946905a401ca621",
+      "samples": 87600,
+      "attempt": 1
+    }
+  },
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 1105200,
+      "pcmSha256": "3293849f1f3bd9d56d4843a90500447dc58fe2a6f267135eb5e4c04e05201f2e",
+      "speechLeadFrames": 7241,
+      "speechTrailFrames": 39537
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 1105200,
+      "endFrame48k": 1201200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "question-number",
+      "question": 4,
+      "startFrame48k": 96000,
+      "endFrame48k": 183600,
+      "pcmSha256": "878329f527318a676e2567e5c69e3545007fc0d7ebb216508946905a401ca621",
+      "speechLeadFrames": 7041,
+      "speechTrailFrames": 39647,
+      "text": "Number 4."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 183600,
+      "endFrame48k": 200400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 200400,
+      "endFrame48k": 1209600,
+      "pcmSha256": "3293849f1f3bd9d56d4843a90500447dc58fe2a6f267135eb5e4c04e05201f2e",
+      "speechLeadFrames": 7241,
+      "speechTrailFrames": 39537
+    },
+    {
+      "phase": "response",
+      "question": 4,
+      "startFrame48k": 1209600,
+      "endFrame48k": 1593600,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 1593600,
+      "endFrame48k": 1689600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/questions/Q004/media/audio/formal-groups/test-12/t12-ed2-g004.ogg",
+      "pcmSamples": 1689600,
+      "pcmSha256": "bb820345e80cbbb6069f894bda6e4384fc331120397e9b210f00061046f2fad3",
+      "decodedSamples": 1689600,
+      "leadingQuietSamples": 102750,
+      "trailingQuietSamples": 518660,
+      "bytes": 152691,
+      "sha256": "4225a3905be82e4017b952e819a9f9005dce577f7e2e31f0b5c1fe300726a2f9",
+      "averageKbps": 34.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/questions/Q004/media/audio/practice-groups/test-12/t12-ed2-g004.ogg",
+      "pcmSamples": 1201200,
+      "pcmSha256": "c06fb6c2fff8094bae4247faa47cd25d64e5de52a3cd0b973c1bb99e2dab8b08",
+      "decodedSamples": 1201200,
+      "leadingQuietSamples": 102175,
+      "trailingQuietSamples": 134930,
+      "bytes": 138136,
+      "sha256": "e7716fb03a1ca7be5a49810bae2d9113139ee765a0f9a3790176fb8821a02d75",
+      "averageKbps": 44.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

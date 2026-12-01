@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g050",
+  "questionNumbers": [
+    50,
+    51,
+    52
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g050/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "662a9e2999f07a66563174c2a67314f015d7e9be6cb77b998e579d5a0f8e36e4",
+      "wavSha256": "b89db693bd0bbfdf97d0f75654940d3ea67750645d9d54d3986129a44e4d67e7",
+      "pcmSha256": "66f3440be11a70e22eacada13e931ef4fa56c48e861b3ffa5797765d851e8e7d",
+      "samples": 3537865,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "8a9f44565b6bcde6b41818aa8dd3e1fcca50f772919e564dc9e51727b6341afc",
+      "wavSha256": "ae3d91e4953437f48aaca44c5626c7a49e9ccd576b6447db86cff414ba33fd21",
+      "pcmSha256": "944ea595f0ce7f686407905151418c7148ac3ef2fa7f519733dc6276203fa5ee",
+      "samples": 2443680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6030a48956007a4230824787f8bede294de99e31311056d38e8adbcf10173df8",
+      "wavSha256": "8afce40ee1cad8a1669898bce6ed5edb5352e055c39ab931222717751991c0f0",
+      "pcmSha256": "a80c5ec6bcb5da398d0e84f557df892e3bb9ec60c2ca82c71aac6e484c59cc77",
+      "samples": 222600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      675317
+    ],
+    [
+      791823,
+      1582297
+    ],
+    [
+      1698500,
+      2443680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3633865,
+      "pcmSha256": "66f3440be11a70e22eacada13e931ef4fa56c48e861b3ffa5797765d851e8e7d",
+      "speechLeadFrames": 6627,
+      "speechTrailFrames": 42705
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3633865,
+      "endFrame48k": 3729865,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318600,
+      "pcmSha256": "a80c5ec6bcb5da398d0e84f557df892e3bb9ec60c2ca82c71aac6e484c59cc77",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39329,
+      "text": "Questions 50 through 52 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318600,
+      "endFrame48k": 335400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 335400,
+      "endFrame48k": 3873265,
+      "pcmSha256": "66f3440be11a70e22eacada13e931ef4fa56c48e861b3ffa5797765d851e8e7d",
+      "speechLeadFrames": 6627,
+      "speechTrailFrames": 42705
+    },
+    {
+      "phase": "question-stem",
+      "question": 50,
+      "startFrame48k": 3873265,
+      "endFrame48k": 4548582,
+      "pcmSha256": "dce110aab4236ba8009000e510e999de31f526b0f71cb1f79233520cb106323a",
+      "speechLeadFrames": 6814,
+      "speechTrailFrames": 18039,
+      "text": "Number 50. The photo plan changes: only the torn elbow will be visible, and the man says the sleeves need to look alike only if both are in the photo. How might that make it easier for him to collect the jumper himself?"
+    },
+    {
+      "phase": "response",
+      "question": 50,
+      "startFrame48k": 4548582,
+      "endFrame48k": 4932582,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 51,
+      "startFrame48k": 4932582,
+      "endFrame48k": 5723056,
+      "pcmSha256": "d76284a8926d52c39ee85bd244e41d2a1bd53186daefd84a71182cfd19c0606e",
+      "speechLeadFrames": 17062,
+      "speechTrailFrames": 16865,
+      "text": "Number 51. Both sleeves will be done Saturday afternoon. The shop will close before the man’s cousin can get there, but the cousin can collect on Saturday evening and attend the photo on Sunday. How can the man still use the finished jumper?"
+    },
+    {
+      "phase": "response",
+      "question": 51,
+      "startFrame48k": 5723056,
+      "endFrame48k": 6107056,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 52,
+      "startFrame48k": 6107056,
+      "endFrame48k": 6852236,
+      "pcmSha256": "6f900328aa2df01194b480aab240502ab65710e617b7fde1846f43055a7db75f",
+      "speechLeadFrames": 17060,
+      "speechTrailFrames": 39159,
+      "text": "Number 52. At ten Saturday morning an assistant texts the sister that the tear is mended. The second sleeve will not be done by eleven, and the sister has not set off. How should the mender correct the pickup plan?"
+    },
+    {
+      "phase": "response",
+      "question": 52,
+      "startFrame48k": 6852236,
+      "endFrame48k": 7236236,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7236236,
+      "endFrame48k": 7332236,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g050/media/audio/formal-groups/test-12/t12-ed2-g050.ogg",
+      "pcmSamples": 7332236,
+      "pcmSha256": "e29ef4e54e88c3345eb38e3df4e0cdf1a14609d1abece220940f7c76c19e30b6",
+      "decodedSamples": 7332236,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518396,
+      "bytes": 863073,
+      "sha256": "2bb2dde86908d0dab9983f6799d2ab3cb402d43ea1bd82fea5e44d9ee2c18042",
+      "averageKbps": 45.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g050/media/audio/practice-groups/test-12/t12-ed2-g050.ogg",
+      "pcmSamples": 3729865,
+      "pcmSha256": "9840a467e8235fdc02f6e9daf0558d6e088ed472d0a4b7456e87ba124e5c5d5b",
+      "decodedSamples": 3729865,
+      "leadingQuietSamples": 100993,
+      "trailingQuietSamples": 136687,
+      "bytes": 486215,
+      "sha256": "f2e8c8fccaf8d1ec37a32788fa6f16b13b5d18b2ebb84dd82415db53a0a19110",
+      "averageKbps": 50.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

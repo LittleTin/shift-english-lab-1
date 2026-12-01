@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "80a9b7f0b60ad9e4b4810a111b29eb2d2e6bd089bd9cbd3700f26af84a6435e6",
+      "wavSha256": "4b932c419456b842802ae30a212026674b538ddc18839a2b739c1eb792007991",
+      "pcmSha256": "3a5300446dbd389089236abb1a622cdab2bbebd6ef995dbff1552b60647fa804",
+      "samples": 3397200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d92e0ce0aaff921c1d3966875f6926d01862165b6cadba37d8e2b18503b23ad8",
+      "wavSha256": "993e5b4dcf8c045624dbef8fb7bb412a3a9892b4eb33ccaedd8ae452cfe9508d",
+      "pcmSha256": "96279771d0e679f6d17a881eacef3d2c6258382ee53d4c52fba4413db7f73b57",
+      "samples": 2041080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "833dadca650e99a44d7ce9161b2f949308554915489eea16b1dbe85225a712ec",
+      "wavSha256": "71c6881ece66bcfd421ca12ffb28f5784407e2e9e02f5142bddabdf443a000ba",
+      "pcmSha256": "bbe40bf9c63ce6d8afd60451d8ba30fcfe2479cfb8ab61a8d7b23a50b13ddeee",
+      "samples": 195600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      294459
+    ],
+    [
+      411259,
+      1063975
+    ],
+    [
+      1179426,
+      2041080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3493200,
+      "pcmSha256": "3a5300446dbd389089236abb1a622cdab2bbebd6ef995dbff1552b60647fa804",
+      "speechLeadFrames": 6708,
+      "speechTrailFrames": 38705
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3493200,
+      "endFrame48k": 3589200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 291600,
+      "pcmSha256": "bbe40bf9c63ce6d8afd60451d8ba30fcfe2479cfb8ab61a8d7b23a50b13ddeee",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 80 through 82 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 291600,
+      "endFrame48k": 308400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 308400,
+      "endFrame48k": 3705600,
+      "pcmSha256": "3a5300446dbd389089236abb1a622cdab2bbebd6ef995dbff1552b60647fa804",
+      "speechLeadFrames": 6708,
+      "speechTrailFrames": 38705
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 3705600,
+      "endFrame48k": 4000059,
+      "pcmSha256": "3a229b31d828e5935c5ca47a6f7a97fb3d3fe78a9d1465226503e51f5278819c",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 16967,
+      "text": "Number 80. What should this Friday’s statement show for the returned crates on the Merton account?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 4000059,
+      "endFrame48k": 4384059,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 4384059,
+      "endFrame48k": 5036775,
+      "pcmSha256": "a6f32993e6c3e18307575f93eed5ca63bf368efa32f3f3b33304fd606a2427cf",
+      "speechLeadFrames": 17135,
+      "speechTrailFrames": 17792,
+      "text": "Number 81. A clerk can read and match the number on a damp crate label. A coworker wants to hold the credit until the customer pays for the goods. Which response follows the procedure?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 5036775,
+      "endFrame48k": 5420775,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 5420775,
+      "endFrame48k": 6282429,
+      "pcmSha256": "340dd59fd832998b8e1f17d129bbd34da8df978124cd7af2d16587c78f0beb5b",
+      "speechLeadFrames": 17168,
+      "speechTrailFrames": 39236,
+      "text": "Number 82. On Monday the warehouse confirms the second Merton crate. The bank also reports a payment marked for invoice forty-seven that covers its goods in full. Both invoices had unpaid goods balances. What should the clerk record?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 6282429,
+      "endFrame48k": 6666429,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6666429,
+      "endFrame48k": 6762429,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g080/media/audio/formal-groups/test-12/t12-ed2-g080.ogg",
+      "pcmSamples": 6762429,
+      "pcmSha256": "32c6130fcd44dc579c0b652c5c8e8565ac99b746340d76386591bc480023aec5",
+      "decodedSamples": 6762429,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518931,
+      "bytes": 824111,
+      "sha256": "b5bc49d1f7842a596f6e892897d37f3db5fa42c598c74ca767a0712a59ef0e48",
+      "averageKbps": 46.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g080/media/audio/practice-groups/test-12/t12-ed2-g080.ogg",
+      "pcmSamples": 3589200,
+      "pcmSha256": "8c67bdb4d1bff74f63fc04ddbd0e0a90fc4d19c466a93d714809dc9b73704428",
+      "decodedSamples": 3589200,
+      "leadingQuietSamples": 102603,
+      "trailingQuietSamples": 134701,
+      "bytes": 522259,
+      "sha256": "9b60a8e7a23f3724dfc355c7613036519afe00423f0ca035c540f487b2b424ab",
+      "averageKbps": 55.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

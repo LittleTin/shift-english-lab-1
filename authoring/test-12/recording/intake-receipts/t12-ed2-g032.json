@@ -1,0 +1,217 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g032",
+  "questionNumbers": [
+    32,
+    33,
+    34
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g032/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "6aa79f604ab0362085f938186277803f888670b966c9bcc99d8c6116411cc98c",
+      "wavSha256": "53de800cefae8fbb8286a8fb65c1129ac6c8bddbefd03487ef175be47544c666",
+      "pcmSha256": "10e961157a85dce60eb67fc4fd794ea225578be596951400384ab47f08df1d94",
+      "samples": 2787600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "a7968a04e79518516fdb47e9a2f33b04db767c63cdf63af1f882bd3044953d31",
+      "wavSha256": "b74834d72021ec425b4680b14579c6f124e29f317af2fd5c8b8981ec6171e3da",
+      "pcmSha256": "d31e9adab3fd9c90d164c7d5d0d6c9d00416b4edb733ef43699b4d3b5effa0e9",
+      "samples": 1876680,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "58476e0b4b94b3e76f3cd98546f10955a88883a7c286928b327f9033b71a67de",
+      "wavSha256": "2c6e70efc6641e2697dc35aa1d2c7ce144669149860b2fee252860f050a8b29d",
+      "pcmSha256": "d91ca2de6174328f6ba2f4fd5d88f33981f67e8fefc56b4a38f593e07b68c0f2",
+      "samples": 600000,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "2f250dfcdf9f97d1ae5a0eca17f17a3292ab10e9f23d6b469f912da2f74336b6",
+      "wavSha256": "9ec921a6aac9560479b8dceed115a50ba0fd373d848711dcd4231e491b56eb50",
+      "pcmSha256": "bd3fdd9d2f73603e8fe10ae633d0306b2bd2f40d7f572909ea38de43d5c424ec",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      483608
+    ],
+    [
+      599823,
+      1172752
+    ],
+    [
+      1289472,
+      1876680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2883600,
+      "pcmSha256": "10e961157a85dce60eb67fc4fd794ea225578be596951400384ab47f08df1d94",
+      "speechLeadFrames": 6561,
+      "speechTrailFrames": 39618
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2883600,
+      "endFrame48k": 2979600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 696000,
+      "pcmSha256": "d91ca2de6174328f6ba2f4fd5d88f33981f67e8fefc56b4a38f593e07b68c0f2",
+      "speechLeadFrames": 7061,
+      "speechTrailFrames": 38575,
+      "text": "Part Three. Listen to each conversation and answer the three questions about it. When a question refers to a graphic, use the information on the screen together with the conversation."
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 696000,
+      "endFrame48k": 930000,
+      "pcmSha256": "bd3fdd9d2f73603e8fe10ae633d0306b2bd2f40d7f572909ea38de43d5c424ec",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38864,
+      "text": "Questions 32 through 34 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 930000,
+      "endFrame48k": 946800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 946800,
+      "endFrame48k": 3734400,
+      "pcmSha256": "10e961157a85dce60eb67fc4fd794ea225578be596951400384ab47f08df1d94",
+      "speechLeadFrames": 6561,
+      "speechTrailFrames": 39618
+    },
+    {
+      "phase": "question-stem",
+      "question": 32,
+      "startFrame48k": 3734400,
+      "endFrame48k": 4218008,
+      "pcmSha256": "f39e58e1659284a49fa7b71c675533f40818e877ded87509f0abddcac028e5f8",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17774,
+      "text": "Number 32. A coworker thinks this unit only needs a new counter. What evidence points to a problem with the way the latch catches instead?"
+    },
+    {
+      "phase": "response",
+      "question": 32,
+      "startFrame48k": 4218008,
+      "endFrame48k": 4602008,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 33,
+      "startFrame48k": 4602008,
+      "endFrame48k": 5174937,
+      "pcmSha256": "16cfc41ec410701d2044142dcc143e3d01edac5c5b8348cc7bd7279dd71a2331",
+      "speechLeadFrames": 17072,
+      "speechTrailFrames": 17150,
+      "text": "Number 33. Before the retest, the customer asks whether the video can appear under their serial number as proof that their unit is ready. How should the woman respond?"
+    },
+    {
+      "phase": "response",
+      "question": 33,
+      "startFrame48k": 5174937,
+      "endFrame48k": 5558937,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 34,
+      "startFrame48k": 5558937,
+      "endFrame48k": 6146145,
+      "pcmSha256": "7eedc1ede3f5b662900c256a8e0185b7360cba5d66a9f610a881270aa6155333",
+      "speechLeadFrames": 17080,
+      "speechTrailFrames": 40026,
+      "text": "Number 34. After replacing the latch, the woman tugs the cover and it stays shut. What final check should she make before she records a passing result for this unit?"
+    },
+    {
+      "phase": "response",
+      "question": 34,
+      "startFrame48k": 6146145,
+      "endFrame48k": 6530145,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6530145,
+      "endFrame48k": 6626145,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g032/media/audio/formal-groups/test-12/t12-ed2-g032.ogg",
+      "pcmSamples": 6626145,
+      "pcmSha256": "19779be0a60efc29571cc4976c06053bb549e8703b55e708a5ce3bc403af7aac",
+      "decodedSamples": 6626145,
+      "leadingQuietSamples": 102986,
+      "trailingQuietSamples": 519015,
+      "bytes": 770902,
+      "sha256": "a27959a9d6af3acadf0dfd581711b6fe9c846b0d1dcdad066ce0b0526fb3587a",
+      "averageKbps": 44.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g032/media/audio/practice-groups/test-12/t12-ed2-g032.ogg",
+      "pcmSamples": 2979600,
+      "pcmSha256": "eb0618cdc02b7a089ef4f4b9d4cef91578a9e3e123054f407b709182f93a3fcb",
+      "decodedSamples": 2979600,
+      "leadingQuietSamples": 102478,
+      "trailingQuietSamples": 134028,
+      "bytes": 390434,
+      "sha256": "d12afc9c7d187ed70df5b13a65fb233012c129abba05beb7f26c86354783ed21",
+      "averageKbps": 50.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g086",
+  "questionNumbers": [
+    86,
+    87,
+    88
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-071-100.json",
+    "sha256": "20292b88aa10dfb66ddcec4bd909b1791088cf535722383c2c1afbc14627c056"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g086/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "c268c6828aea94de7558d577c72087c52d398ec3ecd4595aba45ee7796637ac0",
+      "wavSha256": "5303e97dd77b611e99338dd1befe340b15a41b2a3c20f0dfefe63c96b97bc9b9",
+      "pcmSha256": "59a99def1710aebae5f972abca3ff2aa7a62ecc7262c0af99bccb4d2aa02eecc",
+      "samples": 3493200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "6df41b7dc8dba7ef33cb0d93a1b39aa57929e26ccee1b7a0f51ad17d5f89b319",
+      "wavSha256": "e8c7ce2e0ed5f040fbc19c9632c9072de3bccb7d03f34933cf34b1c690d71858",
+      "pcmSha256": "9865a870dcf521897d4645187e0415bd11f9d5e147defb0146fe43505db73802",
+      "samples": 3305280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "81ab37dbd21b6802714b44506e955aa44be2503ec0ea567aa11789d16ce955a3",
+      "wavSha256": "a7d6758b10b3c397be85aede6c2242e2d5a14cf0fb47115d6a833ed7f7b3fd1e",
+      "pcmSha256": "4daa0ebe2f43a67d73b6b5a123004c98078e4349ec22367a7fa4d2c71d7e2567",
+      "samples": 207600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      1052861
+    ],
+    [
+      1169223,
+      2014873
+    ],
+    [
+      2131098,
+      3305280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3589200,
+      "pcmSha256": "59a99def1710aebae5f972abca3ff2aa7a62ecc7262c0af99bccb4d2aa02eecc",
+      "speechLeadFrames": 7329,
+      "speechTrailFrames": 40940
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3589200,
+      "endFrame48k": 3685200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 303600,
+      "pcmSha256": "4daa0ebe2f43a67d73b6b5a123004c98078e4349ec22367a7fa4d2c71d7e2567",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 86 through 88 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 303600,
+      "endFrame48k": 320400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 320400,
+      "endFrame48k": 3813600,
+      "pcmSha256": "59a99def1710aebae5f972abca3ff2aa7a62ecc7262c0af99bccb4d2aa02eecc",
+      "speechLeadFrames": 7329,
+      "speechTrailFrames": 40940
+    },
+    {
+      "phase": "question-stem",
+      "question": 86,
+      "startFrame48k": 3813600,
+      "endFrame48k": 4866461,
+      "pcmSha256": "3e1246061eb2008f9c882315c0459a238df52c51ae0dc77d700feab6bfc1d2d3",
+      "speechLeadFrames": 6859,
+      "speechTrailFrames": 17607,
+      "text": "Number 86. It is three forty-five on a dry Saturday. A resident has a wet quilt and one small towel that fits above the wall stripe. The laundry landing is closed for mopping until four thirty. The resident can return once between four and four fifteen. How can they start drying both as soon as the rules allow?"
+    },
+    {
+      "phase": "response",
+      "question": 86,
+      "startFrame48k": 4866461,
+      "endFrame48k": 5250461,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 87,
+      "startFrame48k": 5250461,
+      "endFrame48k": 6096111,
+      "pcmSha256": "eab4d618ff72f8fd84e2293c393b3417d0efe856172fb8181d4112bb0781771a",
+      "speechLeadFrames": 17080,
+      "speechTrailFrames": 17097,
+      "text": "Number 87. At three, a resident wants to use the wall line for two towels. Turning the small towel sideways would raise its edge above the strip. Even sideways, the larger one would still hang below it. What should the resident hang there now?"
+    },
+    {
+      "phase": "response",
+      "question": 87,
+      "startFrame48k": 6096111,
+      "endFrame48k": 6480111,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 88,
+      "startFrame48k": 6480111,
+      "endFrame48k": 7654293,
+      "pcmSha256": "a0fce192bf746a04d5add3e6b67a0edf575f67ba4c4d09e1118856e2b98e1426",
+      "speechLeadFrames": 17231,
+      "speechTrailFrames": 38731,
+      "text": "Number 88. At four fifteen it begins to drizzle. The laundry landing is open, but a dry mat and a short scarf occupy the only place where a frame would not obstruct the door. The resident can remove the mat, but has promised to keep the still-damp scarf drying. The scarf fits above the painted stripe. How can they start drying a quilt too?"
+    },
+    {
+      "phase": "response",
+      "question": 88,
+      "startFrame48k": 7654293,
+      "endFrame48k": 8038293,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 8038293,
+      "endFrame48k": 8134293,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g086/media/audio/formal-groups/test-12/t12-ed2-g086.ogg",
+      "pcmSamples": 8134293,
+      "pcmSha256": "19644d48d6f75e9f7a4a0b9ee839c85b01a8b48ca563cc6b1fb9786c1427d5ed",
+      "decodedSamples": 8134293,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518545,
+      "bytes": 1024761,
+      "sha256": "b4b7b2145bcc90b4dd4126c11ebae9973da3924ea60b9f1557e5797f03e77104",
+      "averageKbps": 48.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g086/media/audio/practice-groups/test-12/t12-ed2-g086.ogg",
+      "pcmSamples": 3685200,
+      "pcmSha256": "ca3f58dce56f64f38166fed02a272792d30aa5667239c8494a3abf5391f107b5",
+      "decodedSamples": 3685200,
+      "leadingQuietSamples": 103061,
+      "trailingQuietSamples": 136531,
+      "bytes": 528843,
+      "sha256": "a98e4e8513bbcb8b592bfa50adaa8728b05c909388daf030119888997bf6f10f",
+      "averageKbps": 55.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

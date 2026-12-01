@@ -1,0 +1,201 @@
+{
+  "testId": "test-12",
+  "edition": "t12-ed2",
+  "lockVersion": "t12-ed2-q-lock-v1",
+  "questionLockCommit": "42a459366acd7f35c962ad6e419bb12ea9563d79",
+  "groupId": "t12-ed2-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-12/recording/manuscript-032-070.json",
+    "sha256": "e316d0cab37f950f822a06e6505330cd36f9718b36472e1eb7bcbd2a3335fe62"
+  },
+  "lockedGroupSource": "authoring/test-12/groups/t12-ed2-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Checked before synthesis per recording-source-preflight.md: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "a72b9b302af3f9f8da0cb095e38671d351144de86a7c66a83f7a3f3ae166b217",
+      "wavSha256": "f06e2737e0917563dbbfebf90f4fd55e38f3478ecd9180aaca1fba763a2f9f81",
+      "pcmSha256": "c10e2618a81502c3c4d953d9d30ec01b9c7ee022c1139bf3b8d64c045474eadb",
+      "samples": 3401849,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "66e61e245734ed3a76d793a321dd1cd976d95825b9e369f531d3868d14db626e",
+      "wavSha256": "31fa84a73d82024bc6643edea143971103899f0e258c3ad2d2980b43afbed92d",
+      "pcmSha256": "d03788e58a1a6ae88659ba5652c57f5b2099dede49f2912227dd29de021ce11e",
+      "samples": 1681680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "767c9bcabc54a801ceb8065c0840dfbffeb84377e883a141cea71abbcceba615",
+      "pcmSha256": "214f962b0272ab4ba79beb910201ae6451d72664c3e58a5deac8e7a419604574",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      352656
+    ],
+    [
+      468951,
+      1045282
+    ],
+    [
+      1161501,
+      1681680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3497849,
+      "pcmSha256": "c10e2618a81502c3c4d953d9d30ec01b9c7ee022c1139bf3b8d64c045474eadb",
+      "speechLeadFrames": 8439,
+      "speechTrailFrames": 42526
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3497849,
+      "endFrame48k": 3593849,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "214f962b0272ab4ba79beb910201ae6451d72664c3e58a5deac8e7a419604574",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 3749249,
+      "pcmSha256": "c10e2618a81502c3c4d953d9d30ec01b9c7ee022c1139bf3b8d64c045474eadb",
+      "speechLeadFrames": 8439,
+      "speechTrailFrames": 42526
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 3749249,
+      "endFrame48k": 4101905,
+      "pcmSha256": "de4281705a6fa5f55388d6736f3baab0ec5b5d5c0302a0194a67df317e4868cf",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17104,
+      "text": "Number 44. Why is it worth trying the paved strip again even though the bench stuck out into the path yesterday?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 4101905,
+      "endFrame48k": 4485905,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 4485905,
+      "endFrame48k": 5062236,
+      "pcmSha256": "604cfe89242b0a3924ae950318d43f4dde637db5edf22b16b24c6e7781372f8b",
+      "speechLeadFrames": 16964,
+      "speechTrailFrames": 17083,
+      "text": "Number 45. A neighbour can make a narrower base for the bench so they do not have to move the planter. If they keep the bench near the window but turn it around, where should the new base go?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 5062236,
+      "endFrame48k": 5446236,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 5446236,
+      "endFrame48k": 5966415,
+      "pcmSha256": "54a485d4ba08a64d30022d0602c97abf612359a5040c2c2db83d529cab72251d",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 39238,
+      "text": "Number 46. Leila can see the marked spot after the bench is moved to the new position. What should the neighbours do before they settle on that spot?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 5966415,
+      "endFrame48k": 6350415,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6350415,
+      "endFrame48k": 6446415,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-12/groups/t12-ed2-g044/media/audio/formal-groups/test-12/t12-ed2-g044.ogg",
+      "pcmSamples": 6446415,
+      "pcmSha256": "02e413fa1e55571d0f9ad2f853b68bb7cad1ba308cf2c20c6d3386668355263b",
+      "decodedSamples": 6446415,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518869,
+      "bytes": 735091,
+      "sha256": "06c4651cfd02d211f724b9ec1c2b23c2ca1cd38f1417c0995845a6fde43af865",
+      "averageKbps": 43.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-12/groups/t12-ed2-g044/media/audio/practice-groups/test-12/t12-ed2-g044.ogg",
+      "pcmSamples": 3593849,
+      "pcmSha256": "1b170517c8a40f4001c225fa27bbad24e88ebcd83db0a727612f987265416bcb",
+      "decodedSamples": 3593849,
+      "leadingQuietSamples": 103595,
+      "trailingQuietSamples": 138228,
+      "bytes": 471487,
+      "sha256": "fe18604ed19a324ca866dc0646d5cb95cb79eb2c74f922eaa1659f866606e489",
+      "averageKbps": 50.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
