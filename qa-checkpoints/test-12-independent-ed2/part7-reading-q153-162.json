@@ -274,44 +274,44 @@
       "testId": "test-12",
       "number": 156,
       "part": 7,
-      "revision": 2,
+      "revision": 3,
       "groupId": "t12-r-p7-01-04-v20261201",
       "topic": "equipment-accounting",
-      "difficulty": "intermediate",
+      "difficulty": "advanced",
       "tags": [
         "single-passage",
         "equipment-accounting"
       ],
-      "prompt": "The next bill shows an energy credit and a power-outage voucher under the same booking reference. The machine log shows a completed qualifying run with no outage. What should the tenant challenge?",
-      "promptZh": "下一期帳單在同一個預約編號下列出了電費抵減和停電使用券。機器紀錄顯示運轉完成、符合抵減條件，也沒有停電。租戶應對哪一項提出疑問？",
+      "prompt": "A tenant’s bill covers two separate reservations. The machine log shows that booking W18 was used for a qualifying off-peak run; reservation W19 appears in the outage log because power failed before the machine was used. The bill gives the equipment-fee voucher to W18 and the separate electricity credit to W19. Which correction is needed?",
+      "promptZh": "一位房客的帳單包含兩筆不同預約。機台紀錄顯示 W18 完成符合資格的離峰運轉；W19 尚未使用設備就停電，已列在停電紀錄。帳單把設備費抵用券列在 W18，另列的電費折抵則列在 W19。怎麼修正才對？",
       "options": [
         {
           "id": "A",
-          "text": "Challenge the energy credit because a completed run cannot receive any adjustment.",
-          "zh": "質疑電費抵減，因為已完成的運轉不能取得任何調整。",
-          "whyZh": "完成並符合條件的運轉可以抵減電費，規則並未排除。"
+          "text": "Move the electricity credit to W18 and leave its equipment-fee voucher there too.",
+          "zh": "把電費折抵移到 W18，設備費抵用券也留在 W18。",
+          "whyZh": "W18 確實符合電費折抵，但設備已正常使用，不能再把未使用設備的停電券留在同一預約。"
         },
         {
           "id": "B",
-          "text": "Challenge neither, because one adjustment reduces electricity and the other reduces the equipment fee.",
-          "zh": "兩項都不用質疑，因為一項抵電費，另一項抵設備費。",
-          "whyZh": "不同費用不能消除用同一筆已成功運轉的預約申請停電使用券的矛盾。"
+          "text": "Move the equipment-fee voucher to W19 and leave its electricity credit there too.",
+          "zh": "把設備費抵用券移到 W19，電費折抵也留在 W19。",
+          "whyZh": "W19 確可用停電抵用券；它沒有完成運轉，因此不能同時保留用於符合資格運轉的電費折抵。"
         },
         {
           "id": "C",
-          "text": "Challenge the voucher on that reference, while leaving the qualifying energy credit in place.",
-          "zh": "質疑該預約編號的停電使用券，保留符合資格的電費抵減。",
-          "whyZh": "紀錄有一趟合格且未停電的運轉，因此電費抵減有依據；停電使用券只適用於因停電未使用的預約。"
+          "text": "Apply the electricity credit to W18 and the equipment-fee voucher to W19.",
+          "zh": "把電費折抵列在 W18，設備費抵用券列在 W19。",
+          "whyZh": "離峰運轉的電費折抵是 W18，停電前未能使用的設備費抵用券是 W19。兩項可以出現在同一份帳單，但須各自對上預約。"
         },
         {
           "id": "D",
-          "text": "Challenge both on the grounds that a bill can never contain both kinds of adjustment.",
-          "zh": "質疑兩項，因為帳單絕不能同時出現這兩種調整。",
-          "whyZh": "同一張帳單可以有兩種調整，問題是這裡兩項使用了同一筆已完成且未停電的預約。"
+          "text": "Leave both under their existing reservations and apply the two amounts to the hourly equipment fee.",
+          "zh": "兩筆保留原來的預約位置，並一律抵減計時設備費。",
+          "whyZh": "電費折抵不得拿來抵設備費，且現在兩筆對應的預約已列反。"
         }
       ],
       "answer": "C",
-      "explanationZh": "紀錄有一趟合格且未停電的運轉，因此電費抵減有依據；停電使用券只適用於因停電未使用的預約。",
+      "explanationZh": "離峰運轉的電費折抵是 W18，停電前未能使用的設備費抵用券是 W19。兩項可以出現在同一份帳單，但須各自對上預約。",
       "evidence": [
         "The credit applies to electricity only, not to the hourly equipment charge.",
         "It can pay part of the hourly fee for equipment that was reserved but that lost power before it could be used.",
@@ -347,10 +347,10 @@
       "testId": "test-12",
       "number": 157,
       "part": 7,
-      "revision": 1,
+      "revision": 2,
       "groupId": "t12-r-p7-01-04-v20261201",
       "topic": "equipment-accounting",
-      "difficulty": "intermediate",
+      "difficulty": "advanced",
       "tags": [
         "single-passage",
         "equipment-accounting"
@@ -360,9 +360,9 @@
       "options": [
         {
           "id": "A",
-          "text": "Mei gets credit for the first run only because her account was substituted before it ended.",
-          "zh": "美只取得第一次的抵減，因為結束前已換成她的帳號。",
-          "whyZh": "第一趟跨入尖峰不合格，且啟動後換帳號也不能把抵減轉給她。"
+          "text": "Mei gets credit for the second run only because she operated the machine.",
+          "zh": "只有第二段可獲折抵，歸操作機器的梅。",
+          "whyZh": "第二段的時段確實符合，但折抵看開始時的預約帳號，不看操作人的安全紀錄。"
         },
         {
           "id": "B",
@@ -372,15 +372,15 @@
         },
         {
           "id": "C",
-          "text": "Kwame and Mei each get credit for one run because both worked on the machine.",
-          "zh": "夸梅與美各得到一次抵減，因為兩人都有操作機器。",
-          "whyZh": "操作與安全登入不決定抵減；第一次也不符合時段。"
+          "text": "Neither run gets a credit because together they span the weekday peak window.",
+          "zh": "兩段加起來跨過尖峰時段，所以兩段都不折抵。",
+          "whyZh": "兩次運轉分開判定；第一段跨進尖峰而不符合，但第二段本身完全離峰。"
         },
         {
           "id": "D",
           "text": "Kwame gets credit for both runs because he was the original booker.",
           "zh": "兩次都抵減給夸梅，因為他是原預約人。",
-          "whyZh": "原預約人只解決歸屬問題；跨入尖峰的第一次不能抵減。"
+          "whyZh": "啟動時的預約帳號只決定折抵歸屬，不會讓跨進尖峰的第一次運轉符合資格。"
         }
       ],
       "answer": "B",
@@ -388,7 +388,9 @@
       "evidence": [
         "A run that crosses into the window does not qualify, even if most of the run takes place before four.",
         "If several tenants share a machine, the credit goes to the tenant whose account appears on the booking when the machine starts.",
-        "The name on that safety record does not determine who gets the credit."
+        "The name on that safety record does not determine who gets the credit.",
+        "For this programme, the peak window begins at four in the afternoon and ends at seven.",
+        "Tenants can update a booking until a run begins, but later changes do not affect a completed run."
       ],
       "evidenceSpans": [
         {
@@ -405,13 +407,23 @@
           "startChar": 558,
           "endChar": 628,
           "exactQuote": "The name on that safety record does not determine who gets the credit."
+        },
+        {
+          "startChar": 182,
+          "endChar": 268,
+          "exactQuote": "For this programme, the peak window begins at four in the afternoon and ends at seven."
+        },
+        {
+          "startChar": 629,
+          "endChar": 726,
+          "exactQuote": "Tenants can update a booking until a run begins, but later changes do not affect a completed run."
         }
       ],
       "vocabulary": [
         {
-          "term": "at startup",
-          "zh": "啟動時",
-          "note": "指開始運轉的時間點，不是之後重填或簽核紀錄的時刻。"
+          "term": "when the machine starts",
+          "zh": "機器啟動時",
+          "note": "以開始的時點確認預約帳號，而非看結束時或操作人的簽到。"
         }
       ]
     },
