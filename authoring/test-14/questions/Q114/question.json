@@ -1,0 +1,60 @@
+{
+  "id": "t14-q114",
+  "testId": "test-14",
+  "number": 114,
+  "part": 5,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "An analyst claims a chart overcounts returns because the site logs a second return whenever a customer edits the reason. Editing the reason in a controlled test kept the return count unchanged, but the same order was counted twice after a page reload with no edit. Another test is needed to tell whether refreshing itself or something that ran right afterward caused the duplicate. The test ____ the reported overcount without confirming the analyst’s explanation.",
+  "promptZh": "一名分析師認為報表多算退貨，因為客戶只要編輯退貨理由，系統就會多記一筆。對照測試裡，編輯理由沒有改變筆數，但在未編輯的情況下重新整理頁面，同一筆訂單卻被記了兩次。還需再測，才能判斷是重新整理本身，還是隨後執行的某個程序造成重複計數。這項測試 ____ 退貨多算的通報，但未證實分析師的解釋。",
+  "answer": "C",
+  "options": [
+    {
+      "id": "A",
+      "text": "rules out",
+      "zh": "排除",
+      "whyZh": "第二次測試確實重現多算，不能排除問題本身。"
+    },
+    {
+      "id": "B",
+      "text": "accounts for",
+      "zh": "解釋……的成因",
+      "whyZh": "測試只提供一次重複計數的觀察，並未證明原先通報的多算都是什麼造成。"
+    },
+    {
+      "id": "C",
+      "text": "substantiates",
+      "zh": "為……提供佐證",
+      "whyZh": "觀察到同一訂單被計兩次，足以為多算提供實證，但不必同時證明通報的成因。"
+    },
+    {
+      "id": "D",
+      "text": "quantifies",
+      "zh": "量化",
+      "whyZh": "測試重現一次問題，沒有測量原報表的多算規模。"
+    }
+  ],
+  "evidence": "Editing the reason in a controlled test kept the return count unchanged, but the same order was counted twice after a page reload with no edit.",
+  "explanationZh": "必須分開看問題是否存在與原因是否成立。同一筆退貨在沒有編輯時仍重複計入，佐證多算確實會發生，卻不支持把原因歸於編輯理由。",
+  "revision": 4,
+  "vocabulary": [
+    {
+      "term": "substantiates",
+      "zh": "為某說法提供佐證",
+      "note": "著重證據支撐，而非說明現象的成因。"
+    },
+    {
+      "term": "controlled test",
+      "zh": "對照測試",
+      "note": "在可控制的條件下比較造成差異的因素。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "reference": "prompt",
+      "charStart": 121,
+      "charEnd": 264,
+      "quote": "Editing the reason in a controlled test kept the return count unchanged, but the same order was counted twice after a page reload with no edit."
+    }
+  ]
+}

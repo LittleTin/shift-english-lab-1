@@ -1,0 +1,62 @@
+{
+  "id": "t14-q087",
+  "testId": "test-14",
+  "groupId": "t14-g086",
+  "number": 87,
+  "part": 4,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "In the later exercise, a trainee has queued a badge for the right name and street but suspects the flat number is wrong. What should the trainee do?",
+  "promptZh": "後半段練習中，受訓者已把識別證送去排隊列印。姓名和街道都對，但他懷疑戶號有誤。接下來該怎麼做？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Open the preview and correct the flat number; the queued badge will then update.",
+      "zh": "打開預覽並改正戶號；列印佇列中的識別證便會更新。",
+      "whyZh": "預覽可查完整地址，但改資料不會更新已在列印佇列裡的識別證。"
+    },
+    {
+      "id": "B",
+      "text": "Cancel the queued job, check the full address in the preview, then print only after selecting the matching record.",
+      "zh": "取消佇列中的列印工作，在預覽核對完整地址，選到相符紀錄後再印。",
+      "whyZh": "先避免現有工作印出錯誤識別證，再以顯示完整地址的預覽來確認正確紀錄。"
+    },
+    {
+      "id": "C",
+      "text": "Cancel the job and pick the other result by comparing the names and streets on the list.",
+      "zh": "取消列印工作，只比較清單上的姓名和街道，挑另一筆結果。",
+      "whyZh": "先取消是對的，但兩筆可能同名，清單又省略戶號，因此仍沒有確認完整地址。"
+    },
+    {
+      "id": "D",
+      "text": "Print another badge from the preview first, then cancel the wrong job if the new one looks right.",
+      "zh": "先從預覽再印一張；若新的一張看來沒問題，再取消原本的錯誤工作。",
+      "whyZh": "預覽有助於查地址，但舊工作應先取消，否則它仍可能印出。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "先取消錯的列印工作，因為修正紀錄不會讓它自動更新。接著用預覽查看清單沒顯示的戶號，確認完整地址相符再列印。",
+  "evidence": "The list cuts off flat numbers. You can see the whole address by opening the preview.\nIn the exercise, Print sends the badge to a queue. Cancel the queued job before fixing the record; changing it won't update a badge that's already in the queue.",
+  "revision": 4,
+  "vocabulary": [
+    {
+      "term": "queued job",
+      "zh": "佇列中的列印工作",
+      "note": "已送交列印但仍在等待處理的工作，不能只靠修改原紀錄來更新。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 260,
+      "endChar": 345,
+      "exactQuote": "The list cuts off flat numbers. You can see the whole address by opening the preview."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 263,
+      "endChar": 423,
+      "exactQuote": "In the exercise, Print sends the badge to a queue. Cancel the queued job before fixing the record; changing it won't update a badge that's already in the queue."
+    }
+  ]
+}

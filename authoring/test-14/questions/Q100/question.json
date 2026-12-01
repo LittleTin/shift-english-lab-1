@@ -1,0 +1,79 @@
+{
+  "id": "t14-q100",
+  "testId": "test-14",
+  "groupId": "t14-g098",
+  "number": 100,
+  "part": 4,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "A traveller has an active S receipt for a suitcase. The suitcase still wears a tag with the village name from yesterday. A second bag has a village tag issued today and a crossed-out S receipt showing the very same tag number. What is the best conclusion?",
+  "promptZh": "旅客手中有一張仍有效的 S 收據，對應的行李箱還掛著昨天的村鎮標籤。另一袋有今天印的村鎮標籤，並附一張已劃掉且寫有同一標籤編號的 S 收據。哪個判斷最好？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Both bags should transfer because their tags name the same village, even if they were issued on different dates.",
+      "zh": "兩件標籤都寫同一村鎮，應都可轉運，日期不同也無妨。",
+      "whyZh": "昨天的標籤不能管今天；第一件仍有現行寄放紀錄。"
+    },
+    {
+      "id": "B",
+      "text": "Both bags should stay where they were left, since each can be linked to an S receipt.",
+      "zh": "兩件都應留在原寄放處，因為各自都有一張 S 收據。",
+      "whyZh": "第一件有效收據適用，但第二件收據已劃掉，同編號連到今天的新托運單。"
+    },
+    {
+      "id": "C",
+      "text": "Collect the first suitcase at the junction belt because its village tag is out of date, and retrieve the other bag at its storage counter.",
+      "zh": "第一件村鎮標籤過期，應到轉運站行李帶領取；另一件到寄放櫃檯領。",
+      "whyZh": "昨天的標籤確實無效，但這不代表第一件今天曾托運到轉運帶；第二件已轉為托運。"
+    },
+    {
+      "id": "D",
+      "text": "The first suitcase stays at the original counter; the second can transfer on today’s matching tag.",
+      "zh": "第一件箱子留在原寄放櫃檯；第二件可依今天相符的標籤轉運。",
+      "whyZh": "第一件的現行 S 收據有效，舊標籤不能取代它；第二件收據劃掉且編號對上新標籤，已正式轉成直掛。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "第一件的現行 S 收據有效，舊標籤不能取代它；第二件收據劃掉且編號對上新標籤，已正式轉成直掛。",
+  "evidence": "A tag left over from an earlier trip doesn’t count. The bag number and date beside the barcode, not just the village name, tell you which trip the tag covers. / If you later check that very item with us, we cross out the S receipt and write the new tag number beside it. Keep any uncrossed S receipt for a separate stored item.",
+  "revision": 2,
+  "vocabulary": [
+    {
+      "term": "cross out",
+      "zh": "劃掉",
+      "note": "此處指把寄放收據標為不再有效。"
+    }
+  ],
+  "separateExactSpans": [
+    {
+      "quote": "If the tag names your final village, baggage staff will transfer the bag while you change trains.",
+      "start": 91,
+      "endExclusive": 188
+    },
+    {
+      "quote": "the counter where you left it is holding it for you. You must go back there yourself.",
+      "start": 603,
+      "endExclusive": 688
+    },
+    {
+      "quote": "The receipt does not change the suitcase tag.",
+      "start": 764,
+      "endExclusive": 809
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 429,
+      "endChar": 587,
+      "exactQuote": "A tag left over from an earlier trip doesn’t count. The bag number and date beside the barcode, not just the village name, tell you which trip the tag covers."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 579,
+      "endChar": 745,
+      "exactQuote": "If you later check that very item with us, we cross out the S receipt and write the new tag number beside it. Keep any uncrossed S receipt for a separate stored item."
+    }
+  ]
+}

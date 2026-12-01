@@ -1,0 +1,74 @@
+{
+  "id": "t14-q047-p3r1-v2",
+  "testId": "test-14",
+  "groupId": "t14-g047",
+  "number": 47,
+  "part": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "Which test would best recreate the conditions that might interrupt the morning bread order?",
+  "promptZh": "哪種測試最能重現可能中斷明早麵包訂單的條件？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Run the loan mixer through two back-to-back batches of her usual dough.",
+      "zh": "用借來的攪拌機，連續攪兩批她平常用的麵團。",
+      "whyZh": "連續負載做對了，但借用機的麵包鉤本來就會打滑，不能驗證已修機器是否還會停機。"
+    },
+    {
+      "id": "B",
+      "text": "Run the repaired mixer with her dough, giving it time to cool after the first batch.",
+      "zh": "以她平常的麵團測已修攪拌機，首批後停下冷卻。",
+      "whyZh": "用對機器與麵團，但早上不會批間冷卻，且原故障出現在第二批。"
+    },
+    {
+      "id": "C",
+      "text": "Run the repaired mixer twice in a row with an empty bowl.",
+      "zh": "空缸連續啟動已修攪拌機兩次。",
+      "whyZh": "保留連續操作，卻未重現硬麵團帶來的負載。"
+    },
+    {
+      "id": "D",
+      "text": "Run the repaired mixer with her usual dough for two batches without a cooling break.",
+      "zh": "用她平常的麵團連續試兩批已修攪拌機，批間不冷卻。",
+      "whyZh": "以實際麵團重現負載，並保留連做兩批的狀態，才能檢查上次第二批才出現的停機。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "以實際麵團重現負載，並保留連做兩批的狀態，才能檢查上次第二批才出現的停機。",
+  "evidence": "That doesn’t tell me whether the new control will cut out again with a stiff dough. / Before the repair, your mixer finished the first batch and stopped halfway through the second. / Our usual bread dough is ready tonight. / We never let it cool between batches on an order that size.",
+  "revision": 3,
+  "vocabulary": [
+    {
+      "term": "cut out",
+      "zh": "突然停止運轉",
+      "note": "指攪拌機可能在負載下停止，不是指拔電源。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 48,
+      "endChar": 131,
+      "exactQuote": "That doesn’t tell me whether the new control will cut out again with a stiff dough."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 206,
+      "endChar": 300,
+      "exactQuote": "Before the repair, your mixer finished the first batch and stopped halfway through the second."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 79,
+      "endChar": 118,
+      "exactQuote": "Our usual bread dough is ready tonight."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 215,
+      "endChar": 274,
+      "exactQuote": "We never let it cool between batches on an order that size."
+    }
+  ]
+}

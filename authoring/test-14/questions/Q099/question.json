@@ -1,0 +1,80 @@
+{
+  "id": "t14-q099",
+  "testId": "test-14",
+  "groupId": "t14-g098",
+  "number": 99,
+  "part": 4,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "The board shows the village name. An announcement says, “This service terminates here today. Rail tickets are valid on the road connection.” A traveller using a wheeled walker can board a bus with a ramp but cannot take steps. Which path should the traveller use?",
+  "promptZh": "看板顯示村鎮名。廣播說：「本班車今天到本站為止，原車票仍可搭乘公路接駁。」用輪式助行器的旅客能由斜坡上巴士，卻不能走樓梯。應怎麼走？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Go past the lift to reach the courtyard door on the level, then use the bus ramp to board.",
+      "zh": "經過電梯沿平路前往庭院門，再用巴士斜坡上車。",
+      "whyZh": "村鎮名不保證列車開全程。接駁在庭院門，要分開處理到門的高低差和巴士登乘。"
+    },
+    {
+      "id": "B",
+      "text": "Go to the other platform to wait for a through train because the village appears on the destination board.",
+      "zh": "因為目的地看板有村鎮名，去另一月台等直達列車。",
+      "whyZh": "另一月台平時適用於全程列車，但這次看板仍可能用表定目的地，廣播已說要接巴士。"
+    },
+    {
+      "id": "C",
+      "text": "Take the steps directly to the courtyard door and wait for the bus driver to put the ramp there.",
+      "zh": "直接走階梯到庭院門，等巴士司機把斜坡放到那裡。",
+      "whyZh": "庭院門站點和巴士斜坡都是真的，但登車斜坡不能替代旅客到門前要走的樓梯。"
+    },
+    {
+      "id": "D",
+      "text": "Go past the lift but continue to the railway platform, since the bus ramp is only available after reaching the village.",
+      "zh": "經過電梯，繼續去鐵路月台，因為巴士斜坡要到了村鎮才有。",
+      "whyZh": "選無階路徑的概念沒問題，但需要去的是庭院門；司機這裡就有摺疊斜坡。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "村鎮名不保證列車開全程。接駁在庭院門，要分開處理到門的高低差和巴士登乘。",
+  "evidence": "A short-working train can carry the village name on the board even when part of the journey continues by bus. / For today’s replacement bus, wait at the courtyard door beside the green clock. / Drivers have a folded ramp, but the steps at the courtyard door itself have no ramp; the passage past the lift reaches the same door on the level.",
+  "revision": 4,
+  "vocabulary": [
+    {
+      "term": "replacement bus",
+      "zh": "替代巴士",
+      "note": "列車不開完全程時接續行程的車。"
+    }
+  ],
+  "separateExactSpans": [
+    {
+      "quote": "If the tag names your final village, baggage staff will transfer the bag while you change trains.",
+      "start": 91,
+      "endExclusive": 188
+    },
+    {
+      "quote": "Keep anything you'll need before collection in your carry-on bag; even a through-tagged bag isn't accessible during the connection.",
+      "start": 388,
+      "endExclusive": 519
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 319,
+      "endChar": 428,
+      "exactQuote": "A short-working train can carry the village name on the board even when part of the journey continues by bus."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 287,
+      "endChar": 366,
+      "exactQuote": "For today’s replacement bus, wait at the courtyard door beside the green clock."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 432,
+      "endChar": 578,
+      "exactQuote": "Drivers have a folded ramp, but the steps at the courtyard door itself have no ramp; the passage past the lift reaches the same door on the level."
+    }
+  ]
+}

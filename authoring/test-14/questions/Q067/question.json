@@ -1,0 +1,68 @@
+{
+  "id": "t14-q067-p3r2-v2",
+  "testId": "test-14",
+  "groupId": "t14-g065",
+  "number": 67,
+  "part": 3,
+  "topic": "manufacturing",
+  "difficulty": "intermediate",
+  "prompt": "What problem would be hidden if a supervisor stopped checking as soon as a tray was clean?",
+  "promptZh": "主管如果看到托盤清乾淨就停止檢查，會漏掉什麼問題？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The glue will show up only after the labels face down.",
+      "zh": "黏膠只有在標籤朝下時才會出現。",
+      "whyZh": "標籤方向只為了識別測試方法，和殘膠無關。"
+    },
+    {
+      "id": "B",
+      "text": "The operator won’t be able to identify which edge had been loose earlier.",
+      "zh": "操作員無法辨認先前哪一邊是鬆的。",
+      "whyZh": "找鬆邊是剝膜前的步驟；不是清潔檢查可能掩蓋的成品問題。"
+    },
+    {
+      "id": "C",
+      "text": "Even firm ridges may keep parts from moving on the straight table.",
+      "zh": "即使凸肋穩固，也可能讓零件在直線台上不動。",
+      "whyZh": "零件在直線台上不動，並不是要找的故障。"
+    },
+    {
+      "id": "D",
+      "text": "The clean tray may still fail to hold the parts apart once the belt turns.",
+      "zh": "托盤即使乾淨，輸送帶轉彎後仍可能無法維持零件間距。",
+      "whyZh": "整盤加熱能清掉膠，但有可能使凸肋變軟；轉彎時零件才會滑。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "整盤加熱能清掉膠，但有可能使凸肋變軟；轉彎時零件才會滑。",
+  "evidence": "The glue came off cleanly at first, but the pill-shaped parts began to slide after the trays went through the bend on the return belt. / Heating the whole tray softens the little ridges that keep parts apart. / Our straight inspection table never shows the sliding.",
+  "revision": 2,
+  "vocabulary": [
+    {
+      "term": "ridge",
+      "zh": "凸肋",
+      "note": "在托盤上隔開零件的凸起。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 87,
+      "endChar": 221,
+      "exactQuote": "The glue came off cleanly at first, but the pill-shaped parts began to slide after the trays went through the bend on the return belt."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 71,
+      "exactQuote": "Heating the whole tray softens the little ridges that keep parts apart."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 79,
+      "endChar": 133,
+      "exactQuote": "Our straight inspection table never shows the sliding."
+    }
+  ]
+}
