@@ -1,0 +1,73 @@
+{
+  "id": "t12-q158-v20261201",
+  "testId": "test-12",
+  "number": 158,
+  "part": 7,
+  "revision": 1,
+  "groupId": "t12-r-p7-01-04-v20261201",
+  "topic": "equipment-accounting",
+  "difficulty": "intermediate",
+  "tags": [
+    "single-passage",
+    "equipment-accounting"
+  ],
+  "prompt": "A Friday run finished before four. Its credit is missing, and the person who operated the machine was not the tenant who booked it. What should the billing desk use to resolve the case?",
+  "promptZh": "週五有一次運轉在下午四點前完成，卻未列抵減；操作人也不是預約的租戶。帳務櫃檯應根據哪些資訊處理？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Use the operator’s safety log and give credit to whoever signed it.",
+      "zh": "用操作員的安全紀錄，把抵減給簽名者。",
+      "whyZh": "操作員的身分不決定抵減；仍要確認運轉與預約。"
+    },
+    {
+      "id": "B",
+      "text": "Match the unlabelled meter photo to the tenant’s next hourly equipment fee.",
+      "zh": "把未標記電表照片對到租戶下一期的設備費。",
+      "whyZh": "照片不能配對預約；抵減也不針對設備費。"
+    },
+    {
+      "id": "C",
+      "text": "Ask the operator to change the booking now and use the updated account name only.",
+      "zh": "請操作員現在修改預約，只用更新後的帳戶名稱。",
+      "whyZh": "不得用事後修改的帳號取代啟動時紀錄；還要核對運轉時段。"
+    },
+    {
+      "id": "D",
+      "text": "Match the booking reference and logged run times, then use the account on the booking at startup.",
+      "zh": "比對預約編號及紀錄中的運轉時間，再依啟動時登記的預約帳號處理。",
+      "whyZh": "預約編號和機器紀錄用來比對運轉、檢查時段，帳號取啟動當下，而非操作員登入。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "預約編號和機器紀錄用來比對運轉、檢查時段，帳號取啟動當下，而非操作員登入。",
+  "evidence": [
+    "If several tenants share a machine, the credit goes to the tenant whose account appears on the booking when the machine starts.",
+    "The name on that safety record does not determine who gets the credit.",
+    "If you think a run has been omitted, send the billing desk the booking reference and the start and stop times from the machine log."
+  ],
+  "evidenceSpans": [
+    {
+      "startChar": 372,
+      "endChar": 499,
+      "exactQuote": "If several tenants share a machine, the credit goes to the tenant whose account appears on the booking when the machine starts."
+    },
+    {
+      "startChar": 558,
+      "endChar": 628,
+      "exactQuote": "The name on that safety record does not determine who gets the credit."
+    },
+    {
+      "startChar": 856,
+      "endChar": 987,
+      "exactQuote": "If you think a run has been omitted, send the billing desk the booking reference and the start and stop times from the machine log."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "booking reference",
+      "zh": "預約編號",
+      "note": "可用來對上該筆預約的識別碼，不是操作人的安全帳號。"
+    }
+  ]
+}

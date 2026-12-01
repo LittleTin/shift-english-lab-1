@@ -1,0 +1,76 @@
+{
+  "number": 63,
+  "id": "t12-q063-v20261201",
+  "testId": "test-12",
+  "part": 3,
+  "revision": 1,
+  "groupId": "t12-ed2-g062",
+  "prompt": "The editor has one chart with the missed handover counted and another with it left out. A separate audit copy can keep both the text and the count. What should go to the client, and what should stay with the team?",
+  "promptZh": "編輯手上的一張圖表把那次未能完成的交接算入，另一張沒有算入。另有一份可同時保留原文和計數的內部稽核稿。哪些該給客戶，哪些該留給團隊？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Send the graph that includes the incident without the quotation, and keep the original response and count in the team’s audit copy.",
+      "zh": "把有計入事件、沒有引文的圖表交給客戶，並在團隊的稽核稿中保留原始回覆和計數。",
+      "whyZh": "內部回覆不得直接對外引用，但那次事件應保留在客戶圖表總數；原始回覆與計數可留作內部稽核。"
+    },
+    {
+      "id": "B",
+      "text": "Send the graph that leaves the incident out without the quotation, and retain the incident only in the team records.",
+      "zh": "把沒計入事件、也沒有引文的圖表交給客戶，該事件只留在團隊紀錄。",
+      "whyZh": "不能公開引文，但不應因此刪除客戶圖表中的計數。"
+    },
+    {
+      "id": "C",
+      "text": "Send the graph with the incident included and attach the internal quotation for context.",
+      "zh": "把有計入事件的圖表和內部引文都交給客戶，補足背景。",
+      "whyZh": "外部總數正確，但直接附內部引文違反權限。"
+    },
+    {
+      "id": "D",
+      "text": "Send only the quotation to the client and keep both graphs with the team.",
+      "zh": "只把引文交給客戶，兩張圖表都留給團隊。",
+      "whyZh": "正好反過來：客戶要看計數，不能看這則內部原話。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "內部回覆不得直接對外引用，但那次事件應保留在客戶圖表總數；原始回覆與計數可留作內部稽核。",
+  "evidence": [
+    "The survey summary goes to the client on Friday. We can include counts from all replies, but a reply marked internal must not appear as a direct quote. In the review folder, our team can still see it.",
+    "There’s a second delivery quote from an internal reply. It’s the only reply that describes a missed handover. I’ll make sure the quote and the count are edited separately.",
+    "The client gets the graph with that missed handover included in the total. Leave out the quotation. Keep the original response in the team folder so we can answer questions about the calculation."
+  ],
+  "evidenceTurnOrdinals": [
+    1,
+    4,
+    5
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 200,
+      "exactQuote": "The survey summary goes to the client on Friday. We can include counts from all replies, but a reply marked internal must not appear as a direct quote. In the review folder, our team can still see it."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 0,
+      "endChar": 171,
+      "exactQuote": "There’s a second delivery quote from an internal reply. It’s the only reply that describes a missed handover. I’ll make sure the quote and the count are edited separately."
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 0,
+      "endChar": 195,
+      "exactQuote": "The client gets the graph with that missed handover included in the total. Leave out the quotation. Keep the original response in the team folder so we can answer questions about the calculation."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "include in the total",
+      "zh": "算入總數",
+      "note": "把該事件列入統計，不表示必須公開個別回覆。"
+    }
+  ],
+  "difficulty": "intermediate"
+}

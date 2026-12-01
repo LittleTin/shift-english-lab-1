@@ -1,0 +1,104 @@
+{
+  "number": 61,
+  "id": "t12-q061-v20261201",
+  "testId": "test-12",
+  "part": 3,
+  "revision": 2,
+  "groupId": "t12-ed2-g059",
+  "prompt": "Look at the graphic. The sheet shows the order when the labels are printed, after the signing appointment was due to take place. What should dispatch put on the list for Barton School?",
+  "promptZh": "請看圖表。表中是原訂簽核時間已過、列印調撥標籤時的訂單狀態。出貨部門應在清單上如何記錄巴頓學校的訂單？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Keep the three o’clock East pickup on the list and mark the order as ready to transfer.",
+      "zh": "保留下午三點在東區的取件預約，並註記訂單已可調撥。",
+      "whyZh": "圖表顯示校樣尚未簽核、仍待放行調撥，不能把這筆訂單標成已可調撥。"
+    },
+    {
+      "id": "B",
+      "text": "Keep the three o’clock pickup at South and flag the order as not yet ready to transfer.",
+      "zh": "保留下午三點在南區的取件預約，並註記訂單尚未備妥調撥。",
+      "whyZh": "標成暫不能調撥是對的，但對話說中午後的成品取件改在東區，不是南區；圖表則顯示取件預約未變。"
+    },
+    {
+      "id": "C",
+      "text": "Leave the order off the list until the signed proof and posters arrive at East.",
+      "zh": "等簽好的校樣與海報一併送達東區，再列入清單。",
+      "whyZh": "未備好也要註記，且校樣留在南區，不能要求一併送到東區。"
+    },
+    {
+      "id": "D",
+      "text": "Keep the three o’clock East pickup on the list and flag the order as not yet ready to transfer.",
+      "zh": "保留下午三點在東區的取件預約，並註記訂單尚未備妥調撥。",
+      "whyZh": "圖表顯示簽核尚未完成、調撥尚待放行，且取件預約未變；對話說下午三點取件應在東區，也要求標示還不能調撥的訂單。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "圖表顯示簽核尚未完成、調撥尚待放行，且取件預約未變；對話說下午三點取件應在東區，也要求標示還不能調撥的訂單。",
+  "evidence": [
+    "The windows at our South counter are being replaced. New poster orders can still go there, but anyone collecting a finished order after noon has to use East. Before noon, pickups stay at South.",
+    "I can move the finished tubes to East, but not the flat proof sheets. Those have to stay in the viewing rack at South until a customer signs one. Should I change every collection message now?",
+    "At eleven, someone from Barton School will come in to sign its proof. If you need the folder, look under B, A, R, T, O, N. The school office has booked a three o’clock pickup. The bakery has already signed off on its carton, but its courier has moved pickup from two in the afternoon to ten thirty in the morning.",
+    "Let’s update the list before dispatch prints its labels. Please put a note on any afternoon order that can’t be sent over yet. East shouldn’t have to guess whether a missing tube is late or not ready."
+  ],
+  "evidenceTurnOrdinals": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 193,
+      "exactQuote": "The windows at our South counter are being replaced. New poster orders can still go there, but anyone collecting a finished order after noon has to use East. Before noon, pickups stay at South."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 191,
+      "exactQuote": "I can move the finished tubes to East, but not the flat proof sheets. Those have to stay in the viewing rack at South until a customer signs one. Should I change every collection message now?"
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 0,
+      "endChar": 313,
+      "exactQuote": "At eleven, someone from Barton School will come in to sign its proof. If you need the folder, look under B, A, R, T, O, N. The school office has booked a three o’clock pickup. The bakery has already signed off on its carton, but its courier has moved pickup from two in the afternoon to ten thirty in the morning."
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 0,
+      "endChar": 200,
+      "exactQuote": "Let’s update the list before dispatch prints its labels. Please put a note on any afternoon order that can’t be sent over yet. East shouldn’t have to guess whether a missing tube is late or not ready."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "not ready",
+      "zh": "尚未備妥",
+      "note": "不是已調撥但遲到，而是該筆訂單暫未達可調撥的狀態。"
+    }
+  ],
+  "difficulty": "advanced",
+  "graphicRequired": true,
+  "graphicOwner": "t12-q061-v20261201",
+  "graphicEvidence": {
+    "title": "Dispatch status at label printing",
+    "header": [
+      "Order",
+      "Proof",
+      "Production / transfer",
+      "Pickup"
+    ],
+    "rows": [
+      [
+        "Barton School",
+        "Not signed",
+        "On schedule\nRelease pending",
+        "No change"
+      ]
+    ],
+    "source": "Independent edition. Re-depicts stated hypothetical facts without claiming an archived image."
+  }
+}

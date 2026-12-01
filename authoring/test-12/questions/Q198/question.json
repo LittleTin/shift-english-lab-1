@@ -1,0 +1,105 @@
+{
+  "id": "t12-q198-v20261201",
+  "testId": "test-12",
+  "number": 198,
+  "part": 7,
+  "revision": 3,
+  "topic": "orchard-water",
+  "groupId": "t12-r-p7-03-04-v20261201",
+  "difficulty": "advanced",
+  "tags": [
+    "triple-passage",
+    "orchard-water"
+  ],
+  "prompt": "Mina has delivered to pear at 11:40 when the bridge closes until 12:30. What should the inspector be told?",
+  "promptZh": "Mina 十一點四十送達梨樹床後，木橋封閉到十二點半。應如何回報檢查員？",
+  "answer": "C",
+  "options": [
+    {
+      "id": "A",
+      "text": "Both priority beds will be dry at noon, with the earliest delivery at 12:20.",
+      "zh": "兩個優先樹床中午都還沒澆水，最早十二點二十送達。",
+      "whyZh": "十二點二十算對，但梨樹床已於十一點四十送達。"
+    },
+    {
+      "id": "B",
+      "text": "Cherry is dry, but a trip started on the lane at 12:10 counts as a 12:10 delivery.",
+      "zh": "櫻桃樹床仍乾；十二點十分由道路出發，算十二點十分送達。",
+      "whyZh": "第一個未完成樹床判對，但配送以完成計，繞行需十分鐘。"
+    },
+    {
+      "id": "C",
+      "text": "Cherry is the only priority bed that will miss noon; the earliest delivery is 12:20 by the lane.",
+      "zh": "只有櫻桃樹床錯過中午時限；最早可在十二點二十分走道路送達。",
+      "whyZh": "梨樹已澆，李樹不是優先；道路十二點十分開放，加十分鐘為十二點二十分。"
+    },
+    {
+      "id": "D",
+      "text": "Cherry can still meet noon if Eli sets out from the shed at 11:55 with the shallow cart.",
+      "zh": "Eli 十一點五十五由工具棚推淺車出發，櫻桃樹仍可在中午前收到。",
+      "whyZh": "木橋已封閉；就算未封，十一點五十五出發也需十五分鐘。"
+    }
+  ],
+  "explanationZh": "梨樹已澆，李樹不是優先；道路十二點十分開放，加十分鐘為十二點二十分。",
+  "evidence": [
+    "Tree beds receive a full 30-litre tank each; sharing a tank between beds is not allowed. A priority bed must be watered before noon on its inspection day. Only the greenhouse seedlings may use the separate rain barrel, so do not count that barrel toward any tree-bed total.",
+    "A shallow cart can carry one tank across the wooden bridge. The large cart carries two but must take the service lane. If the lane is closed, deliveries on the far side must use the shallow cart. Each return trip on the bridge takes fifteen minutes. Count a delivery as complete at the end of the trip, not at departure.",
+    "At 11:20, three full tanks are ready at the shed. The shed, the plum bed and the greenhouse are on the near side of the bridge. The pear and cherry beds are on the far side. The pear and cherry beds are both priorities today; the plum bed can wait until afternoon.",
+    "The lane repair will now run until 12:10. Mina can make bridge trips from 11:25. She must hand the cart to Eli at 11:55; Eli is not available before then. Do not send volunteers onto the lane while the repair is under way.",
+    "If a tank leaks, put it aside. There is no way to refill tanks before 12:30. Before watering a non-priority bed, reserve enough full tanks for the priority beds that have not been watered. If the bridge closes too, report any dry priority bed to the inspector and give the earliest possible delivery time. Going around by the lane takes ten minutes once it opens."
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 35,
+      "endChar": 308,
+      "documentStartChar": 0,
+      "documentEndChar": 273,
+      "exactQuote": "Tree beds receive a full 30-litre tank each; sharing a tank between beds is not allowed. A priority bed must be watered before noon on its inspection day. Only the greenhouse seedlings may use the separate rain barrel, so do not count that barrel toward any tree-bed total."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 310,
+      "endChar": 630,
+      "documentStartChar": 275,
+      "documentEndChar": 595,
+      "exactQuote": "A shallow cart can carry one tank across the wooden bridge. The large cart carries two but must take the service lane. If the lane is closed, deliveries on the far side must use the shallow cart. Each return trip on the bridge takes fifteen minutes. Count a delivery as complete at the end of the trip, not at departure."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 1143,
+      "endChar": 1407,
+      "documentStartChar": 0,
+      "documentEndChar": 264,
+      "exactQuote": "At 11:20, three full tanks are ready at the shed. The shed, the plum bed and the greenhouse are on the near side of the bridge. The pear and cherry beds are on the far side. The pear and cherry beds are both priorities today; the plum bed can wait until afternoon."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 2064,
+      "endChar": 2286,
+      "documentStartChar": 0,
+      "documentEndChar": 222,
+      "exactQuote": "The lane repair will now run until 12:10. Mina can make bridge trips from 11:25. She must hand the cart to Eli at 11:55; Eli is not available before then. Do not send volunteers onto the lane while the repair is under way."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 2288,
+      "endChar": 2651,
+      "documentStartChar": 224,
+      "documentEndChar": 587,
+      "exactQuote": "If a tank leaks, put it aside. There is no way to refill tanks before 12:30. Before watering a non-priority bed, reserve enough full tanks for the priority beds that have not been watered. If the bridge closes too, report any dry priority bed to the inspector and give the earliest possible delivery time. Going around by the lane takes ten minutes once it opens."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "miss the deadline",
+      "zh": "錯過期限",
+      "note": "此處不是從出發時間判斷。"
+    }
+  ]
+}

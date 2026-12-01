@@ -1,0 +1,79 @@
+{
+  "id": "t12-q131-v20261201",
+  "testId": "test-12",
+  "number": 131,
+  "part": 6,
+  "revision": 2,
+  "topic": "daily",
+  "difficulty": "intermediate",
+  "tags": [
+    "text-completion",
+    "daily",
+    "merge-without-double-counting"
+  ],
+  "prompt": "Choose the best word or sentence for blank [131].",
+  "promptZh": "請選出最適合填入第 131 題空格的字詞或句子。",
+  "options": [
+    {
+      "id": "A",
+      "text": "keep the marker at point 7 and add a second marker at point 9",
+      "zh": "保留第 7 點標記，並在第 9 點加一個標記",
+      "whyZh": "第 7 點是長椅而非兔子所在的標樁；第 9 點已有相同兔群，不需再加一次。"
+    },
+    {
+      "id": "B",
+      "text": "remove the marker at point 7 and add a second entry to the count at point 9",
+      "zh": "移除第 7 點標記，並在第 9 點再增加一筆計數",
+      "whyZh": "移除錯誤的第 7 點是對的，但同一群在同一天同一點看見兩次僅算一次。"
+    },
+    {
+      "id": "C",
+      "text": "remove the marker at point 7 and leave the count at point 9 unchanged",
+      "zh": "移除第 7 點標記，第 9 點的計數維持不變",
+      "whyZh": "金坐在標號 7 的長椅，不代表兔子在第 7 點；第 9 點已有另一人當天對同一群的紀錄，故不加計。"
+    },
+    {
+      "id": "D",
+      "text": "leave the marker at point 7 but attach both sketches to the record at point 9",
+      "zh": "保留第 7 點標記，但將兩份草圖附在第 9 點的紀錄",
+      "whyZh": "可以把金的草圖歸入第 9 點，但不可保留沒有兔群位置證據的第 7 點標記；文章也只明說金有草圖。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "金坐在標號 7 的長椅，不代表兔子在第 7 點；第 9 點已有另一人當天對同一群的紀錄，故不加計。",
+  "groupId": "t12-r-p6-01-v20261201",
+  "evidence": "A group seen twice at the same point on the same day counts once / use the numbered stake the animals were nearest / When she submitted the report she selected point 7, and nobody else reported rabbits there. / A second volunteer’s Sunday report already shows the same three rabbits at stake 9.",
+  "evidenceSpans": [
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 181,
+      "endChar": 245,
+      "exactQuote": "A group seen twice at the same point on the same day counts once"
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 314,
+      "endChar": 361,
+      "exactQuote": "use the numbered stake the animals were nearest"
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 524,
+      "endChar": 615,
+      "exactQuote": "When she submitted the report she selected point 7, and nobody else reported rabbits there."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 616,
+      "endChar": 699,
+      "exactQuote": "A second volunteer’s Sunday report already shows the same three rabbits at stake 9."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "plotted sighting",
+      "zh": "標在地圖上的目擊紀錄",
+      "note": "依動物類別和位置標在地圖上；同群動物於同日同點只記一次。"
+    }
+  ]
+}

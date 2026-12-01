@@ -1,0 +1,85 @@
+{
+  "id": "t12-q166-v20261201",
+  "testId": "test-12",
+  "number": 166,
+  "part": 7,
+  "revision": 2,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "manufacturing"
+  ],
+  "prompt": "Which plan supplies the noon teaching request without bending the clear-tray rules?",
+  "promptZh": "哪個方案能在正午前滿足教學需求，又不破例使用透明罩托盤？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Use L and N now because N has been cleaned, and reserve the inspection time for M later.",
+      "zh": "現在用 L 及已擦乾淨的 N，再保留查驗時段晚點看 M。",
+      "whyZh": "L 合格，N 擦乾淨也仍有碰過指紋粉的紀錄，不能代替 M。"
+    },
+    {
+      "id": "B",
+      "text": "Use L, have Iris inspect M as soon as it returns, and add M after the slip is ready.",
+      "zh": "用 L，M 歸還後立即請艾莉絲查驗，查驗單完成後再加 M。",
+      "whyZh": "M 未碰指紋粉，但要到 11:45 才回來；唯一的短查驗空檔正好能完成必需步驟，才能與 L 一起供應。"
+    },
+    {
+      "id": "C",
+      "text": "Use L and set M in the clear tray as soon as it returns; have Iris finish its inspection slip after the lesson.",
+      "zh": "用 L，M 一歸還就放入透明盤；教學結束後再請艾莉絲補查驗單。",
+      "whyZh": "挑對兩個罩子，但歸還品須先有查驗單再回盤，不能之後補辦。"
+    },
+    {
+      "id": "D",
+      "text": "Use L, inspect the wiped N at 11:45, and put it in the clear tray with the inspection slip.",
+      "zh": "用 L，11:45 查驗擦乾淨的 N，有單後把它放進透明盤。",
+      "whyZh": "先查驗再放回對歸還品是正確方向；但查驗單不能讓沾過粉的 N 變得合規。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "M 未碰指紋粉，但要到 11:45 才回來；唯一的短查驗空檔正好能完成必需步驟，才能與 L 一起供應。",
+  "groupId": "t12-r-p7-01-07-v20261201",
+  "evidence": "Covers that have touched the fingerprint powder cannot go in the clear-cover tray, even after they are wiped / L was in the clear tray all morning / M has never touched powder but was loaned for a reading test and will be back at 11:45 / The loan desk requires an inspection slip before a returned cover can rejoin the clear tray. / Iris can complete one inspection between 11:45 and noon",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 265,
+      "endChar": 373,
+      "exactQuote": "Covers that have touched the fingerprint powder cannot go in the clear-cover tray, even after they are wiped"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 776,
+      "endChar": 811,
+      "exactQuote": "L was in the clear tray all morning"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 813,
+      "endChar": 899,
+      "exactQuote": "M has never touched powder but was loaned for a reading test and will be back at 11:45"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 954,
+      "endChar": 1046,
+      "exactQuote": "The loan desk requires an inspection slip before a returned cover can rejoin the clear tray."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1047,
+      "endChar": 1102,
+      "exactQuote": "Iris can complete one inspection between 11:45 and noon"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "inspection slip",
+      "zh": "查驗單",
+      "note": "借出的罩子還回來後，要先完成查驗，再憑單放回讀數展示托盤。"
+    }
+  ]
+}

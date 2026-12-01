@@ -1,0 +1,65 @@
+{
+  "number": 13,
+  "id": "t12-q013-v20261201",
+  "groupId": "t12-ed2-g013",
+  "source": {
+    "name": "shift-test12-p2-q011-013-shared-r2",
+    "rawSha256": "8a4e8649d59d3465e0e6f59f636a3e6d7dbf4e1a5ab0bde945b9514c2c69a7e6",
+    "blockOrdinal": 3,
+    "decisionZh": "只取 R3 提問與 B，明確保留口頭介紹但移除姓名；A/C 不改。",
+    "overlay": {
+      "name": "shift-test12-p2-q013-changed-spans-r3",
+      "rawSha256": "04667925b8bb9ac5e99c0ea0f6a486161b273ac9e906e4d1887b257908f45978",
+      "scope": [
+        "spokenPrompt",
+        "B"
+      ],
+      "previousSpokenPrompt": "They need the introductions as well as the songs from the choir recording. But we promised the children we'd keep their names private.",
+      "previousB": "Mute the names in the introductions and send the rest of the recording."
+    }
+  },
+  "spokenPrompt": "They asked us for both the songs and the spoken introductions from the choir recording. But we promised the children we'd keep their names private.",
+  "spokenPromptZh": "對方要求合唱團錄音裡的歌曲和口頭介紹都要給，但我們答應孩子們會替他們保密姓名。",
+  "voices": {
+    "prompt": "en-US-JennyNeural",
+    "options": "en-US-DavisNeural"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Send the songs on their own and leave out every introduction.",
+      "zh": "只寄歌曲，把所有介紹拿掉。",
+      "whyZh": "雖能保護姓名，卻把對方需要的介紹也刪掉。"
+    },
+    {
+      "id": "B",
+      "text": "Remove only the names from the introductions and send the rest of the recording.",
+      "zh": "只把介紹裡的姓名移除，再寄出錄音的其餘內容。",
+      "whyZh": "保留歌曲和介紹的其餘內容，且不向收件方透露孩子姓名，兩項要求都符合。"
+    },
+    {
+      "id": "C",
+      "text": "Send everything and ask them not to print the names.",
+      "zh": "全部寄出，再請他們不要印出名字。",
+      "whyZh": "只要求別印出不夠，收件方仍會從錄音聽到姓名。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "保留歌曲和介紹的其餘內容，且不向收件方透露孩子姓名，兩項要求都符合。",
+  "vocabulary": [
+    {
+      "term": "spoken introductions",
+      "zh": "口頭介紹",
+      "note": "指錄音中說出的介紹內容，不是列印的簡介。"
+    }
+  ],
+  "difficulty": "advanced",
+  "testId": "test-12",
+  "part": 2,
+  "revision": 1,
+  "prompt": "Listen and choose the best response.",
+  "promptZh": "請聽題目，選出最適合的回應。",
+  "evidence": [
+    "They asked us for both the songs and the spoken introductions from the choir recording. But we promised the children we'd keep their names private."
+  ]
+}

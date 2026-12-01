@@ -1,0 +1,69 @@
+{
+  "number": 16,
+  "id": "t12-q016-v20261201",
+  "groupId": "t12-ed2-g016",
+  "source": {
+    "name": "shift-test12-p2-q014-016-shared-r2",
+    "rawSha256": "550d0a93013aa673c7760ed34cb7d7bf3aaf1100fab0d83f569b246110923976",
+    "blockOrdinal": 3,
+    "decisionZh": "採適用的同聲線 R3 完整單題；實際採納欄位下列有註明。",
+    "overlay": {
+      "name": "shift-test12-p2-q016-scoped-r3",
+      "rawSha256": "05db87c52e4a8fbb43ebc11ae7e47a91070d1a62d06b9e9c85faf68548a9cd98",
+      "scope": "spokenPrompt",
+      "previousSpokenPrompt": "The quote says sixty dollars per display stand. Does that include setting them up?"
+    },
+    "newEditionAdaptation": {
+      "scope": [
+        "A"
+      ],
+      "originalR3Prompt": "The quote lists each display stand at sixty dollars. Does that price cover setting them up, too?",
+      "originalR3A": "Yes, the installers can work inside the shop.",
+      "reasonZh": "刪 A 的 Yes，避免字面上也直接肯定報價含安裝；其餘不改。"
+    }
+  },
+  "spokenPrompt": "The quote lists each display stand at sixty dollars. Does that price cover setting them up, too?",
+  "spokenPromptZh": "報價單列出每個展示架 60 美元。這個價格也包含安裝嗎？",
+  "voices": {
+    "prompt": "en-US-GuyNeural",
+    "options": "en-US-AriaNeural"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "The installers can work inside the shop.",
+      "zh": "安裝人員可以在店內施工。",
+      "whyZh": "能在店內施工不表示組裝費已包含在展示架的單價。"
+    },
+    {
+      "id": "B",
+      "text": "We haven't decided how many stands to order.",
+      "zh": "我們還沒決定要訂幾個架子。",
+      "whyZh": "訂購數量未定，仍不能回答每個架子的報價是否含工資。"
+    },
+    {
+      "id": "C",
+      "text": "That line is just for the stands. Labor is on the next line.",
+      "zh": "那一列只列展示架的價格。安裝工資在下一列。",
+      "whyZh": "架子的單價與安裝工資分列，表示前者不包含安裝。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "架子的單價與安裝工資分列，表示前者不包含安裝。",
+  "difficulty": "intermediate",
+  "vocabulary": [
+    {
+      "term": "cover",
+      "zh": "涵蓋、包含",
+      "note": "此處詢問標出的價格是否包含某項服務。"
+    }
+  ],
+  "testId": "test-12",
+  "part": 2,
+  "revision": 1,
+  "prompt": "Listen and choose the best response.",
+  "promptZh": "請聽題目，選出最適合的回應。",
+  "evidence": [
+    "The quote lists each display stand at sixty dollars. Does that price cover setting them up, too?"
+  ]
+}

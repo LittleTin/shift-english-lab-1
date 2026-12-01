@@ -1,0 +1,85 @@
+{
+  "id": "t12-q189-v20261201",
+  "testId": "test-12",
+  "number": 189,
+  "part": 7,
+  "revision": 1,
+  "groupId": "t12-r-p7-02-01-v20261201",
+  "topic": "hospitality-room-readiness",
+  "difficulty": "advanced",
+  "tags": [
+    "double-passage",
+    "hospitality-room-readiness"
+  ],
+  "prompt": "A supervisor repeats Room 27’s check in the required mode, and the room passes. No furniture or layout changes are planned. Which update is now warranted?",
+  "promptZh": "主管以規定模式重測 27 號房，結果通過。家具與配置不做其他變更。現在可做哪項更新？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The room may be listed as quiet, but its current layout still does not allow the table.",
+      "zh": "可把房間列為安靜客房，但依現行配置仍不得放摺疊桌。",
+      "whyZh": "夜間測試新通過，安靜標記可更新；目前桌端會占用畫線區，不能因另一項通過而忽略門邊規則。"
+    },
+    {
+      "id": "B",
+      "text": "The room may be listed as quiet and as able to take the table if the chair is moved.",
+      "zh": "可列為安靜房，也可記為移椅後可放桌。",
+      "whyZh": "夜間通過可以加安靜標記，但移椅後桌子仍占畫線範圍。"
+    },
+    {
+      "id": "C",
+      "text": "The room may be listed as able to take the table, but quiet status still depends on a cleaning-mode check.",
+      "zh": "可記為能放桌，但安靜標記仍要看清潔模式檢查。",
+      "whyZh": "安靜應依夜間結果；門邊畫線範圍沒有因重測而多出空間。"
+    },
+    {
+      "id": "D",
+      "text": "Neither entry can change until both the table arrangement and the overnight check pass on the same visit.",
+      "zh": "兩項都不能改，要等同一次巡查中桌子配置與夜間檢查同時通過。",
+      "whyZh": "指南沒有要求兩種檢查綁在一起。桌子仍不合規，但安靜資格已可更新。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "夜間測試新通過，安靜標記可更新；目前桌端會占用畫線區，不能因另一項通過而忽略門邊規則。",
+  "evidence": [
+    "The check is only valid while the air system is running in its usual overnight mode.",
+    "keep the marked floor space by the door clear.",
+    "A table fits if we move a chair, but even in that arrangement one end would extend into the marked space by the door."
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 521,
+      "endChar": 605,
+      "documentStartChar": 478,
+      "documentEndChar": 562,
+      "exactQuote": "The check is only valid while the air system is running in its usual overnight mode."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 958,
+      "endChar": 1004,
+      "documentStartChar": 915,
+      "documentEndChar": 961,
+      "exactQuote": "keep the marked floor space by the door clear."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3459,
+      "endChar": 3576,
+      "documentStartChar": 909,
+      "documentEndChar": 1026,
+      "exactQuote": "A table fits if we move a chair, but even in that arrangement one end would extend into the marked space by the door."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "warranted",
+      "zh": "有依據的；合理的",
+      "note": "新檢查能支持調整相應的客房欄位，不會一併改變其他條件。"
+    }
+  ]
+}

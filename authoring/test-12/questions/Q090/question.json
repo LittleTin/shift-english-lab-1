@@ -1,0 +1,76 @@
+{
+  "number": 90,
+  "id": "t12-q090-v20261201",
+  "testId": "test-12",
+  "part": 4,
+  "revision": 1,
+  "groupId": "t12-ed2-g089",
+  "prompt": "Both inserts pass their fit checks at eleven. A note on the tester shows the only fresh carton already carried a stack with the square insert, before that insert passed its fit check. No delivery has arrived. What can the team report and do now?",
+  "promptZh": "十一點兩款內襯都通過試裝。測試機上的便條顯示，方形內襯通過試裝前，唯一那個新箱已和它一起承受過堆疊載重。新貨尚未送到。團隊現在能回報、又能做什麼？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Send both fit photos and count the earlier stack run because the square insert has now passed the fit check.",
+      "zh": "寄兩張試裝照片，方形如今已通過試裝，所以較早的堆疊結果可算數。",
+      "whyZh": "較早那次未滿足先過試裝的順序，事後補過不能回溯生效。"
+    },
+    {
+      "id": "B",
+      "text": "Send both fit photos and put the folded insert in the same fresh carton for a stack run.",
+      "zh": "寄兩張試裝照片，並用同一新箱搭折形內襯再做一次堆疊。",
+      "whyZh": "若箱子可用，兩款都過本應優先給折形，但這箱已承受過載重，不能重測。"
+    },
+    {
+      "id": "C",
+      "text": "Send photographs of both passing fits, do not count the earlier stack run, and wait for an unused fresh carton before testing a stack again.",
+      "zh": "寄兩款通過試裝的照片，不算先前的堆疊結果，等未用的新箱才再測堆疊。",
+      "whyZh": "照片不需附堆疊。先做堆疊、後過試裝的結果無效，唯一新箱又已使用，只能等新箱。"
+    },
+    {
+      "id": "D",
+      "text": "Hold both photographs until the delivery arrives so each fit can be reported with a valid stack result.",
+      "zh": "新貨到前不寄照片，兩款試裝都要等有效堆疊結果再回報。",
+      "whyZh": "照片更新中午前就要交，不需要堆疊結果。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "照片不需附堆疊。先做堆疊、後過試裝的結果無效，唯一新箱又已使用，只能等新箱。",
+  "evidence": [
+    "don’t put it back for another run after it’s carried a stack.",
+    "A stack result counts only if the same insert has already passed the fit check.",
+    "The buyer needs a photograph of each passing fit before noon. A stack result isn’t needed for that photo update."
+  ],
+  "evidenceTurnOrdinals": [
+    2,
+    2,
+    3
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 86,
+      "endChar": 147,
+      "exactQuote": "don’t put it back for another run after it’s carried a stack."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 192,
+      "endChar": 271,
+      "exactQuote": "A stack result counts only if the same insert has already passed the fit check."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 150,
+      "endChar": 262,
+      "exactQuote": "The buyer needs a photograph of each passing fit before noon. A stack result isn’t needed for that photo update."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "stack result",
+      "zh": "堆疊測試結果",
+      "note": "只有該款內襯事前已過試裝，才算有效。"
+    }
+  ],
+  "difficulty": "advanced"
+}

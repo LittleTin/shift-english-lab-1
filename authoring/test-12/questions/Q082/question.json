@@ -1,0 +1,76 @@
+{
+  "number": 82,
+  "id": "t12-q082-v20261201",
+  "testId": "test-12",
+  "part": 4,
+  "revision": 1,
+  "groupId": "t12-ed2-g080",
+  "prompt": "On Monday the warehouse confirms the second Merton crate. The bank also reports a payment marked for invoice forty-seven that covers its goods in full. Both invoices had unpaid goods balances. What should the clerk record?",
+  "promptZh": "星期一，倉庫確認默頓的第二箱。銀行也通報收到一筆指定付給 47 號發票、金額足以付清該發票貨款的款項。兩張發票原本都有未付貨款。店員應如何入帳？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Apply the crate credit and the bank payment to invoice 47, leaving invoice 42 unchanged.",
+      "zh": "把退箱折抵與銀行付款都登在 47 號，42 號不變。",
+      "whyZh": "銀行付款指定 47 號貨款，但退箱押金原在 42 號。"
+    },
+    {
+      "id": "B",
+      "text": "Credit the deposit on invoice 42 and use the bank payment to settle that same invoice’s goods.",
+      "zh": "在 42 號折抵押金，並以銀行付款結清同一張的貨款。",
+      "whyZh": "押金折抵正確，銀行付款不能改列 42 號，因指定 47 號。"
+    },
+    {
+      "id": "C",
+      "text": "Credit the deposit on invoice 42 and mark the goods on both invoices settled.",
+      "zh": "折抵 42 號押金，並把兩張發票的貨款都標為結清。",
+      "whyZh": "押金折抵不是 42 號貨款付款；銀行付款只清償指定的 47 號貨款。"
+    },
+    {
+      "id": "D",
+      "text": "Credit invoice 42’s deposit, settle invoice 47’s goods with the bank payment, and leave invoice 42’s goods unpaid.",
+      "zh": "折抵 42 號押金，以銀行付款結清 47 號貨款，保留 42 號貨款未付。",
+      "whyZh": "退箱另記原收押金的 42 號押金項；付款按指定清償 47 號貨款，42 號的貨款不受影響。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "退箱另記原收押金的 42 號押金項；付款按指定清償 47 號貨款，42 號的貨款不受影響。",
+  "evidence": [
+    "Invoice forty-two charged deposits for three crates. Invoice forty-seven is for a later delivery and has no crate deposit.",
+    "A deposit credit reduces only the deposit line.",
+    "If a bank payment specifies an invoice, post that payment to the goods line it names."
+  ],
+  "evidenceTurnOrdinals": [
+    3,
+    4,
+    4
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 3,
+      "startChar": 25,
+      "endChar": 147,
+      "exactQuote": "Invoice forty-two charged deposits for three crates. Invoice forty-seven is for a later delivery and has no crate deposit."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 0,
+      "endChar": 47,
+      "exactQuote": "A deposit credit reduces only the deposit line."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 205,
+      "endChar": 290,
+      "exactQuote": "If a bank payment specifies an invoice, post that payment to the goods line it names."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "settled",
+      "zh": "已結清",
+      "note": "只對已依指定款項清償的貨款項使用。"
+    }
+  ],
+  "difficulty": "advanced"
+}

@@ -1,0 +1,68 @@
+{
+  "number": 60,
+  "id": "t12-q060-v20261201",
+  "testId": "test-12",
+  "part": 3,
+  "revision": 1,
+  "groupId": "t12-ed2-g059",
+  "prompt": "What change should the bakery’s courier receive?",
+  "promptZh": "應通知麵包店的快遞做哪項變更？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Pick up the carton at South at ten thirty in the morning.",
+      "zh": "上午十點半到南區領紙箱。",
+      "whyZh": "快遞已改約上午十點半，正午前仍在南區取件。"
+    },
+    {
+      "id": "B",
+      "text": "Pick up the carton at East at ten thirty in the morning.",
+      "zh": "上午十點半到東區領紙箱。",
+      "whyZh": "採用了新時間，卻把只適用下午的東區地點套到上午。"
+    },
+    {
+      "id": "C",
+      "text": "Keep the original two o’clock pickup and go to East.",
+      "zh": "維持原來的下午兩點，改到東區取件。",
+      "whyZh": "快遞已取消原本的兩點預約，不能只套用原時間的規則。"
+    },
+    {
+      "id": "D",
+      "text": "Come to South at ten thirty to sign a proof instead of collecting the carton.",
+      "zh": "十點半到南區簽核校樣，不領紙箱。",
+      "whyZh": "這筆已有簽核，快遞來領貨，不是來簽校樣。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "快遞已改約上午十點半，正午前仍在南區取件。",
+  "evidence": [
+    "The windows at our South counter are being replaced. New poster orders can still go there, but anyone collecting a finished order after noon has to use East. Before noon, pickups stay at South.",
+    "At eleven, someone from Barton School will come in to sign its proof. If you need the folder, look under B, A, R, T, O, N. The school office has booked a three o’clock pickup. The bakery has already signed off on its carton, but its courier has moved pickup from two in the afternoon to ten thirty in the morning."
+  ],
+  "evidenceTurnOrdinals": [
+    1,
+    4
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 193,
+      "exactQuote": "The windows at our South counter are being replaced. New poster orders can still go there, but anyone collecting a finished order after noon has to use East. Before noon, pickups stay at South."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 0,
+      "endChar": 313,
+      "exactQuote": "At eleven, someone from Barton School will come in to sign its proof. If you need the folder, look under B, A, R, T, O, N. The school office has booked a three o’clock pickup. The bakery has already signed off on its carton, but its courier has moved pickup from two in the afternoon to ten thirty in the morning."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "move pickup from … to …",
+      "zh": "把取件時間從……改到……",
+      "note": "from 是原時間，to 是新的預約時間。"
+    }
+  ],
+  "difficulty": "intermediate"
+}

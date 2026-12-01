@@ -1,0 +1,97 @@
+{
+  "id": "t12-q150-v20261201",
+  "testId": "test-12",
+  "number": 150,
+  "part": 7,
+  "revision": 2,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "business"
+  ],
+  "prompt": "What is the earliest valid plan for the ink check while leaving a separate final-stock card for the handling check?",
+  "promptZh": "要儘早有效開始油墨測試，並為翻動測試分開保留最終用紙樣本，哪個方案可行？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Start ink testing Tuesday with R and S; reserve both new cards for handling on Wednesday.",
+      "zh": "週二用 R 和 S 測油墨；週三到的兩張新卡都留給翻動測試。",
+      "whyZh": "兩張都是正確卡紙，但 S 已被翻動，不是可與 R 配對的未拿過樣本。"
+    },
+    {
+      "id": "B",
+      "text": "Start Tuesday with R and T; set aside both Wednesday cards for handling and training.",
+      "zh": "週二用 R 和 T 啟動；週三兩張留給翻動與訓練。",
+      "whyZh": "R 未被翻拿，但 T 是不同紙材，只能教流程，不可用於購買決策。"
+    },
+    {
+      "id": "C",
+      "text": "Seal R alone Tuesday, add one Wednesday card without counting the first day again, and reserve the other for handling.",
+      "zh": "週二先封入 R；週三加一張新卡但不重算起日，另一張留給翻動測試。",
+      "whyZh": "分開保留一張翻動用卡是對的，但放一張就封盒不合規，七天也要以兩張都入盒才起算。"
+    },
+    {
+      "id": "D",
+      "text": "Keep R untouched until Wednesday, close the case with R and one new card then, and put the other new card into the handling check.",
+      "zh": "讓 R 維持未翻拿狀態到週三；週三將 R 和一張新卡封盒，另一張新卡供翻動測試。",
+      "whyZh": "週三才有足夠的未翻拿最終用紙樣本，可將 R 與一張新卡作油墨配對、另張做翻動且不重複。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "週三才有足夠的未翻拿最終用紙樣本，可將 R 與一張新卡作油墨配對、另張做翻動且不重複。",
+  "groupId": "t12-r-p7-01-02-v20261201",
+  "evidence": "For ink transfer, place two unhandled copies together in a closed case / No copy may be used for both checks. / R was put away untouched on Monday. / S spent Monday on the front counter / it can be used to teach the routine, but not for deciding which stock to buy. / Our supplier can deliver two extra final-stock cards on Wednesday, not Tuesday. / A completed seven-day ink result counts from the day both cards go into the case",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 253,
+      "endChar": 323,
+      "exactQuote": "For ink transfer, place two unhandled copies together in a closed case"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 463,
+      "endChar": 499,
+      "exactQuote": "No copy may be used for both checks."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 558,
+      "endChar": 593,
+      "exactQuote": "R was put away untouched on Monday."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 594,
+      "endChar": 629,
+      "exactQuote": "S spent Monday on the front counter"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 879,
+      "endChar": 956,
+      "exactQuote": "it can be used to teach the routine, but not for deciding which stock to buy."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 957,
+      "endChar": 1036,
+      "exactQuote": "Our supplier can deliver two extra final-stock cards on Wednesday, not Tuesday."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1267,
+      "endChar": 1347,
+      "exactQuote": "A completed seven-day ink result counts from the day both cards go into the case"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "final card stock",
+      "zh": "最終採用的卡紙",
+      "note": "這次評估要使用預定採購的紙材；只有表面相同的替代樣不能代表它。"
+    }
+  ]
+}

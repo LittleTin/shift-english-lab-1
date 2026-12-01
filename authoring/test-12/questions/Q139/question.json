@@ -1,0 +1,79 @@
+{
+  "id": "t12-q139-v20261201",
+  "testId": "test-12",
+  "number": 139,
+  "part": 6,
+  "revision": 2,
+  "topic": "manufacturing",
+  "difficulty": "intermediate",
+  "tags": [
+    "text-completion",
+    "manufacturing",
+    "status-vs-contents"
+  ],
+  "prompt": "Choose the best word or sentence for blank [139].",
+  "promptZh": "請選出最適合填入第 139 題空格的字詞或句子。",
+  "options": [
+    {
+      "id": "A",
+      "text": "put the square-marked tin on the tasting shelf and keep the circle-marked tin in training as it is",
+      "zh": "將方形記號罐放上品評架，圓形記號罐原樣留作訓練",
+      "whyZh": "方罐未裝完整配方；圓罐雖源自可作訓練的盤，也須先加標「僅供訓練」。"
+    },
+    {
+      "id": "B",
+      "text": "put both tins in the training drawer and leave both lids unchanged",
+      "zh": "兩罐都放入訓練抽屜，不更動任何罐蓋",
+      "whyZh": "圓罐進訓練抽屜仍需標籤；文中沒有授權把未完成配方的包裝用盤方罐也收進訓練抽屜。"
+    },
+    {
+      "id": "C",
+      "text": "mark the circle tin “training only” and place both tins on the tasting shelf temporarily",
+      "zh": "在圓罐標上「僅供訓練」，兩罐暫放品評架",
+      "whyZh": "圓罐的標籤只符合訓練用途，不會轉成品評樣本；方罐也不是最終配方，不可放品評架。"
+    },
+    {
+      "id": "D",
+      "text": "label the circle-marked tin “training only” and move it to the training drawer; keep the square-marked tin off the tasting shelf",
+      "zh": "圓形記號罐先加標「僅供訓練」再放進訓練抽屜；方形記號罐不得放上品評架",
+      "whyZh": "圓罐的來源和標籤可符合訓練規則；方罐取自包裝盤卻早於完整配方，後補簽章也不能變成品評樣本。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "圓罐的來源和標籤可符合訓練規則；方罐取自包裝盤卻早於完整配方，後補簽章也不能變成品評樣本。",
+  "groupId": "t12-r-p6-03-v20261201",
+  "evidence": "For the tasting shelf, keep one sample from the packing tray only after its batch card shows the final blend. / A sample from the turning tray can still be kept in the training drawer, provided its lid says “training only.” / The tin with a circle on its lid came from the turning tray. / The square-marked tin came from the packing tray before the team added the remaining beans.",
+  "evidenceSpans": [
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 119,
+      "endChar": 228,
+      "exactQuote": "For the tasting shelf, keep one sample from the packing tray only after its batch card shows the final blend."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 229,
+      "endChar": 340,
+      "exactQuote": "A sample from the turning tray can still be kept in the training drawer, provided its lid says “training only.”"
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 453,
+      "endChar": 513,
+      "exactQuote": "The tin with a circle on its lid came from the turning tray."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 514,
+      "endChar": 605,
+      "exactQuote": "The square-marked tin came from the packing tray before the team added the remaining beans."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "final blend",
+      "zh": "最終配方",
+      "note": "已完成成分調配的那一批咖啡豆，不能用簽核替代罐中實際配方。"
+    }
+  ]
+}

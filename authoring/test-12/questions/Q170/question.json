@@ -1,0 +1,91 @@
+{
+  "id": "t12-q170-v20261201",
+  "testId": "test-12",
+  "number": 170,
+  "part": 7,
+  "revision": 3,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "tags": [
+    "reading-comprehension",
+    "single-passage",
+    "daily"
+  ],
+  "prompt": "Which result should the host record for Jo’s team?",
+  "promptZh": "主持人應為喬這隊記下哪項結果？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The side-table run, since both branches reached the end without help.",
+      "zh": "側邊桌那輪，因為兩條支線都沒靠人幫忙就倒到終點。",
+      "whyZh": "這輪的操作本身沒問題，但側邊桌是練習區，不算正式結果。"
+    },
+    {
+      "id": "B",
+      "text": "The first run at the numbered table, since both branches reached the end.",
+      "zh": "編號桌第一輪，因為兩條支線都倒到終點。",
+      "whyZh": "雖在正確的桌子、兩條支線也都完成，但開始後有人碰骨牌，結果無效。"
+    },
+    {
+      "id": "C",
+      "text": "No passing result, since a helper touched a tile during a run at the numbered table.",
+      "zh": "沒有通過，因為有人在編號桌試跑時碰了骨牌。",
+      "whyZh": "有人碰骨牌只使那一輪無效，不會取消後續沒有干預的有效結果。"
+    },
+    {
+      "id": "D",
+      "text": "The second run at the numbered table, which reached both ends without anyone touching the tiles after the start.",
+      "zh": "編號桌第二輪；開始後沒人碰骨牌，兩條支線也都倒到終點。",
+      "whyZh": "編號桌第二輪符合正式地點、兩條支線完成和開始後不碰骨牌三項條件；這是第一次有效的結果。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "練習桌的成功不列入計分，正式桌有人在開始後扶正骨牌的那一輪也無效。正式桌第二輪才是第一個有效結果。",
+  "groupId": "t12-r-p7-01-08-v20261201",
+  "evidence": "A line passes if the motion reaches both end tiles, one on each branch. An adult may stand a tile back up before a run, but may not touch a tile once the first one falls. The side table is for practice; results there do not count toward the challenge. At the replay, Jo’s team sent both branches to the end on the side table with no help. At its numbered table, the first run reached both ends, but a helper straightened a leaning tile after the first tile fell. In the next run no one touched the tiles after the start, and the line reached both ends again.",
+  "evidenceSpans": [
+    {
+      "sourceField": "passage",
+      "startChar": 149,
+      "endChar": 220,
+      "exactQuote": "A line passes if the motion reaches both end tiles, one on each branch."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 221,
+      "endChar": 319,
+      "exactQuote": "An adult may stand a tile back up before a run, but may not touch a tile once the first one falls."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 320,
+      "endChar": 400,
+      "exactQuote": "The side table is for practice; results there do not count toward the challenge."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1513,
+      "endChar": 1599,
+      "exactQuote": "At the replay, Jo’s team sent both branches to the end on the side table with no help."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1600,
+      "endChar": 1723,
+      "exactQuote": "At its numbered table, the first run reached both ends, but a helper straightened a leaning tile after the first tile fell."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1724,
+      "endChar": 1819,
+      "exactQuote": "In the next run no one touched the tiles after the start, and the line reached both ends again."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "leaning tile",
+      "zh": "傾斜的骨牌",
+      "note": "leaning 指尚未倒下、但已斜靠或傾斜的狀態。"
+    }
+  ]
+}

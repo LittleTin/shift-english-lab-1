@@ -1,0 +1,55 @@
+{
+  "number": 21,
+  "id": "t12-q021-v20261201",
+  "groupId": "t12-ed2-g021",
+  "source": {
+    "name": "shift-test12-p2-q021-023-shared-labelorder-r3",
+    "rawSha256": "7e689c33d606ecef0e5ab67aca95efe8358061a42fb21c703ca8d4e822fcee9a",
+    "blockOrdinal": 1,
+    "decisionZh": "採完整 R3 底稿，保留同題提問、A/B/C 順序與兩位聲線，不套用改寫。"
+  },
+  "spokenPrompt": "How many songs are on the first side of this record?",
+  "spokenPromptZh": "這張唱片的第一面有幾首歌？",
+  "voices": {
+    "prompt": "en-US-JennyNeural",
+    "options": "en-US-DavisNeural"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "The second song is my favorite.",
+      "zh": "第二首是我最喜歡的。",
+      "whyZh": "指出最喜歡哪一首，沒有說第一面總共有幾首。"
+    },
+    {
+      "id": "B",
+      "text": "There are four.",
+      "zh": "有四首。",
+      "whyZh": "直接回答第一面的歌曲數量是四首。"
+    },
+    {
+      "id": "C",
+      "text": "I turned it over already.",
+      "zh": "我已經把唱片翻面了。",
+      "whyZh": "只交代已經翻面，沒有回答第一面的曲數。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "直接回答第一面的歌曲數量是四首。",
+  "vocabulary": [
+    {
+      "term": "first side",
+      "zh": "第一面",
+      "note": "唱片有正反兩面，這裡問的是與第二面相對的第一面。"
+    }
+  ],
+  "difficulty": "foundation",
+  "testId": "test-12",
+  "part": 2,
+  "revision": 1,
+  "prompt": "Listen and choose the best response.",
+  "promptZh": "請聽題目，選出最適合的回應。",
+  "evidence": [
+    "How many songs are on the first side of this record?"
+  ]
+}

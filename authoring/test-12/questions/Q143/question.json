@@ -1,0 +1,85 @@
+{
+  "id": "t12-q143-v20261201",
+  "testId": "test-12",
+  "number": 143,
+  "part": 6,
+  "revision": 2,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "tags": [
+    "text-completion",
+    "daily",
+    "retain-needed-and-download"
+  ],
+  "prompt": "Choose the best word or sentence for blank [143].",
+  "promptZh": "請選出最適合填入第 143 題空格的字詞或句子。",
+  "options": [
+    {
+      "id": "A",
+      "text": "remove Book A and finish downloading Book C on Wi-Fi, leaving Book B installed",
+      "zh": "移除 A 書，在 Wi-Fi 下完成 C 書下載，保留 B 書",
+      "whyZh": "可以及時下載 C，但刪掉了在公車上還要聽的書，反而留著已聽完的 B。"
+    },
+    {
+      "id": "B",
+      "text": "remove Book B, but wait until Eli is on the bus to download Book C",
+      "zh": "移除 B 書，但等伊萊搭上公車再下載 C 書",
+      "whyZh": "釋放正確的空間，然而公車上沒有 Wi-Fi，下載不能等到那時才做。"
+    },
+    {
+      "id": "C",
+      "text": "remove Book B and finish downloading Book C on Wi-Fi, leaving Book A installed",
+      "zh": "移除 B 書，在 Wi-Fi 下下載好 C 書，保留 A 書",
+      "whyZh": "A 書還要在公車上聽，必須保留。B 書已聽完，伊萊也確認離線時不再需要它，可移除以騰出名額。C 書下載要在 Wi-Fi 下完成，不能上公車後再下載。"
+    },
+    {
+      "id": "D",
+      "text": "keep both books and press Book C’s sample button to add it for offline listening",
+      "zh": "保留兩本書，按 C 書試聽鍵把它加進離線清單",
+      "whyZh": "保留 A 符合使用需求，但已達下載上限，而且試聽是串流，不會下載內容。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "A 書還要在公車上聽，必須保留。B 書已聽完，伊萊也確認離線時不再需要它，可移除以騰出名額。C 書下載要在 Wi-Fi 下完成，不能上公車後再下載。",
+  "groupId": "t12-r-p6-04-v20261201",
+  "evidence": "Our audiobook plan lets the tablet keep two offline books for each profile. / A download must finish on Wi-Fi / His profile is full: Book A is the book he is still listening to on the bus, and Book B is a book he finished at home. / He has confirmed that he won’t need Book B again when he is away from Wi-Fi. / He also wants Book C for the road trip, but his bus has no Wi-Fi.",
+  "evidenceSpans": [
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 33,
+      "endChar": 108,
+      "exactQuote": "Our audiobook plan lets the tablet keep two offline books for each profile."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 109,
+      "endChar": 140,
+      "exactQuote": "A download must finish on Wi-Fi"
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 483,
+      "endChar": 601,
+      "exactQuote": "His profile is full: Book A is the book he is still listening to on the bus, and Book B is a book he finished at home."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "exactQuote": "He has confirmed that he won’t need Book B again when he is away from Wi-Fi.",
+      "startChar": 602,
+      "endChar": 678
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 679,
+      "endChar": 744,
+      "exactQuote": "He also wants Book C for the road trip, but his bus has no Wi-Fi."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "away from Wi-Fi",
+      "zh": "沒有 Wi-Fi 的地方",
+      "note": "已完成的下載可在沒有網路時播放；未下載的書不能指望於斷網時補下載。"
+    }
+  ]
+}

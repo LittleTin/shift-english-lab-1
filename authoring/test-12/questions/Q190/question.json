@@ -1,0 +1,75 @@
+{
+  "id": "t12-q190-v20261201",
+  "testId": "test-12",
+  "number": 190,
+  "part": 7,
+  "revision": 1,
+  "groupId": "t12-r-p7-02-01-v20261201",
+  "topic": "hospitality-room-readiness",
+  "difficulty": "intermediate",
+  "tags": [
+    "double-passage",
+    "hospitality-room-readiness"
+  ],
+  "prompt": "Under the conditions in the shift note, what should a guest who needs an extra blanket be told to do?",
+  "promptZh": "依值班補充所述情況，需要另一條毛毯的住客應怎麼做？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Use the room phone’s blanket button and wait for housekeeping.",
+      "zh": "按房內電話的毛毯按鈕，等房務回應。",
+      "whyZh": "房務已下班；沒有值班人員時，不能靠這個按鈕聯絡房務。"
+    },
+    {
+      "id": "B",
+      "text": "Wait until housekeeping is staffed again because there are no blankets left for guests.",
+      "zh": "等房務人員回來，因沒有可用的毛毯。",
+      "whyZh": "還有兩條，且房務無人值班時由櫃檯處理。"
+    },
+    {
+      "id": "C",
+      "text": "Take a blanket directly from the linen cabinet beside reception.",
+      "zh": "直接從櫃檯旁的寢具櫃拿毛毯。",
+      "whyZh": "便條只說毛毯在哪裡；指南要求由櫃檯處理，沒說住客可以自行拿取。"
+    },
+    {
+      "id": "D",
+      "text": "Ask the front desk, which has blankets available in its nearby linen cabinet.",
+      "zh": "向櫃檯詢問，櫃檯旁的寢具櫃有毛毯可供使用。",
+      "whyZh": "房務已下班，所以由櫃檯負責，且附近寢具櫃還有兩條毛毯。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "房務已下班，所以由櫃檯負責，且附近寢具櫃還有兩條毛毯。",
+  "evidence": [
+    "If it is not staffed, the desk is responsible for the request.",
+    "Housekeeping has gone home. There are two extra blankets in the linen cabinet next to the desk."
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1270,
+      "endChar": 1332,
+      "documentStartChar": 1227,
+      "documentEndChar": 1289,
+      "exactQuote": "If it is not staffed, the desk is responsible for the request."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3590,
+      "endChar": 3685,
+      "documentStartChar": 1040,
+      "documentEndChar": 1135,
+      "exactQuote": "Housekeeping has gone home. There are two extra blankets in the linen cabinet next to the desk."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "linen cabinet",
+      "zh": "寢具櫃",
+      "note": "旅店存放毛毯、床單等用品的櫃子。"
+    }
+  ]
+}

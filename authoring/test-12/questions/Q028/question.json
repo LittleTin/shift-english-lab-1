@@ -1,0 +1,66 @@
+{
+  "number": 28,
+  "id": "t12-q028-v20261201",
+  "groupId": "t12-ed2-g028",
+  "source": {
+    "name": "shift-test12-p2-q027-029-shared-r2",
+    "rawSha256": "c04bb54e15d727e12f8931e0384db6d15b846e8e4c280f1c0e39e874181e1704",
+    "blockOrdinal": 2,
+    "decisionZh": "採完整 R5，不僅整架或零件區別，還須辨明同型號兩尺寸。",
+    "overlay": {
+      "name": "shift-test12-p2-q028-scoped-r5",
+      "rawSha256": "15d76824dc86cfda1d9baa33bf87c4c9e0e3dad4d3bdbe3458fa5c646b60a86a",
+      "scope": "full-one-question-prompt-and-three-choices-same-voices",
+      "previous": [
+        "Do I have to bring the whole drying rack back just to replace one cracked clip?",
+        "I bought my rack while it was on sale.",
+        "The laundry is already dry.",
+        "Bring the clip by itself. We have to see which size it is."
+      ]
+    }
+  },
+  "spokenPrompt": "The repair desk carries two sizes of clip for my drying rack, and both are listed under the same model. Mine split in two, but the pieces still fit together. The rack is too big to carry in. What should I take so they can tell which size I need?",
+  "spokenPromptZh": "維修櫃檯有兩種尺寸的晾衣架夾子，都列在同一個型號下。我的夾子裂成兩塊，但還能拼在一起。架子太大，沒法整個帶去。我該拿什麼去，讓他們判斷需要哪個尺寸？",
+  "voices": {
+    "prompt": "en-US-GuyNeural",
+    "options": "en-US-AriaNeural"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Take a picture of the model label. They can look up the rack in their catalog.",
+      "zh": "拍一張型號標籤的照片，他們就能查型錄。",
+      "whyZh": "同一個型號有兩個尺寸，標籤不能區分原來裝的是哪個。"
+    },
+    {
+      "id": "B",
+      "text": "Take a close-up of the empty slot from the side. They can see how the clip snaps onto the frame.",
+      "zh": "從側面拍一張空卡槽的特寫，讓他們看夾子怎麼扣上架身。",
+      "whyZh": "看得到扣法並不等於量到原夾子的尺寸；兩塊碎片還能直接拼回測量。"
+    },
+    {
+      "id": "C",
+      "text": "Bring both pieces. They can fit them together and measure the old clip.",
+      "zh": "把兩塊都帶去。維修人員可以把它們拼起來，量出舊夾子的尺寸。",
+      "whyZh": "不用搬整個架子；把兩塊拼在一起就能重建舊夾子的尺寸，區分兩款。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "不用搬整個架子；把兩塊拼在一起就能重建舊夾子的尺寸，區分兩款。",
+  "vocabulary": [
+    {
+      "term": "fit together",
+      "zh": "拼合在一起",
+      "note": "此處指斷掉的兩部分仍可合回原本形狀。"
+    }
+  ],
+  "difficulty": "advanced",
+  "testId": "test-12",
+  "part": 2,
+  "revision": 1,
+  "prompt": "Listen and choose the best response.",
+  "promptZh": "請聽題目，選出最適合的回應。",
+  "evidence": [
+    "The repair desk carries two sizes of clip for my drying rack, and both are listed under the same model. Mine split in two, but the pieces still fit together. The rack is too big to carry in. What should I take so they can tell which size I need?"
+  ]
+}

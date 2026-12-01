@@ -1,0 +1,95 @@
+{
+  "id": "t12-q192-v20261201",
+  "testId": "test-12",
+  "number": 192,
+  "part": 7,
+  "revision": 3,
+  "topic": "theatre-captions",
+  "groupId": "t12-r-p7-03-03-v20261201",
+  "difficulty": "advanced",
+  "tags": [
+    "triple-passage",
+    "theatre-captions"
+  ],
+  "prompt": "B2 arrives at 6:44, North stays open, and River Lights will open its doors at 6:55. What is the earliest workable schedule for Brass Door?",
+  "promptZh": "B2 於六點四十四分送達，北廳照常開放，《河光》六點五十五分開門。下列哪一個是《銅門》最早可行的時程？",
+  "answer": "A",
+  "options": [
+    {
+      "id": "A",
+      "text": "Open doors at 7:01; start at 7:06.",
+      "zh": "七點零一分開門，七點零六分開演。",
+      "whyZh": "測試六點五十六分開始，七點零一分完成，與另一場開門已隔六分鐘；五分鐘後開演，亦晚於字幕員七點零四分備妥。"
+    },
+    {
+      "id": "B",
+      "text": "Open doors at 6:59; start at 7:04.",
+      "zh": "六點五十九分開門，七點零四分開演。",
+      "whyZh": "字幕員七點零四分已備妥，也符合本場開門後五分鐘，但與另一場開門只隔四分鐘且測試未完成。"
+    },
+    {
+      "id": "C",
+      "text": "Open doors at 7:00; start at 7:05.",
+      "zh": "七點開門，七點零五分開演。",
+      "whyZh": "與另一場開門相隔五分鐘，字幕員也備妥，但螢幕測試到七點零一分才完成。"
+    },
+    {
+      "id": "D",
+      "text": "Open doors at 7:01; start at 7:04.",
+      "zh": "七點零一分開門，七點零四分開演。",
+      "whyZh": "測試、字幕員與引座員限制均已滿足，但開門後只過三分鐘，不是規定的五分鐘。"
+    }
+  ],
+  "explanationZh": "測試六點五十六分開始，七點零一分完成，與另一場開門已隔六分鐘；五分鐘後開演，亦晚於字幕員七點零四分備妥。",
+  "evidence": [
+    "For a delayed performance with screen-caption bookings, its doors may open only after a five-minute screen test. The test requires the approved script at the console but does not require the live captioner. Two performances may not open their doors at the same minute if the foyer is staffed by one usher. Allow a five-minute gap between their door openings; each show starts exactly five minutes after its doors open.",
+    "At 6 p.m., North: River Lights, code R3, with four receiver bookings. South: Brass Door, code B1, with no caption requests. At 7 p.m., North: Brass Door, code B2, with two screen bookings. South: River Lights, code R2, with three receiver bookings.",
+    "If the B2 script arrives after 6:35, hold the 7 p.m. Brass Door start until the live captioner has had twenty minutes with it. She can start reading as soon as it arrives. Keep River Lights at 7; its recorded track is already checked.",
+    "If Brass Door is delayed, keep just one usher in the foyer. A technician can begin the screen test at 6:56 tonight; the script will already be at the console by then in the delay scenario under review."
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1086,
+      "endChar": 1504,
+      "documentStartChar": 1049,
+      "documentEndChar": 1467,
+      "exactQuote": "For a delayed performance with screen-caption bookings, its doors may open only after a five-minute screen test. The test requires the approved script at the console but does not require the live captioner. Two performances may not open their doors at the same minute if the foyer is staffed by one usher. Allow a five-minute gap between their door openings; each show starts exactly five minutes after its doors open."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 1895,
+      "endChar": 2143,
+      "documentStartChar": 0,
+      "documentEndChar": 248,
+      "exactQuote": "At 6 p.m., North: River Lights, code R3, with four receiver bookings. South: Brass Door, code B1, with no caption requests. At 7 p.m., North: Brass Door, code B2, with two screen bookings. South: River Lights, code R2, with three receiver bookings."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 3010,
+      "endChar": 3244,
+      "documentStartChar": 0,
+      "documentEndChar": 234,
+      "exactQuote": "If the B2 script arrives after 6:35, hold the 7 p.m. Brass Door start until the live captioner has had twenty minutes with it. She can start reading as soon as it arrives. Keep River Lights at 7; its recorded track is already checked."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 3838,
+      "endChar": 4039,
+      "documentStartChar": 828,
+      "documentEndChar": 1029,
+      "exactQuote": "If Brass Door is delayed, keep just one usher in the foyer. A technician can begin the screen test at 6:56 tonight; the script will already be at the console by then in the delay scenario under review."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "have time with",
+      "zh": "有時間先熟悉某物",
+      "note": "此處指字幕員事先讀劇本。"
+    }
+  ]
+}

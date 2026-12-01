@@ -1,0 +1,76 @@
+{
+  "number": 39,
+  "id": "t12-q039-v20261201",
+  "testId": "test-12",
+  "part": 3,
+  "revision": 1,
+  "groupId": "t12-ed2-g038",
+  "prompt": "The first group reports a meteor at nine oh three in the east. The second group puts a question mark beside a flash at nine oh three in the east and another at nine oh three in the west. How should the volunteer combine the reports?",
+  "promptZh": "第一組通報九點零三分東方有流星。第二組在九點零三分東方的一次閃光和同時在西方的另一次閃光旁都加問號。志工應怎麼合併通報？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Enter two confirmed meteors, one for each direction.",
+      "zh": "登記兩顆已確認流星，東西方各一顆。",
+      "whyZh": "東方有一份明確通報，但西方沒有另一組確認，不能列為已確認。"
+    },
+    {
+      "id": "B",
+      "text": "Enter one confirmed meteor in the east and remove the western entry because its time matches.",
+      "zh": "登記東方一顆已確認流星，刪掉同一時間的西方通報。",
+      "whyZh": "東西方雖時間相同，方向不同，不能合併或刪掉西方紀錄。"
+    },
+    {
+      "id": "C",
+      "text": "Keep separate eastern entries, one confirmed and one uncertain, and keep the western entry uncertain.",
+      "zh": "東方保留一筆確認、一筆不確定，西方也保留不確定。",
+      "whyZh": "東方兩筆的時間、方向都相同，應合併計一次。"
+    },
+    {
+      "id": "D",
+      "text": "Count one confirmed meteor in the east and retain one separate uncertain flash in the west.",
+      "zh": "東方計一顆已確認流星，西方另保留一次未確認的閃光。",
+      "whyZh": "兩組的東方通報同時間同方向，可合併，且其中一組確認是流星，只計一次。西方方向不同又只有帶問號的一份，須另列並保留問號。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "兩組的東方通報同時間同方向，可合併，且其中一組確認是流星，只計一次。西方方向不同又只有帶問號的一份，須另列並保留問號。",
+  "evidence": [
+    "If both groups report the same time and direction, record just one flash for both reports.",
+    "Keep the question mark if that's our only report of that flash.",
+    "If the other group recognizes it as a shooting star, put it in the confirmed total, just once."
+  ],
+  "evidenceTurnOrdinals": [
+    4,
+    6,
+    6
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 4,
+      "startChar": 94,
+      "endChar": 184,
+      "exactQuote": "If both groups report the same time and direction, record just one flash for both reports."
+    },
+    {
+      "turnOrdinal": 6,
+      "startChar": 0,
+      "endChar": 63,
+      "exactQuote": "Keep the question mark if that's our only report of that flash."
+    },
+    {
+      "turnOrdinal": 6,
+      "startChar": 64,
+      "endChar": 158,
+      "exactQuote": "If the other group recognizes it as a shooting star, put it in the confirmed total, just once."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "confirmed total",
+      "zh": "已確認的總數",
+      "note": "不確定的獨立通報留在紀錄，不納入確認總數。"
+    }
+  ],
+  "difficulty": "advanced"
+}

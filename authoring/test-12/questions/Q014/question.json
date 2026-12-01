@@ -1,0 +1,70 @@
+{
+  "number": 14,
+  "id": "t12-q014-v20261201",
+  "groupId": "t12-ed2-g014",
+  "source": {
+    "name": "shift-test12-p2-q014-016-shared-r2",
+    "rawSha256": "550d0a93013aa673c7760ed34cb7d7bf3aaf1100fab0d83f569b246110923976",
+    "blockOrdinal": 1,
+    "decisionZh": "採適用的同聲線 R3 完整單題；實際採納欄位下列有註明。",
+    "overlay": {
+      "name": "shift-test12-p2-q014-scoped-r3",
+      "rawSha256": "51cd176b48df30e14c7477ebdb1fe76fa893f7c8eb3c4f741ba7e9e8cd92fd7c",
+      "scope": "spokenPrompt",
+      "previousSpokenPrompt": "The new form says Save instead of Submit. Am I about to send it to the client?"
+    },
+    "newEditionAdaptation": {
+      "scope": [
+        "spokenPrompt",
+        "A"
+      ],
+      "originalR3Prompt": "The new form has a Save button instead of Submit. If I tap Save now, will the client receive it?",
+      "originalR3A": "The client can save a copy after you send it.",
+      "reasonZh": "避開第 11 回 Q020 的存草稿是否寄出；仍使用同一表單及 Save 語境，改考重用版型但不留舊客戶資料。保留 B／C 及兩聲線。"
+    }
+  },
+  "spokenPrompt": "I used Save on the new form for one customer. I need the same layout for another customer, without keeping the first customer’s details. What should I start from?",
+  "spokenPromptZh": "我用新表單的「儲存」功能存了一位客戶的資料。我現在要為另一位客戶用同樣版型，但不能沿用前一位的資料。該從哪一份開始？",
+  "voices": {
+    "prompt": "en-US-GuyNeural",
+    "options": "en-US-AriaNeural"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "Make a new copy of the blank template, not the saved form.",
+      "zh": "另複製一份空白範本，不要使用已儲存的表單。",
+      "whyZh": "空白範本可保留版型，不會複製前一位客戶的資料。"
+    },
+    {
+      "id": "B",
+      "text": "We use the same label on the order form.",
+      "zh": "訂單表單上也使用相同的標籤。",
+      "whyZh": "按鈕標籤相同不能說明該複製哪一份。"
+    },
+    {
+      "id": "C",
+      "text": "It stays in your drafts until you hit Send.",
+      "zh": "你要按「傳送」，它才會離開草稿。",
+      "whyZh": "這說的是草稿的寄送狀態，不會幫你取得無舊資料的版型。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "空白範本可保留版型，不會複製前一位客戶的資料。",
+  "difficulty": "intermediate",
+  "vocabulary": [
+    {
+      "term": "blank template",
+      "zh": "空白範本",
+      "note": "保留欄位與版型，不帶入既有客戶資料。"
+    }
+  ],
+  "testId": "test-12",
+  "part": 2,
+  "revision": 1,
+  "prompt": "Listen and choose the best response.",
+  "promptZh": "請聽題目，選出最適合的回應。",
+  "evidence": [
+    "I used Save on the new form for one customer. I need the same layout for another customer, without keeping the first customer’s details. What should I start from?"
+  ]
+}

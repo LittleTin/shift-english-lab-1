@@ -1,0 +1,79 @@
+{
+  "id": "t12-q136-v20261201",
+  "testId": "test-12",
+  "number": 136,
+  "part": 6,
+  "revision": 2,
+  "topic": "business",
+  "difficulty": "advanced",
+  "tags": [
+    "text-completion",
+    "business",
+    "two-track-priority"
+  ],
+  "prompt": "Choose the best word or sentence for blank [136].",
+  "promptZh": "請選出最適合填入第 136 題空格的字詞或句子。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Return both of Amira’s requests first because one concerns an appointment today, and then answer the 7:55 caller.",
+      "zh": "因為阿米拉有一項是今天的預約，所以先回答她兩件事，最後才回覆 7:55 的來電。",
+      "whyZh": "方向確實應優先，但伴侶的週六問題是獨立諮詢，不能順便跳過 7:55 的諮詢。"
+    },
+    {
+      "id": "B",
+      "text": "Answer the 7:55 enquiry first, then use one call to deal with both of Amira’s issues.",
+      "zh": "先答覆 7:55 的諮詢，再用一通電話處理阿米拉兩件事。",
+      "whyZh": "週六諮詢排在 7:55 之後沒錯，但今天預約的路線應優先，不能等較早的諮詢先結束。"
+    },
+    {
+      "id": "C",
+      "text": "Call Amira first with the directions, then open a Saturday appointment for her partner without placing that question on the enquiries list.",
+      "zh": "先回電給阿米拉說明路線，再替其伴侶開週六預約，不把問題列入諮詢。",
+      "whyZh": "先處理路線是對的，但她只問能否預約，既未要求直接建單，也不能因此跳過諮詢清單。"
+    },
+    {
+      "id": "D",
+      "text": "Give Amira today’s directions first, reply to the 7:55 caller next, and then follow up on the partner’s Saturday question.",
+      "zh": "先告知阿米拉今天的路線，再回覆 7:55 的來電者，之後才回覆她替伴侶問的週六預約問題。",
+      "whyZh": "今天的既有預約路線先處理；兩項諮詢再依收到順序，7:55 先於 8:25 提出的週六問題。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "今天的既有預約路線先處理；兩項諮詢再依收到順序，7:55 先於 8:25 提出的週六問題。",
+  "groupId": "t12-r-p6-02-v20261201",
+  "evidence": "requests about an appointment happening today go ahead of all enquiries. / Do not answer an enquiry as part of a priority callback if doing so would skip an earlier enquiry. / She separately asked whether we provide Saturday appointments for her partner. / At 8:28, there is still an unanswered 7:55 enquiry about our hours.",
+  "evidenceSpans": [
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 441,
+      "endChar": 513,
+      "exactQuote": "requests about an appointment happening today go ahead of all enquiries."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 514,
+      "endChar": 612,
+      "exactQuote": "Do not answer an enquiry as part of a priority callback if doing so would skip an earlier enquiry."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 1059,
+      "endChar": 1137,
+      "exactQuote": "She separately asked whether we provide Saturday appointments for her partner."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 1212,
+      "endChar": 1279,
+      "exactQuote": "At 8:28, there is still an unanswered 7:55 enquiry about our hours."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "go ahead of",
+      "zh": "在……之前；優先於",
+      "note": "當天預約的回電可優先，但不能順便插隊處理諮詢。"
+    }
+  ]
+}

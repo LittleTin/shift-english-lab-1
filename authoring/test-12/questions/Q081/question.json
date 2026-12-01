@@ -1,0 +1,68 @@
+{
+  "number": 81,
+  "id": "t12-q081-v20261201",
+  "testId": "test-12",
+  "part": 4,
+  "revision": 1,
+  "groupId": "t12-ed2-g080",
+  "prompt": "A clerk can read and match the number on a damp crate label. A coworker wants to hold the credit until the customer pays for the goods. Which response follows the procedure?",
+  "promptZh": "店員讀得出受潮標籤上的箱號，也核對得上。同事想等客戶付貨款才折抵押金。哪種回應符合規定？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Wait for goods payment before posting the credit because both balances appear on one statement.",
+      "zh": "押金與貨款列同一張對帳單，等貨款付完才登折抵。",
+      "whyZh": "兩筆分開處理，同張對帳單並不使貨款成為押金折抵前提。"
+    },
+    {
+      "id": "B",
+      "text": "Post the matched crate credit to the original deposit line and leave the unpaid goods balance unchanged.",
+      "zh": "把核對成功的押金折抵登到原押金項，未付貨款不變。",
+      "whyZh": "濕標籤只要讀得出又能核對就可辦理，押金折抵不會改變貨款。"
+    },
+    {
+      "id": "C",
+      "text": "Post the deposit credit to the goods line because the deposit was charged with the goods.",
+      "zh": "押金與貨物同時開帳，故把折抵登到貨款項。",
+      "whyZh": "同時收款不表示可混登；折抵只減押金項。"
+    },
+    {
+      "id": "D",
+      "text": "Hold the crate for the warehouse even though the readable number matches.",
+      "zh": "雖然箱號看得清也相符，仍把箱子留待倉庫確認。",
+      "whyZh": "只有無法辨讀的箱號才需要另行待查。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "濕標籤只要讀得出又能核對就可辦理，押金折抵不會改變貨款。",
+  "evidence": [
+    "A wet label by itself isn’t a problem if the crate number can still be read and matched.",
+    "A deposit credit reduces only the deposit line. Do not mark an unpaid goods balance as settled because the deposit balance went down."
+  ],
+  "evidenceTurnOrdinals": [
+    2,
+    4
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 50,
+      "endChar": 138,
+      "exactQuote": "A wet label by itself isn’t a problem if the crate number can still be read and matched."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 0,
+      "endChar": 133,
+      "exactQuote": "A deposit credit reduces only the deposit line. Do not mark an unpaid goods balance as settled because the deposit balance went down."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "deposit line",
+      "zh": "押金項目",
+      "note": "與貨款項分開入帳。"
+    }
+  ],
+  "difficulty": "intermediate"
+}

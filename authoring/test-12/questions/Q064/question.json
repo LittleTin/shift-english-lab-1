@@ -1,0 +1,84 @@
+{
+  "number": 64,
+  "id": "t12-q064-v20261201",
+  "testId": "test-12",
+  "part": 3,
+  "revision": 1,
+  "groupId": "t12-ed2-g062",
+  "prompt": "The two delivery replies are mistakenly swapped in the draft’s quote list. The editor now sees the internal sentence under the heading for the public reply. Which check decides whether that sentence may be quoted?",
+  "promptZh": "草稿的引用清單把兩則送貨回覆對調了。編輯現在在公開回覆的標題底下看到那句內部原話。應靠哪項核對判斷這句能不能引用？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Check whether the draft heading says the quote comes from a public reply.",
+      "zh": "查看草稿標題是否把它列在公開回覆下。",
+      "whyZh": "草稿標題已經對調，不能作為授權依據。"
+    },
+    {
+      "id": "B",
+      "text": "Check whether the delivery incident was included in the graph total.",
+      "zh": "確認這次送貨事件有沒有算入圖表總數。",
+      "whyZh": "能計入統計與能否直接引述是兩件事。"
+    },
+    {
+      "id": "C",
+      "text": "Trace the sentence to its original reply and check that reply’s permission marking.",
+      "zh": "追查這句話來自哪份原始回覆，再看該回覆的權限標記。",
+      "whyZh": "先核對原始回覆的權限；標為內部即不得直接對外引述。草稿標題互換，不是授權證據。"
+    },
+    {
+      "id": "D",
+      "text": "Check whether the editor can remove the driver’s name without changing the sentence.",
+      "zh": "查看能否拿掉司機姓名而不改動整句。",
+      "whyZh": "匿名方式不能把本來僅供內部的回覆變成可對外引述。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "先核對原始回覆的權限；標為內部即不得直接對外引述。草稿標題互換，不是授權證據。",
+  "evidence": [
+    "The survey summary goes to the client on Friday. We can include counts from all replies, but a reply marked internal must not appear as a direct quote. In the review folder, our team can still see it.",
+    "The draft has a quote about delivery from a reply marked public. It mentions the driver by name. The person who filled it out approved a public quote, not the release of anyone’s name.",
+    "There’s a second delivery quote from an internal reply. It’s the only reply that describes a missed handover. I’ll make sure the quote and the count are edited separately.",
+    "The client gets the graph with that missed handover included in the total. Leave out the quotation. Keep the original response in the team folder so we can answer questions about the calculation."
+  ],
+  "evidenceTurnOrdinals": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 200,
+      "exactQuote": "The survey summary goes to the client on Friday. We can include counts from all replies, but a reply marked internal must not appear as a direct quote. In the review folder, our team can still see it."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 184,
+      "exactQuote": "The draft has a quote about delivery from a reply marked public. It mentions the driver by name. The person who filled it out approved a public quote, not the release of anyone’s name."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 0,
+      "endChar": 171,
+      "exactQuote": "There’s a second delivery quote from an internal reply. It’s the only reply that describes a missed handover. I’ll make sure the quote and the count are edited separately."
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 0,
+      "endChar": 195,
+      "exactQuote": "The client gets the graph with that missed handover included in the total. Leave out the quotation. Keep the original response in the team folder so we can answer questions about the calculation."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "marked internal",
+      "zh": "標為內部使用",
+      "note": "權限標記屬於原始回覆，不會隨草稿標題而改變。"
+    }
+  ],
+  "difficulty": "intermediate"
+}

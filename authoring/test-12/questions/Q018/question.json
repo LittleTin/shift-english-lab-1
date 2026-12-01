@@ -1,0 +1,55 @@
+{
+  "number": 18,
+  "id": "t12-q018-v20261201",
+  "groupId": "t12-ed2-g018",
+  "source": {
+    "name": "shift-test12-p2-q017-020-shared-labelorder-r3",
+    "rawSha256": "d894172168792d05c8376683d7999bea9c194e6c48e6b11624a48777b0ac57a4",
+    "blockOrdinal": 2,
+    "decisionZh": "採涵蓋此題的完整 R3 檔，保留提問、順序與角色。"
+  },
+  "spokenPrompt": "Is this meter stuck? The reading on the display dropped, but the red needle stayed high.",
+  "spokenPromptZh": "這台儀表是不是卡住了？螢幕讀數下降了，但紅色指針還停在高位。",
+  "voices": {
+    "prompt": "en-US-GuyNeural",
+    "options": "en-US-AriaNeural"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "The meter was delivered with the test bench.",
+      "zh": "這台儀表和測試台是一起送來的。",
+      "whyZh": "送貨情況沒說明兩種顯示為何不同。"
+    },
+    {
+      "id": "B",
+      "text": "The red marks are easier to see in daylight.",
+      "zh": "白天比較容易看到紅色刻度。",
+      "whyZh": "能不能看清刻度與紅色指針代表的數值無關。"
+    },
+    {
+      "id": "C",
+      "text": "That needle shows the highest reading, not the current one.",
+      "zh": "那支指針顯示最高讀數，不是當前讀數。",
+      "whyZh": "紅針保留最高讀數，當前讀數降低時它原本就可以留在高位。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "紅針保留最高讀數，當前讀數降低時它原本就可以留在高位。",
+  "difficulty": "intermediate",
+  "vocabulary": [
+    {
+      "term": "reading",
+      "zh": "讀數",
+      "note": "顯示或儀表所指示的量測數值；此處區分最高值和當前值。"
+    }
+  ],
+  "testId": "test-12",
+  "part": 2,
+  "revision": 1,
+  "prompt": "Listen and choose the best response.",
+  "promptZh": "請聽題目，選出最適合的回應。",
+  "evidence": [
+    "Is this meter stuck? The reading on the display dropped, but the red needle stayed high."
+  ]
+}

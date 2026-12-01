@@ -1,0 +1,95 @@
+{
+  "id": "t12-q186-v20261201",
+  "testId": "test-12",
+  "number": 186,
+  "part": 7,
+  "revision": 1,
+  "groupId": "t12-r-p7-02-01-v20261201",
+  "topic": "hospitality-room-readiness",
+  "difficulty": "advanced",
+  "tags": [
+    "double-passage",
+    "hospitality-room-readiness"
+  ],
+  "prompt": "What should the desk propose to the guest in the late-arrival note if they need to move to a room as soon as they arrive?",
+  "promptZh": "依晚到交接，若住客抵達時就需要換到客房，櫃檯應提出什麼安排？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Confirm Room 12 and lend the guest the side-gate key so they can use the checked corridor on their own.",
+      "zh": "確認換到 12 號房，再借側門鑰匙，讓住客自行走已檢查的走廊。",
+      "whyZh": "這條走廊確實無階梯，但 10 點 20 分已沒有能開門的員工，且規定不能把通道鑰匙交給住客。"
+    },
+    {
+      "id": "B",
+      "text": "Offer Room 18 using its main route instead of promising an unattended gate opening for Room 12.",
+      "zh": "改提供 18 號房的主要路線，不承諾 12 號房的側門在無人值班時能開放。",
+      "whyZh": "12 號房要靠值班者開門才有無階梯路線，最後一位開門人員 10 點下班。18 號房空著，主路平坦且可自行通過，能在抵達時入住。"
+    },
+    {
+      "id": "C",
+      "text": "Confirm Room 12 and tell the guest to take its main route because they arrive after the attendant goes off duty.",
+      "zh": "確認換到 12 號房，因住客到時值班者已下班，請他走主要路線。",
+      "whyZh": "到時側門無人能開是對的，但 12 號房主路有一階，仍不符合住客需求。"
+    },
+    {
+      "id": "D",
+      "text": "Offer Room 18 but tell the guest to wait until the side-gate attendant returns before entering.",
+      "zh": "提供 18 號房，但要求住客等側門值班人員回來才能進入。",
+      "whyZh": "18 號房本來就能沿已檢查的主要路線自行通過，沒有理由等側門人員，尤其住客希望一到就換房。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "12 號房要靠值班者開門才有無階梯路線，最後一位開門人員 10 點下班。18 號房空著，主路平坦且可自行通過，能在抵達時入住。",
+  "evidence": [
+    "If the attendant will not be there, do not issue the gate key to a guest.",
+    "Offer a checked route that guests can use without staff assistance instead, or hold the change until an attendant can meet them.",
+    "The last attendant able to open the side gate goes off duty at 10:00. Room 18 is free, and guests can take its main route on their own.",
+    "Room 18: The main route is level throughout."
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1524,
+      "endChar": 1597,
+      "documentStartChar": 1481,
+      "documentEndChar": 1554,
+      "exactQuote": "If the attendant will not be there, do not issue the gate key to a guest."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1598,
+      "endChar": 1726,
+      "documentStartChar": 1555,
+      "documentEndChar": 1683,
+      "exactQuote": "Offer a checked route that guests can use without staff assistance instead, or hold the change until an attendant can meet them."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3798,
+      "endChar": 3933,
+      "documentStartChar": 1248,
+      "documentEndChar": 1383,
+      "exactQuote": "The last attendant able to open the side gate goes off duty at 10:00. Room 18 is free, and guests can take its main route on their own."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2845,
+      "endChar": 2889,
+      "documentStartChar": 295,
+      "documentEndChar": 339,
+      "exactQuote": "Room 18: The main route is level throughout."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "go off duty",
+      "zh": "下班；結束值班",
+      "note": "這裡的下班時刻比預計抵達早，因此不能承諾現場開門。"
+    }
+  ]
+}

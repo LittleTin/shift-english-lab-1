@@ -1,0 +1,84 @@
+{
+  "number": 80,
+  "id": "t12-q080-v20261201",
+  "testId": "test-12",
+  "part": 4,
+  "revision": 1,
+  "groupId": "t12-ed2-g080",
+  "prompt": "What should this Friday’s statement show for the returned crates on the Merton account?",
+  "promptZh": "本星期五的對帳單應如何列出默頓帳戶退回的周轉箱？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Credit two crate deposits to invoice 42 because both crates are physically back.",
+      "zh": "兩箱實物都已退回，故在 42 號發票折抵兩筆押金。",
+      "whyZh": "只有一個箱號可辨認；第二個最早星期一確認，不列本週。"
+    },
+    {
+      "id": "B",
+      "text": "Credit one crate deposit to invoice 47 because its truck brought both crates back.",
+      "zh": "由 47 號那批的貨車載回，故在 47 號發票折抵一筆押金。",
+      "whyZh": "認定的是原本收押金的 42 號，不是載回箱子的那批。"
+    },
+    {
+      "id": "C",
+      "text": "Credit one crate deposit to invoice 42 and leave the unverified crate out of this week’s credit.",
+      "zh": "在 42 號發票折抵一筆押金，未確認的另一箱不列入本週折抵。",
+      "whyZh": "42 號原收押金；可讀的一筆本週折抵，讀不出的另一筆最早下週一才核實。"
+    },
+    {
+      "id": "D",
+      "text": "Delay both credits on invoice 42 until the warehouse verifies the second crate.",
+      "zh": "42 號發票兩筆折抵都等倉庫查完第二箱再辦。",
+      "whyZh": "待確認只限讀不出的那箱，已核對的不用一起延後。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "42 號原收押金；可讀的一筆本週折抵，讀不出的另一筆最早下週一才核實。",
+  "evidence": [
+    "we credit the invoice that first charged those deposits",
+    "Leave it off this week’s credit if it hasn’t been confirmed by Friday.",
+    "Invoice forty-two charged deposits for three crates.",
+    "One number is legible. The second label is unreadable. The earliest the warehouse can verify that number is Monday."
+  ],
+  "evidenceTurnOrdinals": [
+    1,
+    2,
+    3,
+    3
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 168,
+      "endChar": 223,
+      "exactQuote": "we credit the invoice that first charged those deposits"
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 222,
+      "endChar": 292,
+      "exactQuote": "Leave it off this week’s credit if it hasn’t been confirmed by Friday."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 25,
+      "endChar": 77,
+      "exactQuote": "Invoice forty-two charged deposits for three crates."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 216,
+      "endChar": 331,
+      "exactQuote": "One number is legible. The second label is unreadable. The earliest the warehouse can verify that number is Monday."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "legible",
+      "zh": "可辨讀的",
+      "note": "標籤上的箱號仍看得清，可進一步核對。"
+    }
+  ],
+  "difficulty": "advanced"
+}

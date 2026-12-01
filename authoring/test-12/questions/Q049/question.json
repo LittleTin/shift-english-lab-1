@@ -1,0 +1,76 @@
+{
+  "number": 49,
+  "id": "t12-q049-v20261201",
+  "testId": "test-12",
+  "part": 3,
+  "revision": 1,
+  "groupId": "t12-ed2-g047",
+  "prompt": "The trolley pulls at the far end. In the second run she starts with the blocks by the handle, but the tie comes loose and they slide to the far end before the trolley pulls. What should she do next?",
+  "promptZh": "重塊放遠端時，推車會往一側偏。第二趟起初把重塊放在把手端，但綁帶鬆開，重塊先滑到遠端，推車隨後才往一側偏。她接下來應怎麼做？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Treat the second run as proof that the trolley pulls with the load by the handle, then check the wheels immediately.",
+      "zh": "把第二趟當作重物在把手端也往一側偏的證據，立刻檢查輪子。",
+      "whyZh": "發生往一側偏前重塊已滑到遠端，這趟並沒有重現把手端載重時的往一側偏。"
+    },
+    {
+      "id": "B",
+      "text": "Resecure the blocks by the handle, repeat the downhill run, and check the steering wheels if it still pulls with the blocks staying there.",
+      "zh": "把重塊重新固定在把手端，重做下坡測試；如果重塊留在原處仍有往一側偏，再檢查轉向輪。",
+      "whyZh": "重塊滑動破壞了第二趟的載重位置條件。先用固定好的把手端載重重測；只有該條件仍往一側偏才進一步查轉向輪。"
+    },
+    {
+      "id": "C",
+      "text": "Repeat the run with the blocks loose, then use the original starting position in the report.",
+      "zh": "讓重塊鬆著重跑，紀錄仍用原本開始時的位置。",
+      "whyZh": "只寫出發位置不能代表往一側偏時的載重位置；應先固定重塊再比較。"
+    },
+    {
+      "id": "D",
+      "text": "Keep the far-end result and send the trolley back without a valid handle-end run.",
+      "zh": "保留遠端測試結果，不必做有效的把手端測試就把推車送回。",
+      "whyZh": "遠端拉偏不是完整比較，不足以判斷移到把手端後是否也會發生。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "重塊滑動破壞了第二趟的載重位置條件。先用固定好的把手端載重重測；只有該條件仍往一側偏才進一步查轉向輪。",
+  "evidence": [
+    "I can tie them together at either end.",
+    "If it still pulls with the blocks by the handle, stop and make sure both of those steering wheels can turn freely before we send the trolley back.",
+    "I’ll note which end the load’s on each time, not just whether the trolley went straight."
+  ],
+  "evidenceTurnOrdinals": [
+    3,
+    4,
+    5
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 3,
+      "startChar": 202,
+      "endChar": 240,
+      "exactQuote": "I can tie them together at either end."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 145,
+      "endChar": 291,
+      "exactQuote": "If it still pulls with the blocks by the handle, stop and make sure both of those steering wheels can turn freely before we send the trolley back."
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 6,
+      "endChar": 94,
+      "exactQuote": "I’ll note which end the load’s on each time, not just whether the trolley went straight."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "come loose",
+      "zh": "鬆脫",
+      "note": "綁帶不再固定重塊，導致受測的載重位置改變。"
+    }
+  ],
+  "difficulty": "advanced"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "t12-q135-v20261201",
+  "testId": "test-12",
+  "number": 135,
+  "part": 6,
+  "revision": 2,
+  "topic": "business",
+  "difficulty": "intermediate",
+  "tags": [
+    "text-completion",
+    "business",
+    "deduplication-and-queue-change"
+  ],
+  "prompt": "Choose the best word or sentence for blank [135].",
+  "promptZh": "請選出最適合填入第 135 題空格的字詞或句子。",
+  "options": [
+    {
+      "id": "A",
+      "text": "a new enquiry in addition to the earlier one, with both ordered by call time",
+      "zh": "在前一筆之外另加一筆諮詢，兩筆都依電話時間排序",
+      "whyZh": "他不是在決定是否預約；兩通都問相同方向，也不需留兩項。"
+    },
+    {
+      "id": "B",
+      "text": "the same request about an existing booking; correct the earlier list placement and keep only one callback item",
+      "zh": "同一筆既有預約的路線詢問；把原來的諮詢紀錄移到該預約的回電清單，只保留一筆待回電事項",
+      "whyZh": "兩次來電都只為了取得同一份路線資訊。既然已有預約，應把原本錯放的諮詢紀錄移到這筆預約的回電清單，不再另開一筆。"
+    },
+    {
+      "id": "C",
+      "text": "a follow-up for the appointment, but retain the first call under enquiries in case he needs two replies",
+      "zh": "預約的後續請求，但先前來電仍留諮詢，以備他需要兩次回覆",
+      "whyZh": "只答同一個路線問題，不能用兩次來電當作同時列兩張清單的依據。"
+    },
+    {
+      "id": "D",
+      "text": "a replacement for the original appointment, since the direction request arrived twice",
+      "zh": "新的替代預約，因為路線請求出現了兩次",
+      "whyZh": "重複詢問路線不要求取消、改動或重建 11:00 預約。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "兩次來電都只為了取得同一份路線資訊。既然已有預約，應把原本錯放的諮詢紀錄移到這筆預約的回電清單，不再另開一筆。",
+  "groupId": "t12-r-p6-02-v20261201",
+  "evidence": "When a customer calls again about an existing appointment, add the request to the appointment’s callback list rather than create a new appointment. / A contact entry may stay on both lists only if the caller asks about two different matters. / Luca called at 8:10 because he had lost the directions for his 11:00 appointment. / At 8:15 he called again, asking only for the same directions.",
+  "evidenceSpans": [
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 64,
+      "endChar": 211,
+      "exactQuote": "When a customer calls again about an existing appointment, add the request to the appointment’s callback list rather than create a new appointment."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 303,
+      "endChar": 394,
+      "exactQuote": "A contact entry may stay on both lists only if the caller asks about two different matters."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 614,
+      "endChar": 695,
+      "exactQuote": "Luca called at 8:10 because he had lost the directions for his 11:00 appointment."
+    },
+    {
+      "sourceField": "reviewPassage",
+      "startChar": 765,
+      "endChar": 826,
+      "exactQuote": "At 8:15 he called again, asking only for the same directions."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "existing appointment",
+      "zh": "既有預約",
+      "note": "先前已建立的約定，詢問它的路線不用新設一筆預約。"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "number": 92,
+  "id": "t12-q092-v20261201",
+  "testId": "test-12",
+  "part": 4,
+  "revision": 2,
+  "groupId": "t12-ed2-g092",
+  "prompt": "On a later report day, Evan demonstrates at three twenty, but the trainer confirms it at four ten. Nadia demonstrates at three fifty and the trainer confirms hers at three fifty-five. Both are on the same branch’s list. Which completion should staff enter today?",
+  "promptZh": "另一次發週報當天，伊凡於下午 3:20 示範，訓練員到 4:10 才確認。娜迪雅於 3:50 示範，訓練員在 3:55 確認她的示範。兩人都在同一分店的名單上。工作人員今天應登錄哪一筆完成紀錄？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Enter both completions today, because each person demonstrated before four.",
+      "zh": "兩筆完成都登在今天，因為兩人都在 4:00 前做了示範。",
+      "whyZh": "兩人實際示範都未逾時，但伊凡要到 4:10 才獲確認。是否能登在今天，不能只看示範發生時刻。"
+    },
+    {
+      "id": "B",
+      "text": "Hold both completions until tomorrow, because the trainer did not confirm both before the lock.",
+      "zh": "兩筆都留到明天，因為儀表板鎖定前，訓練員未確認兩筆。",
+      "whyZh": "伊凡的確認要等隔天登沒錯，但娜迪雅已在鎖定前獲確認。不必等同分店的兩筆都齊全才做登錄。"
+    },
+    {
+      "id": "C",
+      "text": "Enter only Evan’s completion today, because his was the first demonstration.",
+      "zh": "今天只登伊凡的完成紀錄，因為他先做示範。",
+      "whyZh": "伊凡確實先做示範，卻較晚才獲確認，且確認時儀表板已鎖定；不能依示範先後決定今天要登哪一筆。"
+    },
+    {
+      "id": "D",
+      "text": "Enter Nadia’s completion today and leave Evan’s for tomorrow, even though he demonstrated first.",
+      "zh": "今天登錄娜迪雅的完成紀錄，伊凡的明天再登，儘管他先做示範。",
+      "whyZh": "娜迪雅在 3:55 獲確認，當時儀表板未鎖定，可以今天登錄。伊凡雖先示範，4:10 才獲確認，須依規則到隔天再登錄。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "娜迪雅在 3:55 獲確認，當時儀表板未鎖定，可以今天登錄。伊凡雖先示範，4:10 才獲確認，須依規則到隔天再登錄。",
+  "evidence": [
+    "The dashboard locks when the weekly report goes out at four.",
+    "If the trainer confirms a demonstration after that, enter the new dot tomorrow."
+  ],
+  "evidenceTurnOrdinals": [
+    3,
+    3
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 3,
+      "startChar": 0,
+      "endChar": 60,
+      "exactQuote": "The dashboard locks when the weekly report goes out at four."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 61,
+      "endChar": 140,
+      "exactQuote": "If the trainer confirms a demonstration after that, enter the new dot tomorrow."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "locks",
+      "zh": "鎖定",
+      "note": "表示儀表板停止接受本期登錄；週報送出後才確認的示範，隔天再補登。"
+    }
+  ],
+  "difficulty": "intermediate"
+}

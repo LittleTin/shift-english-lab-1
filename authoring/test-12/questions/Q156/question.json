@@ -1,0 +1,73 @@
+{
+  "id": "t12-q156-v20261201",
+  "testId": "test-12",
+  "number": 156,
+  "part": 7,
+  "revision": 3,
+  "groupId": "t12-r-p7-01-04-v20261201",
+  "topic": "equipment-accounting",
+  "difficulty": "advanced",
+  "tags": [
+    "single-passage",
+    "equipment-accounting"
+  ],
+  "prompt": "A tenant’s bill covers two separate reservations. The machine log shows that booking W18 was used for a qualifying off-peak run; reservation W19 appears in the outage log because power failed before the machine was used. The bill gives the equipment-fee voucher to W18 and the separate electricity credit to W19. Which correction is needed?",
+  "promptZh": "一位房客的帳單包含兩筆不同預約。機台紀錄顯示 W18 完成符合資格的離峰運轉；W19 尚未使用設備就停電，已列在停電紀錄。帳單把設備費抵用券列在 W18，另列的電費折抵則列在 W19。怎麼修正才對？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Move the electricity credit to W18 and leave its equipment-fee voucher there too.",
+      "zh": "把電費折抵移到 W18，設備費抵用券也留在 W18。",
+      "whyZh": "W18 確實符合電費折抵，但設備已正常使用，不能再把未使用設備的停電券留在同一預約。"
+    },
+    {
+      "id": "B",
+      "text": "Move the equipment-fee voucher to W19 and leave its electricity credit there too.",
+      "zh": "把設備費抵用券移到 W19，電費折抵也留在 W19。",
+      "whyZh": "W19 確可用停電抵用券；它沒有完成運轉，因此不能同時保留用於符合資格運轉的電費折抵。"
+    },
+    {
+      "id": "C",
+      "text": "Apply the electricity credit to W18 and the equipment-fee voucher to W19.",
+      "zh": "把電費折抵列在 W18，設備費抵用券列在 W19。",
+      "whyZh": "離峰運轉的電費折抵是 W18，停電前未能使用的設備費抵用券是 W19。兩項可以出現在同一份帳單，但須各自對上預約。"
+    },
+    {
+      "id": "D",
+      "text": "Leave both under their existing reservations and apply the two amounts to the hourly equipment fee.",
+      "zh": "兩筆保留原來的預約位置，並一律抵減計時設備費。",
+      "whyZh": "電費折抵不得拿來抵設備費，且現在兩筆對應的預約已列反。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "離峰運轉的電費折抵是 W18，停電前未能使用的設備費抵用券是 W19。兩項可以出現在同一份帳單，但須各自對上預約。",
+  "evidence": [
+    "The credit applies to electricity only, not to the hourly equipment charge.",
+    "It can pay part of the hourly fee for equipment that was reserved but that lost power before it could be used.",
+    "If you see both kinds of adjustment on one bill, check the booking reference on each: a working run and an unused booking cannot both be the basis for adjustments to the same booking."
+  ],
+  "evidenceSpans": [
+    {
+      "startChar": 728,
+      "endChar": 803,
+      "exactQuote": "The credit applies to electricity only, not to the hourly equipment charge."
+    },
+    {
+      "startChar": 1135,
+      "endChar": 1245,
+      "exactQuote": "It can pay part of the hourly fee for equipment that was reserved but that lost power before it could be used."
+    },
+    {
+      "startChar": 1301,
+      "endChar": 1484,
+      "exactQuote": "If you see both kinds of adjustment on one bill, check the booking reference on each: a working run and an unused booking cannot both be the basis for adjustments to the same booking."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "basis for",
+      "zh": "作為……的依據",
+      "note": "此處指支撐帳單調整的那筆預約狀態。"
+    }
+  ]
+}

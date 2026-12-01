@@ -1,0 +1,77 @@
+{
+  "id": "t12-ed2-g027",
+  "source": {
+    "name": "shift-test12-p2-q027-029-shared-r2",
+    "rawSha256": "c04bb54e15d727e12f8931e0384db6d15b846e8e4c280f1c0e39e874181e1704",
+    "blockOrdinal": 1,
+    "decisionZh": "採完整 R5 前後對照，較明確區分實際收到與事後輸入，並保留總數比較。",
+    "overlay": {
+      "name": "shift-test12-p2-q027-scoped-r5",
+      "rawSha256": "39e848b7c657967bd4ee8b68e66a7ecfaf5e41c3070b5977c4d19a2b88195b47",
+      "scope": "full-one-question-prompt-and-three-choices-same-voices",
+      "previous": [
+        "The client wants to compare this spring’s orders with last spring’s. Last year’s changes were entered after the orders closed. Can we show the final totals without making those changes look as if they came in on time?",
+        "Use the numbers from the day the orders closed, before any of the changes.",
+        "Use the final totals and list the late changes in a separate column.",
+        "Move the closing date on last year’s report to the day the last change came in."
+      ]
+    }
+  },
+  "turns": [
+    {
+      "role": "prompt",
+      "text": "Finance wants to compare what customers ended up ordering this spring and last spring. Last year, we entered some changes after the deadline, including two the office had received the day before the deadline. The directors also want to see which requests came in late. How should we present last year’s figures?",
+      "zh": "財務部要比較顧客今年春天和去年春天最後實際訂了什麼。去年有些變更在截止後才輸入，其中兩件辦公室在截止前一天就收到了。主管也想看哪些訂單變更逾期送達。去年的數字該怎麼呈現？",
+      "modelVoice": "en-US-JennyNeural",
+      "index": 1,
+      "locale": "en-US",
+      "speaker": "F"
+    },
+    {
+      "role": "responses",
+      "text": "A. Show the final total and mark the changes that staff entered after the deadline.",
+      "zh": "A．顯示最終總數，並標記員工在截止後輸入的變更。",
+      "modelVoice": "en-US-DavisNeural",
+      "index": 2,
+      "locale": "en-US",
+      "speaker": "M"
+    },
+    {
+      "role": "responses",
+      "text": "B. Show the final total and flag the requests we actually received after the cutoff.",
+      "zh": "B．顯示最終總數，標出截止後才實際收到的申請。",
+      "modelVoice": "en-US-DavisNeural",
+      "index": 3,
+      "locale": "en-US",
+      "speaker": "M"
+    },
+    {
+      "role": "responses",
+      "text": "C. Show the total recorded when orders closed and list late arrivals in a separate column.",
+      "zh": "C．顯示訂單截止當時記下的總數，另用一欄列出逾期收到的申請。",
+      "modelVoice": "en-US-DavisNeural",
+      "index": 4,
+      "locale": "en-US",
+      "speaker": "M"
+    }
+  ],
+  "testId": "test-12",
+  "part": 2,
+  "questionNumbers": [
+    27
+  ],
+  "passage": "Finance wants to compare what customers ended up ordering this spring and last spring. Last year, we entered some changes after the deadline, including two the office had received the day before the deadline. The directors also want to see which requests came in late. How should we present last year’s figures?\nA. Show the final total and mark the changes that staff entered after the deadline.\nB. Show the final total and flag the requests we actually received after the cutoff.\nC. Show the total recorded when orders closed and list late arrivals in a separate column.",
+  "passageZh": "財務部要比較顧客今年春天和去年春天最後實際訂了什麼。去年有些變更在截止後才輸入，其中兩件辦公室在截止前一天就收到了。主管也想看哪些訂單變更逾期送達。去年的數字該怎麼呈現？\nA．顯示最終總數，並標記員工在截止後輸入的變更。\nB．顯示最終總數，標出截止後才實際收到的申請。\nC．顯示訂單截止當時記下的總數，另用一欄列出逾期收到的申請。",
+  "audioSpeakers": [
+    "en-US-JennyNeural",
+    "en-US-DavisNeural"
+  ],
+  "audioIntake": "pending-question-lock-and-owner-recording",
+  "provenance": {
+    "path": "qa-checkpoints/test-12-independent-ed2/part2-q027-031.json",
+    "gitBlob": "eb55a577db810f00252f3964747165e7bf140f12",
+    "sha256": "bc4425df0ed23492bd526c0c6b2d579df0091877d9818b53086daf59eb247031",
+    "commit": "fa86d5187ddfa4cba90e6a56acf9ea093ee14628",
+    "questionIndex0": 0
+  }
+}

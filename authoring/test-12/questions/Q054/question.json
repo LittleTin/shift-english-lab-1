@@ -1,0 +1,84 @@
+{
+  "number": 54,
+  "id": "t12-q054-v20261201",
+  "testId": "test-12",
+  "part": 3,
+  "revision": 1,
+  "groupId": "t12-ed2-g053",
+  "prompt": "A customer says she owns the desk pen, but her old refill matches the short sample at the till. The available packets all say “medium”. What is the most helpful next step before she buys?",
+  "promptZh": "一位顧客說她用的是桌上用筆，但帶來的舊筆芯和收銀台的短樣品一樣長。現有包裝都寫「中等」。買之前要做什麼最有幫助？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Sell her the long refill because the name she recalls overrides the sample comparison.",
+      "zh": "先賣長筆芯，因為她記得的筆名比樣品比對結果更可靠。",
+      "whyZh": "桌上用筆通常配長芯，但這跟舊芯長度衝突；不應未查就用其一推翻另一個線索。"
+    },
+    {
+      "id": "B",
+      "text": "Sell her the short refill because all the available “medium” packets fit both pens.",
+      "zh": "賣短筆芯給她，因為寫著「中等」的都能通用於兩款筆。",
+      "whyZh": "「中等」只指筆畫粗細，不能證明通用。"
+    },
+    {
+      "id": "C",
+      "text": "Open a display pen and insert both sample refills to see which one goes in.",
+      "zh": "拆開展示筆，輪流裝進兩支樣品看看哪支能裝。",
+      "whyZh": "店員明確說只能並排比較樣品，不拆展示筆也不試裝。"
+    },
+    {
+      "id": "D",
+      "text": "Verify the pen model against the compatibility information and recheck the old refill side by side with the samples before recommending one.",
+      "zh": "按照相容資訊確認筆款，並把舊筆芯和樣品再並排比對，確認後才推薦。",
+      "whyZh": "名稱和長度互相矛盾，應用相容資訊和實際長度交叉確認；不要以筆畫粗細當成筆芯能否裝入的判準。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "名稱和長度互相矛盾，應用相容資訊和實際長度交叉確認；不要以筆畫粗細當成筆芯能否裝入的判準。",
+  "evidence": [
+    "Medium is the width of the line.",
+    "these short ones are for the pocket pen, and the long ones are for the desk pen.",
+    "I can use the pen names on the hooks and tape a little compatibility chart to the side of the display.",
+    "Ask them to lay the old refill next to the samples. Don’t tell them to try the samples in their pens."
+  ],
+  "evidenceTurnOrdinals": [
+    2,
+    2,
+    3,
+    4
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 32,
+      "exactQuote": "Medium is the width of the line."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 51,
+      "endChar": 131,
+      "exactQuote": "these short ones are for the pocket pen, and the long ones are for the desk pen."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 80,
+      "endChar": 182,
+      "exactQuote": "I can use the pen names on the hooks and tape a little compatibility chart to the side of the display."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 184,
+      "endChar": 285,
+      "exactQuote": "Ask them to lay the old refill next to the samples. Don’t tell them to try the samples in their pens."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "side by side",
+      "zh": "並排",
+      "note": "眼睛比對長短，不將樣品裝入筆內。"
+    }
+  ],
+  "difficulty": "advanced"
+}

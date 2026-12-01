@@ -1,0 +1,76 @@
+{
+  "number": 93,
+  "id": "t12-q093-v20261201",
+  "testId": "test-12",
+  "part": 4,
+  "revision": 1,
+  "groupId": "t12-ed2-g092",
+  "prompt": "The dashboard already lists both workers under Riverside. Their status symbols are still missing. What should be recorded for the two workers, and how many completions should Riverside add?",
+  "promptZh": "儀表板已將兩名員工都列在河畔分店，但還沒登記狀態符號。兩人各該登記什麼？河畔分店該新增幾筆完成？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Give both workers a solid dot and add two completions.",
+      "zh": "兩人都標實心圓，新增兩筆完成。",
+      "whyZh": "只有示範的那名員工有資格標實心。"
+    },
+    {
+      "id": "B",
+      "text": "Give the worker who demonstrated a solid dot, give the video-only worker a hollow dot, and add one completion.",
+      "zh": "示範者標實心圓，只看影片者標空心圓，新增一筆完成。",
+      "whyZh": "兩種狀態不同，完成總數只算實心圓，因此只加一筆。"
+    },
+    {
+      "id": "C",
+      "text": "Give the workers a solid and a hollow dot respectively, and add two completions.",
+      "zh": "分別標一個實心、一個空心，新增兩筆完成。",
+      "whyZh": "符號配對對了，但空心圓不能算完成。"
+    },
+    {
+      "id": "D",
+      "text": "Give each worker a hollow dot and add no completions since the host branch was different.",
+      "zh": "因主辦在別的分店，兩人標空心圓，不新增完成。",
+      "whyZh": "示範結果不因主辦處不同而取消；應使用實心圓並計入河畔分店。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "兩種狀態不同，完成總數只算實心圓，因此只加一筆。",
+  "evidence": [
+    "Only solid dots count in the completion total.",
+    "A solid dot means the person demonstrated the new checkout process with a trainer.",
+    "One did the demonstration. The other only watched the video."
+  ],
+  "evidenceTurnOrdinals": [
+    1,
+    1,
+    2
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 238,
+      "endChar": 284,
+      "exactQuote": "Only solid dots count in the completion total."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 79,
+      "endChar": 161,
+      "exactQuote": "A solid dot means the person demonstrated the new checkout process with a trainer."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 169,
+      "endChar": 229,
+      "exactQuote": "One did the demonstration. The other only watched the video."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "solid dot",
+      "zh": "實心圓",
+      "note": "已在訓練員面前完成操作示範的標記。"
+    }
+  ],
+  "difficulty": "intermediate"
+}

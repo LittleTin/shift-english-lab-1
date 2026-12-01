@@ -1,0 +1,84 @@
+{
+  "number": 94,
+  "id": "t12-q094-v20261201",
+  "testId": "test-12",
+  "part": 4,
+  "revision": 1,
+  "groupId": "t12-ed2-g092",
+  "prompt": "The report goes out with Tuesday’s demonstration credited to downtown. At four fifteen, the other Riverside employee finally demonstrates the process. What should happen to the two completions?",
+  "promptZh": "週報把星期二的示範誤計在市中心分店。四點十五分，另一名河畔員工終於完成示範。這兩筆完成各應如何處理？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Ask the reporting team to move the Tuesday entry and add the 4:15 demonstration to today’s report.",
+      "zh": "請報表團隊把星期二的完成改分店，並把四點十五分的也補進今天的報表。",
+      "whyZh": "改星期二的歸屬正確，但四點十五分示範發生在出報表後，不得回補。"
+    },
+    {
+      "id": "B",
+      "text": "Wait until tomorrow to correct the Tuesday branch and enter the 4:15 completion.",
+      "zh": "兩件都等明天：更正星期二的分店，登記四點十五分的完成。",
+      "whyZh": "新示範明天登記，但週報既有歸屬錯誤要今天另發更正。"
+    },
+    {
+      "id": "C",
+      "text": "Send the reporting team a branch correction today for Tuesday’s completion; enter the new Riverside completion tomorrow.",
+      "zh": "今天另發更正，將星期二的完成改歸河畔；四點十五分的新完成明天才登記到河畔。",
+      "whyZh": "前一筆是出報表前已發生但列錯分店；後一筆是在出報表後才完成。兩者分別適用今日更正與翌日登記。"
+    },
+    {
+      "id": "D",
+      "text": "Leave Tuesday under Downtown because it hosted the training, and enter the later completion under Riverside tomorrow.",
+      "zh": "星期二留在主辦的市中心分店，較晚的完成明天登在河畔。",
+      "whyZh": "較晚一筆時點正確，但不能因市中心主辦就把較早的算在市中心。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "前一筆是出報表前已發生但列錯分店；後一筆是在出報表後才完成。兩者分別適用今日更正與翌日登記。",
+  "evidence": [
+    "We count people under the branch that asked for their training, even if another branch hosted the session.",
+    "If the trainer confirms a demonstration after that, enter the new dot tomorrow.",
+    "If a completion was put under the wrong branch in the report, send the reporting team a separate correction today.",
+    "Don’t ask them to add training that took place after the report went out."
+  ],
+  "evidenceTurnOrdinals": [
+    2,
+    3,
+    3,
+    3
+  ],
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 106,
+      "exactQuote": "We count people under the branch that asked for their training, even if another branch hosted the session."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 61,
+      "endChar": 140,
+      "exactQuote": "If the trainer confirms a demonstration after that, enter the new dot tomorrow."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 141,
+      "endChar": 255,
+      "exactQuote": "If a completion was put under the wrong branch in the report, send the reporting team a separate correction today."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 256,
+      "endChar": 329,
+      "exactQuote": "Don’t ask them to add training that took place after the report went out."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "separate correction",
+      "zh": "另行提出更正",
+      "note": "修正已出報表中的既有誤記，不是補登報表後才完成的訓練。"
+    }
+  ],
+  "difficulty": "advanced"
+}

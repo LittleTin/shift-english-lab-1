@@ -1,0 +1,95 @@
+{
+  "id": "t12-q188-v20261201",
+  "testId": "test-12",
+  "number": 188,
+  "part": 7,
+  "revision": 1,
+  "groupId": "t12-r-p7-02-01-v20261201",
+  "topic": "hospitality-room-readiness",
+  "difficulty": "advanced",
+  "tags": [
+    "double-passage",
+    "hospitality-room-readiness"
+  ],
+  "prompt": "If the guest in the booking note wants to move tonight, how should the desk present the option on the preferred floor?",
+  "promptZh": "如果訂房交接中的住客想今晚換房，櫃檯應如何說明他偏好的樓層有哪些選項？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Offer Room 31 as quiet and hold the current booking while the guest decides.",
+      "zh": "把 31 號房當安靜房提出來，並在住客決定前保留原房。",
+      "whyZh": "保留原房正確，但 31 號房沒有做夜間檢查，不能宣稱安靜。"
+    },
+    {
+      "id": "B",
+      "text": "Offer Room 31 as a standard room, and release the current booking as soon as the alternative is offered.",
+      "zh": "把 31 號房當一般房提出來，一提出換房就釋出原房。",
+      "whyZh": "分類正確，但住客尚未接受，不能先釋出原房。"
+    },
+    {
+      "id": "C",
+      "text": "Explain that Room 31 is free tonight only as a standard room, and keep the original booking unless the guest accepts the change.",
+      "zh": "說明 31 號房今晚有空，但只可作一般房提供；除非住客接受換房，否則保留原房。",
+      "whyZh": "目前可換的 31 號未做夜間檢查；已驗證的安靜房今晚沒空，不能把空房看板誤當安靜資格，也不能在住客接受前釋出原房。"
+    },
+    {
+      "id": "D",
+      "text": "Hold the current booking, but offer the verified quiet room on the preferred floor for tonight because it appears on the availability board for tomorrow.",
+      "zh": "保留原房，但因偏好樓層的安靜房明天列為空房，就先提供該房今晚入住。",
+      "whyZh": "保留原房符合程序，但明天有空不代表今晚可入住。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "目前可換的 31 號未做夜間檢查；已驗證的安靜房今晚沒空，不能把空房看板誤當安靜資格，也不能在住客接受前釋出原房。",
+  "evidence": [
+    "A suitable change may be proposed to the guest, but don't release the original room until they accept it.",
+    "An unchecked room may be offered only as a standard room; make that limitation clear before asking for consent.",
+    "The public board shows Room 31 on their preferred floor as free tonight; Room 31 has not had an overnight check.",
+    "The only verified quiet room on that floor is available tomorrow, not tonight."
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 2284,
+      "endChar": 2389,
+      "documentStartChar": 2241,
+      "documentEndChar": 2346,
+      "exactQuote": "A suitable change may be proposed to the guest, but don't release the original room until they accept it."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 2390,
+      "endChar": 2501,
+      "documentStartChar": 2347,
+      "documentEndChar": 2458,
+      "exactQuote": "An unchecked room may be offered only as a standard room; make that limitation clear before asking for consent."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 4353,
+      "endChar": 4465,
+      "documentStartChar": 1803,
+      "documentEndChar": 1915,
+      "exactQuote": "The public board shows Room 31 on their preferred floor as free tonight; Room 31 has not had an overnight check."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 4466,
+      "endChar": 4544,
+      "documentStartChar": 1916,
+      "documentEndChar": 1994,
+      "exactQuote": "The only verified quiet room on that floor is available tomorrow, not tonight."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "release a booking",
+      "zh": "取消保留；釋出訂房",
+      "note": "原房一旦釋出便可給其他住客，不能只因還在商量就先動。"
+    }
+  ]
+}

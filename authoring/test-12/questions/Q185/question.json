@@ -1,0 +1,125 @@
+{
+  "id": "t12-q185-v20261201",
+  "testId": "test-12",
+  "number": 185,
+  "part": 7,
+  "revision": 3,
+  "topic": "cycle-commuting",
+  "groupId": "t12-r-p7-03-02-v20261201",
+  "difficulty": "advanced",
+  "tags": [
+    "triple-passage",
+    "cycle-commuting"
+  ],
+  "prompt": "What should the trial team report for Inez’s Friday travel after reviewing the records?",
+  "promptZh": "核對紀錄後，試辦小組應如何彙報伊涅絲週五的行程？",
+  "answer": "C",
+  "options": [
+    {
+      "id": "A",
+      "text": "One bicycle journey and one car trip replaced: drop both the uncertain return and the corrected evening entry.",
+      "zh": "一趟騎車、替代一趟開車：刪除不確定的回程和已更正的夜間紀錄。",
+      "whyZh": "夜間確實不計，但不確定的回程仍屬已騎車成行，須算入參與。"
+    },
+    {
+      "id": "B",
+      "text": "Two bicycle journeys and two car trips replaced: use the correction but treat the return as a car trip replaced.",
+      "zh": "兩趟騎車、替代兩趟開車：採用更正，但把回程也算作替代開車。",
+      "whyZh": "排除夜間行程正確；回程不確定是否會開車，不能計入替代。"
+    },
+    {
+      "id": "C",
+      "text": "Two bicycle journeys and one car trip replaced: include the return only in participation and exclude the corrected evening journey.",
+      "zh": "兩趟騎車、替代一趟開車：回程只算參與，排除更正過的夜間行程。",
+      "whyZh": "到站去程兩項都計入；回程只算參與；照最新更正，夜間未成行，兩項皆不計。"
+    },
+    {
+      "id": "D",
+      "text": "Three bicycle journeys and two car trips replaced: keep the original evening entry but leave the return out of the replacement figure.",
+      "zh": "三趟騎車、替代兩趟開車：保留原始夜間紀錄，但不將回程列入替代開車。",
+      "whyZh": "對不確定回程的處理正確，但忽略了夜間行程最新的未成行更正。"
+    }
+  ],
+  "explanationZh": "到站去程兩項都計入；回程只算參與；照最新更正，夜間未成行，兩項皆不計。",
+  "evidence": [
+    "For the commuter trial, a journey counts as a car trip replaced only if the rider says they would otherwise have driven that way.",
+    "Entries that say “not sure” are left out of the replacement figure, but they remain in the general participation figure.",
+    "A journey later corrected to “not travelled” counts in neither figure, even if the first entry was submitted.",
+    "The trial tally kept at the station shows Inez’s Friday entries: station-bound journey, travelled by bicycle, “would have driven”; journey home, travelled by bicycle, “not sure”; evening journey, submitted as travelled by bicycle, “would have driven”.",
+    "The printout forwarded to the trial team was made before an update to this tally.",
+    "Friday correction for the trial: please change the evening entry to “not travelled”.",
+    "The two station journeys are correct as entered."
+  ],
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1512,
+      "endChar": 1641,
+      "documentStartChar": 1475,
+      "documentEndChar": 1604,
+      "exactQuote": "For the commuter trial, a journey counts as a car trip replaced only if the rider says they would otherwise have driven that way."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1702,
+      "endChar": 1822,
+      "documentStartChar": 1665,
+      "documentEndChar": 1785,
+      "exactQuote": "Entries that say “not sure” are left out of the replacement figure, but they remain in the general participation figure."
+    },
+    {
+      "documentId": "doc1",
+      "sourceField": "passage",
+      "startChar": 1868,
+      "endChar": 1977,
+      "documentStartChar": 1831,
+      "documentEndChar": 1940,
+      "exactQuote": "A journey later corrected to “not travelled” counts in neither figure, even if the first entry was submitted."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 2860,
+      "endChar": 3111,
+      "documentStartChar": 837,
+      "documentEndChar": 1088,
+      "exactQuote": "The trial tally kept at the station shows Inez’s Friday entries: station-bound journey, travelled by bicycle, “would have driven”; journey home, travelled by bicycle, “not sure”; evening journey, submitted as travelled by bicycle, “would have driven”."
+    },
+    {
+      "documentId": "doc2",
+      "sourceField": "passage",
+      "startChar": 3112,
+      "endChar": 3193,
+      "documentStartChar": 1089,
+      "documentEndChar": 1170,
+      "exactQuote": "The printout forwarded to the trial team was made before an update to this tally."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 4171,
+      "endChar": 4255,
+      "documentStartChar": 940,
+      "documentEndChar": 1024,
+      "exactQuote": "Friday correction for the trial: please change the evening entry to “not travelled”."
+    },
+    {
+      "documentId": "doc3",
+      "sourceField": "passage",
+      "startChar": 4310,
+      "endChar": 4358,
+      "documentStartChar": 1079,
+      "documentEndChar": 1127,
+      "exactQuote": "The two station journeys are correct as entered."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "replacement figure",
+      "zh": "替代開車的趟數",
+      "note": "表示試辦期間以騎車取代開車的趟數，不是所有騎車趟數。"
+    }
+  ]
+}

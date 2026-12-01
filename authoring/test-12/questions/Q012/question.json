@@ -1,0 +1,63 @@
+{
+  "number": 12,
+  "id": "t12-q012-v20261201",
+  "groupId": "t12-ed2-g012",
+  "source": {
+    "name": "shift-test12-p2-q011-013-shared-r2",
+    "rawSha256": "8a4e8649d59d3465e0e6f59f636a3e6d7dbf4e1a5ab0bde945b9514c2c69a7e6",
+    "blockOrdinal": 2,
+    "decisionZh": "只取 R3 提問；原三個回應與聲線不改。",
+    "overlay": {
+      "name": "shift-test12-p2-q012-changed-spans-r3",
+      "rawSha256": "869dcda9622142058f923b9d2668b3fb81dfd58df868e12f0a8268393257fe7c",
+      "scope": [
+        "spokenPrompt"
+      ],
+      "previousSpokenPrompt": "Whose unsigned form is this?"
+    }
+  },
+  "spokenPrompt": "Whose form is missing a signature?",
+  "spokenPromptZh": "誰的表格還沒簽名？",
+  "voices": {
+    "prompt": "en-US-GuyNeural",
+    "options": "en-US-AriaNeural"
+  },
+  "options": [
+    {
+      "id": "A",
+      "text": "We're missing two more.",
+      "zh": "我們還缺兩份。",
+      "whyZh": "缺少的表格份數沒有交代這一份的所有人。"
+    },
+    {
+      "id": "B",
+      "text": "It's due to be signed today.",
+      "zh": "這份今天就該簽。",
+      "whyZh": "簽署期限沒有回答誰是表格的所有人。"
+    },
+    {
+      "id": "C",
+      "text": "That's mine.",
+      "zh": "那是我的。",
+      "whyZh": "「我的」直接交代未簽名表格是誰的。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "「我的」直接交代未簽名表格是誰的。",
+  "vocabulary": [
+    {
+      "term": "missing a signature",
+      "zh": "缺少簽名",
+      "note": "指應簽而尚未留下簽名。"
+    }
+  ],
+  "difficulty": "foundation",
+  "testId": "test-12",
+  "part": 2,
+  "revision": 1,
+  "prompt": "Listen and choose the best response.",
+  "promptZh": "請聽題目，選出最適合的回應。",
+  "evidence": [
+    "Whose form is missing a signature?"
+  ]
+}

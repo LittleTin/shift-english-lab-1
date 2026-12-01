@@ -1,0 +1,67 @@
+{
+  "id": "t12-q160-v20261201",
+  "testId": "test-12",
+  "number": 160,
+  "part": 7,
+  "revision": 2,
+  "groupId": "t12-r-p7-01-05-v20261201",
+  "topic": "volunteer-water-monitoring",
+  "difficulty": "advanced",
+  "tags": [
+    "single-passage",
+    "volunteer-water-monitoring"
+  ],
+  "prompt": "The kit’s clean-water bottle was opened beside the other bottles and tested positive for a substance. So did a stream sample. Given both test results, which conclusion about the source of the substance is not justified?",
+  "promptZh": "工具組裡的乾淨水瓶和其他瓶子一起打開過，檢出某種物質；一份溪水樣本也檢出同一物質。綜合兩項結果，哪個關於該物質來源的結論缺乏根據？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The positive stream sample could reflect material introduced while a bottle was open.",
+      "zh": "溪水樣本呈陽性，可能是開瓶期間引入了外來物質。",
+      "whyZh": "這是仍可成立的可能性；未加溪水的對照瓶也呈陽性。"
+    },
+    {
+      "id": "B",
+      "text": "An outside source might have contributed even if that substance was already present in the stream.",
+      "zh": "即使溪裡原本就有該物質，外部來源仍可能也有貢獻。",
+      "whyZh": "檢測結果未把兩種來源分開；兩者都可能有貢獻。"
+    },
+    {
+      "id": "C",
+      "text": "A source other than the stream must be considered when explaining the result of the clean-water bottle.",
+      "zh": "解釋乾淨水瓶的結果時，必須考慮溪水以外的來源。",
+      "whyZh": "乾淨水瓶沒有加入溪水；須考慮瓶子開啟或操作等外部來源。"
+    },
+    {
+      "id": "D",
+      "text": "The substance must have come from the stream, rather than being introduced during sampling.",
+      "zh": "該物質一定原本就在溪裡，不可能是採樣時帶入的。",
+      "whyZh": "未加入溪水的瓶子也檢出同一物質，表示不能排除採樣過程帶入；因此不能斷言只有溪水這一個來源。"
+    }
+  ],
+  "answer": "D",
+  "explanationZh": "未加入溪水的瓶子也檢出同一物質，表示不能排除採樣過程帶入；因此不能斷言只有溪水這一個來源。",
+  "evidence": [
+    "At the first sampling stop, open that bottle while the other bottles are being filled, then recap it without adding stream water.",
+    "The lab tests it to see whether opening and handling a bottle during the survey introduced anything that was not already in the stream."
+  ],
+  "evidenceSpans": [
+    {
+      "startChar": 507,
+      "endChar": 636,
+      "exactQuote": "At the first sampling stop, open that bottle while the other bottles are being filled, then recap it without adding stream water."
+    },
+    {
+      "startChar": 637,
+      "endChar": 772,
+      "exactQuote": "The lab tests it to see whether opening and handling a bottle during the survey introduced anything that was not already in the stream."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "introduce",
+      "zh": "帶入",
+      "note": "在採樣語境指外來物質因開瓶或操作而進入樣品。"
+    }
+  ]
+}

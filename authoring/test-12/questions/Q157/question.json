@@ -1,0 +1,85 @@
+{
+  "id": "t12-q157-v20261201",
+  "testId": "test-12",
+  "number": 157,
+  "part": 7,
+  "revision": 2,
+  "groupId": "t12-r-p7-01-04-v20261201",
+  "topic": "equipment-accounting",
+  "difficulty": "advanced",
+  "tags": [
+    "single-passage",
+    "equipment-accounting"
+  ],
+  "prompt": "On Tuesday a machine runs from 3:50 p.m. to 4:10 p.m. and again from 7:20 p.m. to 7:50 p.m. Kwame’s account is on both bookings at startup. Mei signs both safety logs, and the first booking is switched to her account at 4:05 p.m. Which billing result follows the notice?",
+  "promptZh": "星期二，機器先在下午 3:50 至 4:10 運轉，之後又在晚上 7:20 至 7:50 運轉。啟動時兩筆預約都是夸梅的帳號。美在兩份安全紀錄上簽名，第一筆預約則在下午 4:05 改成她的帳號。帳單會如何處理？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Mei gets credit for the second run only because she operated the machine.",
+      "zh": "只有第二段可獲折抵，歸操作機器的梅。",
+      "whyZh": "第二段的時段確實符合，但折抵看開始時的預約帳號，不看操作人的安全紀錄。"
+    },
+    {
+      "id": "B",
+      "text": "Kwame gets credit for the second run only.",
+      "zh": "夸梅只取得第二次的抵減。",
+      "whyZh": "第一次跨入下午四到七點，不合格；第二次在尖峰之後，啟動時預約帳號是夸梅。"
+    },
+    {
+      "id": "C",
+      "text": "Neither run gets a credit because together they span the weekday peak window.",
+      "zh": "兩段加起來跨過尖峰時段，所以兩段都不折抵。",
+      "whyZh": "兩次運轉分開判定；第一段跨進尖峰而不符合，但第二段本身完全離峰。"
+    },
+    {
+      "id": "D",
+      "text": "Kwame gets credit for both runs because he was the original booker.",
+      "zh": "兩次都抵減給夸梅，因為他是原預約人。",
+      "whyZh": "啟動時的預約帳號只決定折抵歸屬，不會讓跨進尖峰的第一次運轉符合資格。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "第一次跨入下午四到七點，不合格；第二次在尖峰之後，啟動時預約帳號是夸梅。",
+  "evidence": [
+    "A run that crosses into the window does not qualify, even if most of the run takes place before four.",
+    "If several tenants share a machine, the credit goes to the tenant whose account appears on the booking when the machine starts.",
+    "The name on that safety record does not determine who gets the credit.",
+    "For this programme, the peak window begins at four in the afternoon and ends at seven.",
+    "Tenants can update a booking until a run begins, but later changes do not affect a completed run."
+  ],
+  "evidenceSpans": [
+    {
+      "startChar": 269,
+      "endChar": 370,
+      "exactQuote": "A run that crosses into the window does not qualify, even if most of the run takes place before four."
+    },
+    {
+      "startChar": 372,
+      "endChar": 499,
+      "exactQuote": "If several tenants share a machine, the credit goes to the tenant whose account appears on the booking when the machine starts."
+    },
+    {
+      "startChar": 558,
+      "endChar": 628,
+      "exactQuote": "The name on that safety record does not determine who gets the credit."
+    },
+    {
+      "startChar": 182,
+      "endChar": 268,
+      "exactQuote": "For this programme, the peak window begins at four in the afternoon and ends at seven."
+    },
+    {
+      "startChar": 629,
+      "endChar": 726,
+      "exactQuote": "Tenants can update a booking until a run begins, but later changes do not affect a completed run."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "when the machine starts",
+      "zh": "機器啟動時",
+      "note": "以開始的時點確認預約帳號，而非看結束時或操作人的簽到。"
+    }
+  ]
+}
