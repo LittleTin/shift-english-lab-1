@@ -1,0 +1,277 @@
+{
+  "test": 11,
+  "recordedUTCDate": "2026-12-01",
+  "sourceCommit": "d79d1dadc6863990b26bcb725465c05c2c6e8b12",
+  "questionLock": "t11-ed2-q-lock-v1",
+  "acousticTriage": true,
+  "lexicalCases": [
+    {
+      "group": "t11-ed2-g035",
+      "phase": "SHARED",
+      "lockedPhrase": "I’d turn",
+      "status": "SUPPORTED_DECODER_SENSITIVE",
+      "reason": "Both full Whisper Small modes exact; both shared phase Whisper Base variants exact in both modes. Zipformer and several narrow windows choose I turn.",
+      "receiptSha256": "75042bba613519603afd812fa8a16bc8163c5d2fdf38a3952bafca8172767488",
+      "modes": [
+        {
+          "mode": "formal",
+          "sha256": "787ed7f390e2ef26279a4dc0363dd1da34bce65b76bfbf7fcf14fe531ac6e597",
+          "localVoiceWindowSeconds": [
+            39.065,
+            39.665
+          ],
+          "localVoiceWindowFrames48k": [
+            1875120,
+            1903920
+          ]
+        },
+        {
+          "mode": "practice",
+          "sha256": "dfacd053f7a78f9f2d1d5afeeaf9a9ae8d7ca989ce4974389b558f651eb94a88",
+          "localVoiceWindowSeconds": [
+            33.76,
+            34.35
+          ],
+          "localVoiceWindowFrames48k": [
+            1620480,
+            1648800
+          ]
+        }
+      ]
+    },
+    {
+      "group": "t11-ed2-g041",
+      "phase": "SHARED",
+      "lockedPhrase": "hall lead",
+      "status": "HOLD",
+      "reason": "Only padded whole shared Zipformer variant recovers hall lead in both modes; full-file Small, Base and short contexts usually whole lead/lid; 0.92 and 1.08 Base remain whole lead.",
+      "receiptSha256": "f49fb4ad4868ff4319ffd942e0a3dce1ab911a04b3349952051d5dd8127cb200",
+      "modes": [
+        {
+          "mode": "formal",
+          "sha256": "3c667a471e5915f08e0d329767431fdad38ca6f30b9c6c8b7ee619dbd3e932ae",
+          "localVoiceWindowSeconds": [
+            38.98,
+            39.38
+          ],
+          "localVoiceWindowFrames48k": [
+            1871040,
+            1890240
+          ]
+        },
+        {
+          "mode": "practice",
+          "sha256": "8fa8a45721302e103a9587747061c6b7db6933f3c7e11a279620dc7241695c64",
+          "localVoiceWindowSeconds": [
+            33.8,
+            34.18
+          ],
+          "localVoiceWindowFrames48k": [
+            1622400,
+            1640640
+          ]
+        }
+      ]
+    },
+    {
+      "group": "t11-ed2-g044",
+      "phase": "SHARED",
+      "lockedPhrase": "tonight’s totals",
+      "status": "HOLD",
+      "reason": "Both modes nominal full and exact/padded phase, all shorter clips, and varied-tempo Base consistently tokenize two nights’ totals. ASR segmentation is possible; the utterance not independently confirmed.",
+      "receiptSha256": "f8ec630c0c8bc76ccf25d28fd0cb189f9900aaf1c4cb8206f8124e4500e88a89",
+      "modes": [
+        {
+          "mode": "formal",
+          "sha256": "394e139e96ffc43f8eb20e15b7510b3fec8233b327a41d00817af47f9016123e",
+          "localVoiceWindowSeconds": [
+            43.46,
+            44.1
+          ],
+          "localVoiceWindowFrames48k": [
+            2086080,
+            2116800
+          ]
+        },
+        {
+          "mode": "practice",
+          "sha256": "7bf99a8883cfbea17379e1510dab422cd7ab10f526e7c452e538c81f5bafc5d3",
+          "localVoiceWindowSeconds": [
+            38.2,
+            38.86
+          ],
+          "localVoiceWindowFrames48k": [
+            1833600,
+            1865280
+          ]
+        }
+      ]
+    },
+    {
+      "group": "t11-ed2-g047",
+      "phase": "SHARED",
+      "lockedPhrase": "bowl (first occurrence)",
+      "status": "SUPPORTED_DECODER_SENSITIVE",
+      "reason": "Both shared Whisper Base variants in both modes match; full Small formal matches. Full Small practice, short Small both modes and most Zipformer variants say ball. Separate Q048 stem including bowl and otherwise omitted final question recovers in both engines.",
+      "receiptSha256": "a47bb6f04e8b9371ca8791cbea8ee9a131c2453fc37f4a564e39a27f3c359346",
+      "modes": [
+        {
+          "mode": "formal",
+          "sha256": "8e9061584a8940011cc4afce666a6a19b731163988b1dff8651e58c5d8162664",
+          "localVoiceWindowSeconds": [
+            32.12,
+            32.37
+          ],
+          "localVoiceWindowFrames48k": [
+            1541760,
+            1553760
+          ]
+        },
+        {
+          "mode": "practice",
+          "sha256": "4a44d40f750e883a8b4e32ae40b1a047c0e7057d299abd174a014859f8ab87e6",
+          "localVoiceWindowSeconds": [
+            26.82,
+            27.02
+          ],
+          "localVoiceWindowFrames48k": [
+            1287360,
+            1296960
+          ]
+        }
+      ]
+    },
+    {
+      "group": "t11-ed2-g083",
+      "phase": "SHARED",
+      "lockedPhrase": "off the work board",
+      "status": "HOLD",
+      "reason": "Both modes full Small, shared phase Base/Zipformer, narrower and varied-tempo clips choose of, not off. Receipt discloses IPA /ɒf/, not originally proposed local slowdown.",
+      "receiptSha256": "16b0003829c34a1077a20c0bbed98a8768d2af7a000406958bdc6609d8b923db",
+      "modes": [
+        {
+          "mode": "formal",
+          "sha256": "eab30c5e71ab24fe0ff95dd0063b745cbec1c9219d8f79c5688b478a372f80dc",
+          "localVoiceWindowSeconds": [
+            58.1,
+            58.36
+          ],
+          "localVoiceWindowFrames48k": [
+            2788800,
+            2801280
+          ]
+        },
+        {
+          "mode": "practice",
+          "sha256": "99cdfff703ded29b3fc3bca7d0748be487404799d4167d42762f88733f5a4014",
+          "localVoiceWindowSeconds": [
+            53.32,
+            53.56
+          ],
+          "localVoiceWindowFrames48k": [
+            2559360,
+            2570880
+          ]
+        }
+      ]
+    },
+    {
+      "group": "t11-ed2-g092",
+      "phase": "SHARED",
+      "lockedPhrase": "I’ll leave",
+      "status": "HOLD",
+      "reason": "Both modes full Small, shared phase exact/padded Base and Zipformer and varied-tempo cuts choose I leave, not I’ll leave.",
+      "receiptSha256": "b00c0f140e2300258f4872db4aba14764ca9a60225892a6dbedbf105132e815e",
+      "modes": [
+        {
+          "mode": "formal",
+          "sha256": "dfd2846acf46dedc3f83117db1cd4762c4eb1f88f886bfba98eacab401bd7cac",
+          "localVoiceWindowSeconds": [
+            77.32,
+            77.76
+          ],
+          "localVoiceWindowFrames48k": [
+            3711360,
+            3732480
+          ]
+        },
+        {
+          "mode": "practice",
+          "sha256": "d02ed2deb61ca36963cfa390c928486b051198e01cc6bec17515cd9798aded1c",
+          "localVoiceWindowSeconds": [
+            72.45,
+            72.89
+          ],
+          "localVoiceWindowFrames48k": [
+            3477600,
+            3498720
+          ]
+        }
+      ]
+    },
+    {
+      "group": "t11-ed2-g095",
+      "phase": "SHARED",
+      "lockedPhrase": "edition number (first occurrence)",
+      "status": "HOLD",
+      "reason": "Formal Base and practice full Small match; formal Small and practice Base say addition. Narrow Small and Zipformer rounds both say addition, and varied-tempo Base says addition/additional. Second occurrence recovered by full Small and shared Base in both.",
+      "receiptSha256": "1d2c6ded9056b52eed4fd906d1a18f149c27b7c14ac784267a1288d96ee9eb02",
+      "modes": [
+        {
+          "mode": "formal",
+          "sha256": "209c0ebf0e1f9657db617cd13deff195659e4486c9a630d2ec5e817543abe7d2",
+          "localVoiceWindowSeconds": [
+            48.58,
+            48.96
+          ],
+          "localVoiceWindowFrames48k": [
+            2331840,
+            2350080
+          ]
+        },
+        {
+          "mode": "practice",
+          "sha256": "f8481a4aeed902f12b49877a867b11a486daeb557b0c36d08adaf396d022c6f6",
+          "localVoiceWindowSeconds": [
+            43.6,
+            43.96
+          ],
+          "localVoiceWindowFrames48k": [
+            2092800,
+            2110080
+          ]
+        }
+      ]
+    },
+    {
+      "group": "t11-ed2-g095",
+      "phase": "Q096",
+      "lockedPhrase": "no edition number",
+      "status": "PASS",
+      "reason": "Exact full formal stem plus narrow clips recover correct no edition number in both engines; Q095/Q097 fully recovered on separate padded Base/Zipformer crops and correct cues.",
+      "receiptSha256": "1d2c6ded9056b52eed4fd906d1a18f149c27b7c14ac784267a1288d96ee9eb02",
+      "modes": [
+        {
+          "mode": "formal",
+          "sha256": "209c0ebf0e1f9657db617cd13deff195659e4486c9a630d2ec5e817543abe7d2",
+          "localVoiceWindowSeconds": [
+            94.55,
+            94.91
+          ],
+          "localVoiceWindowFrames48k": [
+            4538400,
+            4555680
+          ]
+        }
+      ]
+    }
+  ],
+  "artifactSha256": {
+    "asr.py": "509967fa45ce37d53bb43670d6c7de5be367a773c29243f9976331ebb75d3a54",
+    "raw-focus.jsonl": "ee4e733a26d93000fb6e1d8ea08137cf6077978d036d9322701aa0d505273135",
+    "focused-offsets-raw.jsonl": "9f4e768e5bb3cd062a6688eb962130f415001e7ef0adacb7afaa998e6a4f7a7d",
+    "g047-check-raw.jsonl": "26a600c7afa98b44ab1a1d6a2a95c0efcdd733a371a8dc60770656f547b88c93",
+    "g095-stems-raw.jsonl": "040194375b2697550d74123ea9e76a8b261997d444b0231a51f19ec209e65e5c",
+    "secondary-tempo-raw.jsonl": "cd65e0c914df438bd0ffbcf0c3b3f316d76faf205ae6e52dd68bf9d6e3c8b01c"
+  }
+}

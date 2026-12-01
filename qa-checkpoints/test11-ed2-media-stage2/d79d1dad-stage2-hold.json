@@ -1,0 +1,105 @@
+{
+  "test": "test-11",
+  "audioSourceQuestionLock": "t11-ed2-q-lock-v1",
+  "mediaDelivery": "d79d1dadc6863990b26bcb725465c05c2c6e8b12",
+  "stage": "stage-2",
+  "status": "hold-independent-pronunciation-confirmation",
+  "wholeExamLock": false,
+  "release": false,
+  "passes": {
+    "mediaFiles": "94 rechecked; 14 immutable",
+    "format": "Ogg Opus 48kHz mono",
+    "wholeFormalSamples": 186767001,
+    "realDurationSeconds": 3890.9791875,
+    "question100ResponseSeconds": 10,
+    "closingAfterQ100": true,
+    "cadence": "44 re-delivered pairs declared 350 ms / 16800 samples; raw synthesis SSML not supplied",
+    "otherLanguageSpokenCoverage": "94/94 blind offline full-file; 13 targeted follow-up cue/stem checks; no additional material hold",
+    "g095FormalQ096": {
+      "rangeSeconds": [
+        94.55,
+        94.91
+      ],
+      "pass": true
+    },
+    "g095OtherFormalStems": "Q095/Q097 source PCM hashes also changed in same batch, complete separate recheck passed, same duration"
+  },
+  "holds": [
+    {
+      "group": "G041",
+      "phrase": "hall lead",
+      "formalSeconds": [
+        38.98,
+        39.38
+      ],
+      "practiceSeconds": [
+        33.8,
+        34.18
+      ],
+      "reason": "Often whole lead / whole lid; padded Zipformer recovers hall lead, insufficient agreement."
+    },
+    {
+      "group": "G044",
+      "phrase": "tonight’s totals",
+      "formalSeconds": [
+        43.46,
+        44.1
+      ],
+      "practiceSeconds": [
+        38.2,
+        38.86
+      ],
+      "reason": "Small/Base/Zipformer predominantly two nights’ totals; no audio-only engine recovered intended reading."
+    },
+    {
+      "group": "G083",
+      "phrase": "off the work board",
+      "formalSeconds": [
+        58.1,
+        58.36
+      ],
+      "practiceSeconds": [
+        53.32,
+        53.56
+      ],
+      "reason": "Often of the work board across engines and variants. New receipt uses IPA, not rate-only."
+    },
+    {
+      "group": "G092",
+      "phrase": "I’ll leave",
+      "formalSeconds": [
+        77.32,
+        77.76
+      ],
+      "practiceSeconds": [
+        72.45,
+        72.89
+      ],
+      "reason": "Models consistently omit the contraction, reading I leave."
+    },
+    {
+      "group": "G095",
+      "phrase": "first shared edition number",
+      "formalSeconds": [
+        48.58,
+        48.96
+      ],
+      "practiceSeconds": [
+        43.6,
+        43.96
+      ],
+      "reason": "Mixed edition/addition across modes and engines; most isolated clips prefer addition. Second shared occurrence and separately synthesized formal Q096 pass."
+    }
+  ],
+  "clearedDecoderSensitive": [
+    "G035",
+    "G047"
+  ],
+  "evidence": [
+    "d79d1dad-technical.json",
+    "d79d1dad-asr-manifest.json",
+    "d79d1dad-lexical.json",
+    "d79d1dad-native.json"
+  ],
+  "notes": "ASR disagreement may reflect segmentation/acoustics; it is not proof of incorrect speech. No waiver authorized; reviewer did not modify audio, lock text, or call TTS."
+}
