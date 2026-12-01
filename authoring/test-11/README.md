@@ -1,7 +1,5 @@
-# 第 11 回獨立新版出題候選
+# 第 11 回獨立新版：已完成出題鎖
 
-此目錄只在開發分支。尚未有出題鎖時，不可錄音、部署或合併；閱讀候選與錄音稿俱在此固定審查用，沒有正式站索引或音檔。
-
-- [完整候選預檢](candidate-preflight.json) 列 200 題各自路徑、UUID 及雜湊、72 組（54 聽力、18 閱讀）、圖像、兩種模式的固定錄音稿及名目留白。
-- 只有存在相符版本且驗證通過的 `question-lock.json`，業主才使用鎖定所指的逐組錄音稿。錄音只讀英文 `text`，練習為共用台詞，正式依 `formal` 加指示、報號、念題與作答留白。兩種各一個 48 kHz Ogg Opus，不以跳轉時間軸播放。
-- 沒有實測音訊。錄音交付後另驗語音、實際樣本、完整候選站與播放，待正式整回鎖與另行發布授權。
+- [出題鎖](question-lock.json)：`t11-ed2-q-lock-v1`。聽力及閱讀各 100 題，各 40 高／50 中／10 易。固定逐題檔案及 UUID、雙語解說、圖像和錄音內容。
+- [逐組錄音交付](recording/README.md)：**等待業主交回音檔**。本版沒有實際音訊、正式整回鎖或發布。
+- [出題源碼驗收](question-lock-source-verification.json) · [獨立實體檢查](independent-authoring-preflight.json) · [最終查重複核](cross-edition-novelty-final.md)
