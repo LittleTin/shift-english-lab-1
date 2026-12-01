@@ -1,0 +1,279 @@
+{
+  "format": "shift-test12-stage2-hold-v1",
+  "test": "test-12",
+  "status": "hold-owner-decision-no-formal-exam-lock",
+  "questionLock": {
+    "version": "t12-ed2-q-lock-v1",
+    "commit": "42a459366acd7f35c962ad6e419bb12ea9563d79"
+  },
+  "delivery": "94b48117381c433b7fc50c7cc32be358cf9f7c3c",
+  "lockedObjectsVerifiedUnchanged": 297,
+  "deliveryTreeOnlyAdds108AudioAnd54Receipts": true,
+  "verifiedSummary": {
+    "opus108": true,
+    "groups54": true,
+    "safeBoundaryNoiseNoSpeech": true,
+    "formalSamples48k": 213482862,
+    "durationSeconds": 4447.559625,
+    "formalFrames": 454,
+    "questionStemTargets": 69,
+    "questionOrderAndWindowCounts": "100 (99×8s, Q100 10s) then closing, then 2s tail",
+    "fullOfflineBlindAsr": 108,
+    "formalLocalFollowups": 19,
+    "sharedFollowups": 39,
+    "part2LabelFollowups": 20,
+    "physicalPart7": [
+      10,
+      2,
+      3
+    ],
+    "projectionStrictCodecSnapshotSha256": "68e37b11f991ea55ce344cec49d4ecea2db5bdb4b2a3599b0512a8d79b16e49f"
+  },
+  "cadence": {
+    "group": "t12-ed2-g001",
+    "mode": "formal only, unscored example",
+    "threeCueRangesSeconds": [
+      [
+        34.354896,
+        34.704896
+      ],
+      [
+        37.997313,
+        38.347313
+      ],
+      [
+        42.066063,
+        42.416063
+      ]
+    ],
+    "testMethod": "350ms exact inserted each; raw SSML example 550ms declared; whole source intervals carried into output without trimming; acoustic measured at -50 dBFS",
+    "wordToWordGapSeconds": [
+      1.844896,
+      1.842417,
+      1.85375
+    ],
+    "noTTSOrFileEditByReviewer": true,
+    "reason": "Shared 174 declared nominal 350ms breaks are distinct; no full-scope claim that raw SSML files were independently reconstructed. Ask owner about example retained pauses vs trim/reassembly."
+  },
+  "language": [
+    {
+      "group": "t12-ed2-g024",
+      "role": "scored bare option A label; Q024 keys A",
+      "locked": "A. Move the display to the side wall without unplugging it.",
+      "windowsSeconds": {
+        "formal": [
+          15,
+          15.12
+        ],
+        "practice": [
+          12.54,
+          12.66
+        ]
+      },
+      "classification": "HOLD",
+      "evidence": "Whole Small omits proper 'A' both modes; exact shared Base F omits and P 'Up'; Zipformer shared both 'UP', narrower clips F 'AT' and P 'I'. Option words themselves correctly present. Locked selected option role en-US-AriaNeural. Decoded waveform physically contains short voiced token preceding “move”, so label is unclear rather than literal silence or missing bytes.",
+      "asrAlignmentWindowSeconds": {
+        "formal": [
+          13.84,
+          15.06
+        ],
+        "practice": [
+          12.18,
+          12.62
+        ]
+      }
+    },
+    {
+      "group": "t12-ed2-g041",
+      "role": "second spares mention, from selected en-ZA-LukeNeural conversational role",
+      "locked": "If I hand out spares to guests, will the hire company take back what we don’t use?",
+      "windowsSeconds": {
+        "formal": [
+          42.32,
+          42.54
+        ],
+        "practice": [
+          37.12,
+          37.34
+        ]
+      },
+      "classification": "HOLD",
+      "evidence": "Small whole and independent unprompted Base/Zipformer across whole shared/padded & narrow windows all 'space to guests'; Base 0.92×/1.08× also 'space'. First ten spares recovered locally both modes and later two sealed packs of five recovered."
+    },
+    {
+      "group": "t12-ed2-g059",
+      "role": "core Q059–Q061 South/East venue distinction; locked en-SG-LunaNeural and en-SG-WayneNeural",
+      "locked": "our South counter; pickups stay at South; in the viewing rack at South",
+      "windowsSeconds": {
+        "formal": [
+          [
+            8.91,
+            9.21
+          ],
+          [
+            20.63,
+            20.87
+          ],
+          [
+            29.53,
+            29.95
+          ]
+        ],
+        "practice": [
+          [
+            3.02,
+            3.3
+          ],
+          [
+            14.74,
+            14.98
+          ],
+          [
+            23.64,
+            24.06
+          ]
+        ]
+      },
+      "classification": "DECODER_SENSITIVE_OWNER_REVIEW",
+      "evidence": "First and third instances remain 'self/as self' or 'itself' across engines and alternate speeds; second recovered as 'at South' both modes by Zipformer but 'itself/at self' by Base. Whole nominal Small recovers all three Souths in both modes; keep as conflict and do not call wrong word."
+    },
+    {
+      "group": "t12-ed2-g056",
+      "role": "scoring-adjacent Q057 evidence; en-KE-AsiliaNeural locked role",
+      "locked": "get to work on the puzzle; children to work side by side",
+      "windowsSeconds": {
+        "formal": [
+          [
+            47.96,
+            48.18
+          ],
+          [
+            80.76,
+            80.96
+          ]
+        ],
+        "practice": [
+          [
+            42.76,
+            42.96
+          ],
+          [
+            75.52,
+            75.76
+          ]
+        ]
+      },
+      "classification": "HOLD",
+      "evidence": "Whole Small and independent Base/Zipformer crops both modes choose walk for both words. Adjacent flat puzzle/finished contrast still constrains the intended reading; no claim wrong word is proven."
+    },
+    {
+      "group": "t12-ed2-g053",
+      "role": "compatibility chart placement in shared conversation",
+      "locked": "tape a little compatibility chart to the side of the display",
+      "windowsSeconds": {
+        "formal": [
+          45.42,
+          45.62
+        ],
+        "practice": [
+          40.12,
+          40.32
+        ]
+      },
+      "classification": "LITERAL_AMBIGUITY_NO_DEMONSTRATED_SCORE_CHANGE",
+      "evidence": "Small whole and cropped Base/Zipformer choose take in both modes; pen/chart/till distinction and model/refill checks elsewhere intact."
+    },
+    {
+      "group": "t12-ed2-g047",
+      "role": "crate location on old/new trolley",
+      "locked": "a crate parked at the far end",
+      "windowsSeconds": {
+        "formal": [
+          31.3,
+          31.58
+        ],
+        "practice": [
+          25.98,
+          26.26
+        ]
+      },
+      "classification": "LITERAL_AMBIGUITY_NO_DEMONSTRATED_SCORE_CHANGE",
+      "evidence": "Both modes full Small and standalone Base/Zipformer consistently packed. Location at far end independently exact and repeated. Same pull and two wheel locations independently recoverable."
+    },
+    {
+      "group": "t12-ed2-g026",
+      "role": "keyed A bare label",
+      "locked": "A. Thanks, but this is my stop too.",
+      "windowsSeconds": {
+        "formal": [
+          10.5925,
+          10.7925
+        ],
+        "practice": [
+          8.06,
+          8.26
+        ]
+      },
+      "classification": "HOLD",
+      "evidence": "Short analogue token exists before Thanks; full Small renders F/eh, phase Base omits, phase Zipformer AH, both narrow variations I. Scored answer wording intact."
+    },
+    {
+      "group": "t12-ed2-g009",
+      "role": "keyed A bare label",
+      "locked": "A. Make that address staff only and leave the page where it is.",
+      "windowsSeconds": {
+        "formal": [
+          8.86,
+          10.36
+        ],
+        "practice": [
+          6.69,
+          8.19
+        ]
+      },
+      "classification": "DECODER_SENSITIVE_OWNER_REVIEW",
+      "evidence": "Practice full Small decodes A exactly; formal Small omits, cropped Base/Zipformer merge label with Make. Shared structure comparable; label not independently corroborated in formal."
+    },
+    {
+      "group": "t12-ed2-g083",
+      "role": "pottery studio contextual term",
+      "locked": "The kiln opens on Sunday evening",
+      "windowsSeconds": {
+        "formal": [
+          63.6,
+          63.76
+        ],
+        "practice": [
+          58.8,
+          58.98
+        ]
+      },
+      "classification": "LITERAL_AMBIGUITY_NO_DEMONSTRATED_SCORE_CHANGE",
+      "evidence": "Small whole and phase Base/Zipformer call kiln “kill” in both modes. Firing slip, Sunday evening, pottery, timing and all answer-relevant actions intact; this could be consonant reduction, not established wrong text."
+    }
+  ],
+  "proof": [
+    [
+      "qa-checkpoints/test12-ed2-media-stage2/94b48117-technical.json",
+      "a7407ac7cab291135ac46092830835524f2e53a49a73932a6e4011381e76c991"
+    ],
+    [
+      "qa-checkpoints/test12-ed2-media-stage2/94b48117-g001-example-gap.json",
+      "04c40b720f8c4c9016e6259b730e489da8fbfe80650f6b308cc0ba31974f6117"
+    ],
+    [
+      "qa-checkpoints/test12-ed2-media-stage2/94b48117-asr-manifest.json",
+      "b544ca725feabaa71eea14ca009c326df2803d6aa9800d775b44db5ea2cf7143"
+    ],
+    [
+      "qa-checkpoints/test12-ed2-media-stage2/94b48117-asr-priority.json",
+      "344873f1e45a41ff69e037c0a05a8e352318a603066905d5b8d99123c5549c0e"
+    ],
+    [
+      "qa-checkpoints/test12-ed2-media-stage2/94b48117-asr-final.md",
+      "d60eea768a99cae6adbec2da595d5f01d8afceee04491babf9fd1efeeb9799fc"
+    ]
+  ],
+  "nativeReceipt": "qa-checkpoints/test12-ed2-media-stage2/94b48117-native.json",
+  "release": false
+}
