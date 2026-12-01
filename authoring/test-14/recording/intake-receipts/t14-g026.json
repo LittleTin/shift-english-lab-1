@@ -25,10 +25,10 @@
   },
   "sources": {
     "shared": {
-      "ssmlSha256": "28b877975176e6ecde877be63148c5190aa358698259c961504a67444ff411d6",
-      "wavSha256": "1b4b0da5b3afbf814f0829eb6e5c83f4203f1c08545a3c0aac1fc362ce664ff0",
-      "pcmSha256": "a8467377366d4cae42413f8fad01117df2402b9440a0116e492998ed9a2cd0ab",
-      "samples": 945600,
+      "ssmlSha256": "ff47f12ca7d01c1073b22eb03146fddc2ea7423a5c7ba2f92c5d9347e48b5c42",
+      "wavSha256": "b0345bae8316090e2190e42821254220d0926124a3e7e1894192d43b1f045acc",
+      "pcmSha256": "9294cabc4fcda01c39d121e26a667cf153dcd3abb7b39ab66ccbfea3b2cc1fd9",
+      "samples": 946200,
       "attempt": 1
     },
     "question-number": {
@@ -49,15 +49,15 @@
     {
       "phase": "shared",
       "startFrame48k": 96000,
-      "endFrame48k": 1041600,
-      "pcmSha256": "a8467377366d4cae42413f8fad01117df2402b9440a0116e492998ed9a2cd0ab",
-      "speechLeadFrames": 7493,
+      "endFrame48k": 1042200,
+      "pcmSha256": "9294cabc4fcda01c39d121e26a667cf153dcd3abb7b39ab66ccbfea3b2cc1fd9",
+      "speechLeadFrames": 7607,
       "speechTrailFrames": 40622
     },
     {
       "phase": "edge-tail",
-      "startFrame48k": 1041600,
-      "endFrame48k": 1137600,
+      "startFrame48k": 1042200,
+      "endFrame48k": 1138200,
       "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
     }
   ],
@@ -87,48 +87,48 @@
     {
       "phase": "shared",
       "startFrame48k": 217200,
-      "endFrame48k": 1162800,
-      "pcmSha256": "a8467377366d4cae42413f8fad01117df2402b9440a0116e492998ed9a2cd0ab",
-      "speechLeadFrames": 7493,
+      "endFrame48k": 1163400,
+      "pcmSha256": "9294cabc4fcda01c39d121e26a667cf153dcd3abb7b39ab66ccbfea3b2cc1fd9",
+      "speechLeadFrames": 7607,
       "speechTrailFrames": 40622
     },
     {
       "phase": "response",
       "question": 26,
-      "startFrame48k": 1162800,
-      "endFrame48k": 1546800,
+      "startFrame48k": 1163400,
+      "endFrame48k": 1547400,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "edge-tail",
-      "startFrame48k": 1546800,
-      "endFrame48k": 1642800,
+      "startFrame48k": 1547400,
+      "endFrame48k": 1643400,
       "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
     }
   ],
   "media": {
     "formal": {
       "path": "authoring/test-14/questions/Q026/media/audio/formal-groups/test-14/t14-g026.ogg",
-      "pcmSamples": 1642800,
-      "pcmSha256": "b53cd4f3eb0e470a7636c42bdfdae858f8670285bb155e9867aedb6f1adf5404",
-      "decodedSamples": 1642800,
+      "pcmSamples": 1643400,
+      "pcmSha256": "e6fc4a620066cdf71700f22fa084be61a7ec81e81cf61aa87240c9a30237d29e",
+      "decodedSamples": 1643400,
       "leadingQuietSamples": 102741,
       "trailingQuietSamples": 520571,
-      "bytes": 140140,
-      "sha256": "b47a4121bcc3f49e54951130ea7aa126a4199a33f1ba7eaadecd8ac91bf86c41",
+      "bytes": 140451,
+      "sha256": "617531a180e442d0d357bcf276d949e5956ab6e350972b279b1ad1397e3e53d9",
       "averageKbps": 32.8,
       "maxAbsInZeroPhasesDecoded": 0
     },
     "practice": {
       "path": "authoring/test-14/questions/Q026/media/audio/practice-groups/test-14/t14-g026.ogg",
-      "pcmSamples": 1137600,
-      "pcmSha256": "0020f24532c590eba5dfc78cbecd105c9f62c62d642c9756a4384e3c8cef4898",
-      "decodedSamples": 1137600,
-      "leadingQuietSamples": 102884,
+      "pcmSamples": 1138200,
+      "pcmSha256": "21f3e369ed158f546dfe2dbd3522d45a23124f3792ffc7438d74822f3ff92330",
+      "decodedSamples": 1138200,
+      "leadingQuietSamples": 103183,
       "trailingQuietSamples": 136571,
-      "bytes": 124839,
-      "sha256": "2b64bfb5152660c2c194451f36ace74899249717dd03f734bb5c5b61286c70c9",
-      "averageKbps": 42.1,
+      "bytes": 124080,
+      "sha256": "1e618ca88fc84c2b564865ab105aca54954c3e9f5dbef715c0b7a06a3092bb69",
+      "averageKbps": 41.9,
       "maxAbsInZeroPhasesDecoded": 0
     }
   },
@@ -138,7 +138,22 @@
       [
         "^([ABC])\\.(?= )",
         "<say-as interpret-as=\"characters\">\\1</say-as>."
+      ],
+      [
+        "\\btray\\b",
+        "<prosody rate=\"-15%\"><phoneme alphabet=\"ipa\" ph=\"treɪ\">tray</phoneme></prosody>"
       ]
     ]
+  },
+  "replaces": {
+    "deliveryCommit": "4d2b6bdec6ac1e35bff27bdecdef568e6c40d634",
+    "formal": {
+      "sha256": "b47a4121bcc3f49e54951130ea7aa126a4199a33f1ba7eaadecd8ac91bf86c41",
+      "pcmSha256": "b53cd4f3eb0e470a7636c42bdfdae858f8670285bb155e9867aedb6f1adf5404"
+    },
+    "practice": {
+      "sha256": "2b64bfb5152660c2c194451f36ace74899249717dd03f734bb5c5b61286c70c9",
+      "pcmSha256": "0020f24532c590eba5dfc78cbecd105c9f62c62d642c9756a4384e3c8cef4898"
+    }
   }
 }
