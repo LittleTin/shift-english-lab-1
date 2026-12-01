@@ -1,73 +1,85 @@
 {
-  "id": "t11-q175-v20261201",
-  "testId": "test-11",
+  "id": "t11-q175-r3-v20261201",
+  "groupId": "t11-r-p7-01-10-samplebench-v20261201",
   "number": 175,
+  "testId": "test-11",
+  "revision": 3,
   "part": 7,
-  "revision": 2,
   "topic": "manufacturing",
-  "difficulty": "advanced",
   "tags": [
     "reading-comprehension",
     "single-passage",
     "manufacturing"
   ],
-  "prompt": "If the display carton is already on its shelf when the 7:00 list is printed and the standard carton was scanned on the main truck, what should the list show?",
-  "promptZh": "7 點清單列印時，若展示品箱已在層架上，且標準磁磚箱已在主卡車內掃描過，清單應列出什麼？",
+  "difficulty": "advanced",
+  "answer": "D",
+  "prompt": "Which sample can go in the sales set without requiring another check or a wording change?",
+  "promptZh": "哪個樣品不用再檢查或更改文字，就能放入業務樣品組？",
   "options": [
     {
       "id": "A",
-      "text": "Both cartons, because they have the same destination",
-      "zh": "兩箱都列出，因為目的地相同",
-      "whyZh": "是否仍待裝車由各箱的車內掃描狀態決定，不以相同目的地一起列入。"
+      "text": "The oak sample.",
+      "zh": "橡木樣品。",
+      "whyZh": "文字正確，但在深色袖子上的最後一個字母被接縫遮住；不能用照片取代實際辨讀。"
     },
     {
       "id": "B",
-      "text": "Neither carton, because both have left the curing area",
-      "zh": "兩箱都不列出，因為兩箱都已離開養護區",
-      "whyZh": "離開養護區不代表已掃描上車；展示箱只是抵達層架，仍待裝。"
+      "text": "The reed sample.",
+      "zh": "蘆葦樣品。",
+      "whyZh": "通過深色袖子的辨讀檢查，但使用舊版文字。"
     },
     {
       "id": "C",
-      "text": "The standard carton only, because it is the one authorized for the main truck",
-      "zh": "只列標準磁磚箱，因為它是獲准搭主卡車的一箱",
-      "whyZh": "已在主車上掃描的紙箱不再等待，無論它原先是否符合主車的條件。"
+      "text": "The pine sample.",
+      "zh": "松木樣品。",
+      "whyZh": "縫上的確能辨讀，但只在淺色袖子上，還沒通過另有要求的深色袖子檢查。"
     },
     {
       "id": "D",
-      "text": "The display carton only, because reaching the shelf does not count as a vehicle scan",
-      "zh": "只列展示品箱，因為移到層架不算車內掃描",
-      "whyZh": "標準箱已車內掃描，應從等待清單移除；展示箱在層架但未車內掃描，仍須列上。"
+      "text": "The fern sample.",
+      "zh": "蕨葉樣品。",
+      "whyZh": "文字版本合規，也在規定的深色袖子上讀得清楚，兩項均已確認。"
     }
   ],
-  "answer": "D",
-  "explanationZh": "標準箱已車內掃描，應從等待清單移除；展示箱在層架但未車內掃描，仍須列上。",
-  "groupId": "t11-r-p7-01-09-v20261201",
-  "evidence": "At 7:00 p.m. the crew will print one list of cartons still waiting. / remove it only when the driver scans it inside a vehicle. / A carton can reach the loading door and still count as waiting.",
+  "explanationZh": "業務樣品須兼顧文字版本及指定底色上的實際辨讀。照片或淺色袖子只能提供部分資訊；蕨葉樣品是唯一已有兩項合規證據的樣品。",
+  "evidence": "a tab must have the current wording and be readable once sewn onto a dark sleeve. The current order says “Made to Last”; last month’s said “Built to Last.” A flat photo is useful for checking the wording in advance, but it cannot stand in for the dark-sleeve check. The oak and fern samples both read “Made to Last” when laid flat. On a dark sleeve, the last letter of the oak tab disappears into the seam; the fern tab can be read from end to end. The reed sample also reads clearly on a dark sleeve. Its photo shows “Built to Last.” The pine tab reads “Made to Last” and looks clear after sewing, but Sam has only sewn it onto a pale sleeve.",
   "evidenceSpans": [
     {
       "sourceField": "passage",
-      "startChar": 1274,
-      "endChar": 1341,
-      "exactQuote": "At 7:00 p.m. the crew will print one list of cartons still waiting."
+      "startChar": 1023,
+      "endChar": 1104,
+      "exactQuote": "a tab must have the current wording and be readable once sewn onto a dark sleeve."
     },
     {
       "sourceField": "passage",
-      "startChar": 1407,
-      "endChar": 1464,
-      "exactQuote": "remove it only when the driver scans it inside a vehicle."
+      "startChar": 1105,
+      "endChar": 1288,
+      "exactQuote": "The current order says “Made to Last”; last month’s said “Built to Last.” A flat photo is useful for checking the wording in advance, but it cannot stand in for the dark-sleeve check."
     },
     {
       "sourceField": "passage",
-      "startChar": 1465,
-      "endChar": 1528,
-      "exactQuote": "A carton can reach the loading door and still count as waiting."
+      "startChar": 1472,
+      "endChar": 1654,
+      "exactQuote": "The oak and fern samples both read “Made to Last” when laid flat. On a dark sleeve, the last letter of the oak tab disappears into the seam; the fern tab can be read from end to end."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1655,
+      "endChar": 1740,
+      "exactQuote": "The reed sample also reads clearly on a dark sleeve. Its photo shows “Built to Last.”"
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 1741,
+      "endChar": 1849,
+      "exactQuote": "The pine tab reads “Made to Last” and looks clear after sewing, but Sam has only sewn it onto a pale sleeve."
     }
   ],
   "vocabulary": [
     {
-      "term": "still waiting",
-      "zh": "仍待裝車",
-      "note": "指尚未經司機在車內掃描，而不只是在養護區等待。"
+      "term": "stand in for",
+      "zh": "代替",
+      "note": "此處指把照片拿來當另一項檢查的替代證據；便條明確不允許。"
     }
   ]
 }

@@ -1,85 +1,91 @@
 {
-  "id": "t11-q174-v20261201",
-  "testId": "test-11",
+  "id": "t11-q174-r4-v20261201",
+  "groupId": "t11-r-p7-01-10-samplebench-v20261201",
   "number": 174,
+  "testId": "test-11",
+  "revision": 4,
   "part": 7,
-  "revision": 3,
   "topic": "manufacturing",
-  "difficulty": "advanced",
   "tags": [
     "reading-comprehension",
     "single-passage",
     "manufacturing"
   ],
-  "prompt": "At 6:05 p.m. the low shelf is full and expected to stay full. The loading chief says the 8:00 vehicle’s floor bay is free. Which plan could still send cart H’s display carton out at 8:00?",
-  "promptZh": "下午 6 點 05 分低架已滿，預計不會有空位。裝車主管說，晚上 8 點那輛車的車廂地板還有一個專用位可用。哪個方案仍可使 H 推車上的展示箱在 8 點運出？",
+  "difficulty": "advanced",
+  "answer": "B",
+  "prompt": "Which setup would best show whether the blur was present before folding on Wednesday?",
+  "promptZh": "哪種配置最能判斷星期三的字母模糊是否在折疊前就已出現？",
   "options": [
     {
       "id": "A",
-      "text": "Wait until 6:25 to request the bay and keep the carton unstacked while waiting.",
-      "zh": "到 6 點 25 分才申請車廂地板上的專用位，等候時展示箱不堆疊。",
-      "whyZh": "6 點 25 分才滿四小時養護，但車廂地板上的專用位的申請期限是 6 點 15 分，不能等養護完才申請。"
+      "text": "Compare Pair K as it is, without wiping either tab.",
+      "zh": "不擦任何一張，直接比較 K 組現況。",
+      "whyZh": "K 組兩張一起印，但折疊樣品走的是新導板，不是星期三使用的舊導板。"
     },
     {
       "id": "B",
-      "text": "Request the bay by 6:15, leave the carton in curing until it is eligible to move, and load it unstacked in the reserved bay.",
-      "zh": "最晚 6 點 15 分申請車廂地板上的專用位，展示箱留在養護區直到可移動，再以不堆疊方式裝入預留區。",
-      "whyZh": "申請車廂地板上的專用位與移動是兩個不同時間點：位置要最晚在 6 點 15 分提出申請，而展示箱從 2 點 25 分下線起要養護四小時，6 點 25 分才可移動；展示箱須不堆疊裝車。"
+      "text": "Keep one of Pair L flat and fold the other on the old guide, leaving both unwiped.",
+      "zh": "L 組一張保持平放，另一張用舊導板折疊，兩張都不擦。",
+      "whyZh": "L 組同一條布上並排印出，兩張沒擦過；一張保持平放，另一張走原導板，才便於比較折疊前後的情況。"
     },
     {
       "id": "C",
-      "text": "Request the bay by 6:15 and move the carton immediately after making that request.",
-      "zh": "最晚在 6 點 15 分申請專用位，一提出申請就立刻把展示箱移過去。",
-      "whyZh": "最晚 6:15 就須提出申請，但展示箱到 6:25 才能移出養護區；申請不會縮短養護時間。"
+      "text": "Compare Pair M as it is, since one tab was already folded on the old guide.",
+      "zh": "直接比較 M 組，因為裡面已有一張用舊導板折好。",
+      "whyZh": "舊導板正確，但兩張來自不同布條；差異可能在印刷時就已存在。"
     },
     {
       "id": "D",
-      "text": "Leave the carton in curing until it is eligible and then use the space above a standard carton if no bay was reserved.",
-      "zh": "等養護完再移出；若沒預留車廂地板上的專用位，就利用標準箱上方空間。",
-      "whyZh": "養護完成不代表可堆疊；無車廂地板上的專用位且低層架滿時須等下一輛車。"
+      "text": "Use Pair L and the old guide, but wipe both tabs to make the lettering easier to see.",
+      "zh": "使用 L 組與舊導板，但先把兩張擦一擦，讓字更好看清。",
+      "whyZh": "樣品及導板都選對了，但擦拭可能抹掉印刷時已存在的淺痕，使比較失真。"
     }
   ],
-  "answer": "B",
-  "explanationZh": "申請車廂地板上的專用位與移動是兩個不同時間點：位置要最晚在 6 點 15 分提出申請，而展示箱從 2 點 25 分下線起要養護四小時，6 點 25 分才可移動；展示箱須不堆疊裝車。",
-  "groupId": "t11-r-p7-01-09-v20261201",
-  "evidence": "No carton may leave the curing area during the first four hours after it comes off the line / the standard tiles came off the line at 1:10, and the display at 2:25. / Never stack those cartons / only if a request comes in by 6:15 p.m.; a bay request does not authorize early movement. / If the bay is not reserved and the low shelf is full, leave the display carton in the curing area for the next vehicle.",
+  "explanationZh": "同一條布上並排印出的兩張可以對照；須保留平放樣品、沿用原導板折另一張，並避免先擦掉淡痕。這項安排是為了判別模糊何時已存在，不是為了把字擦乾淨。",
+  "evidence": "use two tabs printed side by side from the same strip. Leave one flat and fold the other on the same guide used for the rejected roll. Do not wipe either one before comparing them Pair K was printed together on the rejected roll. The flat tab is untouched, but the folded tab was run through the new guide, not the one in use on Wednesday. Pair L also came off the rejected roll side by side, and neither tab has been wiped. Both are still flat. The old guide is on the bottom shelf. Pair M includes an untouched flat tab and a tab folded correctly on the old guide, but they came from different strips.",
   "evidenceSpans": [
     {
       "sourceField": "passage",
-      "startChar": 192,
-      "endChar": 283,
-      "exactQuote": "No carton may leave the curing area during the first four hours after it comes off the line"
+      "startChar": 236,
+      "endChar": 290,
+      "exactQuote": "use two tabs printed side by side from the same strip."
     },
     {
       "sourceField": "passage",
-      "startChar": 1013,
-      "endChar": 1083,
-      "exactQuote": "the standard tiles came off the line at 1:10, and the display at 2:25."
+      "startChar": 291,
+      "endChar": 370,
+      "exactQuote": "Leave one flat and fold the other on the same guide used for the rejected roll."
     },
     {
       "sourceField": "passage",
-      "startChar": 710,
-      "endChar": 735,
-      "exactQuote": "Never stack those cartons"
+      "startChar": 371,
+      "endChar": 415,
+      "exactQuote": "Do not wipe either one before comparing them"
     },
     {
       "sourceField": "passage",
-      "startChar": 1650,
-      "endChar": 1739,
-      "exactQuote": "only if a request comes in by 6:15 p.m.; a bay request does not authorize early movement."
+      "startChar": 527,
+      "endChar": 686,
+      "exactQuote": "Pair K was printed together on the rejected roll. The flat tab is untouched, but the folded tab was run through the new guide, not the one in use on Wednesday."
     },
     {
       "sourceField": "passage",
-      "startChar": 1740,
-      "endChar": 1859,
-      "exactQuote": "If the bay is not reserved and the low shelf is full, leave the display carton in the curing area for the next vehicle."
+      "startChar": 687,
+      "endChar": 830,
+      "exactQuote": "Pair L also came off the rejected roll side by side, and neither tab has been wiped. Both are still flat. The old guide is on the bottom shelf."
+    },
+    {
+      "sourceField": "passage",
+      "startChar": 831,
+      "endChar": 950,
+      "exactQuote": "Pair M includes an untouched flat tab and a tab folded correctly on the old guide, but they came from different strips."
     }
   ],
   "vocabulary": [
     {
-      "term": "hold that bay",
-      "zh": "保留該裝載區",
-      "note": "此處的保留位置不等於可提前移動貨物。"
+      "term": "side by side",
+      "zh": "並排",
+      "note": "這裡指定取自同一條布的鄰近樣品，不是拿任意兩張排在一起。"
     }
   ]
 }
