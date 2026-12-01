@@ -1,0 +1,103 @@
+{
+  "format": "shift-t11-owner-media-disposition-v1",
+  "test": "test-11",
+  "date": "2026-12-01",
+  "decisionBy": "owner, relayed in the project conversation",
+  "mediaCommit": "d79d1dadc6863990b26bcb725465c05c2c6e8b12",
+  "recordingSource": {
+    "questionLock": "t11-ed2-q-lock-v1",
+    "commit": "a02e5123f2923961c787b26f69c71980a7469c06"
+  },
+  "currentQuestionLock": {
+    "version": "t11-ed2-q-lock-v2",
+    "commit": "44997d8d849178a6bebcf18773870f8e09f01419",
+    "compatibleAudioUnchanged": true
+  },
+  "priorQa": {
+    "commit": "c60afe0e910fac0eebfd328194913ce4bd3308e4",
+    "path": "qa-checkpoints/test11-ed2-media-stage2/d79d1dad-stage2-hold.json",
+    "preserveModelOutputs": true
+  },
+  "decision": "accept-existing-pronunciation-all-five-no-rerecord",
+  "ownerInterpretationZh": "業主判定鎖定文字、指定聲音都未變，ASR 差異源自 NG／IN／TZ 口音與英美式辨識模型的偏差。此為業主判定，不把獨立盲測原始結果改寫成模型一致。",
+  "items": [
+    {
+      "group": "G041",
+      "phrase": "hall lead",
+      "formalSeconds": [
+        38.98,
+        39.38
+      ],
+      "practiceSeconds": [
+        33.8,
+        34.18
+      ],
+      "reason": "Often whole lead / whole lid; padded Zipformer recovers hall lead, insufficient agreement.",
+      "decision": "accepted-by-owner-no-rerecord",
+      "ownerReasonZh": "前句「ran to the hall」已可辨識，hall 與 shed 的對比在上下文成立；接受為 hall 的正確發音。"
+    },
+    {
+      "group": "G044",
+      "phrase": "tonight’s totals",
+      "formalSeconds": [
+        43.46,
+        44.1
+      ],
+      "practiceSeconds": [
+        38.2,
+        38.86
+      ],
+      "reason": "Small/Base/Zipformer predominantly two nights’ totals; no audio-only engine recovered intended reading.",
+      "decision": "accepted-by-owner-no-rerecord",
+      "ownerReasonZh": "Q044–046 的正解都不依賴統計期間；Q046 由刷卡紀錄加信封現金成立。保留現有發音。"
+    },
+    {
+      "group": "G083",
+      "phrase": "off the work board",
+      "formalSeconds": [
+        58.1,
+        58.36
+      ],
+      "practiceSeconds": [
+        53.32,
+        53.56
+      ],
+      "reason": "Often of the work board across engines and variants. New receipt uses IPA, not rate-only.",
+      "decision": "accepted-by-owner-no-rerecord",
+      "ownerReasonZh": "把角夾從板上拿下並收回袋子的動作可由整句確定；接受現有 off 的發音。"
+    },
+    {
+      "group": "G092",
+      "phrase": "I’ll leave",
+      "formalSeconds": [
+        77.32,
+        77.76
+      ],
+      "practiceSeconds": [
+        72.45,
+        72.89
+      ],
+      "reason": "Models consistently omit the contraction, reading I leave.",
+      "decision": "accepted-by-owner-no-rerecord",
+      "ownerReasonZh": "業主接受為縮寫弱讀；語意與作答線索不變。"
+    },
+    {
+      "group": "G095",
+      "phrase": "first shared edition number",
+      "formalSeconds": [
+        48.58,
+        48.96
+      ],
+      "practiceSeconds": [
+        43.6,
+        43.96
+      ],
+      "reason": "Mixed edition/addition across modes and engines; most isolated clips prefer addition. Second shared occurrence and separately synthesized formal Q096 pass.",
+      "decision": "accepted-by-owner-no-rerecord",
+      "ownerReasonZh": "第二次出現與正式 Q096 題幹均通過；語境確定指樂譜版次，接受第一次共用台詞的 edition 發音。"
+    }
+  ],
+  "scope": "These five shared speech windows only. Q096 formal stem and the second G095 shared use passed independent recognition separately. No edits to text, media, or owner receipts.",
+  "application": "Close only the five ASR holds. Whole-exam exam-lock still depends on final candidate-site gate.",
+  "release": "not-authorized"
+}
