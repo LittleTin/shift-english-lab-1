@@ -1,0 +1,76 @@
+{
+  "groupId": "t13-g086",
+  "spokenTurns": [
+    "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. The western site closed at four for maintenance, while the eastern site closed at six. That means the two closing snapshots have different timestamps.",
+    "The export called Final isn't necessarily the closing snapshot. At the western site we ran another export as a software test at five. Nothing moved during that test, but the test file includes a demo batch that doesn't exist in the warehouse. Choose by the actual closing times, not by whichever file was created last.",
+    "If the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting. For that meeting, subtract the orders that were already promised at each site's closing time. Leave requests without a promise out of that calculation. Don't replace the dashboard figures with the results from the meeting."
+  ],
+  "items": [
+    {
+      "n": 86,
+      "prompt": "Which timestamps identify the two snapshots that should appear in the report?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both warehouses' four o'clock files."
+        },
+        {
+          "id": "B",
+          "text": "The western five o'clock file and the eastern six o'clock file."
+        },
+        {
+          "id": "C",
+          "text": "The western four o'clock file and an eastern test export."
+        },
+        {
+          "id": "D",
+          "text": "The western four o'clock file and the eastern six o'clock file."
+        }
+      ]
+    },
+    {
+      "n": 87,
+      "prompt": "Why is the western five o'clock export unsuitable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It excludes a real batch that moved at five."
+        },
+        {
+          "id": "B",
+          "text": "It contains a batch created only for a test."
+        },
+        {
+          "id": "C",
+          "text": "It includes the promised quantities instead of stock on hand."
+        },
+        {
+          "id": "D",
+          "text": "It could not be exported because the site was closed."
+        }
+      ]
+    },
+    {
+      "n": 88,
+      "prompt": "At closing, the west had twelve small boxes and had promised three. The east had seventeen and had promised ten. The west also had four requests that nobody had agreed to fill. What should the speaker take to the separate meeting and leave on the dashboard?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Take nine for the west and seven for the east to the meeting. Keep twelve and seventeen on the dashboard."
+        },
+        {
+          "id": "B",
+          "text": "Take five for the west and seven for the east to the meeting. Keep twelve and seventeen on the dashboard."
+        },
+        {
+          "id": "C",
+          "text": "Take nine for the west and seven for the east to the meeting, and put the same numbers on the dashboard."
+        },
+        {
+          "id": "D",
+          "text": "Take twelve for the west and seventeen for the east to both places, because open requests are not commitments."
+        }
+      ]
+    }
+  ]
+}
