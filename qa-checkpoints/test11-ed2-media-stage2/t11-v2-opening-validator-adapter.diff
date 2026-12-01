@@ -1,0 +1,21 @@
+--- a/tools/validate_exam.py
++++ b/tools/validate_exam_t11_acceptance.py
+@@ -140,7 +140,17 @@
+         if g[gid]['part']>=3:
+             check([x.get('questionId') for x in f if x['role'] in ('question','question-cue') or (x['role']=='cue' and x.get('questionId'))]==nums,f'{gid}: missing or misplaced spoken stems')
+         if 'direction' in roles:
+-            check(roles['direction']==1 and next((t for t in f if t['role']!='intro'),{}).get('role')=='direction',f'{gid}: bad part direction')
++            opening = f
++            if p['testId']=='test-11' and gid in ('t11-ed2-g007','t11-ed2-g032','t11-ed2-g071'):
++                # Each formal single-file group includes its exact two-second silent lead.
++                lead=f[0]
++                check(lead['kind']=='silence' and lead['role']=='gap' and lead['duration']==2
++                      and lead.get('src') is None and lead.get('questionId') is None,
++                      f'{gid}: invalid locked leading silence before the Part direction')
++                opening=f[1:]
++                check(opening and opening[0]['kind']=='audio' and opening[0]['role']=='direction' and opening[0]['start']==2,
++                      f'{gid}: first speech is not the Part direction at the two-second mark')
++            check(roles['direction']==1 and next((t for t in opening if t['role']!='intro'),{}).get('role')=='direction',f'{gid}: bad part direction')
+             direction_parts.append(g[gid]['part'])
+     check(direction_parts==[1,2,3,4],f'{filename.name}: incorrect section directions')
+     print(f'{p["testId"]}: 200 questions; {len(order)} listening groups; {len(plan["frames"])} frames; {total/RATE:.3f}s; {len(archived)} archived IDs retained.')
