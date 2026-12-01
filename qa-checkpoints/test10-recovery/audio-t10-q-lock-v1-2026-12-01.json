@@ -1,0 +1,1806 @@
+{
+  "testId": "test-10",
+  "lockVersion": "t10-q-lock-v1",
+  "questionLockCommit": "64bc544244939c0e35f1615bc70c4eba61c04fbe",
+  "manuscripts": [
+    {
+      "path": "authoring/test-10/recording/manuscript-001-031.json",
+      "sha256": "132791b8e57931a1a5be178f7f76e0c808d4c8bf83299c0567d19bb5f5fad01a"
+    },
+    {
+      "path": "authoring/test-10/recording/manuscript-032-070.json",
+      "sha256": "23324a2619a2abd703a4b95fc51ca1c1e0963cee63046d9c89bc9646262c9eea"
+    },
+    {
+      "path": "authoring/test-10/recording/manuscript-071-100.json",
+      "sha256": "8164e6270f6b70ed03c846893068c96025f31690c6f5c9290bae690141079325"
+    },
+    {
+      "path": "authoring/test-10/recording/README.md",
+      "sha256": "f004bea964464a577bc7333885ab51b4d997da1424b9a8053d055312c2a0b1e7"
+    }
+  ],
+  "status": "Owner-requested render of the t10-q-lock-v1 manuscripts for the ten groups; pending media acceptance; not exam-locked, not releasable",
+  "releaseReady": false,
+  "rendered": "2026-12-01",
+  "supersedes": "qa-checkpoints/test10-recovery/audio-render-2026-12-01.json for the formal files only; practice files are unchanged",
+  "units": "All positions are 48 kHz sample frames, start inclusive, end exclusive.",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier",
+    "textCheck": "Every speech row (voice and words) and every question-stem line of the ten groups equals the locked manuscripts. Paragraph breaks in the Part 4 talk text are not separate SSML pauses, as in the original Speech Studio documents.",
+    "practice": "Unchanged bytes from e402f4cd: 2 s digital silence + the complete shared render + 2 s digital silence, which is the locked practice order.",
+    "formal": "Locked formal order: 2 s silence + en-US-AriaNeural group-range render + 16800 frames (350 ms) silence + the same shared render as practice + per question (stem + 384000 frames response; Q100 480000) + closing render after Q100 + 2 s silence. No extra gap between shared speech and the first stem.",
+    "cueAndClosing": "One plain en-US-AriaNeural render per line from the manuscript text, used whole with the voice's own lead and tail, as in the retained Test 10 receipts (t10-g035, t10-g047).",
+    "stems": "Cut from the existing Aria \"Number N. <prompt>\" render with 2230 ms breaks. Each split keeps 350 ms of the break after one stem and before the next; the first starts at the render start and the last ends at the render end. Retained Test 10 receipts keep about 290-500 ms; the earlier recovery files kept 200 ms.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k (re-encoding verified recovery audio at 56k reproduces its 51.6/42.5 kbps)",
+    "speechSpans": "speechLeadFrames and speechTrailFrames count samples at or below |x| = 64 before and after speech inside each phase.",
+    "azureRequests": "11 new requests (10 group-range lines and the closing), each succeeded on the first attempt; shared and stem renders reused from the earlier render."
+  },
+  "pendingReview": [
+    "blind ASR of practice and formal Opus against the approved script and stems",
+    "speaker, accent, numbers, negation and word-final sounds",
+    "native playback start/end, pause/resume and neighbour switching",
+    "whole-round formal timeline, lock and release gates"
+  ],
+  "groups": {
+    "t10-g053": {
+      "manuscriptFiles": {
+        "formal": "t10-g053/formal.ogg",
+        "practice": "t10-g053/practice.ogg"
+      },
+      "voices": [
+        "en-PH-JamesNeural",
+        "en-PH-RosaNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "0a64a4fd831c8937300774020106eca59cd122cacc247c4a8c75ef4c631ec523",
+          "wavSha256": "e339f3dfa4df222aa51b18ed2aa396eeedd6c3b36ebab239e42ac90bdb538c17",
+          "pcmSha256": "98798e61ef2886124bf27ef7a84e65975d0c94aea78a487a47726777eb656734",
+          "samples": 3513000
+        },
+        "formal-stems": {
+          "ssmlSha256": "4555c42f4f5d7ac184cf0561b2999ae739b414f1717509ccd7f7b3948845974e",
+          "wavSha256": "8d77d9d17fc6b7928ec19bf39f70210bc0b2bf0220cca64362bdde25f3d60c7f",
+          "pcmSha256": "2bea2201a460cb76591f89a07b6b2c53e532f1e4ab83d023fbd09cb8a9198be9",
+          "samples": 1050480
+        },
+        "group-range": {
+          "ssmlSha256": "6719a5c54f95f86e7cb6b5e528decb3c4bfeb6ef0b7338d3353c7bd0fe33438d",
+          "wavSha256": "b94d6dac02b91363e99e5d5135d2a1d1f93374b15968f2d623e48fe0e4d6da3b",
+          "pcmSha256": "4719f864ee54187e38d3e15e097a34262b4a444802eac52f78e494cb4164b806",
+          "samples": 238200
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          236376
+        ],
+        [
+          353223,
+          618698
+        ],
+        [
+          735637,
+          1050480
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 3609000
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 3609000,
+          "endFrame48k": 3705000
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 334200,
+          "pcmSha256": "4719f864ee54187e38d3e15e097a34262b4a444802eac52f78e494cb4164b806",
+          "speechLeadFrames": 7407,
+          "speechTrailFrames": 39022,
+          "text": "Questions 53 through 55 refer to the following conversation."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 334200,
+          "endFrame48k": 351000,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 351000,
+          "endFrame48k": 3864000,
+          "pcmSha256": "98798e61ef2886124bf27ef7a84e65975d0c94aea78a487a47726777eb656734",
+          "speechLeadFrames": 6692,
+          "speechTrailFrames": 40851
+        },
+        {
+          "phase": "question-stem",
+          "question": 53,
+          "startFrame48k": 3864000,
+          "endFrame48k": 4100376,
+          "pcmSha256": "915359c48db620a4b2fd7d6d6ce06e1de1d88c78bc03698aa0ad9fb74d902a06",
+          "speechLeadFrames": 7051,
+          "speechTrailFrames": 17157,
+          "text": "Number 53. Where should Sana go first for the decorations?"
+        },
+        {
+          "phase": "response",
+          "question": 53,
+          "startFrame48k": 4100376,
+          "endFrame48k": 4484376,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 54,
+          "startFrame48k": 4484376,
+          "endFrame48k": 4749851,
+          "pcmSha256": "d8aa1ca825951dc2fd4a0a1c44d8fff0e3fbdd8ce02eac3c3bb1651288406cc6",
+          "speechLeadFrames": 17084,
+          "speechTrailFrames": 16894,
+          "text": "Number 54. How should Sana arrange the message if the picnic moves?"
+        },
+        {
+          "phase": "response",
+          "question": 54,
+          "startFrame48k": 4749851,
+          "endFrame48k": 5133851,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 55,
+          "startFrame48k": 5133851,
+          "endFrame48k": 5448694,
+          "pcmSha256": "cb8ac311b9fcf4dd8fa22dc99bc4acc4c8ecdd79fd3e639b5cd6d7ae4feea513",
+          "speechLeadFrames": 16924,
+          "speechTrailFrames": 38893,
+          "text": "Number 55. When would it make sense for Sana to collect H7 as well?"
+        },
+        {
+          "phase": "response",
+          "question": 55,
+          "startFrame48k": 5448694,
+          "endFrame48k": 5832694,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 5832694,
+          "endFrame48k": 5928694,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g053/media/audio/practice-groups/test-10/t10-g053.ogg",
+          "sha256": "4f56aba0b0657ec602beca4516c4ea35efa761e4aa50616d6bf18a6c7d499758",
+          "bytes": 468089,
+          "decodedSamples": 3705000,
+          "pcmSamples": 3705000,
+          "leadingQuietSamples": 100566,
+          "trailingQuietSamples": 136224,
+          "averageKbps": 48.5,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g053/media/audio/formal-groups/test-10/t10-g053.ogg",
+          "sha256": "3cf931a4846decc8f961ce4501906721d9e36e27d75450b1fc7f2450b6cf1439",
+          "bytes": 634596,
+          "decodedSamples": 5928694,
+          "pcmSamples": 5928694,
+          "leadingQuietSamples": 103363,
+          "trailingQuietSamples": 518541,
+          "averageKbps": 41.1
+        }
+      ]
+    },
+    "t10-g062": {
+      "manuscriptFiles": {
+        "formal": "t10-g062/formal.ogg",
+        "practice": "t10-g062/practice.ogg"
+      },
+      "voices": [
+        "en-NG-AbeoNeural",
+        "en-NG-EzinneNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "55f04b18f9ef79532461aef8ea12d5e562bac9e617cf102e7e971e70fea9ae74",
+          "wavSha256": "fdfe1b2eba63771a918dd491a5b79c369e215fb5a3696b7eb36ab693542d1e10",
+          "pcmSha256": "584b07b49a9aabdf241cf7b9280d5cd876db15d4ba5f70641ff4facf4fead6fa",
+          "samples": 3300600
+        },
+        "formal-stems": {
+          "ssmlSha256": "7d8b24d67d3f72c0748920b105bfaa4bd297b64904ea2fa75cc14e3d2f56bfb0",
+          "wavSha256": "06d5ac30db5ff9425e595b0f428d0118cea03002a1d7cb5fbc254171b27224ac",
+          "pcmSha256": "ce826b9b92eb4d40252583d012d28688e075fc1a72a96fcd2aa3b1908bcd80c8",
+          "samples": 1265280
+        },
+        "group-range": {
+          "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+          "wavSha256": "bb46e11d41e57c781f3e23a80a7c8b3fb782bb1d75860f5949a77e218b1ebaa5",
+          "pcmSha256": "f94ef0cc58482b302c1410c0f537c2393a2684bd4c6af24586b1d6003be96da2",
+          "samples": 240000
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          307731
+        ],
+        [
+          424460,
+          879892
+        ],
+        [
+          996468,
+          1265280
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 3396600
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 3396600,
+          "endFrame48k": 3492600
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 336000,
+          "pcmSha256": "f94ef0cc58482b302c1410c0f537c2393a2684bd4c6af24586b1d6003be96da2",
+          "speechLeadFrames": 7369,
+          "speechTrailFrames": 38844,
+          "text": "Questions 62 through 64 refer to the following conversation."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 336000,
+          "endFrame48k": 352800,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 352800,
+          "endFrame48k": 3653400,
+          "pcmSha256": "584b07b49a9aabdf241cf7b9280d5cd876db15d4ba5f70641ff4facf4fead6fa",
+          "speechLeadFrames": 7391,
+          "speechTrailFrames": 38794
+        },
+        {
+          "phase": "question-stem",
+          "question": 62,
+          "startFrame48k": 3653400,
+          "endFrame48k": 3961131,
+          "pcmSha256": "c935d2ecc9847e151c83054ecf02a02cb53d69dc3de0c8fea2f80801cb760982",
+          "speechLeadFrames": 6869,
+          "speechTrailFrames": 17118,
+          "text": "Number 62. Which handoff at the gate would give the woman the uninterrupted stretch she wants?"
+        },
+        {
+          "phase": "response",
+          "question": 62,
+          "startFrame48k": 3961131,
+          "endFrame48k": 4345131,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 63,
+          "startFrame48k": 4345131,
+          "endFrame48k": 4800563,
+          "pcmSha256": "4b848d9f9a15e328cb3f452e7bfcf9a2dd7b6a22d3e6f22785713ad8d357c293",
+          "speechLeadFrames": 17053,
+          "speechTrailFrames": 17221,
+          "text": "Number 63. If the group visits the river path afterward, which plan would avoid Patch circling behind her or pulling sideways at the bridge?"
+        },
+        {
+          "phase": "response",
+          "question": 63,
+          "startFrame48k": 4800563,
+          "endFrame48k": 5184563,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 64,
+          "startFrame48k": 5184563,
+          "endFrame48k": 5453375,
+          "pcmSha256": "0e6f4d5e7105b5ce5abc1bd2aa7d53243447bb4645a4c947d810292193607db1",
+          "speechLeadFrames": 11707,
+          "speechTrailFrames": 39157,
+          "text": "Number 64. How should the speakers include Jo in the album?"
+        },
+        {
+          "phase": "response",
+          "question": 64,
+          "startFrame48k": 5453375,
+          "endFrame48k": 5837375,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 5837375,
+          "endFrame48k": 5933375,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g062/media/audio/practice-groups/test-10/t10-g062.ogg",
+          "sha256": "9ee0eb7c7520c84d75bb86c7e597b2a2ee0dc22532e7e891eb405926854813f3",
+          "bytes": 437668,
+          "decodedSamples": 3492600,
+          "pcmSamples": 3492600,
+          "leadingQuietSamples": 103149,
+          "trailingQuietSamples": 133848,
+          "averageKbps": 48.1,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g062/media/audio/formal-groups/test-10/t10-g062.ogg",
+          "sha256": "701e24abbcc9afd31279fb4e2d8f4517ae14958c202fe57e8cb5e7d60a5f5a7a",
+          "bytes": 639509,
+          "decodedSamples": 5933375,
+          "pcmSamples": 5933375,
+          "leadingQuietSamples": 103366,
+          "trailingQuietSamples": 518526,
+          "averageKbps": 41.4
+        }
+      ]
+    },
+    "t10-g065": {
+      "manuscriptFiles": {
+        "formal": "t10-g065/formal.ogg",
+        "practice": "t10-g065/practice.ogg"
+      },
+      "voices": [
+        "en-NZ-MitchellNeural",
+        "en-NZ-MollyNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "f8c36308c5b5ce3f09713c32256af4d59ba2d6280d94058d2a95d572fe491789",
+          "wavSha256": "9611c6ee2a5cfe9ea17584fe94413b209e5431230bf5eaf58c8bb2cb4c2feef7",
+          "pcmSha256": "d3e0fafd755ef9f1a0e59a92d75c88ef983558e6a47d72033e49425bf4fdbe4c",
+          "samples": 3991960
+        },
+        "formal-stems": {
+          "ssmlSha256": "93917e569b73828aee2cd9c43cf662d20d07bf08573f91c74df03f00599040be",
+          "wavSha256": "90575aee65cc49066eef77e48654e26d7c72849516dc7665174e2180bab95b58",
+          "pcmSha256": "229c73e276939e9f13d024c230ae02a6757d7c4fe5bb0e7dcaafd0e29aedcf7a",
+          "samples": 1043880
+        },
+        "group-range": {
+          "ssmlSha256": "01141a8d977c82422a1cab0e20dd0bda9bb973570a334e66a8b48533b46f4488",
+          "wavSha256": "a8fa41826b283b07a8b29e2b34320dcfb6e2ec8caa24408abf1830b641e2a77a",
+          "pcmSha256": "5516decb5c0246a164da5a1c35ef3ba8c91415d7c2d96cfb55a2cdc541b837fc",
+          "samples": 246000
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          252192
+        ],
+        [
+          368660,
+          627701
+        ],
+        [
+          744042,
+          1043880
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 4087960
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 4087960,
+          "endFrame48k": 4183960
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 342000,
+          "pcmSha256": "5516decb5c0246a164da5a1c35ef3ba8c91415d7c2d96cfb55a2cdc541b837fc",
+          "speechLeadFrames": 7371,
+          "speechTrailFrames": 38852,
+          "text": "Questions 65 through 67 refer to the following conversation."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 342000,
+          "endFrame48k": 358800,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 358800,
+          "endFrame48k": 4350760,
+          "pcmSha256": "d3e0fafd755ef9f1a0e59a92d75c88ef983558e6a47d72033e49425bf4fdbe4c",
+          "speechLeadFrames": 6344,
+          "speechTrailFrames": 40655
+        },
+        {
+          "phase": "question-stem",
+          "question": 65,
+          "startFrame48k": 4350760,
+          "endFrame48k": 4602952,
+          "pcmSha256": "751ce79ec846c663109a96ca79d8ee929e2ff866aa2b5579410d7193c5ffa736",
+          "speechLeadFrames": 7001,
+          "speechTrailFrames": 17042,
+          "text": "Number 65. Where should the sketch group work after the boat arrives?"
+        },
+        {
+          "phase": "response",
+          "question": 65,
+          "startFrame48k": 4602952,
+          "endFrame48k": 4986952,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 66,
+          "startFrame48k": 4986952,
+          "endFrame48k": 5245993,
+          "pcmSha256": "b3c5ae9fbe63fb50aecf1e9890c2040b27ae47e199e0a48f55586fc32392bff1",
+          "speechLeadFrames": 16994,
+          "speechTrailFrames": 17092,
+          "text": "Number 66. Which setup should Tom choose for the next photo?"
+        },
+        {
+          "phase": "response",
+          "question": 66,
+          "startFrame48k": 5245993,
+          "endFrame48k": 5629993,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 67,
+          "startFrame48k": 5629993,
+          "endFrame48k": 5929831,
+          "pcmSha256": "6d2f2d399f25a077b7c04e4d0ff0aba87d80acbcc4c387e0d3768edf237e424e",
+          "speechLeadFrames": 17048,
+          "speechTrailFrames": 39236,
+          "text": "Number 67. Which caption and explanation fit the sheet with the dot?"
+        },
+        {
+          "phase": "response",
+          "question": 67,
+          "startFrame48k": 5929831,
+          "endFrame48k": 6313831,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 6313831,
+          "endFrame48k": 6409831,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g065/media/audio/practice-groups/test-10/t10-g065.ogg",
+          "sha256": "ff7b894cc0004eba9ce100cdeb763830c22b5eea5cb8b2c3fee039ce9802cb3c",
+          "bytes": 524793,
+          "decodedSamples": 4183960,
+          "pcmSamples": 4183960,
+          "leadingQuietSamples": 102246,
+          "trailingQuietSamples": 136613,
+          "averageKbps": 48.2,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g065/media/audio/formal-groups/test-10/t10-g065.ogg",
+          "sha256": "0e459c5f27d71eb31a38b400348855a30a4cff99cd41de772ea67c4934e07a6c",
+          "bytes": 690813,
+          "decodedSamples": 6409831,
+          "pcmSamples": 6409831,
+          "leadingQuietSamples": 103368,
+          "trailingQuietSamples": 518871,
+          "averageKbps": 41.4
+        }
+      ]
+    },
+    "t10-g068": {
+      "manuscriptFiles": {
+        "formal": "t10-g068/formal.ogg",
+        "practice": "t10-g068/practice.ogg"
+      },
+      "voices": [
+        "en-US-GuyNeural",
+        "en-US-JennyNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "f2fdb90308f18acd67cb44f5c7ed473bb79effce50ae32eae0c567a2697f6829",
+          "wavSha256": "1982ca19e6bd16022513bfdd8bae7f2c7e571ed64d7e21f3b92e86494efacd71",
+          "pcmSha256": "a8c296bc948f38b9f568ef283aa090602e38ddd4197e1bce6f96c5193258777f",
+          "samples": 3486600
+        },
+        "formal-stems": {
+          "ssmlSha256": "73e516e9d2499f89aed5b3cd1a5b7efff86a91cf9c2e111f3edd81cb477e55f3",
+          "wavSha256": "e5c0a1b02107ddaa5ae2ea5dbe982c51dda2218779b855f9e2cc900395281a5d",
+          "pcmSha256": "4053da9946ab07fd47197ace60324035df09f044a87360f7926c8b660d336109",
+          "samples": 1325280
+        },
+        "group-range": {
+          "ssmlSha256": "87d0c6920334f216a36de131c592ea496e921e520c381521e51042cdf126e3f6",
+          "wavSha256": "8dab604be5e3091d98aae741ed18cf3f73133e8a9bdf9d689fc1bedddbc7c6ce",
+          "pcmSha256": "8e587ffbe4c8371beeedf3efa0eb47de367f096b63362e9bd0fbf2973471589d",
+          "samples": 224400
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          412489
+        ],
+        [
+          528989,
+          852661
+        ],
+        [
+          968897,
+          1325280
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 3582600
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 3582600,
+          "endFrame48k": 3678600
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 320400,
+          "pcmSha256": "8e587ffbe4c8371beeedf3efa0eb47de367f096b63362e9bd0fbf2973471589d",
+          "speechLeadFrames": 7369,
+          "speechTrailFrames": 38697,
+          "text": "Questions 68 through 70 refer to the following conversation."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 320400,
+          "endFrame48k": 337200,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 337200,
+          "endFrame48k": 3823800,
+          "pcmSha256": "a8c296bc948f38b9f568ef283aa090602e38ddd4197e1bce6f96c5193258777f",
+          "speechLeadFrames": 7370,
+          "speechTrailFrames": 38963
+        },
+        {
+          "phase": "question-stem",
+          "question": 68,
+          "startFrame48k": 3823800,
+          "endFrame48k": 4236289,
+          "pcmSha256": "d85da44f7e67552fb4fc569156d362c5ada80f38de8d443691559a29914626c5",
+          "speechLeadFrames": 6869,
+          "speechTrailFrames": 17557,
+          "text": "Number 68. The first tray will be gone before the later tour arrives. Which plan keeps the booking on track?"
+        },
+        {
+          "phase": "response",
+          "question": 68,
+          "startFrame48k": 4236289,
+          "endFrame48k": 4620289,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 69,
+          "startFrame48k": 4620289,
+          "endFrame48k": 4943961,
+          "pcmSha256": "3f3e03367900731c898c7b1b3e51dee2fd6af4d4da906519bec52074957be5fb",
+          "speechLeadFrames": 16931,
+          "speechTrailFrames": 18156,
+          "text": "Number 69. Which setup would hold the plates the client wants without changing the room layout?"
+        },
+        {
+          "phase": "response",
+          "question": 69,
+          "startFrame48k": 4943961,
+          "endFrame48k": 5327961,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 70,
+          "startFrame48k": 5327961,
+          "endFrame48k": 5684344,
+          "pcmSha256": "f765eb5e193c767614334560c7867e29068d37cd31a7a02942bb9ab5dd7488d7",
+          "speechLeadFrames": 17224,
+          "speechTrailFrames": 38975,
+          "text": "Number 70. What should happen so the kitchen sends the right number of portions when the runner arrives?"
+        },
+        {
+          "phase": "response",
+          "question": 70,
+          "startFrame48k": 5684344,
+          "endFrame48k": 6068344,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 6068344,
+          "endFrame48k": 6164344,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g068/media/audio/practice-groups/test-10/t10-g068.ogg",
+          "sha256": "7cea763f5f6ec4620a0e910a952a0acf368867d818bdf62bfa9cb92c1669d12c",
+          "bytes": 470801,
+          "decodedSamples": 3678600,
+          "pcmSamples": 3678600,
+          "leadingQuietSamples": 102994,
+          "trailingQuietSamples": 134863,
+          "averageKbps": 49.1,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g068/media/audio/formal-groups/test-10/t10-g068.ogg",
+          "sha256": "0f12b0d07e9c45af86e7d36d2802578217135d585e24b50f899ee5af7c171921",
+          "bytes": 678906,
+          "decodedSamples": 6164344,
+          "pcmSamples": 6164344,
+          "leadingQuietSamples": 103368,
+          "trailingQuietSamples": 518579,
+          "averageKbps": 42.3
+        }
+      ]
+    },
+    "t10-g083": {
+      "manuscriptFiles": {
+        "formal": "t10-g083/formal.ogg",
+        "practice": "t10-g083/practice.ogg"
+      },
+      "voices": [
+        "en-IE-EmilyNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "9fe476fae3c6919ad1d1a5e6bb4e591f986ed0925b4a8fc1fa5fd929c4877bd6",
+          "wavSha256": "b65b6f83b7858f9fb47fc5707f11fb4641a5040351aba3c94468fe29a6ff29b8",
+          "pcmSha256": "0bb28774a970912b1e54a8b4596fb734a4563c00ffc4c019b11f4c22f7f8eb74",
+          "samples": 2826840
+        },
+        "formal-stems": {
+          "ssmlSha256": "4776c697c8286c4d0051b7a331c93e69e3f854abb867ce556825e5d86c2a16a3",
+          "wavSha256": "9639b83ed0004fbb9a4965e63a6409b373df3073fca16e20fda9a288931a6026",
+          "pcmSha256": "4960a717f561d889b9932132e16d43ae72f99f02cd65a03381038b07db6e7f67",
+          "samples": 1213080
+        },
+        "group-range": {
+          "ssmlSha256": "22454bde11abb36e3d11291c7e27063d75bad73e85b1af8bae66d2b318aa54f1",
+          "wavSha256": "7ac4c5abd1a4f14716eb9bf923550a21276d1239172a2978be9f6b982253c35a",
+          "pcmSha256": "0caf277eec5bf913ee97d93abd9fc01681b28f15e4b748ae10b9953610d78827",
+          "samples": 213000
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          256060
+        ],
+        [
+          372423,
+          698670
+        ],
+        [
+          814487,
+          1213080
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 2922840
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 2922840,
+          "endFrame48k": 3018840
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 309000,
+          "pcmSha256": "0caf277eec5bf913ee97d93abd9fc01681b28f15e4b748ae10b9953610d78827",
+          "speechLeadFrames": 7369,
+          "speechTrailFrames": 39686,
+          "text": "Questions 83 through 85 refer to the following talk."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 309000,
+          "endFrame48k": 325800,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 325800,
+          "endFrame48k": 3152640,
+          "pcmSha256": "0bb28774a970912b1e54a8b4596fb734a4563c00ffc4c019b11f4c22f7f8eb74",
+          "speechLeadFrames": 9404,
+          "speechTrailFrames": 39779
+        },
+        {
+          "phase": "question-stem",
+          "question": 83,
+          "startFrame48k": 3152640,
+          "endFrame48k": 3408700,
+          "pcmSha256": "6f3d34b8c405229e924464c9c4edb83558484080bc4df51f3fedf34ed27629ca",
+          "speechLeadFrames": 7033,
+          "speechTrailFrames": 17117,
+          "text": "Number 83. Which action should the desk take with the baskets at noon?"
+        },
+        {
+          "phase": "response",
+          "question": 83,
+          "startFrame48k": 3408700,
+          "endFrame48k": 3792700,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 84,
+          "startFrame48k": 3792700,
+          "endFrame48k": 4118947,
+          "pcmSha256": "62a427eadad04f7a7db1eab21f69e3996548965c44d3c7ab4d523d0f78e23175",
+          "speechLeadFrames": 17048,
+          "speechTrailFrames": 17161,
+          "text": "Number 84. Why does the speaker direct people with small items to the shelf by the entrance?"
+        },
+        {
+          "phase": "response",
+          "question": 84,
+          "startFrame48k": 4118947,
+          "endFrame48k": 4502947,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 85,
+          "startFrame48k": 4502947,
+          "endFrame48k": 4901540,
+          "pcmSha256": "44c7511ef03007d4d80ee5023ff60ec87f9c0a9e9669c118107be30a0b19239e",
+          "speechLeadFrames": 17750,
+          "speechTrailFrames": 38900,
+          "text": "Number 85. A resident arrives hoping to take the folding rack. What can the desk tell her?"
+        },
+        {
+          "phase": "response",
+          "question": 85,
+          "startFrame48k": 4901540,
+          "endFrame48k": 5285540,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 5285540,
+          "endFrame48k": 5381540,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g083/media/audio/practice-groups/test-10/t10-g083.ogg",
+          "sha256": "8a0d2d2055629d20c19d89000f1eec956f2da8d2aa1327882aa938647730b178",
+          "bytes": 497804,
+          "decodedSamples": 3018840,
+          "pcmSamples": 3018840,
+          "leadingQuietSamples": 105190,
+          "trailingQuietSamples": 135104,
+          "averageKbps": 63.3,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g083/media/audio/formal-groups/test-10/t10-g083.ogg",
+          "sha256": "98d2cb3957ae3fd1d937d0b23443444099c01b588a9e17589c5f431cfb11f556",
+          "bytes": 680882,
+          "decodedSamples": 5381540,
+          "pcmSamples": 5381540,
+          "leadingQuietSamples": 103355,
+          "trailingQuietSamples": 518539,
+          "averageKbps": 48.6
+        }
+      ]
+    },
+    "t10-g086": {
+      "manuscriptFiles": {
+        "formal": "t10-g086/formal.ogg",
+        "practice": "t10-g086/practice.ogg"
+      },
+      "voices": [
+        "en-SG-LunaNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "fd9ce33f5e99d04b94fadabe5983d5b9dfe1357b35e2d42158f7a8316bf5d30e",
+          "wavSha256": "c488750baaaacd7dd4104eda289948b5e266bc91a6178caa574d32f828558632",
+          "pcmSha256": "69aa7d69b825d46740034afcc109c1746e46b85bd6e1c8c548fd8939913cd916",
+          "samples": 3021600
+        },
+        "formal-stems": {
+          "ssmlSha256": "c2fc6d1edfdbee333d7bf77a2f46018538fb105d910ca153911ec3fc71144cad",
+          "wavSha256": "d62cd7e17d92bc339cfa749fb4725269385e92480e8429c98575aee48a9cf56b",
+          "pcmSha256": "a84e0424a1e38d398107d7dee1ac9d8f7236c8488a6b2f79f57d2fea77ed100f",
+          "samples": 1069680
+        },
+        "group-range": {
+          "ssmlSha256": "81ab37dbd21b6802714b44506e955aa44be2503ec0ea567aa11789d16ce955a3",
+          "wavSha256": "5460487337f095f66e20d781322a136ee34c791fa01a29e29637b2b9d5990c21",
+          "pcmSha256": "5b46d33b2c201c44713d1abece1603d6e32efc84b5d7ec7a73ae9df2facf27ea",
+          "samples": 207600
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          248247
+        ],
+        [
+          364623,
+          601261
+        ],
+        [
+          717498,
+          1069680
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 3117600
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 3117600,
+          "endFrame48k": 3213600
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 303600,
+          "pcmSha256": "5b46d33b2c201c44713d1abece1603d6e32efc84b5d7ec7a73ae9df2facf27ea",
+          "speechLeadFrames": 7369,
+          "speechTrailFrames": 39861,
+          "text": "Questions 86 through 88 refer to the following talk."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 303600,
+          "endFrame48k": 320400,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 320400,
+          "endFrame48k": 3342000,
+          "pcmSha256": "69aa7d69b825d46740034afcc109c1746e46b85bd6e1c8c548fd8939913cd916",
+          "speechLeadFrames": 7273,
+          "speechTrailFrames": 42825
+        },
+        {
+          "phase": "question-stem",
+          "question": 86,
+          "startFrame48k": 3342000,
+          "endFrame48k": 3590247,
+          "pcmSha256": "b337b09caaab8564cf33913d6522a42fe2ef6a685b6ae49ae0929f00a13a4eaf",
+          "speechLeadFrames": 6859,
+          "speechTrailFrames": 17070,
+          "text": "Number 86. What should a volunteer use to fix Sam’s handle?"
+        },
+        {
+          "phase": "response",
+          "question": 86,
+          "startFrame48k": 3590247,
+          "endFrame48k": 3974247,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 87,
+          "startFrame48k": 3974247,
+          "endFrame48k": 4210885,
+          "pcmSha256": "ac63dbea72d3aab584ff5f6d46d855bb0ca2659f7767f7287b7f9bd9fa6b7f47",
+          "speechLeadFrames": 17080,
+          "speechTrailFrames": 17376,
+          "text": "Number 87. What may someone who comes without a bag do?"
+        },
+        {
+          "phase": "response",
+          "question": 87,
+          "startFrame48k": 4210885,
+          "endFrame48k": 4594885,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 88,
+          "startFrame48k": 4594885,
+          "endFrame48k": 4947067,
+          "pcmSha256": "b5a5a0d6204501d30e2f603e2be403fd5f3546c6d62ae7e4ef5aa34f800a134b",
+          "speechLeadFrames": 17231,
+          "speechTrailFrames": 39203,
+          "text": "Number 88. Which two pictures would best show whether a pouch’s seam was closed by the repair?"
+        },
+        {
+          "phase": "response",
+          "question": 88,
+          "startFrame48k": 4947067,
+          "endFrame48k": 5331067,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 5331067,
+          "endFrame48k": 5427067,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g086/media/audio/practice-groups/test-10/t10-g086.ogg",
+          "sha256": "a057dcd92f77fbf5590fac54ae21f8bd891e16624f53166a4aa33ee0cf0568f2",
+          "bytes": 436720,
+          "decodedSamples": 3213600,
+          "pcmSamples": 3213600,
+          "leadingQuietSamples": 103048,
+          "trailingQuietSamples": 138197,
+          "averageKbps": 52.2,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g086/media/audio/formal-groups/test-10/t10-g086.ogg",
+          "sha256": "8c5ef303148511aa4bccecfd3091fa4e65027d64ffd842b9dde8b2ea379dac29",
+          "bytes": 602068,
+          "decodedSamples": 5427067,
+          "pcmSamples": 5427067,
+          "leadingQuietSamples": 103356,
+          "trailingQuietSamples": 518567,
+          "averageKbps": 42.6
+        }
+      ]
+    },
+    "t10-g089": {
+      "manuscriptFiles": {
+        "formal": "t10-g089/formal.ogg",
+        "practice": "t10-g089/practice.ogg"
+      },
+      "voices": [
+        "en-AU-NatashaNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "b4fa17b5ffe92363814315a18d5561eb783796cd83f16d073497554c89e2733b",
+          "wavSha256": "23655ca3d5d009fa8903239b21bf831a61987805fd40cda7c465678b6bb7a51d",
+          "pcmSha256": "dea375b63f126cf3426a6331f34d83798e0b9cb1f7af51e0d3f3adbea79ce160",
+          "samples": 2895600
+        },
+        "formal-stems": {
+          "ssmlSha256": "ec3bb64b6ac08fc144adf44f34a968a74ff9907b8c006a61ad9cc1bb94ff9150",
+          "wavSha256": "a5752a5dd7cbe582fb1d08d3f56f8645876aecc390095a7487e0f388420c4d37",
+          "pcmSha256": "b7a61da6827e0ad7bafd936efc6fc2bc5e51bf1907da25cbfd4a67253e9b5d74",
+          "samples": 1085280
+        },
+        "group-range": {
+          "ssmlSha256": "d0a70bff7b9e493963d27a274cad64dc02d77b871ed29c4ec6b01a6008ca9e8f",
+          "wavSha256": "6b8bd5260a3383d99c532f6acbae5cc399628029d68ccf8e780169282d28c89b",
+          "pcmSha256": "88302f893b34c69f1a56922ef05d8dc62a15362ff53ee6d77169ac70ec73fbf6",
+          "samples": 214800
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          274867
+        ],
+        [
+          390848,
+          664712
+        ],
+        [
+          781094,
+          1085280
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 2991600
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 2991600,
+          "endFrame48k": 3087600
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 310800,
+          "pcmSha256": "88302f893b34c69f1a56922ef05d8dc62a15362ff53ee6d77169ac70ec73fbf6",
+          "speechLeadFrames": 7369,
+          "speechTrailFrames": 39861,
+          "text": "Questions 89 through 91 refer to the following talk."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 310800,
+          "endFrame48k": 327600,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 327600,
+          "endFrame48k": 3223200,
+          "pcmSha256": "dea375b63f126cf3426a6331f34d83798e0b9cb1f7af51e0d3f3adbea79ce160",
+          "speechLeadFrames": 6462,
+          "speechTrailFrames": 39235
+        },
+        {
+          "phase": "question-stem",
+          "question": 89,
+          "startFrame48k": 3223200,
+          "endFrame48k": 3498067,
+          "pcmSha256": "149a4ed6fc01051935f6912f7c2a58708bc43790c803445cb028b78fed933ab9",
+          "speechLeadFrames": 7070,
+          "speechTrailFrames": 17067,
+          "text": "Number 89. What should the team serve the café manager if she visits again?"
+        },
+        {
+          "phase": "response",
+          "question": 89,
+          "startFrame48k": 3498067,
+          "endFrame48k": 3882067,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 90,
+          "startFrame48k": 3882067,
+          "endFrame48k": 4155931,
+          "pcmSha256": "a927af4075172e25f415ba892f62839a3b6cc53725b93d18fe715d47b347e8c3",
+          "speechLeadFrames": 16812,
+          "speechTrailFrames": 17039,
+          "text": "Number 90. What concern does the speaker raise about using certain cups?"
+        },
+        {
+          "phase": "response",
+          "question": 90,
+          "startFrame48k": 4155931,
+          "endFrame48k": 4539931,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 91,
+          "startFrame48k": 4539931,
+          "endFrame48k": 4844117,
+          "pcmSha256": "359a764b6cdaedd75e970ba122c6afb051497deeb19408e5b37fb9000a1aef7d",
+          "speechLeadFrames": 17000,
+          "speechTrailFrames": 38746,
+          "text": "Number 91. Which item should the team prepare for the café to take away?"
+        },
+        {
+          "phase": "response",
+          "question": 91,
+          "startFrame48k": 4844117,
+          "endFrame48k": 5228117,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 5228117,
+          "endFrame48k": 5324117,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g089/media/audio/practice-groups/test-10/t10-g089.ogg",
+          "sha256": "1fe6915e276fb3bc289a0010e218b270e8ac18b4e99bf963ebef87b4e678c0f4",
+          "bytes": 410613,
+          "decodedSamples": 3087600,
+          "pcmSamples": 3087600,
+          "leadingQuietSamples": 102438,
+          "trailingQuietSamples": 134375,
+          "averageKbps": 51.1,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g089/media/audio/formal-groups/test-10/t10-g089.ogg",
+          "sha256": "9ea657ebfab60de00cd6c939f761276e7505c695751ced9c152d8bc5a8e8c115",
+          "bytes": 577938,
+          "decodedSamples": 5324117,
+          "pcmSamples": 5324117,
+          "leadingQuietSamples": 103355,
+          "trailingQuietSamples": 518534,
+          "averageKbps": 41.7
+        }
+      ]
+    },
+    "t10-g092": {
+      "manuscriptFiles": {
+        "formal": "t10-g092/formal.ogg",
+        "practice": "t10-g092/practice.ogg"
+      },
+      "voices": [
+        "en-AU-NatashaNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "21bcfeebe53732efd009ca9af15883aef9eb73f6f387e043d4919a379f5426ab",
+          "wavSha256": "f39d7d08357e090e3f00df0ee777e6217c745bd76f21c52f7f7d59620746223c",
+          "pcmSha256": "f02b2dd5a5654f83fa82e788bea9be9bf117e6897029595bfca271e7021cad7b",
+          "samples": 3108600
+        },
+        "formal-stems": {
+          "ssmlSha256": "026bf180f86f75038405335ab89aff491efed548936dbf4db1e73f00032d2541",
+          "wavSha256": "40f008cf2abd589966fda7e0ae38b54b1e350dadaa82bfa43c8440bf9aabaa3e",
+          "pcmSha256": "f8d56bcf2ab3e3308c925abd395895847a2c755a867304f08b2429508d531952",
+          "samples": 1137480
+        },
+        "group-range": {
+          "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+          "wavSha256": "515c31b4f561768506b3d3df079af94dcedbe40bbf83814a556231b8973d551d",
+          "pcmSha256": "cb205befea2ae2e81983232cd42f27cf8f0425ec2a0718f6e7b93a07433b1e8a",
+          "samples": 217200
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          243229
+        ],
+        [
+          359652,
+          699099
+        ],
+        [
+          815502,
+          1137480
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 3204600
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 3204600,
+          "endFrame48k": 3300600
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 313200,
+          "pcmSha256": "cb205befea2ae2e81983232cd42f27cf8f0425ec2a0718f6e7b93a07433b1e8a",
+          "speechLeadFrames": 7369,
+          "speechTrailFrames": 39862,
+          "text": "Questions 92 through 94 refer to the following talk."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 313200,
+          "endFrame48k": 330000,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 330000,
+          "endFrame48k": 3438600,
+          "pcmSha256": "f02b2dd5a5654f83fa82e788bea9be9bf117e6897029595bfca271e7021cad7b",
+          "speechLeadFrames": 7249,
+          "speechTrailFrames": 39157
+        },
+        {
+          "phase": "question-stem",
+          "question": 92,
+          "startFrame48k": 3438600,
+          "endFrame48k": 3681829,
+          "pcmSha256": "fdc49a20f0aed62c262cfea05aea69249abbeb316a36e6075571f6b39e6bedc1",
+          "speechLeadFrames": 6622,
+          "speechTrailFrames": 17998,
+          "text": "Number 92. How should Noor’s run be entered on the distance board?"
+        },
+        {
+          "phase": "response",
+          "question": 92,
+          "startFrame48k": 3681829,
+          "endFrame48k": 4065829,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 93,
+          "startFrame48k": 4065829,
+          "endFrame48k": 4405276,
+          "pcmSha256": "712facfd023afe7586c387b13b9fb2d86b0a64a45950603294f1201ed342ead7",
+          "speechLeadFrames": 17016,
+          "speechTrailFrames": 16897,
+          "text": "Number 93. What should a visitor do to get paper for a boat and then watch from a marked viewing spot?"
+        },
+        {
+          "phase": "response",
+          "question": 93,
+          "startFrame48k": 4405276,
+          "endFrame48k": 4789276,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 94,
+          "startFrame48k": 4789276,
+          "endFrame48k": 5111254,
+          "pcmSha256": "98b565278a39c0fb255923009e02ec39ec7fc729a415ac0e5f7135b3ae02e8ab",
+          "speechLeadFrames": 16823,
+          "speechTrailFrames": 39880,
+          "text": "Number 94. How should a boat on today’s distance board be set up before it starts?"
+        },
+        {
+          "phase": "response",
+          "question": 94,
+          "startFrame48k": 5111254,
+          "endFrame48k": 5495254,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 5495254,
+          "endFrame48k": 5591254,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g092/media/audio/practice-groups/test-10/t10-g092.ogg",
+          "sha256": "28532f3a32703d138cd2dc4f4adab03c56e0dfb59a817092fe60c52c9ec8bbeb",
+          "bytes": 443119,
+          "decodedSamples": 3300600,
+          "pcmSamples": 3300600,
+          "leadingQuietSamples": 103049,
+          "trailingQuietSamples": 133636,
+          "averageKbps": 51.6,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g092/media/audio/formal-groups/test-10/t10-g092.ogg",
+          "sha256": "67e7567a3abc7c96f5e090b5acbb2dba77c6ce5ed4135db3ec867537580087d6",
+          "bytes": 622991,
+          "decodedSamples": 5591254,
+          "pcmSamples": 5591254,
+          "leadingQuietSamples": 103355,
+          "trailingQuietSamples": 518905,
+          "averageKbps": 42.8
+        }
+      ]
+    },
+    "t10-g095": {
+      "manuscriptFiles": {
+        "formal": "t10-g095/formal.ogg",
+        "practice": "t10-g095/practice.ogg"
+      },
+      "voices": [
+        "en-GB-SoniaNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "dacccbcc6eba7533a290197a09bf9f473dcbcd5683c9f91b3131c29b3f8b8c5b",
+          "wavSha256": "65e404faedaba84fbe610e5df209c52590c729ac417d62a28aad56d049501f57",
+          "pcmSha256": "b093a1398f04d4d0fed8fbd2ad99e8f102d07f4a15e1c3019ef26c4d6e9d320d",
+          "samples": 2859600
+        },
+        "formal-stems": {
+          "ssmlSha256": "8fff46f527140f22e8aae88bb7d0d1a6399660137befe0af238211e8e9312fff",
+          "wavSha256": "257bec1f32cac45fa45e267ddd644d7cb59e28991f37c0389516cf3593abdd9b",
+          "pcmSha256": "5d765e25631828784ec17ab2f9a88d4418a606cf1e14f6315ff2e32dfc7b94cd",
+          "samples": 1102680
+        },
+        "group-range": {
+          "ssmlSha256": "d2e5e8c1fb9582783b3a6e04565e21119ce1e4924e40cce1906eb1c38d252df8",
+          "wavSha256": "c5899a4eaa11da58d705a52b321ee0a89b7d7584ed3514eb2f7061f71a0b377a",
+          "pcmSha256": "4adee2e39fce38612507b1ad28438e38269a5e94154e88e52cb7bce361ad1771",
+          "samples": 222000
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          268808
+        ],
+        [
+          384854,
+          681181
+        ],
+        [
+          797043,
+          1102680
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 2955600
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 2955600,
+          "endFrame48k": 3051600
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 318000,
+          "pcmSha256": "4adee2e39fce38612507b1ad28438e38269a5e94154e88e52cb7bce361ad1771",
+          "speechLeadFrames": 7404,
+          "speechTrailFrames": 39863,
+          "text": "Questions 95 through 97 refer to the following talk."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 318000,
+          "endFrame48k": 334800,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 334800,
+          "endFrame48k": 3194400,
+          "pcmSha256": "b093a1398f04d4d0fed8fbd2ad99e8f102d07f4a15e1c3019ef26c4d6e9d320d",
+          "speechLeadFrames": 8025,
+          "speechTrailFrames": 16954
+        },
+        {
+          "phase": "question-stem",
+          "question": 95,
+          "startFrame48k": 3194400,
+          "endFrame48k": 3463208,
+          "pcmSha256": "8ede081042fccb0edcfe8e8b9ee7d81125c7fae311cd8a31cb3fe73f00805e95",
+          "speechLeadFrames": 6881,
+          "speechTrailFrames": 17108,
+          "text": "Number 95. Which version of the entrance timetable should the team prepare?"
+        },
+        {
+          "phase": "response",
+          "question": 95,
+          "startFrame48k": 3463208,
+          "endFrame48k": 3847208,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 96,
+          "startFrame48k": 3847208,
+          "endFrame48k": 4143535,
+          "pcmSha256": "559cf0fdb1a5c438edad21d4a37cd5ccb18371178d205698b8088fd57de26f6f",
+          "speechLeadFrames": 16978,
+          "speechTrailFrames": 17207,
+          "text": "Number 96. Which test would answer the workshop’s question about the pale line?"
+        },
+        {
+          "phase": "response",
+          "question": 96,
+          "startFrame48k": 4143535,
+          "endFrame48k": 4527535,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 97,
+          "startFrame48k": 4527535,
+          "endFrame48k": 4833172,
+          "pcmSha256": "98476fefafdfe5b5fe53d48f0634ebe94f2b5efb367e9168a5323d97060a58b8",
+          "speechLeadFrames": 17328,
+          "speechTrailFrames": 38567,
+          "text": "Number 97. What should the team do before sending a banner to the exhibition?"
+        },
+        {
+          "phase": "response",
+          "question": 97,
+          "startFrame48k": 4833172,
+          "endFrame48k": 5217172,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 5217172,
+          "endFrame48k": 5313172,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g095/media/audio/practice-groups/test-10/t10-g095.ogg",
+          "sha256": "f4db09fcd2697982dd3ab18403bc1f5ab48eebd0a13688526c90b1f34f0dca42",
+          "bytes": 501185,
+          "decodedSamples": 3051600,
+          "pcmSamples": 3051600,
+          "leadingQuietSamples": 104018,
+          "trailingQuietSamples": 112410,
+          "averageKbps": 63.1,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g095/media/audio/formal-groups/test-10/t10-g095.ogg",
+          "sha256": "a9ab1a61957c417de06817015c1024b2ff85f198f2393682b01fdf6e22d76f18",
+          "bytes": 668643,
+          "decodedSamples": 5313172,
+          "pcmSamples": 5313172,
+          "leadingQuietSamples": 103363,
+          "trailingQuietSamples": 518524,
+          "averageKbps": 48.3
+        }
+      ]
+    },
+    "t10-g098": {
+      "manuscriptFiles": {
+        "formal": "t10-g098/formal.ogg",
+        "practice": "t10-g098/practice.ogg"
+      },
+      "voices": [
+        "en-NZ-MollyNeural",
+        "en-US-AriaNeural"
+      ],
+      "sources": {
+        "shared": {
+          "ssmlSha256": "fca2f75cd4885446b82164c0fc9d56d8b345d5782dc2a61c21b6b3fdaaec59a5",
+          "wavSha256": "110bea23ebe8512ca90a05ffdd8dfde501b4d656d74dcc0a00ae05b70bd87f28",
+          "pcmSha256": "e2c74a5c5d393adcb600e95516f3ea644da6002ab24f605f517e619f1e2b9bce",
+          "samples": 3299202
+        },
+        "formal-stems": {
+          "ssmlSha256": "256c170c27f2b2a7200d8c6955e5bec4575fc09d54b4818f9240fb2d5a5b1f10",
+          "wavSha256": "4706071696d0272d5475a51a51c485d3484cd1a757b7f0566139b511b3b8885f",
+          "pcmSha256": "fe5d7d7d0f9171e911fbf9b40956621d31f2634b1c4d019efc6bb4bc0b567cc2",
+          "samples": 1186680
+        },
+        "group-range": {
+          "ssmlSha256": "fedfb5b04d14ba84d2b6d19a027b7fe0fbecfbdc69e323bad6bc65dea77de995",
+          "wavSha256": "a292f8216a63d8abac6289069cd613c97a6e2f88d68f93827fb3e4413039ecb1",
+          "pcmSha256": "f2a4d2cbba8aed0853c7a607bfeea8653077ff4f760dcaf733ec28137c2ae666",
+          "samples": 209400
+        },
+        "closing": {
+          "ssmlSha256": "f55168ea52c86ca63f635310933e34269801c8a1e7d77567055c85e4553b1249",
+          "wavSha256": "18c76fb1f8bde93a86d5d3e2b217a57f275f8f075b818474f73fe5c344e0b0cc",
+          "pcmSha256": "1442aefce3ccc59eb6c749325172befcb3e5929b6bc4502ee66f7b0456ffcae0",
+          "samples": 278400
+        }
+      },
+      "stemCutsInRender48k": [
+        [
+          0,
+          285595
+        ],
+        [
+          401653,
+          700073
+        ],
+        [
+          816452,
+          1186680
+        ]
+      ],
+      "practicePhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 96000,
+          "endFrame48k": 3395202
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 3395202,
+          "endFrame48k": 3491202
+        }
+      ],
+      "formalPhases": [
+        {
+          "phase": "edge-lead",
+          "startFrame48k": 0,
+          "endFrame48k": 96000,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        },
+        {
+          "phase": "group-range",
+          "startFrame48k": 96000,
+          "endFrame48k": 305400,
+          "pcmSha256": "f2a4d2cbba8aed0853c7a607bfeea8653077ff4f760dcaf733ec28137c2ae666",
+          "speechLeadFrames": 7314,
+          "speechTrailFrames": 39372,
+          "text": "Questions 98 through 100 refer to the following talk."
+        },
+        {
+          "phase": "cue-gap",
+          "startFrame48k": 305400,
+          "endFrame48k": 322200,
+          "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+        },
+        {
+          "phase": "shared",
+          "startFrame48k": 322200,
+          "endFrame48k": 3621402,
+          "pcmSha256": "e2c74a5c5d393adcb600e95516f3ea644da6002ab24f605f517e619f1e2b9bce",
+          "speechLeadFrames": 7016,
+          "speechTrailFrames": 41352
+        },
+        {
+          "phase": "question-stem",
+          "question": 98,
+          "startFrame48k": 3621402,
+          "endFrame48k": 3906997,
+          "pcmSha256": "8c00a09fbfcd27097dc1bbeb4251dc4db159345a306802342b0e3df2e857d7aa",
+          "speechLeadFrames": 6624,
+          "speechTrailFrames": 17255,
+          "text": "Number 98. Which seating instruction would make the most sense for the opening scene?"
+        },
+        {
+          "phase": "response",
+          "question": 98,
+          "startFrame48k": 3906997,
+          "endFrame48k": 4290997,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 99,
+          "startFrame48k": 4290997,
+          "endFrame48k": 4589417,
+          "pcmSha256": "a5c62f1c9ef89ef0001efed7c1775e72d03e8b4c4d6f3fd857f085c3d3435621",
+          "speechLeadFrames": 17239,
+          "speechTrailFrames": 17238,
+          "text": "Number 99. How should Jo use the cloth bag when moving things across the square?"
+        },
+        {
+          "phase": "response",
+          "question": 99,
+          "startFrame48k": 4589417,
+          "endFrame48k": 4973417,
+          "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+        },
+        {
+          "phase": "question-stem",
+          "question": 100,
+          "startFrame48k": 4973417,
+          "endFrame48k": 5343645,
+          "pcmSha256": "e597dce6f8128e48ee3831662ae22018863ef6e319fa202fc3b7311550f90f84",
+          "speechLeadFrames": 16047,
+          "speechTrailFrames": 39796,
+          "text": "Number 100. Which newsletter layout would honor Mina’s permission and still use one of the photographs?"
+        },
+        {
+          "phase": "response",
+          "question": 100,
+          "startFrame48k": 5343645,
+          "endFrame48k": 5823645,
+          "pcmSha256": "b9163d03c43083a18e6101539b555cb5e363eed61fa4b3a3b54f50ae60eb5b52"
+        },
+        {
+          "phase": "closing",
+          "startFrame48k": 5823645,
+          "endFrame48k": 6102045,
+          "pcmSha256": "1442aefce3ccc59eb6c749325172befcb3e5929b6bc4502ee66f7b0456ffcae0",
+          "speechLeadFrames": 6921,
+          "speechTrailFrames": 38572,
+          "text": "This is the end of the listening section. Please continue to the reading section."
+        },
+        {
+          "phase": "edge-tail",
+          "startFrame48k": 6102045,
+          "endFrame48k": 6198045,
+          "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+        }
+      ],
+      "media": [
+        {
+          "role": "practice",
+          "path": "authoring/test-10/groups/t10-g098/media/audio/practice-groups/test-10/t10-g098.ogg",
+          "sha256": "c03e776b5d52f6ecb8f0cef596e0b51e84b8ce30ea5963049431d0a8a2468fee",
+          "bytes": 476309,
+          "decodedSamples": 3491202,
+          "pcmSamples": 3491202,
+          "leadingQuietSamples": 102613,
+          "trailingQuietSamples": 136158,
+          "averageKbps": 52.4,
+          "unchangedSince": "e402f4cd"
+        },
+        {
+          "role": "formal",
+          "path": "authoring/test-10/groups/t10-g098/media/audio/formal-groups/test-10/t10-g098.ogg",
+          "sha256": "8ef2e22749bd805b16c9399128b985a9001dacbe8586c34a01988cefd655251e",
+          "bytes": 698841,
+          "decodedSamples": 6198045,
+          "pcmSamples": 6198045,
+          "leadingQuietSamples": 103128,
+          "trailingQuietSamples": 134528,
+          "averageKbps": 43.3
+        }
+      ]
+    }
+  }
+}
