@@ -1,0 +1,52 @@
+{
+  "status": "targeted-media-redelivery-received-awaiting-QA",
+  "testId": "test-13",
+  "decisionDate": "2026-12-02",
+  "deliveryCommit": "b1854f14217d978c0c561f96d5413eeacd0403d2",
+  "questionLock": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "source": "Claude delegated by the owner, relayed in owner conversation",
+  "retained": [
+    {
+      "groupId": "t13-g019",
+      "pronunciation": "borrowed final consonant",
+      "ownerReasonZh": "時態不影響答題。"
+    },
+    {
+      "groupId": "t13-g044",
+      "pronunciation": "Did vs Do you lower",
+      "ownerReasonZh": "Q044 正解的解釋不依時態。"
+    },
+    {
+      "groupId": "t13-g056",
+      "pronunciation": "path",
+      "ownerReasonZh": "同組多次出現 riverside path 與 path narrows before the bridge，有上下文支持。"
+    }
+  ],
+  "toReplace": [
+    {
+      "groupId": "t13-g002",
+      "word": "leans",
+      "reasonZh": "Q002 正解 D 的敘述。"
+    },
+    {
+      "groupId": "t13-g062",
+      "words": "fill them to the same mark",
+      "reasonZh": "解題線索。"
+    },
+    {
+      "groupId": "t13-g074",
+      "word": "recessed",
+      "reasonZh": "解題線索。"
+    },
+    {
+      "groupId": "t13-g092",
+      "word": "tick",
+      "reasonZh": "解題線索。"
+    }
+  ],
+  "recordingConstraints": "Owner-side only. Pronunciation markup and slower localized rate; no locked text, actor, answer, graphic, role/mode grouping or scoring geometry changes. Try IPA where available and retain the approved voice if the Azure voice does not honor the hint.",
+  "revalidation": "Pin the redelivery, receipts and replaces fields. Independently SHA both replacement modes for four groups and use blind ASR on all eight changed files followed by focal analysis. Compare every unaffected Ogg and locked source by hashes; do not reuse affected native browser evidence where absolute timing or replaced group logic matters. Rebuild the full formal timeline from exact sample counts, including Q100 carry-through, and rerun targeted native playback, range, old-round and deployment preflight. Dot does not invoke synthesis.",
+  "publicationState": "HOLD; no exam-lock and no main change until all outstanding acceptance gates.",
+  "redeliveryCommit": "a2333a3291a0ccb3b26c2fe1e13ffc247a703739"
+}
