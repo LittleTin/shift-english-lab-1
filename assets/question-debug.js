@@ -1,6 +1,7 @@
 (function(){
 'use strict';
 const catalog=window.SHIFT_CATALOG;
+const officialRoundNumber=(id,ordinal)=>/^(?:test-(?:0[1-9]|[1-9][0-9]+))$/.test(id)&&Number.isSafeInteger(Number(id.slice(5)))?Number(id.slice(5)):ordinal;
 const byId=id=>document.getElementById(id);
 const form=byId('lookup'),input=byId('question-uuid'),result=byId('lookup-result'),status=byId('lookup-status');
 const UUID=/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/;
@@ -28,7 +29,7 @@ function loadPacks(){
    for(const q of p.questions){
     const uuid=window.SHIFT_QUESTION_UUID(q.id);
     if(index.has(uuid))throw new Error('Two questions have the same UUID');
-    index.set(uuid,{uuid,q,g:gs.get(q.groupId),p,title:catalog.tests[i].title,testNumber:i+1});
+    index.set(uuid,{uuid,q,g:gs.get(q.groupId),p,title:catalog.tests[i].title,testNumber:officialRoundNumber(p.testId,i+1)});
    }
   }
   return index;
@@ -92,7 +93,7 @@ function show(found){
   p.testId==='test-08'&&g?.id==='t08-g089'&&g.image==='assets/scenes/test-08/paper-scraps-worktop.jpg'&&g.chartWidthPx===1170?'t08-q090':
   p.testId==='test-09'&&g?.id==='t09-g077'&&g.image==='assets/scenes/test-09/glove-sorting-worksheet.jpg'&&g.chartWidthPx===1130?'t09-q078':'');
  if(g&&safeAsset(g.image,'image')&&(!scopedChart||q.id===scopedChart)){
-  const img=el('img');img.src=g.image;img.alt=g.imageAlt||'Original question image';
+  const img=el('img');img.src=g.image;img.alt=g.imageAlt||q.imageAlt||'Original question image';
   card.append(img,el('p',g.image,'hint'),href(g.image,'Open original image'));
  }
  if(g&&(g.passage||g.passageZh)){
