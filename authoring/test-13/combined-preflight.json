@@ -1,0 +1,93 @@
+{
+  "status": "passed-pre-recording-structure-no-audio",
+  "test": "test-13",
+  "sourceCommit": "12aa9ecce7a87e61f0c09adf9d20d6121ea7c0af",
+  "logicalQuestionCount": 200,
+  "counts": {
+    "listening": 100,
+    "reading": 100,
+    "listeningGroups": 54,
+    "readingGroups": 19
+  },
+  "partQuestionCounts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "readingPart7DocumentCounts": {
+    "2": 2,
+    "1": 10,
+    "3": 3
+  },
+  "tiers": {
+    "listening": {
+      "intermediate": 50,
+      "advanced": 40,
+      "foundation": 10
+    },
+    "reading": {
+      "intermediate": 50,
+      "advanced": 40,
+      "foundation": 10
+    }
+  },
+  "visuals": {
+    "count": 9,
+    "chartRequiredFor": [
+      68,
+      95
+    ],
+    "unscoredExample": "authoring/test-13/common/unscored-example/photo.jpg",
+    "excludedFromScoring": true
+  },
+  "roleMappings": 92,
+  "formal": {
+    "groupFiles": 54,
+    "precedence": "one ordered dedicated file per group, exact shared PCM before encode",
+    "nominalLeadFrames48k": 96000,
+    "nominalTailFrames48k": 96000,
+    "nominalCueGapFrames48k": 16800,
+    "scoredFrames48k": {
+      "Q001to099": 384000,
+      "Q100": 480000
+    },
+    "expectedClosing": "after Q100 response and before final tail only",
+    "uniqueResponseCues": 100,
+    "groupRangeWithGraphic": [
+      "t13-g068",
+      "t13-g095"
+    ],
+    "requiresIndependentAudioQA": true
+  },
+  "practice": {
+    "groupFiles": 54,
+    "startsFromZero": true,
+    "sharedSpeechOnly": true,
+    "containsNoFormalCues": true
+  },
+  "estimatedSecondsNotMeasured": {
+    "130": 4862.035,
+    "145": 4472.719,
+    "160": 4156.4,
+    "175": 3894.307,
+    "190": 3673.597
+  },
+  "timingCaveat": "At a hypothetical 130 wpm the estimate crosses 80 minutes; this is not duration evidence. Use normal voices without padding or changing answer timing, measure actual decoded 48 kHz total after delivery. If over 80 minutes, hold publication for owner decision per SHIFT-SPEC rather than accelerating or shortening required phases.",
+  "independentReadingEvidence": {
+    "sourceCommit": "60ec971878adf67732cef663d25eb76278811ac5",
+    "blindCount": 100,
+    "native": "qa-checkpoints/test-13/final-q-lock-1750/native-reading.json"
+  },
+  "independentListeningEvidence": {
+    "explicitBlindLedger": "qa-checkpoints/test-13/final-q-lock-1750/listening-final-tier-ledger.json",
+    "sameTestAndCrossTestNovelty": "qa-checkpoints/test-13/final-q-lock-1750/listening-novelty.json",
+    "topicsOnlyProof": "qa-checkpoints/test-13/final-q-lock-1750/topic-normalization-proof.json",
+    "fixedVisualAndSceneSelection": "qa-checkpoints/test-13/unscored-example/independent-visual-check.json"
+  },
+  "release": "not-authorized",
+  "audioFilesPresent": 0
+}

@@ -1,0 +1,4 @@
+# Test 13 source preflight for the owner
+Pinned question and group source commit: `12aa9ecce7a87e61f0c09adf9d20d6121ea7c0af`. Before recording, verify existence of `t13-q-lock-v1` with question lock state `questions-locked`, media `awaiting-owner-audio`, release `not-authorized`, pinned three manuscript SHA-256 values and the current path index.
+
+Nominal source structure: 100 scored questions, 54 groups (31 single/23 shared), 100 ordered scored waits (99 × 8 s, Q100 10 s), 69 formal stems (Q032–Q100), one opening/end and one unscored example in formal G001 only. Graphic cue only for G068/G095; their sibling questions do not require the chart. No generated audio and no measured listening duration in Stage 1. Check actual 48 kHz decode per mode and record true spans after delivery. Do not trim dialogue or answer waits or increase speed to fit a target.
