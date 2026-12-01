@@ -1,0 +1,122 @@
+{
+  "state": "unlocked",
+  "group": {
+    "id": "t13-g010",
+    "testId": "test-13",
+    "part": 2,
+    "topic": "manufacturing",
+    "title": "An inspection signature",
+    "titleZh": "檢查表上的簽名",
+    "passage": "Could we send yesterday’s signed inspection form just this once? The new one asks the client to sign off on the repair itself.\nA. I can resend yesterday’s form if the first copy didn’t reach them.\nB. We could send the new form with just the report signature carried over.\nC. That signature shows they saw the report, not that they accepted the repair.",
+    "passageZh": "就這一次，我們可以寄昨天那張已簽名的檢查表嗎？新版要請客戶簽名確認維修本身。\nA. 如果他們沒收到第一份，我可以把昨天的表再寄一次。\nB. 可以寄新版，但只沿用報告上的簽名。\nC. 那個簽名只能證明他們看過報告，不代表他們同意這次維修。",
+    "audioScript": "Could we send yesterday’s signed inspection form just this once? The new one asks the client to sign off on the repair itself.\nA. I can resend yesterday’s form if the first copy didn’t reach them.\nB. We could send the new form with just the report signature carried over.\nC. That signature shows they saw the report, not that they accepted the repair.",
+    "audioSpeakers": [
+      {
+        "locale": "en-US",
+        "speaker": "F",
+        "role": "prompt"
+      },
+      {
+        "locale": "en-US",
+        "speaker": "M",
+        "role": "responses"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "F",
+        "voice": "female",
+        "text": "Could we send yesterday’s signed inspection form just this once? The new one asks the client to sign off on the repair itself.",
+        "zh": "就這一次，我們可以寄昨天那張已簽名的檢查表嗎？新版要請客戶簽名確認維修本身。"
+      },
+      {
+        "speaker": "M",
+        "voice": "male",
+        "text": "A. I can resend yesterday’s form if the first copy didn’t reach them.",
+        "zh": "A. 如果他們沒收到第一份，我可以把昨天的表再寄一次。"
+      },
+      {
+        "speaker": "M",
+        "voice": "male",
+        "text": "B. We could send the new form with just the report signature carried over.",
+        "zh": "B. 可以寄新版，但只沿用報告上的簽名。"
+      },
+      {
+        "speaker": "M",
+        "voice": "male",
+        "text": "C. That signature shows they saw the report, not that they accepted the repair.",
+        "zh": "C. 那個簽名只能證明他們看過報告，不代表他們同意這次維修。"
+      }
+    ],
+    "mediaStatus": "awaiting-owner-audio",
+    "tags": [
+      "workplace-context"
+    ],
+    "spokenWords": 61
+  },
+  "questions": [
+    {
+      "id": "t13-q010",
+      "number": 10,
+      "part": 2,
+      "testId": "test-13",
+      "groupId": "t13-g010",
+      "revision": 1,
+      "topic": "manufacturing",
+      "difficulty": "advanced",
+      "prompt": "Listen and choose the best response.",
+      "promptZh": "請聽題目，選出最合適的回應。",
+      "options": [
+        {
+          "id": "A",
+          "text": "I can resend yesterday’s form if the first copy didn’t reach them.",
+          "zh": "如果他們沒收到第一份，我可以把昨天的表再寄一次。",
+          "whyZh": "不是在處理漏收，也不是問怎麼補寄；要確認的是舊簽名能否用來表示客戶同意維修。"
+        },
+        {
+          "id": "B",
+          "text": "We could send the new form with just the report signature carried over.",
+          "zh": "可以寄新版，但只沿用報告上的簽名。",
+          "whyZh": "即使換成新版，只沿用舊表的報告簽名，也沒有取得新版要求的維修確認。"
+        },
+        {
+          "id": "C",
+          "text": "That signature shows they saw the report, not that they accepted the repair.",
+          "zh": "那個簽名只能證明他們看過報告，不代表他們同意這次維修。",
+          "whyZh": "回應直接指出舊簽名只表示已閱，並不等同新版要求的維修確認，所以即使只用一次，舊版也無法表達同樣的意思。"
+        }
+      ],
+      "answer": "C",
+      "evidence": "Could we send yesterday’s signed inspection form just this once? The new one asks the client to sign off on the repair itself. / C. That signature shows they saw the report, not that they accepted the repair.",
+      "explanationZh": "重點不在於是否已有簽名或能否重寄，而在同一個簽名能證明什麼。舊版的已閱簽名不足以替代新版的維修確認。",
+      "vocabulary": [
+        {
+          "term": "sign off on",
+          "zh": "正式確認或核准",
+          "note": "這裡指以簽名確認維修本身，不只是簽收報告。"
+        }
+      ],
+      "tags": [
+        "workplace-context"
+      ],
+      "evidenceSpans": [
+        {
+          "turn": 1,
+          "charStart": 0,
+          "charEnd": 126,
+          "passageStart": 0,
+          "passageEnd": 126,
+          "quote": "Could we send yesterday’s signed inspection form just this once? The new one asks the client to sign off on the repair itself."
+        },
+        {
+          "turn": 4,
+          "charStart": 0,
+          "charEnd": 79,
+          "passageStart": 272,
+          "passageEnd": 351,
+          "quote": "C. That signature shows they saw the report, not that they accepted the repair."
+        }
+      ]
+    }
+  ]
+}

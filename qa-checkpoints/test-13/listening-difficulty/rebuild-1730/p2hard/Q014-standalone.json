@@ -1,0 +1,122 @@
+{
+  "state": "unlocked",
+  "group": {
+    "id": "t13-g014",
+    "testId": "test-13",
+    "part": 2,
+    "topic": "manufacturing",
+    "title": "A demonstration unit under test",
+    "titleZh": "測試中的展示機",
+    "passage": "I thought we were saving the demonstration unit for Thursday’s visitor. Why is it on the warranty team’s bench with the back off?\nA. They’re testing a fault they can only reproduce on that unit.\nB. They’ll need the back off if the visitor wants to see inside.\nC. The visitor can still see the unit from the other side of the bench.",
+    "passageZh": "我原本以為這台展示機是要留給星期四的訪客。怎麼放在保固團隊的工作檯上，背蓋還拆了？\nA. 他們在測試一個只有那台機器才會出現的故障。\nB. 如果訪客想看裡面，他們就得先拆背蓋。\nC. 訪客還是可以從工作檯的另一邊看到那台機器。",
+    "audioScript": "I thought we were saving the demonstration unit for Thursday’s visitor. Why is it on the warranty team’s bench with the back off?\nA. They’re testing a fault they can only reproduce on that unit.\nB. They’ll need the back off if the visitor wants to see inside.\nC. The visitor can still see the unit from the other side of the bench.",
+    "audioSpeakers": [
+      {
+        "locale": "en-US",
+        "speaker": "F",
+        "role": "prompt"
+      },
+      {
+        "locale": "en-US",
+        "speaker": "M",
+        "role": "responses"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "F",
+        "voice": "female",
+        "text": "I thought we were saving the demonstration unit for Thursday’s visitor. Why is it on the warranty team’s bench with the back off?",
+        "zh": "我原本以為這台展示機是要留給星期四的訪客。怎麼放在保固團隊的工作檯上，背蓋還拆了？"
+      },
+      {
+        "speaker": "M",
+        "voice": "male",
+        "text": "A. They’re testing a fault they can only reproduce on that unit.",
+        "zh": "A. 他們在測試一個只有那台機器才會出現的故障。"
+      },
+      {
+        "speaker": "M",
+        "voice": "male",
+        "text": "B. They’ll need the back off if the visitor wants to see inside.",
+        "zh": "B. 如果訪客想看裡面，他們就得先拆背蓋。"
+      },
+      {
+        "speaker": "M",
+        "voice": "male",
+        "text": "C. The visitor can still see the unit from the other side of the bench.",
+        "zh": "C. 訪客還是可以從工作檯的另一邊看到那台機器。"
+      }
+    ],
+    "mediaStatus": "awaiting-owner-audio",
+    "tags": [
+      "workplace-context"
+    ],
+    "spokenWords": 60
+  },
+  "questions": [
+    {
+      "id": "t13-q014",
+      "number": 14,
+      "part": 2,
+      "testId": "test-13",
+      "groupId": "t13-g014",
+      "revision": 1,
+      "topic": "manufacturing",
+      "difficulty": "advanced",
+      "prompt": "Listen and choose the best response.",
+      "promptZh": "請聽題目，選出最合適的回應。",
+      "options": [
+        {
+          "id": "A",
+          "text": "They’re testing a fault they can only reproduce on that unit.",
+          "zh": "他們在測試一個只有那台機器才會出現的故障。",
+          "whyZh": "回答為什麼保固團隊會拆這台，而不是用一般備機，也說明展示安排為何受到影響。"
+        },
+        {
+          "id": "B",
+          "text": "They’ll need the back off if the visitor wants to see inside.",
+          "zh": "如果訪客想看裡面，他們就得先拆背蓋。",
+          "whyZh": "這是假設訪客日後可能有的要求，並未說明保固團隊現在為何已經拆了它。"
+        },
+        {
+          "id": "C",
+          "text": "The visitor can still see the unit from the other side of the bench.",
+          "zh": "訪客還是可以從工作檯的另一邊看到那台機器。",
+          "whyZh": "即使看得到，也沒交代機器為何移到保固團隊那裡並被拆開。"
+        }
+      ],
+      "answer": "A",
+      "evidence": "I thought we were saving the demonstration unit for Thursday’s visitor. Why is it on the warranty team’s bench with the back off? / A. They’re testing a fault they can only reproduce on that unit.",
+      "explanationZh": "前一句點出原定留給訪客，後一句問現在被拆開的原因。只有故障必須用這台重現，能說明為何保固團隊用了原定展示的機器。",
+      "vocabulary": [
+        {
+          "term": "reproduce a fault",
+          "zh": "重現故障",
+          "note": "指讓相同的故障再次發生，以便查找原因。"
+        }
+      ],
+      "tags": [
+        "workplace-context"
+      ],
+      "evidenceSpans": [
+        {
+          "turn": 1,
+          "charStart": 0,
+          "charEnd": 129,
+          "passageStart": 0,
+          "passageEnd": 129,
+          "quote": "I thought we were saving the demonstration unit for Thursday’s visitor. Why is it on the warranty team’s bench with the back off?"
+        },
+        {
+          "turn": 2,
+          "charStart": 0,
+          "charEnd": 64,
+          "passageStart": 130,
+          "passageEnd": 194,
+          "quote": "A. They’re testing a fault they can only reproduce on that unit."
+        }
+      ]
+    }
+  ]
+}

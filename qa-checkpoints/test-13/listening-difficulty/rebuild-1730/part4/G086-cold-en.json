@@ -1,0 +1,77 @@
+{
+  "groupId": "t13-g086",
+  "spokenTurns": [
+    "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. The western site closed at four for maintenance, while the eastern site closed at six. That means the two closing snapshots have different timestamps. A copy made later is fine if it still shows the inventory as it stood when that site closed. Both warehouses count returned boxes as stock on hand, even when the boxes are still waiting for inspection.",
+    "The export called Final isn't necessarily the closing snapshot. At the western site we ran another export as a software test at five. Nothing moved during that test, but the test file includes a demo batch that doesn't exist in the warehouse. Choose by the actual closing times, not by whichever file was created last.",
+    "If the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting. If a site's closing snapshot can't be verified, mark its figures as pending instead of estimating them from an earlier count.",
+    "The packing team cares about whether an empty carton can take the foam insert we use for glassware. The tall cartons take it; the wider cartons don’t, even though they look bigger. The returns clerk says the east has a rack full of tall cartons in the inspection area, where the packing team can’t collect them yet."
+  ],
+  "items": [
+    {
+      "n": 86,
+      "prompt": "The only verified copy of the west's closing snapshot was exported later that evening. The east file was exported at closing, but its figures come from a count taken before the site closed. What should the dashboard show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use both exports because one was verified and the other was created at closing."
+        },
+        {
+          "id": "B",
+          "text": "Use only the east export because the west file was made too late."
+        },
+        {
+          "id": "C",
+          "text": "Mark both sites as pending until files produced exactly at closing can be found."
+        },
+        {
+          "id": "D",
+          "text": "Use the verified west figures and mark the east figures as pending until the actual closing count is available."
+        }
+      ]
+    },
+    {
+      "n": 87,
+      "prompt": "Why is the western five o'clock export unsuitable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It excludes a real batch that moved at five."
+        },
+        {
+          "id": "B",
+          "text": "It contains a batch created only for a test."
+        },
+        {
+          "id": "C",
+          "text": "It includes the promised quantities instead of stock on hand."
+        },
+        {
+          "id": "D",
+          "text": "It could not be exported because the site was closed."
+        }
+      ]
+    },
+    {
+      "n": 88,
+      "prompt": "The west has inspected wide cartons. The east’s tall cartons are all on the rack the returns clerk described. The packing team needs cartons for glassware that it can use right away. What should the analyst conclude?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither batch is suitable for immediate use: the western cartons won’t take the insert, and the eastern batch still needs inspection."
+        },
+        {
+          "id": "B",
+          "text": "Use the eastern cartons because they fit the insert and are already shown in stock."
+        },
+        {
+          "id": "C",
+          "text": "Use the western cartons because they have been inspected and look larger than the tall ones."
+        },
+        {
+          "id": "D",
+          "text": "Use either batch as long as the inventory notes describe the difference in carton sizes."
+        }
+      ]
+    }
+  ]
+}
