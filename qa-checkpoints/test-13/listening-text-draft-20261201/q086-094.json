@@ -7,7 +7,7 @@
       "id": "t13-g086",
       "testId": "test-13",
       "part": 4,
-      "topic": "work",
+      "topic": "business",
       "title": "Using the right inventory snapshot",
       "titleZh": "選用正確的庫存快照",
       "passage": "For tomorrow's dashboard, compare the two warehouses using the snapshot taken when each closed yesterday. The western site closed at four for maintenance, while the eastern site closed at six. That means the two closing snapshots have different timestamps.\nThe export called Final isn't necessarily the closing snapshot. At the western site we ran another export as a software test at five. Nothing moved during that test, but the test file includes a demo batch that doesn't exist in the warehouse. Choose by the actual closing times, not by whichever file was created last.\nIf the western report has a lower number for small boxes, put that in the notes without calling it a shortage. The dashboard shows stock on hand, not the number already promised to customers. We'll review the promised quantities in a separate meeting.",
@@ -41,7 +41,10 @@
         }
       ],
       "spokenWords": 137,
-      "mediaStatus": "awaiting-owner-audio"
+      "mediaStatus": "awaiting-owner-audio",
+      "tags": [
+        "workplace-context"
+      ]
     },
     {
       "id": "t13-g089",
@@ -87,7 +90,7 @@
       "id": "t13-g092",
       "testId": "test-13",
       "part": 4,
-      "topic": "community",
+      "topic": "daily",
       "title": "Community radio recording sign-up",
       "titleZh": "社區廣播錄音報名",
       "passage": "For our neighbourhood radio special, you can sign up to tell a two-minute story. The indoor booth is quiet, but it takes one visitor at a time. Pairs can record in the hall if both people are willing to wait until the choir finishes.\nWe reserve the first half hour of the indoor booth for people who need a quiet space to speak. If you come with a partner and one of you needs that quiet space, we'll record you separately in the booth and join the clips later, but only if both of you agree to an edited version.\nOn the sign-up card, tick whether the recording can be posted online. Leaving it blank means we'll ask privately before posting anything. It won't affect whether you can record on the day.",
@@ -121,7 +124,10 @@
         }
       ],
       "spokenWords": 132,
-      "mediaStatus": "awaiting-owner-audio"
+      "mediaStatus": "awaiting-owner-audio",
+      "tags": [
+        "community-context"
+      ]
     }
   ],
   "questions": [
@@ -131,7 +137,7 @@
       "part": 4,
       "groupId": "t13-g086",
       "testId": "test-13",
-      "topic": "work",
+      "topic": "business",
       "difficulty": "advanced",
       "prompt": "Which timestamps identify the two snapshots that should appear in the report?",
       "promptZh": "應納入報表的兩份快照，各是哪個時間？",
@@ -171,6 +177,9 @@
           "zh": "快照",
           "note": "各用真正的關門時間，不要求同時。"
         }
+      ],
+      "tags": [
+        "workplace-context"
       ]
     },
     {
@@ -179,7 +188,7 @@
       "part": 4,
       "groupId": "t13-g086",
       "testId": "test-13",
-      "topic": "work",
+      "topic": "business",
       "difficulty": "intermediate",
       "prompt": "Why is the western five o'clock export unsuitable?",
       "promptZh": "為什麼西倉五點的匯出檔不適用？",
@@ -219,6 +228,9 @@
           "zh": "示範批次",
           "note": "這批並不實際存在，會影響數量。"
         }
+      ],
+      "tags": [
+        "workplace-context"
       ]
     },
     {
@@ -227,7 +239,7 @@
       "part": 4,
       "groupId": "t13-g086",
       "testId": "test-13",
-      "topic": "work",
+      "topic": "business",
       "difficulty": "advanced",
       "prompt": "How should a lower count of small boxes be described?",
       "promptZh": "小箱數量較少時，應如何描述？",
@@ -267,6 +279,9 @@
           "zh": "現有庫存",
           "note": "現有量低不等於短缺，還沒對照履約承諾。"
         }
+      ],
+      "tags": [
+        "workplace-context"
       ]
     },
     {
@@ -419,7 +434,7 @@
       "part": 4,
       "groupId": "t13-g092",
       "testId": "test-13",
-      "topic": "community",
+      "topic": "daily",
       "difficulty": "advanced",
       "prompt": "Which arrangement is available to a pair if one person needs quiet and both approve editing?",
       "promptZh": "兩人中一人需要安靜、兩人都同意剪接時，可以怎麼錄？",
@@ -459,6 +474,9 @@
           "zh": "錄音室",
           "note": "兩人同意剪接，且有人需要安靜，符合分錄再剪接的條件。"
         }
+      ],
+      "tags": [
+        "community-context"
       ]
     },
     {
@@ -467,7 +485,7 @@
       "part": 4,
       "groupId": "t13-g092",
       "testId": "test-13",
-      "topic": "community",
+      "topic": "daily",
       "difficulty": "intermediate",
       "prompt": "What must a pair accept to record in the hall together?",
       "promptZh": "兩人若要在大廳一起錄音，必須接受什麼？",
@@ -507,6 +525,9 @@
           "zh": "合唱團",
           "note": "合錄條件是兩人都願意等合唱結束。"
         }
+      ],
+      "tags": [
+        "community-context"
       ]
     },
     {
@@ -515,7 +536,7 @@
       "part": 4,
       "groupId": "t13-g092",
       "testId": "test-13",
-      "topic": "community",
+      "topic": "daily",
       "difficulty": "advanced",
       "prompt": "What happens if a participant doesn't answer the online-posting question?",
       "promptZh": "參加者沒有填寫上網選項，會怎麼處理？",
@@ -555,6 +576,9 @@
           "zh": "留白、不填",
           "note": "空白不影響錄音，也不是同意上網。"
         }
+      ],
+      "tags": [
+        "community-context"
       ]
     }
   ]
