@@ -1,0 +1,271 @@
+{
+  "testRound": 10,
+  "questionLockVersion": "t10-q-lock-v1",
+  "questionLockCommit": "64bc5442",
+  "reviewedBranch": "work-reading-qa",
+  "minimumDeliveryCommit": "d93b2b6f",
+  "stage": "stage-2 audio ASR",
+  "status": "hold-exact-speech-verification",
+  "timeReference": "seconds from start of each decoded candidate file",
+  "coverage": {
+    "groupCount": 54,
+    "formalFiles": 54,
+    "practiceFiles": 54,
+    "totalFiles": 108,
+    "spokenPhases": 242,
+    "phaseCounts": {
+      "opening": 1,
+      "part-direction": 4,
+      "unscored-example-statement": 4,
+      "unscored-example-feedback": 1,
+      "question-number": 31,
+      "shared": 108,
+      "group-range": 23,
+      "question-stem": 69,
+      "closing": 1
+    },
+    "cueNumbersCorrect": 100,
+    "cueRangesCorrect": 23,
+    "independentRecognizersPerVerifiedCueMinimum": 2,
+    "paddingOnlyReruns": 14,
+    "blindRecognizers": [
+      "Whisper small.en",
+      "Sherpa-ONNX Zipformer English"
+    ],
+    "followUpRecognizer": "Whisper base.en",
+    "asrConfirmedMaterialWrongDigitsOrNegations": 0,
+    "phaseEdgeScreenBelow25ms": 0,
+    "replacedGroupsVoiceMetadataChecked": 21,
+    "legacyGroupVoiceManifestNotAvailable": 33
+  },
+  "unresolved": [
+    {
+      "group": "t10-g065",
+      "question": 66,
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          72.925,
+          73.065
+        ],
+        "practice": [
+          67.45,
+          67.59
+        ]
+      },
+      "surroundingClipSecondsByMode": {
+        "formal": [
+          70.275,
+          76.975
+        ],
+        "practice": [
+          64.8,
+          71.5
+        ]
+      },
+      "target": "the whole sheet and both doors",
+      "blindRead": "the whole sheet in both doors",
+      "detail": "Full and focused encodes in both modes agree on in; base.en alternate speed also agrees. Formal 390 px native playback crosses the phrase continuously, but native audible content was unavailable for independent confirmation.",
+      "materiality": "Exact locked wording unresolved, no established answer-key change; adjoining lines independently support the intended answer. A reduced and can be mistaken for in. Not a confirmed wrong recording."
+    },
+    {
+      "group": "t10-g056",
+      "question": 57,
+      "phase": "formal question-stem",
+      "secondsByMode": {
+        "formal": [
+          95.476,
+          101.968
+        ]
+      },
+      "suspectWordApproxSecondsByMode": {
+        "formal": [
+          100.8,
+          101.4
+        ]
+      },
+      "target": "shop cord",
+      "blindRead": "shop court at normal speed; shop chord at 0.92x",
+      "detail": "Practice has no separate stem by design. Locked shop cord was recognized in the shared speech in both modes. Exact word in isolated formal stem was not independently resolved.",
+      "materiality": "Localized phonetic ambiguity; no established answer-key change. Not a confirmed wrong recording."
+    }
+  ],
+  "resolved": [
+    {
+      "group": "t10-g074",
+      "expected": "write that down rather than just ticking wet",
+      "secondsByMode": {
+        "formal": 69.31,
+        "practice": 64.36
+      },
+      "detail": "Independent focused blind base.en at all tested speeds recovered write in both modes."
+    },
+    {
+      "groups": [
+        "t10-g005",
+        "t10-g006"
+      ],
+      "detail": "Both formal and practice give bare A/B/C/D; do not say Option A."
+    },
+    {
+      "group": "t10-g098",
+      "phase": "formal closing",
+      "secondsByMode": {
+        "formal": [
+          121.326,
+          127.126
+        ]
+      },
+      "detail": "All three recognizers recovered complete closing sentence."
+    }
+  ],
+  "otherSurfaceVariants": [
+    {
+      "group": "t10-g023",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          3.539,
+          25.364
+        ],
+        "practice": [
+          2,
+          23.825
+        ]
+      },
+      "details": "blinds/blind and this/the; no change to the pictured relation"
+    },
+    {
+      "group": "t10-g027",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          3.566,
+          27.791
+        ],
+        "practice": [
+          2,
+          26.225
+        ]
+      },
+      "details": "ones sent/one sent; plural in a distractor, no change to the key"
+    },
+    {
+      "group": "t10-g032",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          19.325,
+          106.537
+        ],
+        "practice": [
+          2,
+          89.213
+        ]
+      },
+      "details": "tin/thing and every tin/everything; cabinet, prepaid, and repeated tins supply context"
+    },
+    {
+      "group": "t10-g038",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          6.65,
+          68.7
+        ],
+        "practice": [
+          2,
+          64.05
+        ]
+      },
+      "details": "Vales/Vails/Veils; proper-name spelling is not distinguishable from the audio alone"
+    },
+    {
+      "group": "t10-g041",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          7.825,
+          71.323
+        ],
+        "practice": [
+          2,
+          65.498
+        ]
+      },
+      "details": "we ran/we were in and curved/curve; tag contrast and referenced counts recovered"
+    },
+    {
+      "group": "t10-g047",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          7.08,
+          71.792
+        ],
+        "practice": [
+          2,
+          66.713
+        ]
+      },
+      "details": "stopped/stops and groups/group; tense or number variants, log gap and controls corroborated"
+    },
+    {
+      "group": "t10-g071",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          12.475,
+          78.875
+        ],
+        "practice": [
+          2,
+          68.4
+        ]
+      },
+      "details": "we're/we are; contraction expanded"
+    },
+    {
+      "group": "t10-g077",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          6.8,
+          70.263
+        ],
+        "practice": [
+          2,
+          65.463
+        ]
+      },
+      "details": "uncleaned/unclean; same polarity and relevant conditions"
+    },
+    {
+      "group": "t10-g086",
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          6.675,
+          69.625
+        ],
+        "practice": [
+          2,
+          64.95
+        ]
+      },
+      "details": "a/the and card/cut/cart and shape/shade; Whisper small independently recovers card and shape in both files; gap and steady lamp corroborated"
+    }
+  ],
+  "limits": [
+    "ASR is evidence of recognizable words, not proof of a specific Azure model voice or dialect. Locked voice IDs match per-group manifest for the 21 rebuilt/reordered groups; older voice lineage requires separate evidence.",
+    "RMS screen did not flag spoken phase boundary cuts; source-phoneme completeness cannot be proved by this screen alone.",
+    "No TTS, recording edit, question changes or release action in this review."
+  ],
+  "evidenceSha256": {
+    "t10-reviewed.json": "842d35a78cbd90f16b46e876ded97ccf1325e2d9f51ef0507fcbfa4d3bea4500",
+    "t10-number-range-verification.json": "3d991923bb656bc3c68420805cfae1bb63bbeae4fa2c1cb875199a5d242676a1",
+    "t10-spoken-phase-edges.json": "0041433ca36d29518f9db7ebd01c89a6e1a4ca86be6b9e80182255900afe585a",
+    "t10-padded-cues.json": "c62856274e9c10c8ef83731109fdb5d6a5320581f0754e272dd692d87a0a8b86",
+    "t10-target-results.json": "7a70c31af143855374e1b31b07b2ee433c8b829779a4d45a34f7eeea0fc0f7b6"
+  }
+}

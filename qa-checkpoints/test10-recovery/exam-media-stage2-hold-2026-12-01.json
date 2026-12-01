@@ -1,0 +1,144 @@
+{
+  "testId": "test-10",
+  "questionLockVersion": "t10-q-lock-v1",
+  "questionLockCommit": "64bc544244939c0e35f1615bc70c4eba61c04fbe",
+  "status": "blocked-awaiting-owner-adjudication",
+  "examLockCreated": false,
+  "releasePerformed": false,
+  "scope": "Stage 2: exact owner-delivered audio compared with preserved question lock.",
+  "refs": {
+    "checkedBranch": "work-reading-qa",
+    "actualPulledCommit": "31d19cd8371f6e80962bf5e9b54f3643f53245fb",
+    "requiredAncestor": "d93b2b6f6673365752fea1a1f15ad00231e7117c",
+    "mainReadOnly": "a9745fd6f4c0250dc221a9e6ae4d0e0acc46718c"
+  },
+  "audio": {
+    "groupCount": 54,
+    "modeFileCount": 108,
+    "codec": "Ogg Opus mono 48 kHz",
+    "retained": 33,
+    "ownerVersioned": 21,
+    "asrSummary": "qa-checkpoints/test10-recovery/exam-media-asr-stage2-2026-12-01.json",
+    "httpLocal": {
+      "whole200": 108,
+      "edge206": 216,
+      "receiptSha256": "49507f8fab34981ba7a9340efd1e847df71c519a343876fcc5fe38c7770c1971",
+      "limits": "Same isolated VM candidate server implementation, not GitHub Pages."
+    }
+  },
+  "voices": {
+    "verifiedFrom": "Exact source tuple metadata and pinned manifests of 21 owner-updated groups; historical scoped receipts bind the exact group source and both output hashes in all 33 retained groups.",
+    "lockedSharedRows": 212,
+    "checkedModeRows": 424,
+    "distinctSharedModelVoices": 22,
+    "expectedLocales": 14,
+    "multiRoleGroupsChecked": 38,
+    "formatCheck": "Blind ASR token alignment followed by paired-mode pitch comparison found expected role alternations and no inversions. Exact model identity and locale established by provenance, not guessed from ASR or pitch.",
+    "receiptsSha256": [
+      "2411e9091c8790729f5f9894239002b7a3f1788e9ee3cbf9b86bc6d3b4dd6980",
+      "18ef8de36b5279ce47410965642a2c0e595db77222d59511331d3657cf12014f"
+    ]
+  },
+  "timeline": {
+    "sampleRate": 48000,
+    "frames": 188012426,
+    "seconds": 3916.9255416666665,
+    "groups": 54,
+    "planIntervals": 451,
+    "answerWindows": 100,
+    "q100AnswerFrames": [
+      5343645,
+      5823645
+    ],
+    "q100AnswerSeconds": 10,
+    "closingFrames": [
+      5823645,
+      6102045
+    ],
+    "g098EndSamples": 6198045,
+    "previewPackSha256": "dd2f1475976da45646a328ae15bae5a80bb6db75a48ab298f68fb2bd58587c67",
+    "globalClockLimit": "Computed from actual decoded samples. No exact publication schedule or site action."
+  },
+  "native": {
+    "basis": "qa-checkpoints/test10-recovery/native-playback-intro-and-assembly-q-lock-v1-2026-12-01.json",
+    "platform": "Managed VM Chromium, real playback diagnostics without saving user records. Not a physical iPhone.",
+    "narrowWidthCssPx": 390,
+    "clientAndScrollCssPx": 375,
+    "firstPlay": "G065 and G098 observed at 0:00 before natural continuation; G001→G002 separate file, pause and resume documented in prior native record.",
+    "example": "G001 actual show at 0:33; same image during pause at 0:48, score image and answers only at 0:58.",
+    "q66": {
+      "src": "audio/formal-groups/test-10/t10-g065.ogg",
+      "nativeCursors": [
+        72.361909,
+        76.337424
+      ],
+      "rate": 1,
+      "noOverflow": true,
+      "noPlaybackError": true,
+      "limit": "Continuous browser playback verified; browser telemetry alone does not identify the pronounced connecting word."
+    },
+    "g098": {
+      "answerVisibleAt": 112.277667,
+      "closingVisibleAt": 121.38349,
+      "finalMediaCurrentTime": 129.132438,
+      "ended": true,
+      "rate": 1,
+      "questionHiddenAtClosing": true,
+      "mode": "built-in non-recording formal diagnostic"
+    }
+  },
+  "holds": [
+    {
+      "group": "t10-g065",
+      "question": 66,
+      "phase": "shared",
+      "secondsByMode": {
+        "formal": [
+          72.925,
+          73.065
+        ],
+        "practice": [
+          67.45,
+          67.59
+        ]
+      },
+      "surroundingClipSecondsByMode": {
+        "formal": [
+          70.275,
+          76.975
+        ],
+        "practice": [
+          64.8,
+          71.5
+        ]
+      },
+      "target": "the whole sheet and both doors",
+      "blindRead": "the whole sheet in both doors",
+      "detail": "Full and focused encodes in both modes agree on in; base.en alternate speed also agrees. Formal 390 px native playback crosses the phrase continuously, but native audible content was unavailable for independent confirmation.",
+      "materiality": "Exact locked wording unresolved, no established answer-key change; adjoining lines independently support the intended answer. A reduced and can be mistaken for in. Not a confirmed wrong recording.",
+      "action": "Owner to judge whether current audio is acceptable or requires re-recording. No script/answer/image/audio changes performed."
+    },
+    {
+      "group": "t10-g056",
+      "question": 57,
+      "phase": "formal question-stem",
+      "secondsByMode": {
+        "formal": [
+          95.476,
+          101.968
+        ]
+      },
+      "suspectWordApproxSecondsByMode": {
+        "formal": [
+          100.8,
+          101.4
+        ]
+      },
+      "target": "shop cord",
+      "blindRead": "shop court at normal speed; shop chord at 0.92x",
+      "detail": "Practice has no separate stem by design. Locked shop cord was recognized in the shared speech in both modes. Exact word in isolated formal stem was not independently resolved.",
+      "materiality": "Localized phonetic ambiguity; no established answer-key change. Not a confirmed wrong recording.",
+      "action": "Owner to judge whether current audio is acceptable or requires re-recording. No script/answer/image/audio changes performed."
+    }
+  ]
+}
