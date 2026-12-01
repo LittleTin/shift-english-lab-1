@@ -1,0 +1,217 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g071",
+  "questionNumbers": [
+    71,
+    72,
+    73
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g071/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "927afe38f4b00bc2916ac28ba35cd6291b3f2a1714fa01ce1867faa02a008e84",
+      "wavSha256": "c710ac1ab594e12986d40451ca8b610a653267f9b1db1fab808ad96742773d80",
+      "pcmSha256": "361e76eb588d6e417b8c073f9f9c828490b03ccefde579217ea98eaf0a8491a3",
+      "samples": 3393000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "e6f58b7aa83ed3530adea25efac41fc8493f4e5c25a6a13d71d2de8fd298ed23",
+      "wavSha256": "4fb557af45b4e6123a7af2a51e00a2eb02e4f4967de4ee5d61b4ec28c79c2515",
+      "pcmSha256": "dbb866fd2353afce1b2b78c97feaebe64e028d8b2a13142276a96117adb3f691",
+      "samples": 1644480,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "349b29abfc380f11478116627dcbed1ef9781798a26a16cd9f6844e6bfeb2c98",
+      "wavSha256": "64d3ef9c4b8552302e4d28ba27582f3d01e21b05323ae897a5ad1aaa043d6c85",
+      "pcmSha256": "1fd85075130a2c88b6d700f02c7deb47ce718d5a31373720e0df2f17813ed966",
+      "samples": 543000,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "1ad9a7484bf7fe46d3202a1f22c545f84cd11465b9cf37633636a4e4039a42e2",
+      "wavSha256": "27f64ac15bbbfb1fc81ed495fee2f10085e4fbd4559042ce28724df854a91e0b",
+      "pcmSha256": "5e9a4f55793a3fd9aeb6c5ca742e462d6fdf5a5755fc0dd7ffca87a7bffba81c",
+      "samples": 220200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      596962
+    ],
+    [
+      713059,
+      948175
+    ],
+    [
+      1064443,
+      1644480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3489000,
+      "pcmSha256": "361e76eb588d6e417b8c073f9f9c828490b03ccefde579217ea98eaf0a8491a3",
+      "speechLeadFrames": 8682,
+      "speechTrailFrames": 38104
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3489000,
+      "endFrame48k": 3585000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 639000,
+      "pcmSha256": "1fd85075130a2c88b6d700f02c7deb47ce718d5a31373720e0df2f17813ed966",
+      "speechLeadFrames": 7136,
+      "speechTrailFrames": 39143,
+      "text": "Part Four. Listen to each talk and answer three questions about it. When a question refers to a graphic, use the talk and the information shown in the graphic."
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 639000,
+      "endFrame48k": 859200,
+      "pcmSha256": "5e9a4f55793a3fd9aeb6c5ca742e462d6fdf5a5755fc0dd7ffca87a7bffba81c",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 39686,
+      "text": "Questions 71 through 73 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 859200,
+      "endFrame48k": 876000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 876000,
+      "endFrame48k": 4269000,
+      "pcmSha256": "361e76eb588d6e417b8c073f9f9c828490b03ccefde579217ea98eaf0a8491a3",
+      "speechLeadFrames": 8682,
+      "speechTrailFrames": 38104
+    },
+    {
+      "phase": "question-stem",
+      "question": 71,
+      "startFrame48k": 4269000,
+      "endFrame48k": 4865962,
+      "pcmSha256": "f42e50dc21aa15456c0b45b66236049340d39f4b95a696f1ad17402c245f1710",
+      "speechLeadFrames": 6979,
+      "speechTrailFrames": 17233,
+      "text": "Number 71. At six, the caretaker needs to clear some space on the upper shelf. Both containers are still there. How should Mina respond to his request to move them?"
+    },
+    {
+      "phase": "response",
+      "question": 71,
+      "startFrame48k": 4865962,
+      "endFrame48k": 5249962,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 72,
+      "startFrame48k": 5249962,
+      "endFrame48k": 5485078,
+      "pcmSha256": "90283def859e9db6d4eb3f7b42e26e2ad114e8ea0aaae87f724693819d1654bd",
+      "speechLeadFrames": 17050,
+      "speechTrailFrames": 16880,
+      "text": "Number 72. Why does George say to wait until seven?"
+    },
+    {
+      "phase": "response",
+      "question": 72,
+      "startFrame48k": 5485078,
+      "endFrame48k": 5869078,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 73,
+      "startFrame48k": 5869078,
+      "endFrame48k": 6449115,
+      "pcmSha256": "d69f278927b6aa088cc7e3c9243afceb17e8e6ca1660066d0af77c8f74beb22c",
+      "speechLeadFrames": 17088,
+      "speechTrailFrames": 39219,
+      "text": "Number 73. The freezer won’t open, and Anita says she would rather skip dessert than eat anything that tastes of coconut. What would George most likely suggest?"
+    },
+    {
+      "phase": "response",
+      "question": 73,
+      "startFrame48k": 6449115,
+      "endFrame48k": 6833115,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6833115,
+      "endFrame48k": 6929115,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g071/media/audio/formal-groups/test-13/t13-g071.ogg",
+      "pcmSamples": 6929115,
+      "pcmSha256": "ae8af43ed790238da6a81a71a00d2d2463f31deebe480680499263c95a77d02e",
+      "decodedSamples": 6929115,
+      "leadingQuietSamples": 103085,
+      "trailingQuietSamples": 518784,
+      "bytes": 867781,
+      "sha256": "68f7de4595b752985c5a602397c8a1b5c9ed7dacbf4da902b9f059a176f9e6f8",
+      "averageKbps": 48.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g071/media/audio/practice-groups/test-13/t13-g071.ogg",
+      "pcmSamples": 3585000,
+      "pcmSha256": "710738b982332e35218f87e55a0a085961d506f319948ca55cdf9f094bc84abf",
+      "decodedSamples": 3585000,
+      "leadingQuietSamples": 104531,
+      "trailingQuietSamples": 134101,
+      "bytes": 531063,
+      "sha256": "6ca76b8b763ac7381dd6011d839bcdc6320e1eec51bf3a592a3ae2e58c46ef45",
+      "averageKbps": 56.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

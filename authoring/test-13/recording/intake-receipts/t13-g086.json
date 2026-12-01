@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g086",
+  "questionNumbers": [
+    86,
+    87,
+    88
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g086/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "b75ee7e57e7a80433fa762d788a92cd6a3c51512ded21ccac321bbfc81e7a2f1",
+      "wavSha256": "ecb83bca2a2b69a82f93811d90c4bf997630c53eecc65fe9ea9bae52ffb1bd90",
+      "pcmSha256": "7deb50722029a5b9205e50df04527770ad2bf01f6a694db621c5d1c556fc5ee0",
+      "samples": 3952800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "0ee2b685db9310f49c06bbe600024231c077ff23e7864a40205d24809801a43a",
+      "wavSha256": "3ceb8955cdf5daec310c60e890a07eef0f69308ff7141e8c975a393d64d586e5",
+      "pcmSha256": "56c89644b9f31dc7b37f82bb5cae1c07a6ed680aac6c359b894c7562d2722845",
+      "samples": 2159880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "81ab37dbd21b6802714b44506e955aa44be2503ec0ea567aa11789d16ce955a3",
+      "wavSha256": "feaf815c6bba33577d32ff515c43e5bb46f9a83292293298544fb12f96a2b289",
+      "pcmSha256": "0b36177e71be4131acfd00db620f05c3ddcc6f3e7d8f62d32ab690c878d04b2f",
+      "samples": 207600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      791272
+    ],
+    [
+      907623,
+      1465302
+    ],
+    [
+      1581468,
+      2159880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4048800,
+      "pcmSha256": "7deb50722029a5b9205e50df04527770ad2bf01f6a694db621c5d1c556fc5ee0",
+      "speechLeadFrames": 6170,
+      "speechTrailFrames": 41863
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4048800,
+      "endFrame48k": 4144800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 303600,
+      "pcmSha256": "0b36177e71be4131acfd00db620f05c3ddcc6f3e7d8f62d32ab690c878d04b2f",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 86 through 88 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 303600,
+      "endFrame48k": 320400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 320400,
+      "endFrame48k": 4273200,
+      "pcmSha256": "7deb50722029a5b9205e50df04527770ad2bf01f6a694db621c5d1c556fc5ee0",
+      "speechLeadFrames": 6170,
+      "speechTrailFrames": 41863
+    },
+    {
+      "phase": "question-stem",
+      "question": 86,
+      "startFrame48k": 4273200,
+      "endFrame48k": 5064472,
+      "pcmSha256": "8f4c34ba4766ec6426f94533a3f30e93cd3998114213163704bc82a9a1c5708b",
+      "speechLeadFrames": 6859,
+      "speechTrailFrames": 16835,
+      "text": "Number 86. The only verified copy of the west's closing snapshot was exported later that evening. The east file was exported at closing, but its figures come from a count taken before the site closed. What should the dashboard show?"
+    },
+    {
+      "phase": "response",
+      "question": 86,
+      "startFrame48k": 5064472,
+      "endFrame48k": 5448472,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 87,
+      "startFrame48k": 5448472,
+      "endFrame48k": 6006151,
+      "pcmSha256": "f4432f9d768308327c83bf180fd8d79f221e218afaf7de792e0488c9abc2c501",
+      "speechLeadFrames": 17080,
+      "speechTrailFrames": 17092,
+      "text": "Number 87. At a meeting, a manager proposes offering all the sleeves shown on the dashboard to a new customer. What should the team check before making that offer?"
+    },
+    {
+      "phase": "response",
+      "question": 87,
+      "startFrame48k": 6006151,
+      "endFrame48k": 6390151,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 88,
+      "startFrame48k": 6390151,
+      "endFrame48k": 6968563,
+      "pcmSha256": "6bdd00118e65571132187a1f47243e35fba8afc4539f21058fcdc1a690b9c019",
+      "speechLeadFrames": 17005,
+      "speechTrailFrames": 39238,
+      "text": "Number 88. Dispatch asks the analyst to send a sleeve today to demonstrate that it stays on a tilted tray. What should the analyst say about the sleeves described?"
+    },
+    {
+      "phase": "response",
+      "question": 88,
+      "startFrame48k": 6968563,
+      "endFrame48k": 7352563,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7352563,
+      "endFrame48k": 7448563,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g086/media/audio/formal-groups/test-13/t13-g086.ogg",
+      "pcmSamples": 7448563,
+      "pcmSha256": "284b67eaaa521bc20a88a237e00e12a4e44a19f4fa836da5ebde7ae947c7ee56",
+      "decodedSamples": 7448563,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518765,
+      "bytes": 921172,
+      "sha256": "0bf53d29ed9451cdc9ab12bb46897e4cb308c8d42908e5b9222e240b8c4e9073",
+      "averageKbps": 47.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g086/media/audio/practice-groups/test-13/t13-g086.ogg",
+      "pcmSamples": 4144800,
+      "pcmSha256": "74a5f050524bc907bfa195dac1603f4be14a39f208599dd06973fd9a155ea539",
+      "decodedSamples": 4144800,
+      "leadingQuietSamples": 101537,
+      "trailingQuietSamples": 135424,
+      "bytes": 591922,
+      "sha256": "8db082d67d04d70338aca5609097309102f2239347c5737e19927c700908a8b0",
+      "averageKbps": 54.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

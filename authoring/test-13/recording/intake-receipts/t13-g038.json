@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g038",
+  "questionNumbers": [
+    38,
+    39,
+    40
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g038/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "20c6eb264899d1f6b3bf79fb4f7e9426fe159c6a872c0646e357a425b3d765a9",
+      "wavSha256": "26ed77a5e9f803cd0081c582395356d646daca7782c3a7db10db6a3137a1b847",
+      "pcmSha256": "7b9a6e0637e28159c472fefeee6c45dc33d360d416c7fc1122808b0833c89df1",
+      "samples": 3451800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "992a2c6e4abc07ce65755773f3216fafaaa5dd358d71e7932b922935f66ce1d5",
+      "wavSha256": "db9fe79881ac2a610500e071e7eeb00898df3472dda54ededf21e92781673659",
+      "pcmSha256": "711fdd78cb89d405e501c1221955f07c1810d5378c760cccd24ee1c426a7b499",
+      "samples": 1121880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "73ee7d37a70966869133df85a78d799b33c0eaafe7a9f9c88e15dcbb50ac2290",
+      "wavSha256": "65329c9b11210e56b99ab4d22aed915f84f2df4abcabb305ac8b3211edccad69",
+      "pcmSha256": "508fe871719319f58fe8583b877cd5bee2ae46295c4463afdb4b208db6fdc98c",
+      "samples": 216000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      258847
+    ],
+    [
+      375432,
+      705619
+    ],
+    [
+      821500,
+      1121880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3547800,
+      "pcmSha256": "7b9a6e0637e28159c472fefeee6c45dc33d360d416c7fc1122808b0833c89df1",
+      "speechLeadFrames": 9458,
+      "speechTrailFrames": 37579
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3547800,
+      "endFrame48k": 3643800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 312000,
+      "pcmSha256": "508fe871719319f58fe8583b877cd5bee2ae46295c4463afdb4b208db6fdc98c",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 38 through 40 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 312000,
+      "endFrame48k": 328800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 328800,
+      "endFrame48k": 3780600,
+      "pcmSha256": "7b9a6e0637e28159c472fefeee6c45dc33d360d416c7fc1122808b0833c89df1",
+      "speechLeadFrames": 9458,
+      "speechTrailFrames": 37579
+    },
+    {
+      "phase": "question-stem",
+      "question": 38,
+      "startFrame48k": 3780600,
+      "endFrame48k": 4039447,
+      "pcmSha256": "62154a013bcf7c436ae25959f2775a46d20599af822f6e30bdb1226202cccffc",
+      "speechLeadFrames": 7040,
+      "speechTrailFrames": 17674,
+      "text": "Number 38. What is the woman trying to protect in the way the scene plays?"
+    },
+    {
+      "phase": "response",
+      "question": 38,
+      "startFrame48k": 4039447,
+      "endFrame48k": 4423447,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 39,
+      "startFrame48k": 4423447,
+      "endFrame48k": 4753634,
+      "pcmSha256": "fef7c2ea60decc40fe549d1b4c0feb27c530f89f57002eea5cff41945433b6c7",
+      "speechLeadFrames": 17075,
+      "speechTrailFrames": 17548,
+      "text": "Number 39. Which recording setup best avoids the problems the speakers have identified?"
+    },
+    {
+      "phase": "response",
+      "question": 39,
+      "startFrame48k": 4753634,
+      "endFrame48k": 5137634,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 40,
+      "startFrame48k": 5137634,
+      "endFrame48k": 5438014,
+      "pcmSha256": "bb192f670b1f92c47d3d9e479d0fecc0313ad9c4a141eef203fed5470011d8d9",
+      "speechLeadFrames": 17342,
+      "speechTrailFrames": 39238,
+      "text": "Number 40. How will the speakers check the new sound before recording the rest?"
+    },
+    {
+      "phase": "response",
+      "question": 40,
+      "startFrame48k": 5438014,
+      "endFrame48k": 5822014,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5822014,
+      "endFrame48k": 5918014,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g038/media/audio/formal-groups/test-13/t13-g038.ogg",
+      "pcmSamples": 5918014,
+      "pcmSha256": "8ac61d4cc1ee238ad4150f590536b5ee9259981956cb983de23cbe8869175ca1",
+      "decodedSamples": 5918014,
+      "leadingQuietSamples": 103353,
+      "trailingQuietSamples": 518604,
+      "bytes": 703568,
+      "sha256": "1a6711846c93af34ed71826e53962073d6c919660e47682b8694a148a9902243",
+      "averageKbps": 45.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g038/media/audio/practice-groups/test-13/t13-g038.ogg",
+      "pcmSamples": 3643800,
+      "pcmSha256": "65f8058ec6ed3cc2c702ffbe66ec162451a151a9eff3a9de0ec670e1495b9cbe",
+      "decodedSamples": 3643800,
+      "leadingQuietSamples": 105280,
+      "trailingQuietSamples": 133320,
+      "bytes": 530941,
+      "sha256": "9468dd39f1dfb3f39c84b8ebff406c10714e26ae5baf4ef05fbec000b750d815",
+      "averageKbps": 56.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

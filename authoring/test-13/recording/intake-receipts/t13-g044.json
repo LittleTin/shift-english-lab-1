@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "3f387c4acc3bdc3c99cffd4cef5be465b9a698a7bc5a70614df652f4f8cf5951",
+      "wavSha256": "0d6bf4b76a3472b584bac23d462bd31ca7d75cc74abef66da159f74e4cb0dc2a",
+      "pcmSha256": "f7ea49a5c000f06558979e4e1a9eb5452d84668f1a049757b7d5588e89d67847",
+      "samples": 2980200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "2e8937de09349c60eb93de1f2a3ece6ad5f8b18d9bfbd2529f64757abb0465b2",
+      "wavSha256": "5ab29bc3571a35e85af13340aff9ae8af15a46b06fc7d3a13c6df56d782c6a41",
+      "pcmSha256": "7207562d6428f5a380f18f518d5f1ea7ad34f94a444b5e8e4788f43cb059133d",
+      "samples": 1117680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "6cf6481eb3b6a2c0ada2a333b7f0e030e3ec930af255da92a2c8c3b6d34d0c8c",
+      "pcmSha256": "23d9ff6477919b030af8f825822efe11a95b051215aed8d792b99dbff560b434",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      327553
+    ],
+    [
+      443662,
+      764608
+    ],
+    [
+      881301,
+      1117680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3076200,
+      "pcmSha256": "f7ea49a5c000f06558979e4e1a9eb5452d84668f1a049757b7d5588e89d67847",
+      "speechLeadFrames": 6699,
+      "speechTrailFrames": 39303
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3076200,
+      "endFrame48k": 3172200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "23d9ff6477919b030af8f825822efe11a95b051215aed8d792b99dbff560b434",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 3327600,
+      "pcmSha256": "f7ea49a5c000f06558979e4e1a9eb5452d84668f1a049757b7d5588e89d67847",
+      "speechLeadFrames": 6699,
+      "speechTrailFrames": 39303
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 3327600,
+      "endFrame48k": 3655153,
+      "pcmSha256": "659b93fd372633b2fccf7dc6d191ff18b509e9f6748a0780c7d6e399497aca29",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 16977,
+      "text": "Number 44. What explanation best accounts for the loose loops as well as the successful test?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 3655153,
+      "endFrame48k": 4039153,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 4039153,
+      "endFrame48k": 4360099,
+      "pcmSha256": "b27d13b06853a27034278e6027dfd698d517a33ea8e8c1ece24b50e68a82dda8",
+      "speechLeadFrames": 17047,
+      "speechTrailFrames": 17156,
+      "text": "Number 45. What would be a useful first session tonight, given what the daughter wants?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 4360099,
+      "endFrame48k": 4744099,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 4744099,
+      "endFrame48k": 4980478,
+      "pcmSha256": "0d46fecff97eef447d5ce6d4e86c04dfe249824de843ce7c6474aba904fa4d38",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 40090,
+      "text": "Number 46. When does the daughter need the bag?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 4980478,
+      "endFrame48k": 5364478,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5364478,
+      "endFrame48k": 5460478,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g044/media/audio/formal-groups/test-13/t13-g044.ogg",
+      "pcmSamples": 5460478,
+      "pcmSha256": "d82065ebf055759aa71b203a953f3d9500f7e1785b5a48adc780ddbb4caa9900",
+      "decodedSamples": 5460478,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518946,
+      "bytes": 606412,
+      "sha256": "d6d0d9b1ca356befaf6c7ea866c9f63c15a79449262a61080f5ba196ae920ef1",
+      "averageKbps": 42.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g044/media/audio/practice-groups/test-13/t13-g044.ogg",
+      "pcmSamples": 3172200,
+      "pcmSha256": "7c02d68ff759bece40cd786332bdab8a148b6d277a11e623fa14cafb52bf3e41",
+      "decodedSamples": 3172200,
+      "leadingQuietSamples": 102120,
+      "trailingQuietSamples": 135079,
+      "bytes": 434165,
+      "sha256": "ed126611802c295ac1a304b9e06a1a251dad549052d05af7d8d181d6329a3848",
+      "averageKbps": 52.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

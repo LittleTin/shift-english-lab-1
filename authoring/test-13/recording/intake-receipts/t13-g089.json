@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "74ca085d5435e6adb19dfe227ca6505b43b948e509b7b5f32fb7be038ca26d69",
+      "wavSha256": "f274f05c30dee547001d6a7036d1cb0ccdee6268a11e4411da71fa400412e33b",
+      "pcmSha256": "2542279853c1436a14e9bd1b012696987e0b173f7748361bf8c62cbd65f0a015",
+      "samples": 2981400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "fb6588451e1672213fd119a33212c0b5478c68bffb833734db1ea126940db7f6",
+      "wavSha256": "2d7a249ba4f0c2c4288494d9c1abbf515bfa68b212eaf8c0eb45c3666fd9231b",
+      "pcmSha256": "233805746ce7e7b58b6ff82c7807205b1c020ba317839381e2d8b4e7db213404",
+      "samples": 1239480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d0a70bff7b9e493963d27a274cad64dc02d77b871ed29c4ec6b01a6008ca9e8f",
+      "wavSha256": "62f809d216689cc3dd551af2322092ff3efbc9007ed1c2f6301c8603027d6e48",
+      "pcmSha256": "1a11adab9eed2a5da0ee12f40dd7e68e9e19f4d06b6b64f5cfae45044fa74c9f",
+      "samples": 214800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      378175
+    ],
+    [
+      494648,
+      772311
+    ],
+    [
+      888494,
+      1239480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3077400,
+      "pcmSha256": "2542279853c1436a14e9bd1b012696987e0b173f7748361bf8c62cbd65f0a015",
+      "speechLeadFrames": 7046,
+      "speechTrailFrames": 39823
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3077400,
+      "endFrame48k": 3173400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 310800,
+      "pcmSha256": "1a11adab9eed2a5da0ee12f40dd7e68e9e19f4d06b6b64f5cfae45044fa74c9f",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 89 through 91 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 310800,
+      "endFrame48k": 327600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 327600,
+      "endFrame48k": 3309000,
+      "pcmSha256": "2542279853c1436a14e9bd1b012696987e0b173f7748361bf8c62cbd65f0a015",
+      "speechLeadFrames": 7046,
+      "speechTrailFrames": 39823
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 3309000,
+      "endFrame48k": 3687175,
+      "pcmSha256": "574109105830afcb608b6f621d25f625e8efc7e4d2f5852e6eff4e590e7cf029",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17171,
+      "text": "Number 89. What change would best address the rehearsal group’s concern without losing something essential to the performance?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 3687175,
+      "endFrame48k": 4071175,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 4071175,
+      "endFrame48k": 4348838,
+      "pcmSha256": "476b289796b7b0e83cb0b719a94e252eab789a907be5dab3613ab3b8a73b00d5",
+      "speechLeadFrames": 16812,
+      "speechTrailFrames": 17463,
+      "text": "Number 90. What could the ushers miss if they watch only from beside the projector?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 4348838,
+      "endFrame48k": 4732838,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 4732838,
+      "endFrame48k": 5083824,
+      "pcmSha256": "ce94a6497a6ad8784da20266423777efdf96d5931868e48e1e5343d0edaf5d0a",
+      "speechLeadFrames": 17000,
+      "speechTrailFrames": 39928,
+      "text": "Number 91. Which approach to the entrance display would best serve both of Sizwe’s purposes?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 5083824,
+      "endFrame48k": 5467824,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5467824,
+      "endFrame48k": 5563824,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g089/media/audio/formal-groups/test-13/t13-g089.ogg",
+      "pcmSamples": 5563824,
+      "pcmSha256": "077c16de8e1e598f0644351eac3e778a0ff190f45ba4aee43091184db937e5c1",
+      "decodedSamples": 5563824,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 519386,
+      "bytes": 651073,
+      "sha256": "fdb83a88fd6dd79bd1dffdfa4b5c63d13fd356d58a8a51e6b987d3976ccde2d6",
+      "averageKbps": 44.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g089/media/audio/practice-groups/test-13/t13-g089.ogg",
+      "pcmSamples": 3173400,
+      "pcmSha256": "6420a79f2300b23d5c58dcb493cb06cef9e932a2b38c78e263761c29e833a058",
+      "decodedSamples": 3173400,
+      "leadingQuietSamples": 103037,
+      "trailingQuietSamples": 135384,
+      "bytes": 461669,
+      "sha256": "5cbdef62e249b0d007c1b66cbef01d096c79709cb016eb4af66933f157bde648",
+      "averageKbps": 55.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

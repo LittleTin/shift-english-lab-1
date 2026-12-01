@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g041",
+  "questionNumbers": [
+    41,
+    42,
+    43
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g041/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8f2237e387604640c1d18c63708f9321c535a35fe91e0a0b0309fab21fdf4b0d",
+      "wavSha256": "4a5bf3ecda2a8e662eec03e519128b749eac0d7b2769d0e32694810cdd7c68e2",
+      "pcmSha256": "3fa4d8f7d83331af61a4a55d20aea733c68fd4e57d66f1556046f8d9d062aa31",
+      "samples": 2982103,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "58d0206e1fcc2b7ded76a545e5217ddb29a5c4301651e0afdbbff20a49960959",
+      "wavSha256": "0b0237190224942628a1c7dc58ada746515e7ecfd738bc46c6b52bae380d5d99",
+      "pcmSha256": "d7d1f893cfa7f25473fc983d1b7e0e9c343a3474747d5b679aaaa4b213d74951",
+      "samples": 1236480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "14f12e7942297d1a8fda8c0c1635857968cbfaa18c05d7cda3ec814323c58119",
+      "wavSha256": "1a70211b0bcd4627f15563eca3175ef6931841895b2afea81579970bdeb87ffb",
+      "pcmSha256": "44353b092946bd051f00ca5966f5210c5901eebd16fd4119284814b410529b4b",
+      "samples": 232200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      275341
+    ],
+    [
+      391564,
+      683595
+    ],
+    [
+      799810,
+      1236480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3078103,
+      "pcmSha256": "3fa4d8f7d83331af61a4a55d20aea733c68fd4e57d66f1556046f8d9d062aa31",
+      "speechLeadFrames": 7526,
+      "speechTrailFrames": 43128
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3078103,
+      "endFrame48k": 3174103,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 328200,
+      "pcmSha256": "44353b092946bd051f00ca5966f5210c5901eebd16fd4119284814b410529b4b",
+      "speechLeadFrames": 7370,
+      "speechTrailFrames": 39158,
+      "text": "Questions 41 through 43 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 328200,
+      "endFrame48k": 345000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 345000,
+      "endFrame48k": 3327103,
+      "pcmSha256": "3fa4d8f7d83331af61a4a55d20aea733c68fd4e57d66f1556046f8d9d062aa31",
+      "speechLeadFrames": 7526,
+      "speechTrailFrames": 43128
+    },
+    {
+      "phase": "question-stem",
+      "question": 41,
+      "startFrame48k": 3327103,
+      "endFrame48k": 3602444,
+      "pcmSha256": "6472e1351441b26515a734829df5798804faf5e3919b5fe9fce5ae30d823ff33",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 17068,
+      "text": "Number 41. Which conclusion is justified by yesterday’s numbers alone?"
+    },
+    {
+      "phase": "response",
+      "question": 41,
+      "startFrame48k": 3602444,
+      "endFrame48k": 3986444,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 42,
+      "startFrame48k": 3986444,
+      "endFrame48k": 4278475,
+      "pcmSha256": "86286f4c266dbfc15679b4d678b13c820f1070bdf86e1ea694967eb754c1fbff",
+      "speechLeadFrames": 16958,
+      "speechTrailFrames": 17821,
+      "text": "Number 42. Which extra comparison would answer the maintenance team’s question?"
+    },
+    {
+      "phase": "response",
+      "question": 42,
+      "startFrame48k": 4278475,
+      "endFrame48k": 4662475,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 43,
+      "startFrame48k": 4662475,
+      "endFrame48k": 5099145,
+      "pcmSha256": "d878da3c1e0e6429de44394cfb53c24c5512da3b7971b436ada1e7818f151aaf",
+      "speechLeadFrames": 16830,
+      "speechTrailFrames": 38905,
+      "text": "Number 43. Which measurement setup would let the team compare outlets without confusing pressure differences with startup effects?"
+    },
+    {
+      "phase": "response",
+      "question": 43,
+      "startFrame48k": 5099145,
+      "endFrame48k": 5483145,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5483145,
+      "endFrame48k": 5579145,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g041/media/audio/formal-groups/test-13/t13-g041.ogg",
+      "pcmSamples": 5579145,
+      "pcmSha256": "5e7d431ffdc9c151b06430507eb6bceb8cea1e123d7f56b92ef65ad7d6c4273c",
+      "decodedSamples": 5579145,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518573,
+      "bytes": 641243,
+      "sha256": "d5100cb3f9e641c0e5bd0a1c487e1aa748758ade9a62e8f4b592b745ec95bdb8",
+      "averageKbps": 44.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g041/media/audio/practice-groups/test-13/t13-g041.ogg",
+      "pcmSamples": 3174103,
+      "pcmSha256": "33d048d927b3f61a591c57e78839816834b366dd3325cf8b9429ae16c7ad327e",
+      "decodedSamples": 3174103,
+      "leadingQuietSamples": 103461,
+      "trailingQuietSamples": 139124,
+      "bytes": 447117,
+      "sha256": "ea4589df17ad2432bd00a613c69f749cbcf90443fd2ffc28fd33738069048a64",
+      "averageKbps": 54.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

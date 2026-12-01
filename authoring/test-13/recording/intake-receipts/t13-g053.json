@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g053",
+  "questionNumbers": [
+    53,
+    54,
+    55
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g053/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "433f57c967beb52119e6420fa969b2adf5fe5ad7486159ee1e0e846186ce2b73",
+      "wavSha256": "4afe8fbc9c49a8a29228d88e5a140200823113fd7047ff0181229a32507bd9f7",
+      "pcmSha256": "2e4870e7f40ec81f4e56a4b1bb5643ac4e103da9a7ba3c56fe41b6753743de6b",
+      "samples": 2922600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "151287956d137577b9751422ba762ceff968f157451955f68dbf0af7f10b1e0b",
+      "wavSha256": "93d84f9b64b493553833e1d6f1ae296adf583ef54d27743cb7bf5cf37780364f",
+      "pcmSha256": "65afcb66210620615f7c7b908797187614d932422a051293b597b4c357075d78",
+      "samples": 1107480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6719a5c54f95f86e7cb6b5e528decb3c4bfeb6ef0b7338d3353c7bd0fe33438d",
+      "wavSha256": "9e9389e929d2bf382af7486f7dd2415ed59da56b49a2a1a84f77607139d42ed2",
+      "pcmSha256": "f70e3bda59923f1b51fd1ffa4e1baaeb0dd7eb616a314e583b0e2ba4c9399b51",
+      "samples": 238200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      271046
+    ],
+    [
+      387423,
+      733296
+    ],
+    [
+      849637,
+      1107480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3018600,
+      "pcmSha256": "2e4870e7f40ec81f4e56a4b1bb5643ac4e103da9a7ba3c56fe41b6753743de6b",
+      "speechLeadFrames": 5663,
+      "speechTrailFrames": 40793
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3018600,
+      "endFrame48k": 3114600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334200,
+      "pcmSha256": "f70e3bda59923f1b51fd1ffa4e1baaeb0dd7eb616a314e583b0e2ba4c9399b51",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39022,
+      "text": "Questions 53 through 55 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334200,
+      "endFrame48k": 351000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351000,
+      "endFrame48k": 3273600,
+      "pcmSha256": "2e4870e7f40ec81f4e56a4b1bb5643ac4e103da9a7ba3c56fe41b6753743de6b",
+      "speechLeadFrames": 5663,
+      "speechTrailFrames": 40793
+    },
+    {
+      "phase": "question-stem",
+      "question": 53,
+      "startFrame48k": 3273600,
+      "endFrame48k": 3544646,
+      "pcmSha256": "45f7e24c28ac166d4aace3a9cffd2dce37835b82b19bda1a0897766267d94d5d",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17033,
+      "text": "Number 53. What does the woman want the man to do during Jamie's practice?"
+    },
+    {
+      "phase": "response",
+      "question": 53,
+      "startFrame48k": 3544646,
+      "endFrame48k": 3928646,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 54,
+      "startFrame48k": 3928646,
+      "endFrame48k": 4274519,
+      "pcmSha256": "48e463902f0c7689b56c8a0544f42363ad5a54d48a64e666df21dcabfc3b867b",
+      "speechLeadFrames": 17084,
+      "speechTrailFrames": 17727,
+      "text": "Number 54. Which plan lets them finish the test batch before the lunch rolls go into the large oven?"
+    },
+    {
+      "phase": "response",
+      "question": 54,
+      "startFrame48k": 4274519,
+      "endFrame48k": 4658519,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 55,
+      "startFrame48k": 4658519,
+      "endFrame48k": 4916362,
+      "pcmSha256": "d93e95afa7434e86d280fe7bd827db596ac7c50a04964cee202b6fb2dea0b2f9",
+      "speechLeadFrames": 16924,
+      "speechTrailFrames": 38708,
+      "text": "Number 55. What will the man tell the repair technician?"
+    },
+    {
+      "phase": "response",
+      "question": 55,
+      "startFrame48k": 4916362,
+      "endFrame48k": 5300362,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5300362,
+      "endFrame48k": 5396362,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g053/media/audio/formal-groups/test-13/t13-g053.ogg",
+      "pcmSamples": 5396362,
+      "pcmSha256": "915f4829d492af8da6a594afb38cb3e184189322b226e12824bfee8c5e9f6280",
+      "decodedSamples": 5396362,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518539,
+      "bytes": 563382,
+      "sha256": "5c70ef169029b0e68eab14d6f7cf9a6db558578e308b2ef51ea30a15d42e3373",
+      "averageKbps": 40.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g053/media/audio/practice-groups/test-13/t13-g053.ogg",
+      "pcmSamples": 3114600,
+      "pcmSha256": "5996ed1e04ccae3f2f85825a14d0a66f6cd807341249989100ee1e91ef337e9f",
+      "decodedSamples": 3114600,
+      "leadingQuietSamples": 101102,
+      "trailingQuietSamples": 135664,
+      "bytes": 391836,
+      "sha256": "01817df811db7df76faf78e6425582678dbbc012c03b7194d50e9bbd916c1616",
+      "averageKbps": 48.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

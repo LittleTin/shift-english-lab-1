@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g077",
+  "questionNumbers": [
+    77,
+    78,
+    79
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g077/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "1803f54edc07a5f13d7ff44a86cc73e0f0fd0bd544509a6314680d464ccc04f3",
+      "wavSha256": "51d373e5c7f0bae69345e17718d8c79a13db931a9f9a1437477d1b7f90e8ad0c",
+      "pcmSha256": "ede90e5dc69b678fc203b9ae4ef45670eed0e8de76b5632b4a61a4f41b5fc2ce",
+      "samples": 3795000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "0b73cb333e6cedb5a7e2100b8fa6ca4600f4ea4225460b4707faf250640db0bf",
+      "wavSha256": "ae8ecf18ed911ae7bc01703f015e92ff8e1a85d946f3cdc103ece0e0bcf2d329",
+      "pcmSha256": "786c63f41ec7d2264162ee5cec7e1f728559897de70d35dba81ba9ab1668584d",
+      "samples": 1854480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fbc23794c765d74aa0d83f6b1e0ffe582d99f7930c6f60ba3c4373951c732f22",
+      "wavSha256": "ce9ddb817798bd2384b8609db6e24f3f9e80830f34e3083df73516957dbdb764",
+      "pcmSha256": "a76c7d9c9e81c86be9936eb2230d84c8d1ce30ab59ab2fbf26008c1de14f6577",
+      "samples": 226200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      692266
+    ],
+    [
+      808312,
+      1194777
+    ],
+    [
+      1311043,
+      1854480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3891000,
+      "pcmSha256": "ede90e5dc69b678fc203b9ae4ef45670eed0e8de76b5632b4a61a4f41b5fc2ce",
+      "speechLeadFrames": 4918,
+      "speechTrailFrames": 38549
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3891000,
+      "endFrame48k": 3987000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 322200,
+      "pcmSha256": "a76c7d9c9e81c86be9936eb2230d84c8d1ce30ab59ab2fbf26008c1de14f6577",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39686,
+      "text": "Questions 77 through 79 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 322200,
+      "endFrame48k": 339000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 339000,
+      "endFrame48k": 4134000,
+      "pcmSha256": "ede90e5dc69b678fc203b9ae4ef45670eed0e8de76b5632b4a61a4f41b5fc2ce",
+      "speechLeadFrames": 4918,
+      "speechTrailFrames": 38549
+    },
+    {
+      "phase": "question-stem",
+      "question": 77,
+      "startFrame48k": 4134000,
+      "endFrame48k": 4826266,
+      "pcmSha256": "3e0a8ca3050ce8bd2af58de21e5d3f5e66bec89f05f2c66b8902b67c5cc7bd6a",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17073,
+      "text": "Number 77. The first lock is repaired, but the lender's officer won't arrive until after the preview. A visitor stays near the entrance and wants to trace the model’s raised pattern. What should staff do?"
+    },
+    {
+      "phase": "response",
+      "question": 77,
+      "startFrame48k": 4826266,
+      "endFrame48k": 5210266,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 78,
+      "startFrame48k": 5210266,
+      "endFrame48k": 5596731,
+      "pcmSha256": "c062f5e8697e33ccab2de0c1069841a2670c6986c3323c35bc84fc627575b60a",
+      "speechLeadFrames": 16883,
+      "speechTrailFrames": 17509,
+      "text": "Number 78. A visitor has an uncorrected printed guide. What might happen if staff do nothing?"
+    },
+    {
+      "phase": "response",
+      "question": 78,
+      "startFrame48k": 5596731,
+      "endFrame48k": 5980731,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 79,
+      "startFrame48k": 5980731,
+      "endFrame48k": 6524168,
+      "pcmSha256": "7533e155f9924d677cbbd388176813a88d610f3d13820b3bd4a4bffc8645d08b",
+      "speechLeadFrames": 17093,
+      "speechTrailFrames": 39031,
+      "text": "Number 79. A guide wants to compare the model as it looked when first made with its appearance today. What can the guide say without overstating the evidence?"
+    },
+    {
+      "phase": "response",
+      "question": 79,
+      "startFrame48k": 6524168,
+      "endFrame48k": 6908168,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6908168,
+      "endFrame48k": 7004168,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g077/media/audio/formal-groups/test-13/t13-g077.ogg",
+      "pcmSamples": 7004168,
+      "pcmSha256": "bc2fd7022ead2a6716ff92b2e66ffb7a2a5a416b11c6d1c7b8f5e2412576ed8f",
+      "decodedSamples": 7004168,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518391,
+      "bytes": 841622,
+      "sha256": "e0c9d7e5cec537d1ba11223b046dc6c666481d6b50af7545a654c4c40a4b4ea8",
+      "averageKbps": 46.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g077/media/audio/practice-groups/test-13/t13-g077.ogg",
+      "pcmSamples": 3987000,
+      "pcmSha256": "92929a2eab20032d739b19569c4c485197e4b9beb9eec0e10525a98459e2f1f5",
+      "decodedSamples": 3987000,
+      "leadingQuietSamples": 100823,
+      "trailingQuietSamples": 134490,
+      "bytes": 559351,
+      "sha256": "1d50297eb2cd99d6568dba9cf68d83c72ca6a91b7a58969d2c5e1353a6ce010c",
+      "averageKbps": 53.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

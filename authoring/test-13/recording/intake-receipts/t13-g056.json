@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g056",
+  "questionNumbers": [
+    56,
+    57,
+    58
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g056/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "e920c9a36f625d99feb4a51eda26de34b4441aa5a6e9292d2143d813cc59b8ba",
+      "wavSha256": "624d0aa418c75c01d6d8e4d97f87d45f83aa436ab9fd2b724b83c7cc134aac8d",
+      "pcmSha256": "1c627162add336c333850f89b3f57e880d3698414c65058dbb360632ab5638d3",
+      "samples": 3318000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3223d1de745e20bd6fe43d603b8a2a7dcaaeec6f0f23f21262fa22092ac1bb5f",
+      "wavSha256": "c3e87f35671f060ae8f370e7aaff6312bc786a54f17e562fc8f777a75697d750",
+      "pcmSha256": "03ef66cf368638ebfd23ec1acb3cbf6341161d75db026aed2fb6fe94be5bda0f",
+      "samples": 1439880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "e96730ce48a9b14f5aabbb99348af51dd01c4da2c3b6b2df63f37b1771283cbb",
+      "wavSha256": "472a71a7c307553255537f7575dee843f952e2bf57ca795585e5f7c8bbeff213",
+      "pcmSha256": "178c23e3b137f840d76a40ca32d70f30ccf4a0b837718579c20ec90c3dea331c",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      284343
+    ],
+    [
+      400602,
+      1026699
+    ],
+    [
+      1143054,
+      1439880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3414000,
+      "pcmSha256": "1c627162add336c333850f89b3f57e880d3698414c65058dbb360632ab5638d3",
+      "speechLeadFrames": 7423,
+      "speechTrailFrames": 39550
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3414000,
+      "endFrame48k": 3510000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330000,
+      "pcmSha256": "178c23e3b137f840d76a40ca32d70f30ccf4a0b837718579c20ec90c3dea331c",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38864,
+      "text": "Questions 56 through 58 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330000,
+      "endFrame48k": 346800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 346800,
+      "endFrame48k": 3664800,
+      "pcmSha256": "1c627162add336c333850f89b3f57e880d3698414c65058dbb360632ab5638d3",
+      "speechLeadFrames": 7423,
+      "speechTrailFrames": 39550
+    },
+    {
+      "phase": "question-stem",
+      "question": 56,
+      "startFrame48k": 3664800,
+      "endFrame48k": 3949143,
+      "pcmSha256": "07d826ef6c4b60f32b07661e5eed51a781b77abd06488095367baa90ff66b729",
+      "speechLeadFrames": 6994,
+      "speechTrailFrames": 17578,
+      "text": "Number 56. Which explanation best fits the change in how the bike felt?"
+    },
+    {
+      "phase": "response",
+      "question": 56,
+      "startFrame48k": 3949143,
+      "endFrame48k": 4333143,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 57,
+      "startFrame48k": 4333143,
+      "endFrame48k": 4959240,
+      "pcmSha256": "1fbeeeea94e4d38720a49fd31a2e8168b72cbd5c316b4e980263b3625467b13b",
+      "speechLeadFrames": 17040,
+      "speechTrailFrames": 17110,
+      "text": "Number 57. The walker and the rider have both just reached the stone bench on the way to the bridge. The rider is right behind the walker. What would the neighbour advise the rider to do now?"
+    },
+    {
+      "phase": "response",
+      "question": 57,
+      "startFrame48k": 4959240,
+      "endFrame48k": 5343240,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 58,
+      "startFrame48k": 5343240,
+      "endFrame48k": 5640066,
+      "pcmSha256": "518309798e4609ef470a36df5ca00ca19ad4ff9f25618843e6d4dbe5d362d907",
+      "speechLeadFrames": 17083,
+      "speechTrailFrames": 39148,
+      "text": "Number 58. Why does the neighbour take the riverside route before breakfast?"
+    },
+    {
+      "phase": "response",
+      "question": 58,
+      "startFrame48k": 5640066,
+      "endFrame48k": 6024066,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6024066,
+      "endFrame48k": 6120066,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g056/media/audio/formal-groups/test-13/t13-g056.ogg",
+      "pcmSamples": 6120066,
+      "pcmSha256": "486d4911233795dba1493b280ad84ba6b90fe84851a7bfd581439cd983ec4cdb",
+      "decodedSamples": 6120066,
+      "leadingQuietSamples": 103369,
+      "trailingQuietSamples": 518584,
+      "bytes": 712272,
+      "sha256": "8e05929e92f9e73f916499473f42150e8660f7d0977f0e194af33f2d2f6670d1",
+      "averageKbps": 44.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g056/media/audio/practice-groups/test-13/t13-g056.ogg",
+      "pcmSamples": 3510000,
+      "pcmSha256": "f62a6fd39476100f90e5f69f02f42eb97c09fb467da2895a5997292ab06677f3",
+      "decodedSamples": 3510000,
+      "leadingQuietSamples": 103197,
+      "trailingQuietSamples": 135246,
+      "bytes": 490284,
+      "sha256": "3f4e29a41da4ef14a0e2d7827d6c7fb51d0600b5da4382b75cd564fc7f0db694",
+      "averageKbps": 53.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g098",
+  "questionNumbers": [
+    98,
+    99,
+    100
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g098/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "f6df5a0cfeb732320efd155bdcb103eb9eff8164564249618553eb4c50aff34b",
+      "wavSha256": "f5f513e8aac08e25225c07a42f6a3073eec0f78d0bb20a78b3e687c12fbaacb5",
+      "pcmSha256": "d729dafb2f6ee571ad98c61c667cc03a9314fa5cc6cf519baf224a2f43e3f1a1",
+      "samples": 3463800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "189027f0a19767ac0581a549eb57aa7bf14509db2a1d1883e1ffc21d8a558d6d",
+      "wavSha256": "8d8339cb2f5920f35a431e7d03e8caa52fb6f6628a0a92eaf86ad3c8b8faf2dd",
+      "pcmSha256": "ebf864ae0d9df5456f434f62de3bec59b6f7d44c7ac03956c620861574a3d050",
+      "samples": 2406480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fedfb5b04d14ba84d2b6d19a027b7fe0fbecfbdc69e323bad6bc65dea77de995",
+      "wavSha256": "a431ddfc52ab726e3b840b5940136f1550882067048ef92ae80330cd558fac26",
+      "pcmSha256": "030cac6220cddb9184680e1ce4b79ea69714c94aeec5b8985d5c50aa4c9c2163",
+      "samples": 209400,
+      "attempt": 1
+    },
+    "closing": {
+      "ssmlSha256": "f55168ea52c86ca63f635310933e34269801c8a1e7d77567055c85e4553b1249",
+      "wavSha256": "3aa70818f4d427748e245f3a60d27fc154d54343bf0decd3e47c16baf75ae996",
+      "pcmSha256": "fb084513d6cdce76b865c3dc098f3053a7025122a571eb884721354f3591afdd",
+      "samples": 278400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      672932
+    ],
+    [
+      789253,
+      1456547
+    ],
+    [
+      1572932,
+      2406480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3559800,
+      "pcmSha256": "d729dafb2f6ee571ad98c61c667cc03a9314fa5cc6cf519baf224a2f43e3f1a1",
+      "speechLeadFrames": 7433,
+      "speechTrailFrames": 37472
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3559800,
+      "endFrame48k": 3655800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 305400,
+      "pcmSha256": "030cac6220cddb9184680e1ce4b79ea69714c94aeec5b8985d5c50aa4c9c2163",
+      "speechLeadFrames": 7314,
+      "speechTrailFrames": 39372,
+      "text": "Questions 98 through 100 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 305400,
+      "endFrame48k": 322200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 322200,
+      "endFrame48k": 3786000,
+      "pcmSha256": "d729dafb2f6ee571ad98c61c667cc03a9314fa5cc6cf519baf224a2f43e3f1a1",
+      "speechLeadFrames": 7433,
+      "speechTrailFrames": 37472
+    },
+    {
+      "phase": "question-stem",
+      "question": 98,
+      "startFrame48k": 3786000,
+      "endFrame48k": 4458932,
+      "pcmSha256": "c3e393d53d73e32b8ec37a86c03af8239330f87eb293c9f248af5bc5b32f8676",
+      "speechLeadFrames": 6624,
+      "speechTrailFrames": 17002,
+      "text": "Number 98. The foyer screen shows a character saying “good night”, and some of the audience clap. A volunteer in the foyer has heard nothing on the radio. How should the volunteer interpret these cues?"
+    },
+    {
+      "phase": "response",
+      "question": 98,
+      "startFrame48k": 4458932,
+      "endFrame48k": 4842932,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 99,
+      "startFrame48k": 4842932,
+      "endFrame48k": 5510226,
+      "pcmSha256": "d092e34c36a4df662749d5e0af8e466f16e0e7c725d1beef19571ae156606b10",
+      "speechLeadFrames": 17239,
+      "speechTrailFrames": 17290,
+      "text": "Number 99. A group leaves the auditorium to take a break but still wants to watch. They suggest waiting by the lift to notice when their friend arrives. What should the foyer volunteer recommend?"
+    },
+    {
+      "phase": "response",
+      "question": 99,
+      "startFrame48k": 5510226,
+      "endFrame48k": 5894226,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 100,
+      "startFrame48k": 5894226,
+      "endFrame48k": 6727774,
+      "pcmSha256": "fb48fd0f7fb29920e23bb399af319b0770f9a654e1b0333ab8fde51d9bc3bd5b",
+      "speechLeadFrames": 17093,
+      "speechTrailFrames": 39712,
+      "text": "Number 100. A visitor saw all of scene one but went out halfway through scene two. The usher confirms that scene three is still in progress. The visitor wants to catch up without learning how scene three ends. What should the volunteer offer?"
+    },
+    {
+      "phase": "response",
+      "question": 100,
+      "startFrame48k": 6727774,
+      "endFrame48k": 7207774,
+      "pcmSha256": "b9163d03c43083a18e6101539b555cb5e363eed61fa4b3a3b54f50ae60eb5b52"
+    },
+    {
+      "phase": "closing",
+      "startFrame48k": 7207774,
+      "endFrame48k": 7486174,
+      "pcmSha256": "fb084513d6cdce76b865c3dc098f3053a7025122a571eb884721354f3591afdd",
+      "speechLeadFrames": 6921,
+      "speechTrailFrames": 38572,
+      "text": "This is the end of the listening section. Please continue to the reading section."
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7486174,
+      "endFrame48k": 7582174,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g098/media/audio/formal-groups/test-13/t13-g098.ogg",
+      "pcmSamples": 7582174,
+      "pcmSha256": "39bce0c53edeff1fd8eca34b2d4f62de3edf6c96edf0de72eceacbdd360496e5",
+      "decodedSamples": 7582174,
+      "leadingQuietSamples": 103128,
+      "trailingQuietSamples": 134531,
+      "bytes": 919669,
+      "sha256": "cdaa88d2ebab2772c013d59e6fab86422b01c9dd49238222674b8369f420906d",
+      "averageKbps": 46.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g098/media/audio/practice-groups/test-13/t13-g098.ogg",
+      "pcmSamples": 3655800,
+      "pcmSha256": "77fb0df95a3b6fb42d2b4000cdea240d5167010f85699148d4741909caad22b0",
+      "decodedSamples": 3655800,
+      "leadingQuietSamples": 103011,
+      "trailingQuietSamples": 133176,
+      "bytes": 526884,
+      "sha256": "bea9053e21914260781ce4e527721fca31a211e91ced53a1fa28275b3206f99b",
+      "averageKbps": 55.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

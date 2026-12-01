@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g059",
+  "questionNumbers": [
+    59,
+    60,
+    61
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g059/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "a196999ad6821aa78a31c3ea0f7e5019771d9f585f0901ffc8e85f59faa3d43f",
+      "wavSha256": "6863a75ecb46eb85fbff57bc7c1e4d76f22c2a24b7350fc530995800654a549e",
+      "pcmSha256": "f5d859f0882d2738c2e28a14b002fa19109c2aa23869a372720e66bf8789ec55",
+      "samples": 2536049,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "75a47dfbb5a20869c76cadc87293eec26bb883987c22d1e02a88b767c9dc691d",
+      "wavSha256": "4d7e5d943175f6d8ee2d224ebb01e12579abd4b8bf198872e5b2196d46cd03c7",
+      "pcmSha256": "3e6f6704435e8ac617c9de1724af052195026240353e14e2c1319af2cfda8d42",
+      "samples": 1258080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "88c1dfe16d1217d33a85b5aedc020b66f7226a28c5806a2c3a83ae1abaef1adb",
+      "wavSha256": "2a6d9fd7e23e2622237bd93685ab1864ff090264cb9012220617c77401bcf1b7",
+      "pcmSha256": "1bfca6165580157ac75e21474cefedbd9bec49c7ee2994c977a561c8eee36337",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      230233
+    ],
+    [
+      346460,
+      684369
+    ],
+    [
+      800957,
+      1258080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2632049,
+      "pcmSha256": "f5d859f0882d2738c2e28a14b002fa19109c2aa23869a372720e66bf8789ec55",
+      "speechLeadFrames": 7147,
+      "speechTrailFrames": 38837
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2632049,
+      "endFrame48k": 2728049,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "1bfca6165580157ac75e21474cefedbd9bec49c7ee2994c977a561c8eee36337",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38844,
+      "text": "Questions 59 through 61 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2887649,
+      "pcmSha256": "f5d859f0882d2738c2e28a14b002fa19109c2aa23869a372720e66bf8789ec55",
+      "speechLeadFrames": 7147,
+      "speechTrailFrames": 38837
+    },
+    {
+      "phase": "question-stem",
+      "question": 59,
+      "startFrame48k": 2887649,
+      "endFrame48k": 3117882,
+      "pcmSha256": "ceb7648af73a990f1d46fc01c2f954891b61a69df76857c562e7051dcfd01d49",
+      "speechLeadFrames": 7049,
+      "speechTrailFrames": 17099,
+      "text": "Number 59. What does the trainee most want to learn tomorrow?"
+    },
+    {
+      "phase": "response",
+      "question": 59,
+      "startFrame48k": 3117882,
+      "endFrame48k": 3501882,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 60,
+      "startFrame48k": 3501882,
+      "endFrame48k": 3839791,
+      "pcmSha256": "1de4e4bc633fe8b177419373f7a8fa08ee77cde4797420411a62a3bbf5b383de",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 17790,
+      "text": "Number 60. What use of the trainee’s written questions fits the plan both speakers are working toward?"
+    },
+    {
+      "phase": "response",
+      "question": 60,
+      "startFrame48k": 3839791,
+      "endFrame48k": 4223791,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 61,
+      "startFrame48k": 4223791,
+      "endFrame48k": 4680914,
+      "pcmSha256": "9269f91988b7aeb09ad04404cab66e0e32f7119221c94272661834a3571328cc",
+      "speechLeadFrames": 16841,
+      "speechTrailFrames": 38943,
+      "text": "Number 61. The trainee arrives and sees that all the hooks by the machine are in use. What should the trainee make of that?"
+    },
+    {
+      "phase": "response",
+      "question": 61,
+      "startFrame48k": 4680914,
+      "endFrame48k": 5064914,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5064914,
+      "endFrame48k": 5160914,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g059/media/audio/formal-groups/test-13/t13-g059.ogg",
+      "pcmSamples": 5160914,
+      "pcmSha256": "f5628cb7852b6d26db5866aa11399d1cf007209e0aa68fc56c9d9687b120b7b7",
+      "decodedSamples": 5160914,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518575,
+      "bytes": 558503,
+      "sha256": "fee0a6858403a7b9acd94e3efd53a33d784404fd9f75ab95b4c7873a23f009be",
+      "averageKbps": 41.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g059/media/audio/practice-groups/test-13/t13-g059.ogg",
+      "pcmSamples": 2728049,
+      "pcmSha256": "18a5865f04a6786c6ca5d0a58830c920939af562df615fdd134ddb8dcccbb930",
+      "decodedSamples": 2728049,
+      "leadingQuietSamples": 100600,
+      "trailingQuietSamples": 134244,
+      "bytes": 362618,
+      "sha256": "f092dcdde6c74e6427e9b7c11d66dc1c20693008abca52fa3cd7e52b3dc724fa",
+      "averageKbps": 51.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

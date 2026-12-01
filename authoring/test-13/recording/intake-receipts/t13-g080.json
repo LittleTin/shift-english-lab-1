@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "529db7483c547743bc671c4519245cad561b519a6140f5dda3795ee421b13c2b",
+      "wavSha256": "032552cb8bf072dc8fd6e6115bc11891684ae39f1b663cfc2467e663a5a1ff38",
+      "pcmSha256": "f967d5b91aacf97c58f57a009af80b0bf911f631f2ec005422e1414fe855f081",
+      "samples": 3050400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "7ff90611e251f208e7ba368aa660a841a7583992e5ee30ae0e3aa96d5f6d1297",
+      "wavSha256": "f933a36ce3cc476625ff90221cf6ee38742c7eb60bb88aa265ad00909f4134d2",
+      "pcmSha256": "4bdfba5aa73065d49f96640624d539db60354b7ae91ef3b18a539b9df5befbca",
+      "samples": 2177280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "833dadca650e99a44d7ce9161b2f949308554915489eea16b1dbe85225a712ec",
+      "wavSha256": "9ac3edb8544e57c47aa0d1ec4e263fd88f2ec2258adc8f821eaabcdeafcb263a",
+      "pcmSha256": "ba1c63a9461fbf2286574daf447cd0bbb56610e800c027718878e3fc5a3e7f59",
+      "samples": 195600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      712969
+    ],
+    [
+      828864,
+      1319145
+    ],
+    [
+      1435693,
+      2177280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3146400,
+      "pcmSha256": "f967d5b91aacf97c58f57a009af80b0bf911f631f2ec005422e1414fe855f081",
+      "speechLeadFrames": 7376,
+      "speechTrailFrames": 16392
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3146400,
+      "endFrame48k": 3242400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 291600,
+      "pcmSha256": "ba1c63a9461fbf2286574daf447cd0bbb56610e800c027718878e3fc5a3e7f59",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 80 through 82 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 291600,
+      "endFrame48k": 308400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 308400,
+      "endFrame48k": 3358800,
+      "pcmSha256": "f967d5b91aacf97c58f57a009af80b0bf911f631f2ec005422e1414fe855f081",
+      "speechLeadFrames": 7376,
+      "speechTrailFrames": 16392
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 3358800,
+      "endFrame48k": 4071769,
+      "pcmSha256": "f33fe06316b59f170b7f3f8d85ead78fa28e7546c91b169ae0e3e273e5fe76ab",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 17301,
+      "text": "Number 80. On Saturday there was a full, clear watch at the bend with no sightings. On Sunday fog hid the water there, but a walker found a flock downstream. Which summary preserves the comparison Nathan wants?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 4071769,
+      "endFrame48k": 4455769,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 4455769,
+      "endFrame48k": 4946050,
+      "pcmSha256": "0d771e1533f94cc458f740f46cf0f0188167bd188316399a758227e05a414318",
+      "speechLeadFrames": 15641,
+      "speechTrailFrames": 18229,
+      "text": "Number 81. A cyclist offers to walk his bicycle to the bend rather than ride it there. Why would Nathan still ask him to leave it at the racks?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 4946050,
+      "endFrame48k": 5330050,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 5330050,
+      "endFrame48k": 6071637,
+      "pcmSha256": "bd05881df9bdce9e6e6a5a9a155b4c2d38a138e5529a2eb70f4aa73ef866e358",
+      "speechLeadFrames": 16809,
+      "speechTrailFrames": 38860,
+      "text": "Number 82. A volunteer hears an unfamiliar call but cannot place it on either side of the bridge. Her own watch has just ended; another group is still counting. How can she follow up without affecting the survey?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 6071637,
+      "endFrame48k": 6455637,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6455637,
+      "endFrame48k": 6551637,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g080/media/audio/formal-groups/test-13/t13-g080.ogg",
+      "pcmSamples": 6551637,
+      "pcmSha256": "af0119a707f1836859ae077fe5a0cb6530a6f8d4a821d3909e2b0e709a5ba0a2",
+      "decodedSamples": 6551637,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518565,
+      "bytes": 867138,
+      "sha256": "59bfdc789fa9947051d96290add78e1c7a28598458c7b345aad4c9fbe9a34c37",
+      "averageKbps": 50.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g080/media/audio/practice-groups/test-13/t13-g080.ogg",
+      "pcmSamples": 3242400,
+      "pcmSha256": "f462b14146d538bba99448628c48d52f79912a746dd052159cbd7f090f21a57f",
+      "decodedSamples": 3242400,
+      "leadingQuietSamples": 103343,
+      "trailingQuietSamples": 111925,
+      "bytes": 538509,
+      "sha256": "85a8f0d6af99139da3d85a91ce942cf54cd4d463f24d071af063c4e7a593dde2",
+      "averageKbps": 63.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

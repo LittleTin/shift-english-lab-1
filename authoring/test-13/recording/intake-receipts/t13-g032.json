@@ -1,0 +1,217 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g032",
+  "questionNumbers": [
+    32,
+    33,
+    34
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g032/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "e124ae4f548813540591f925bd92044f37ae6b3feb3b59607945d8a7f45b3c56",
+      "wavSha256": "69c596062a83500b7067ccbb3f3b8061013ed361b5d59fc15bdd7a54e1f17fa6",
+      "pcmSha256": "dce7107fbf1bd57b5263ed26b912ee489fa6efcdf2ed6fe39eaa0b05a88cf9df",
+      "samples": 2808000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "238ec9e5646b8c157db625208f87dd20cf00db7747d4d55d1d677430c39c0997",
+      "wavSha256": "458365042f33cb3c3e3282a2cd078bce3a3aa75597ce44eff4bd0bad8ba58403",
+      "pcmSha256": "85c1de45f11282096f1c8b9d3f2ae65ce5f12abb8566bb597597ab49d6583506",
+      "samples": 1206480,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "e35cd3a01234f2bcf9e0d96baf1a31c440c763d96bf639eab6c2f202a76c8d68",
+      "wavSha256": "373ad37dc0ea5a4527b77c4f8fd57708aa81bcd7ad239f9c86f43777ad24bdfe",
+      "pcmSha256": "67e1f072eeae159d900daa87e9fcab6a5f02c48c02c3b2565f486e9e9602a076",
+      "samples": 600600,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "2f250dfcdf9f97d1ae5a0eca17f17a3292ab10e9f23d6b469f912da2f74336b6",
+      "wavSha256": "55a0d7c489e71aaf64ae10c71845574ea6641ef0d469bb0ad3c91bec37a7b4fc",
+      "pcmSha256": "b55363e8f3d208a698bf51f77ca1b145c55feb8b3f0b9e2bbc5726328a2abbb4",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      257846
+    ],
+    [
+      374223,
+      835303
+    ],
+    [
+      951672,
+      1206480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2904000,
+      "pcmSha256": "dce7107fbf1bd57b5263ed26b912ee489fa6efcdf2ed6fe39eaa0b05a88cf9df",
+      "speechLeadFrames": 6856,
+      "speechTrailFrames": 39181
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2904000,
+      "endFrame48k": 3000000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 696600,
+      "pcmSha256": "67e1f072eeae159d900daa87e9fcab6a5f02c48c02c3b2565f486e9e9602a076",
+      "speechLeadFrames": 7061,
+      "speechTrailFrames": 39840,
+      "text": "Part Three. Listen to each conversation and answer three questions about it. When a question refers to a graphic, use the conversation and the information shown in the graphic."
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 696600,
+      "endFrame48k": 930600,
+      "pcmSha256": "b55363e8f3d208a698bf51f77ca1b145c55feb8b3f0b9e2bbc5726328a2abbb4",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38864,
+      "text": "Questions 32 through 34 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 930600,
+      "endFrame48k": 947400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 947400,
+      "endFrame48k": 3755400,
+      "pcmSha256": "dce7107fbf1bd57b5263ed26b912ee489fa6efcdf2ed6fe39eaa0b05a88cf9df",
+      "speechLeadFrames": 6856,
+      "speechTrailFrames": 39181
+    },
+    {
+      "phase": "question-stem",
+      "question": 32,
+      "startFrame48k": 3755400,
+      "endFrame48k": 4013246,
+      "pcmSha256": "083dd9adefd21175802ef4ec17120f602d8bdf17bded3f9d87824b995bb6a18a",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17079,
+      "text": "Number 32. What arrangement does the organiser seem to be looking for?"
+    },
+    {
+      "phase": "response",
+      "question": 32,
+      "startFrame48k": 4013246,
+      "endFrame48k": 4397246,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 33,
+      "startFrame48k": 4397246,
+      "endFrame48k": 4858326,
+      "pcmSha256": "15bb2fe1e73b170f8e6d286644c80afd35146d4063112a50552159c623381466",
+      "speechLeadFrames": 17072,
+      "speechTrailFrames": 17318,
+      "text": "Number 33. Rain starts blowing in as people arrive from the path. What adjustment fits the plan without creating a new problem?"
+    },
+    {
+      "phase": "response",
+      "question": 33,
+      "startFrame48k": 4858326,
+      "endFrame48k": 5242326,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 34,
+      "startFrame48k": 5242326,
+      "endFrame48k": 5497134,
+      "pcmSha256": "f2aeb8c8874885e7f4f3143cee77158f662d3288417550cd6765e308bf85fb61",
+      "speechLeadFrames": 17080,
+      "speechTrailFrames": 39953,
+      "text": "Number 34. Who could lend the organiser some chairs?"
+    },
+    {
+      "phase": "response",
+      "question": 34,
+      "startFrame48k": 5497134,
+      "endFrame48k": 5881134,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5881134,
+      "endFrame48k": 5977134,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g032/media/audio/formal-groups/test-13/t13-g032.ogg",
+      "pcmSamples": 5977134,
+      "pcmSha256": "9264d52dcc3423dfe3fd621249bde4ee5a8b5a9d41e5594d0742053b4497d6cc",
+      "decodedSamples": 5977134,
+      "leadingQuietSamples": 102986,
+      "trailingQuietSamples": 518587,
+      "bytes": 684375,
+      "sha256": "4585d67bb10c0acfccc4feaf47cfa56433ca365c1baaa07ee96f25e6bece9256",
+      "averageKbps": 44.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g032/media/audio/practice-groups/test-13/t13-g032.ogg",
+      "pcmSamples": 3000000,
+      "pcmSha256": "9ad0f4ea7d16c89841a1b0d67f96c17f46b206db5b12a56d1661e361745a1ace",
+      "decodedSamples": 3000000,
+      "leadingQuietSamples": 101763,
+      "trailingQuietSamples": 133981,
+      "bytes": 405608,
+      "sha256": "d135bd27c498432099e9c9fb501a57c6cee03ed3995725ee58f868f638d8977f",
+      "averageKbps": 51.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

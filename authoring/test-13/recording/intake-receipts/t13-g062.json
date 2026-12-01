@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "adffd911687b6f90f7afcffad4bcdaa53e297b7b137a9fcfe637fdaee7c7ae59",
+      "wavSha256": "ea24794deab586720a01ced8ccc77728c084b2d7e372083e675e4630697602c2",
+      "pcmSha256": "ff1376cf043c1c1d5a963e129b03b954c1626be6874f21419dce838ae7d6b2d9",
+      "samples": 3472200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "51a02443bec01746420994f4720cd3de26d7b5dececc5cebea77f9da955b9e37",
+      "wavSha256": "f731aac5600bddc5b6ffa632babf4adcb13e55704f8e012aad62bc4d52643f49",
+      "pcmSha256": "24f2e820cbb2b812fabe0888fe150d205015830a63c8e8dbe363d0ef1927d817",
+      "samples": 1597680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "4caac0062167ef57f068788393488db15185d2cab067b0f32afd957c7cfaad19",
+      "pcmSha256": "86201504692c668c359e5a8a62c9421c7006f66097f909cb15cfc403a7789edd",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      380239
+    ],
+    [
+      496602,
+      804096
+    ],
+    [
+      921001,
+      1597680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3568200,
+      "pcmSha256": "ff1376cf043c1c1d5a963e129b03b954c1626be6874f21419dce838ae7d6b2d9",
+      "speechLeadFrames": 6823,
+      "speechTrailFrames": 38592
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3568200,
+      "endFrame48k": 3664200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "86201504692c668c359e5a8a62c9421c7006f66097f909cb15cfc403a7789edd",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 3825000,
+      "pcmSha256": "ff1376cf043c1c1d5a963e129b03b954c1626be6874f21419dce838ae7d6b2d9",
+      "speechLeadFrames": 6823,
+      "speechTrailFrames": 38592
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 3825000,
+      "endFrame48k": 4205239,
+      "pcmSha256": "66817c2329de2840874a481c68dfb2690dc4ce99371586bc654ae91189f1d9f9",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17981,
+      "text": "Number 62. What makes the wide-tray comparison a better check than relying on the average weight after the nozzle change?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 4205239,
+      "endFrame48k": 4589239,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 4589239,
+      "endFrame48k": 4896733,
+      "pcmSha256": "a6c08920aa067431d1fbac8517775dc8a5a3daba43b8e75bc143474bbfedb3df",
+      "speechLeadFrames": 16897,
+      "speechTrailFrames": 17041,
+      "text": "Number 63. Why does the woman choose the nozzle in the drawer rather than the one on the rack?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 4896733,
+      "endFrame48k": 5280733,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 5280733,
+      "endFrame48k": 5957412,
+      "pcmSha256": "d76c35f319863e99c8639fc54a44f8a284c7f208e8ba45cc2f767742d15860df",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 38864,
+      "text": "Number 64. After changing the nozzle, the woman finds that the tray passes the weight check, but a wet ring returns after wiping. The man has left the floor. What should the woman do?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 5957412,
+      "endFrame48k": 6341412,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6341412,
+      "endFrame48k": 6437412,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g062/media/audio/formal-groups/test-13/t13-g062.ogg",
+      "pcmSamples": 6437412,
+      "pcmSha256": "5fde0dc7d0931d386166c5b863666769f836a722e8e5bb85db3e312d0ed640a1",
+      "decodedSamples": 6437412,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518559,
+      "bytes": 754580,
+      "sha256": "ad340b8f75a8745e98d126fcf54d1945732a6657af19ac45638b4bdde91c30ce",
+      "averageKbps": 45.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g062/media/audio/practice-groups/test-13/t13-g062.ogg",
+      "pcmSamples": 3664200,
+      "pcmSha256": "15eede43643737d9cfe2112f58d52ea8a7e88a16c12b7dc8017afa7409b93318",
+      "decodedSamples": 3664200,
+      "leadingQuietSamples": 101182,
+      "trailingQuietSamples": 134318,
+      "bytes": 509112,
+      "sha256": "0bfe2cf28306454adb5a3012547f2a3c78b89f1a169f07153a8abba99daae20d",
+      "averageKbps": 53.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

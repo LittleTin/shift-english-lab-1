@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g050",
+  "questionNumbers": [
+    50,
+    51,
+    52
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g050/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "1f73fd79ef06fa948de7cd6612eb4b47e0df4f247c450088db1531bf476b3958",
+      "wavSha256": "667c2df04fdbb0b8b5e6ee293846de16cd3650489ca3b94cf0845f0876eb2962",
+      "pcmSha256": "9742cfc48d4c4d252efc36242c94eb47cefa19bd25a83b3f71e1f25a416d0e80",
+      "samples": 2547000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3526409e04e2536c567cc79dadec3577fcbf7bc0ad049193809938c31bfc7634",
+      "wavSha256": "7c9c8f80a6fad8664f7f5870328c6918501e5883e265737e12921e5a8434199f",
+      "pcmSha256": "36cc740e1eb70ed1cc35a5a7a18e030b9a26b12a9f46f618a666957e0d8ad647",
+      "samples": 1337880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6030a48956007a4230824787f8bede294de99e31311056d38e8adbcf10173df8",
+      "wavSha256": "155bb1dbc9ca2104beb7d4789cb43d70ef38f73d08eab479a896643d733833f5",
+      "pcmSha256": "011ce4339411cb700ac2c5de46a2b8f2b7a036b1476a58806aa7a70d157808e2",
+      "samples": 222600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      237532
+    ],
+    [
+      353823,
+      880128
+    ],
+    [
+      996506,
+      1337880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2643000,
+      "pcmSha256": "9742cfc48d4c4d252efc36242c94eb47cefa19bd25a83b3f71e1f25a416d0e80",
+      "speechLeadFrames": 7312,
+      "speechTrailFrames": 39799
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2643000,
+      "endFrame48k": 2739000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318600,
+      "pcmSha256": "011ce4339411cb700ac2c5de46a2b8f2b7a036b1476a58806aa7a70d157808e2",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39329,
+      "text": "Questions 50 through 52 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318600,
+      "endFrame48k": 335400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 335400,
+      "endFrame48k": 2882400,
+      "pcmSha256": "9742cfc48d4c4d252efc36242c94eb47cefa19bd25a83b3f71e1f25a416d0e80",
+      "speechLeadFrames": 7312,
+      "speechTrailFrames": 39799
+    },
+    {
+      "phase": "question-stem",
+      "question": 50,
+      "startFrame48k": 2882400,
+      "endFrame48k": 3119932,
+      "pcmSha256": "f60a171ec4f6905d40e975fd04e8be092e132bed20f46a4b44876ff4dc48f7ac",
+      "speechLeadFrames": 6814,
+      "speechTrailFrames": 16902,
+      "text": "Number 50. Why will only some products be photographed again?"
+    },
+    {
+      "phase": "response",
+      "question": 50,
+      "startFrame48k": 3119932,
+      "endFrame48k": 3503932,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 51,
+      "startFrame48k": 3503932,
+      "endFrame48k": 4030237,
+      "pcmSha256": "733d459976c851d6a899b5f8546b8891ffa59760c3892d9b9aae8d5fc0f33d1a",
+      "speechLeadFrames": 17062,
+      "speechTrailFrames": 17775,
+      "text": "Number 51. The first file is clearly a dark mug, and its handle looks fine in the mail viewer. What still needs to happen before the batch is approved?"
+    },
+    {
+      "phase": "response",
+      "question": 51,
+      "startFrame48k": 4030237,
+      "endFrame48k": 4414237,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 52,
+      "startFrame48k": 4414237,
+      "endFrame48k": 4755611,
+      "pcmSha256": "2a11dea2b857ea7c1303bcb7550a8d2bc447a597090dcf942a91ff97c5ee31d5",
+      "speechLeadFrames": 16985,
+      "speechTrailFrames": 38848,
+      "text": "Number 52. Why would naming the preview after the room make the requested check less useful?"
+    },
+    {
+      "phase": "response",
+      "question": 52,
+      "startFrame48k": 4755611,
+      "endFrame48k": 5139611,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5139611,
+      "endFrame48k": 5235611,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g050/media/audio/formal-groups/test-13/t13-g050.ogg",
+      "pcmSamples": 5235611,
+      "pcmSha256": "fe0568828e21338a548ce6fb0a454b69088446a79a9de3e49369327325422b13",
+      "decodedSamples": 5235611,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518538,
+      "bytes": 594185,
+      "sha256": "de81728b3582a045e3a30842e886f6566b65e8017f3a6cfc93b0a8eaf1e9a46f",
+      "averageKbps": 43.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g050/media/audio/practice-groups/test-13/t13-g050.ogg",
+      "pcmSamples": 2739000,
+      "pcmSha256": "24b8e5094c5493efe6725afca3219e7b8d63cd2491f4ac6afbc2444c0ee218b7",
+      "decodedSamples": 2739000,
+      "leadingQuietSamples": 103299,
+      "trailingQuietSamples": 134888,
+      "bytes": 386353,
+      "sha256": "c196f6b2afb521a38e9db47310e0603b55e825322fd93aac96153ba684619ee1",
+      "averageKbps": 54.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

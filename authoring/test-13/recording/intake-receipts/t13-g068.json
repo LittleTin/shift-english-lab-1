@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g068",
+  "questionNumbers": [
+    68,
+    69,
+    70
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g068/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "e7285eb24cc8acfbd7668c2cbbafdceca2909dea1e1d16498ce5fe21563b8762",
+      "wavSha256": "b58fdaa2d0b005b6aa97d9b4d5167a196964b52c685f7785e2479fa2499ee4ec",
+      "pcmSha256": "710b4b6038ea41dfe5b45811e839b4fbbc1b38fd6645cac90ea77c13c05df9ed",
+      "samples": 3198600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "ef6ca4391817f8327811688a8c09fdb68a3cfeb37dcdf45b088f2b71fb341a6d",
+      "wavSha256": "448a26e141ece0e037bbf6d9dbcbb34f8bc803a5660b2a232a11fdec05b742a3",
+      "pcmSha256": "0457d92a2234b40e22f950531ae82b401a12c51279866588c77508cac279de63",
+      "samples": 1624680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0e4dc1df51a1b3a14a37bc122701d3d515d76e4069463d8ec8f5b7b39bbf5f21",
+      "wavSha256": "01ce430a2d84b3344ed757188854a6dd98fb70f6083c759b3d69d6fbba7210b2",
+      "pcmSha256": "44bea2c3e43dd3a458bdca4a01e746ae4505c5c261862eef6291309b0ef960a3",
+      "samples": 255000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      593931
+    ],
+    [
+      710189,
+      1236234
+    ],
+    [
+      1352297,
+      1624680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3294600,
+      "pcmSha256": "710b4b6038ea41dfe5b45811e839b4fbbc1b38fd6645cac90ea77c13c05df9ed",
+      "speechLeadFrames": 6818,
+      "speechTrailFrames": 41486
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3294600,
+      "endFrame48k": 3390600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 351000,
+      "pcmSha256": "44bea2c3e43dd3a458bdca4a01e746ae4505c5c261862eef6291309b0ef960a3",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38781,
+      "text": "Questions 68 through 70 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 351000,
+      "endFrame48k": 367800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 367800,
+      "endFrame48k": 3566400,
+      "pcmSha256": "710b4b6038ea41dfe5b45811e839b4fbbc1b38fd6645cac90ea77c13c05df9ed",
+      "speechLeadFrames": 6818,
+      "speechTrailFrames": 41486
+    },
+    {
+      "phase": "question-stem",
+      "question": 68,
+      "startFrame48k": 3566400,
+      "endFrame48k": 4160331,
+      "pcmSha256": "44c7b37c59d8021352e81569d453cd99e4cad35019e8bb6abd97eb0efba57060",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 16896,
+      "text": "Number 68. Look at the graphic. It is raining, the wind warning is still in effect, and the kitchen is available. Which plan will let the vendor serve while the market is open?"
+    },
+    {
+      "phase": "response",
+      "question": 68,
+      "startFrame48k": 4160331,
+      "endFrame48k": 4544331,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 69,
+      "startFrame48k": 4544331,
+      "endFrame48k": 5070376,
+      "pcmSha256": "bbe76c032797f6cd1764e50d9b5007d55af5698ca5d48cdd4a7c8ef0386f055b",
+      "speechLeadFrames": 16931,
+      "speechTrailFrames": 16973,
+      "text": "Number 69. The menu is already up and ten minutes have passed. The woman has not said the coffee is ready. What should the volunteers do?"
+    },
+    {
+      "phase": "response",
+      "question": 69,
+      "startFrame48k": 5070376,
+      "endFrame48k": 5454376,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 70,
+      "startFrame48k": 5454376,
+      "endFrame48k": 5726759,
+      "pcmSha256": "94e39fc709ef2978018dba413b249934e684e92b5ee7c65d849c9c5ee025975c",
+      "speechLeadFrames": 17224,
+      "speechTrailFrames": 39616,
+      "text": "Number 70. What will the woman photograph if she brews at the table?"
+    },
+    {
+      "phase": "response",
+      "question": 70,
+      "startFrame48k": 5726759,
+      "endFrame48k": 6110759,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6110759,
+      "endFrame48k": 6206759,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g068/media/audio/formal-groups/test-13/t13-g068.ogg",
+      "pcmSamples": 6206759,
+      "pcmSha256": "824ae48d0e1341820d574c73d256b28cf372b13c1fb5bfcd7da767ca625587ed",
+      "decodedSamples": 6206759,
+      "leadingQuietSamples": 103352,
+      "trailingQuietSamples": 518545,
+      "bytes": 702034,
+      "sha256": "03dfb4bd0d0885a0034e44c9ac3a98881a12d523a50e4a075d5f7b109c802f7d",
+      "averageKbps": 43.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g068/media/audio/practice-groups/test-13/t13-g068.ogg",
+      "pcmSamples": 3390600,
+      "pcmSha256": "412a1c4c8e6d76c9f77c1d2d3c3016ba19c6ee57bc4a37b81480b558d8b75081",
+      "decodedSamples": 3390600,
+      "leadingQuietSamples": 101293,
+      "trailingQuietSamples": 137225,
+      "bytes": 456732,
+      "sha256": "2e7ede4220fb7702898abcce4eb0c4aa381153ba9ba667a8875700670d287694",
+      "averageKbps": 51.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

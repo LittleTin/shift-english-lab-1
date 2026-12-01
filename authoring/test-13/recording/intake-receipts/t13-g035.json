@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g035",
+  "questionNumbers": [
+    35,
+    36,
+    37
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g035/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "94dc8cf4a55f714870077121e5a30e492e31073b92226e3c98d7dce3d8c234d7",
+      "wavSha256": "88c4e60b08b378f6c52a8b0c70b3a77bced91b516c77afacdf94ebbe43c0bf9a",
+      "pcmSha256": "1025036eec13e42572ed131032099016a451286dcfac0bb87f339df9be422c08",
+      "samples": 2717433,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "494c811dabe7f6abcfdb9a26c3a71a9488f791701c197032e24585fcb12db5c2",
+      "wavSha256": "7cfb9200c1ef0c16b3cb2e8b3458045dcfca1cadbd3f381c8b39cb2f0dc60729",
+      "pcmSha256": "7a3b85e3fe4a8bbf950b264ca5ad2ef0e5e1d57c87b710f9468bc20664370e80",
+      "samples": 1168680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "df98e014ce5d47df3c5e5455ec5f014b066eaaa25867177ecf8e3e91e261f127",
+      "wavSha256": "6d26cc93c9f4b3604f9f06499493345e3083010470e0fee251adc24ff6915ff0",
+      "pcmSha256": "9c2e260befd527791ed9a2ec32d2c3b57682d8d17a079bd28f2289c3ccd456dd",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      331673
+    ],
+    [
+      447461,
+      780024
+    ],
+    [
+      896429,
+      1168680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2813433,
+      "pcmSha256": "1025036eec13e42572ed131032099016a451286dcfac0bb87f339df9be422c08",
+      "speechLeadFrames": 6521,
+      "speechTrailFrames": 42173
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2813433,
+      "endFrame48k": 2909433,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "9c2e260befd527791ed9a2ec32d2c3b57682d8d17a079bd28f2289c3ccd456dd",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 35 through 37 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 3069033,
+      "pcmSha256": "1025036eec13e42572ed131032099016a451286dcfac0bb87f339df9be422c08",
+      "speechLeadFrames": 6521,
+      "speechTrailFrames": 42173
+    },
+    {
+      "phase": "question-stem",
+      "question": 35,
+      "startFrame48k": 3069033,
+      "endFrame48k": 3400706,
+      "pcmSha256": "7b7f1a1c6d5626a08d1cf8a56e774fb02be000c13732c6ad6b59c57b66ddae58",
+      "speechLeadFrames": 7052,
+      "speechTrailFrames": 17136,
+      "text": "Number 35. What do the owner’s first remarks and her change of mind suggest about her priority?"
+    },
+    {
+      "phase": "response",
+      "question": 35,
+      "startFrame48k": 3400706,
+      "endFrame48k": 3784706,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 36,
+      "startFrame48k": 3784706,
+      "endFrame48k": 4117269,
+      "pcmSha256": "a9a293238f0a88c73c184329394a52da8093c99256b1e6c6307566a2416b0cd1",
+      "speechLeadFrames": 16912,
+      "speechTrailFrames": 17343,
+      "text": "Number 36. What should stay on Thursday’s work list after the owner changes her pickup day?"
+    },
+    {
+      "phase": "response",
+      "question": 36,
+      "startFrame48k": 4117269,
+      "endFrame48k": 4501269,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 37,
+      "startFrame48k": 4501269,
+      "endFrame48k": 4773520,
+      "pcmSha256": "43d49c99906bd9f28665a04b14a314a06ad531962ddb9bf1d6938e3a6118d7f5",
+      "speechLeadFrames": 17053,
+      "speechTrailFrames": 39545,
+      "text": "Number 37. Where would the clerk work to stop the corner curling?"
+    },
+    {
+      "phase": "response",
+      "question": 37,
+      "startFrame48k": 4773520,
+      "endFrame48k": 5157520,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5157520,
+      "endFrame48k": 5253520,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g035/media/audio/formal-groups/test-13/t13-g035.ogg",
+      "pcmSamples": 5253520,
+      "pcmSha256": "30f64c290bf842b1385498eeec27595a29573311174c318ef4595d7441660480",
+      "decodedSamples": 5253520,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518605,
+      "bytes": 563084,
+      "sha256": "3c573824117191f0a0277d59cb3d536dd169d74ee9927c05c4db5baeb17f45a5",
+      "averageKbps": 41.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g035/media/audio/practice-groups/test-13/t13-g035.ogg",
+      "pcmSamples": 2909433,
+      "pcmSha256": "ae7548f5c8d7fe1d5350f080958af80fd004d8c9db655d8c8cfd5719fe5fcf7b",
+      "decodedSamples": 2909433,
+      "leadingQuietSamples": 102450,
+      "trailingQuietSamples": 137571,
+      "bytes": 381237,
+      "sha256": "7c104082c7c08ebf7ec8a08a478c08478784f88bebf2f2d87d38908a407dfaa7",
+      "averageKbps": 50.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

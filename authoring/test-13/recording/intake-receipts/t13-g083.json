@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g083",
+  "questionNumbers": [
+    83,
+    84,
+    85
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g083/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "52108124e64636850ba755f1292bd1b6f91628d1ab255690c15d543a5b24486c",
+      "wavSha256": "7f0b36cee4fbb5fe4e65b6e359725174d24a9e7127bd3ea7217e494b9f475b0a",
+      "pcmSha256": "a9b99b075d029cdb069c07255ca6585eeebbe185fa832f87fae707ee3d82271d",
+      "samples": 3736800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "962138504c389e1f19aaad6966dc6e48d739de2525b4869f86c55ec5e45cd3f5",
+      "wavSha256": "c803c89a1f6600c8f8560878e06214c8d14b795eac2b2cb799e66e7ffb0c1491",
+      "pcmSha256": "dac16e9c698918aff5da76e9cbdf6d8eff09bb6b9243c95e8b26c90f92d6b267",
+      "samples": 2054880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "22454bde11abb36e3d11291c7e27063d75bad73e85b1af8bae66d2b318aa54f1",
+      "wavSha256": "3f2b74929e183065aec5f9699850f2747bd804c1ccae06446c27b8660c312220",
+      "pcmSha256": "4d45e84b632e718edca06f6104a77109177b7eb7fcfb5b55d28c7d151f4d41a0",
+      "samples": 213000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      539183
+    ],
+    [
+      655623,
+      1308271
+    ],
+    [
+      1425000,
+      2054880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3832800,
+      "pcmSha256": "a9b99b075d029cdb069c07255ca6585eeebbe185fa832f87fae707ee3d82271d",
+      "speechLeadFrames": 7419,
+      "speechTrailFrames": 39537
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3832800,
+      "endFrame48k": 3928800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 309000,
+      "pcmSha256": "4d45e84b632e718edca06f6104a77109177b7eb7fcfb5b55d28c7d151f4d41a0",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39686,
+      "text": "Questions 83 through 85 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 309000,
+      "endFrame48k": 325800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 325800,
+      "endFrame48k": 4062600,
+      "pcmSha256": "a9b99b075d029cdb069c07255ca6585eeebbe185fa832f87fae707ee3d82271d",
+      "speechLeadFrames": 7419,
+      "speechTrailFrames": 39537
+    },
+    {
+      "phase": "question-stem",
+      "question": 83,
+      "startFrame48k": 4062600,
+      "endFrame48k": 4601783,
+      "pcmSha256": "def5745becdde39da153c495acfaa5d221d1eb715d0665b569853bb21bc224ef",
+      "speechLeadFrames": 7033,
+      "speechTrailFrames": 17670,
+      "text": "Number 83. A participant’s partner plans to approach the turning point from the opposite direction. What would make the practice directions useful outside the workshop?"
+    },
+    {
+      "phase": "response",
+      "question": 83,
+      "startFrame48k": 4601783,
+      "endFrame48k": 4985783,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 84,
+      "startFrame48k": 4985783,
+      "endFrame48k": 5638431,
+      "pcmSha256": "30e5b39e1cdb31dee6a49cd1fba0921421d4864b7119158db9fce1ce79629173",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 17162,
+      "text": "Number 84. A visitor’s email app won’t let her in even though she knows her password. She can’t get the one-time code and would like larger text on her phone. What help fits both problems?"
+    },
+    {
+      "phase": "response",
+      "question": 84,
+      "startFrame48k": 5638431,
+      "endFrame48k": 6022431,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 85,
+      "startFrame48k": 6022431,
+      "endFrame48k": 6652311,
+      "pcmSha256": "480eea1ea023061975d529c56ee4d8104c04a7989adf2a2501c30228d27a2a62",
+      "speechLeadFrames": 17147,
+      "speechTrailFrames": 39326,
+      "text": "Number 85. A visitor moves to a round table for text-size help and later finds only blue return slots for a yellow-cased training phone. Which sequence follows the instructions?"
+    },
+    {
+      "phase": "response",
+      "question": 85,
+      "startFrame48k": 6652311,
+      "endFrame48k": 7036311,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7036311,
+      "endFrame48k": 7132311,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g083/media/audio/formal-groups/test-13/t13-g083.ogg",
+      "pcmSamples": 7132311,
+      "pcmSha256": "8753802998002db71f58e2b51261b910eb4e724f5cb1d984fd977dfc6a6f295f",
+      "decodedSamples": 7132311,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518971,
+      "bytes": 859626,
+      "sha256": "c95e7df4998039f0a795d492fc312ec7fa9137c88cdb8ba71cccdc00a82a0c01",
+      "averageKbps": 46.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g083/media/audio/practice-groups/test-13/t13-g083.ogg",
+      "pcmSamples": 3928800,
+      "pcmSha256": "f25b6538130d205790323f17ee1a24c76a8ef67eacff9c629f324323a5a85c7a",
+      "decodedSamples": 3928800,
+      "leadingQuietSamples": 103406,
+      "trailingQuietSamples": 134821,
+      "bytes": 546265,
+      "sha256": "61824cc387d988eef565a8463db7ddd8afcb3d9e22aace8c036a65325eb59d31",
+      "averageKbps": 53.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

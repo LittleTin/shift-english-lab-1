@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g047",
+  "questionNumbers": [
+    47,
+    48,
+    49
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g047/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d95bf705944251a8238efd90351220359b95e8d6f5ac656f9705939651b64458",
+      "wavSha256": "8c520cefe6ec612af738d638dddff42c24c6952421886cfe5573bf2719c7da49",
+      "pcmSha256": "0aa28a329bd8558fccd62715a191caae76c8f2efca29d801718408cea426edaa",
+      "samples": 2567400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "f0f0836bb7b87f1881e81ff6237dd359a40d1625efe982b1bbb7537c1d90ffa6",
+      "wavSha256": "00236a89e57249140326063530ab34a4d8b1bcfcdc0ebb51555fe2186759a000",
+      "pcmSha256": "50a81cad30db18380270c1beb14dc3ef02e4c9935a1b6cf5ea7c68fb7d92ec64",
+      "samples": 1383480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d56b4de4e3658db573c87410c19afbef0b4c06253e0fb4dc0db0cef92a4d86e4",
+      "wavSha256": "7d18a3bfcf3d683c10d71a8e27e9412150567d2ad12601ad9c64456702ca3db2",
+      "pcmSha256": "a119b1bfc94364a99de6d93ac0ef1892e6d4e5b93de10838c8919b2a292037ce",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      402547
+    ],
+    [
+      518650,
+      948020
+    ],
+    [
+      1064304,
+      1383480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2663400,
+      "pcmSha256": "0aa28a329bd8558fccd62715a191caae76c8f2efca29d801718408cea426edaa",
+      "speechLeadFrames": 6738,
+      "speechTrailFrames": 38864
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2663400,
+      "endFrame48k": 2759400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "a119b1bfc94364a99de6d93ac0ef1892e6d4e5b93de10838c8919b2a292037ce",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38852,
+      "text": "Questions 47 through 49 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2919000,
+      "pcmSha256": "0aa28a329bd8558fccd62715a191caae76c8f2efca29d801718408cea426edaa",
+      "speechLeadFrames": 6738,
+      "speechTrailFrames": 38864
+    },
+    {
+      "phase": "question-stem",
+      "question": 47,
+      "startFrame48k": 2919000,
+      "endFrame48k": 3321547,
+      "pcmSha256": "a5fec6d4b52bca6da76a25e9aae4fe6a21fe21cb06cd401daf5c30e9eccd5c94",
+      "speechLeadFrames": 7003,
+      "speechTrailFrames": 16922,
+      "text": "Number 47. Which seating arrangement lets an attendee and a relative sit next to each other while preserving the required sightline?"
+    },
+    {
+      "phase": "response",
+      "question": 47,
+      "startFrame48k": 3321547,
+      "endFrame48k": 3705547,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 48,
+      "startFrame48k": 3705547,
+      "endFrame48k": 4134917,
+      "pcmSha256": "029a817c1a9ea67627160ce830df8b07d1df53e158c8f212810e9804f9a32d37",
+      "speechLeadFrames": 16810,
+      "speechTrailFrames": 18151,
+      "text": "Number 48. A relative says she’ll arrive after the attendee. What decision does that information help the woman make?"
+    },
+    {
+      "phase": "response",
+      "question": 48,
+      "startFrame48k": 4134917,
+      "endFrame48k": 4518917,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 49,
+      "startFrame48k": 4518917,
+      "endFrame48k": 4838093,
+      "pcmSha256": "cc919af61ed2e25c4e011d6a1cc405b805977f9cc62d37183a298667b2b4b474",
+      "speechLeadFrames": 17232,
+      "speechTrailFrames": 38793,
+      "text": "Number 49. What change does the man suggest if more interpretation is needed?"
+    },
+    {
+      "phase": "response",
+      "question": 49,
+      "startFrame48k": 4838093,
+      "endFrame48k": 5222093,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5222093,
+      "endFrame48k": 5318093,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g047/media/audio/formal-groups/test-13/t13-g047.ogg",
+      "pcmSamples": 5318093,
+      "pcmSha256": "1e2d343cf4ccea693ccf2a5e5b27254d9a29c7a6358daaf8c54cd329943e1249",
+      "decodedSamples": 5318093,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518618,
+      "bytes": 602705,
+      "sha256": "9b577c80a1fd8e0dc60c4ee7cd64843f606bebfeff8b616876d1913ae5c70167",
+      "averageKbps": 43.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g047/media/audio/practice-groups/test-13/t13-g047.ogg",
+      "pcmSamples": 2759400,
+      "pcmSha256": "3a9b8ff7de0bb3dac540211d980514ae583393f23288dae1faa0a183f85ae0cd",
+      "decodedSamples": 2759400,
+      "leadingQuietSamples": 102639,
+      "trailingQuietSamples": 134463,
+      "bytes": 389238,
+      "sha256": "85497ae2a95e34adaf05eca96c9cdacdc01758cb20215fc8b778e4a69800b29b",
+      "averageKbps": 54.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

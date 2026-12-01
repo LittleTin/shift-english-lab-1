@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "64a5cad4f448c17ad84842bef41782188beb052d24d6a81363ff1d76a05d28db",
+      "wavSha256": "812b34825c9710a876db6599b489b5fc8722111b98c8cb32fd4a59bcc8473859",
+      "pcmSha256": "a6edc60bb5d4b6a20c08d2183bf9bb2ead44701dc10882d56b48548395ec02bd",
+      "samples": 3732000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "5931f9bad8f88edd12eaccd6fc07584821f41e69bcbef48e619bdd568b0e2a80",
+      "wavSha256": "97dd173aa15f3acb5153c36f3d4a5385372e23bc779b63a56a82d5279bc1fb7c",
+      "pcmSha256": "57863b4093aa982d7833a720a61b45738df474b6c81751df530b2353926db496",
+      "samples": 1838880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "30420cc6360a13922fc17edb01c5fa6e368796dffad7a675664c65ce54f4399e",
+      "wavSha256": "5a1c4f672b5039688c521401a0fbcc1e38efd962748a3dcce5c6996a42dc4641",
+      "pcmSha256": "105be68b2ac3724bda81ef9aa7c5fc5085688a8bfefc49a6789831f3352b19f5",
+      "samples": 247800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      391309
+    ],
+    [
+      507854,
+      1141655
+    ],
+    [
+      1258213,
+      1838880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3828000,
+      "pcmSha256": "a6edc60bb5d4b6a20c08d2183bf9bb2ead44701dc10882d56b48548395ec02bd",
+      "speechLeadFrames": 7263,
+      "speechTrailFrames": 40748
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3828000,
+      "endFrame48k": 3924000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 343800,
+      "pcmSha256": "105be68b2ac3724bda81ef9aa7c5fc5085688a8bfefc49a6789831f3352b19f5",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 38784,
+      "text": "Questions 95 through 97 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 343800,
+      "endFrame48k": 360600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 360600,
+      "endFrame48k": 4092600,
+      "pcmSha256": "a6edc60bb5d4b6a20c08d2183bf9bb2ead44701dc10882d56b48548395ec02bd",
+      "speechLeadFrames": 7263,
+      "speechTrailFrames": 40748
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 4092600,
+      "endFrame48k": 4483909,
+      "pcmSha256": "a51055852319ff5ba848c3957f3a0808a9b505a834b5a326f031ccd43d103165",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17771,
+      "text": "Number 95. Look at the graphic. Which session should someone bringing a folding stool but no clamp book?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 4483909,
+      "endFrame48k": 4867909,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 4867909,
+      "endFrame48k": 5501710,
+      "pcmSha256": "f787e18e085b75edf25cd2ca9a61ff0b1556e7dc971e6d54c111f9e7d1b8f987",
+      "speechLeadFrames": 16978,
+      "speechTrailFrames": 17236,
+      "text": "Number 96. One stool has a bowed seat that doesn’t move on its supports. Another looks straight but its seat moves on both level benches. What would the tutor most likely recommend?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 5501710,
+      "endFrame48k": 5885710,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 5885710,
+      "endFrame48k": 6466377,
+      "pcmSha256": "a42b8a6c2f9686a9452a0046b29efd111d2813eebd0be2f286a1838c30ccfeb1",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 38908,
+      "text": "Number 97. A visitor is sitting at a bench but decides not to help with a repair. Which change would let her keep following the demonstration without sending the wrong signal?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 6466377,
+      "endFrame48k": 6850377,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6850377,
+      "endFrame48k": 6946377,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g095/media/audio/formal-groups/test-13/t13-g095.ogg",
+      "pcmSamples": 6946377,
+      "pcmSha256": "a4fe1a8634e5b7a0bd767d49923a25cfa28e0db8c247a2cb069dddc5a1161cea",
+      "decodedSamples": 6946377,
+      "leadingQuietSamples": 103323,
+      "trailingQuietSamples": 518526,
+      "bytes": 844444,
+      "sha256": "661991e0f74378eed2ceb9acc18668a62eae278a848e5b18eeb135fce10418ba",
+      "averageKbps": 46.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g095/media/audio/practice-groups/test-13/t13-g095.ogg",
+      "pcmSamples": 3924000,
+      "pcmSha256": "a936cdcab552422000ccd1af2373bbac1e6bde27f45ddf2c139547122e5e06f8",
+      "decodedSamples": 3924000,
+      "leadingQuietSamples": 103171,
+      "trailingQuietSamples": 136149,
+      "bytes": 562603,
+      "sha256": "5bbcf06b8552e5058fe8632ebee351af3d7a737bc1c8c55ce71494a22e96fa40",
+      "averageKbps": 55.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

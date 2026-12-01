@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g065",
+  "questionNumbers": [
+    65,
+    66,
+    67
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-032-070.json",
+    "sha256": "d52d197f818068ad666bde2b97ffa7106ced8667de7814aaee8d3798ca6de33a"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g065/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "f4bd0d85e2eaac35139b412cb2961d7b3062849f5b3363aaa67a935c0e314913",
+      "wavSha256": "ebe1d36bd211eac831e4070f7777eabcae5036a02a17eaf6fb02fa0199acfa68",
+      "pcmSha256": "4e09165dc869e8895f0334f87ace05640e700eb54de053ce175945c0b64f9003",
+      "samples": 3149176,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "4ab8d1d0bc3df5ea762d58e04cbea62f19b3ce2471fe7f3c5df91d0fcb4dd58c",
+      "wavSha256": "b5e87ea2458bb4c60b01e61ca81f2af8a59badf64160daf51261d2fb64d82187",
+      "pcmSha256": "4165243afd81822b26af088a11c35187bff7c6cd59366f72e53e29e4b4183012",
+      "samples": 1473480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "01141a8d977c82422a1cab0e20dd0bda9bb973570a334e66a8b48533b46f4488",
+      "wavSha256": "1146b7c786b3e92f3aed225ee76c0b157eb8e5a934a8ce0d872c3287d5aecba8",
+      "pcmSha256": "99832fde3f57b564ec328c63fa02d3918540a9cc5668c12054bbc5909b23d3b4",
+      "samples": 246000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      327595
+    ],
+    [
+      443006,
+      861100
+    ],
+    [
+      977442,
+      1473480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3245176,
+      "pcmSha256": "4e09165dc869e8895f0334f87ace05640e700eb54de053ce175945c0b64f9003",
+      "speechLeadFrames": 8223,
+      "speechTrailFrames": 41466
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3245176,
+      "endFrame48k": 3341176,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 342000,
+      "pcmSha256": "99832fde3f57b564ec328c63fa02d3918540a9cc5668c12054bbc5909b23d3b4",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38852,
+      "text": "Questions 65 through 67 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 342000,
+      "endFrame48k": 358800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 358800,
+      "endFrame48k": 3507976,
+      "pcmSha256": "4e09165dc869e8895f0334f87ace05640e700eb54de053ce175945c0b64f9003",
+      "speechLeadFrames": 8223,
+      "speechTrailFrames": 41466
+    },
+    {
+      "phase": "question-stem",
+      "question": 65,
+      "startFrame48k": 3507976,
+      "endFrame48k": 3835571,
+      "pcmSha256": "c72a742afd16cf5a8f748034475ae1c3b9f1a2d30ba07d011be8304ddf7a77ac",
+      "speechLeadFrames": 7001,
+      "speechTrailFrames": 17350,
+      "text": "Number 65. What best explains why the gardener hesitates to water the limp basil again?"
+    },
+    {
+      "phase": "response",
+      "question": 65,
+      "startFrame48k": 3835571,
+      "endFrame48k": 4219571,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 66,
+      "startFrame48k": 4219571,
+      "endFrame48k": 4637665,
+      "pcmSha256": "07caee129490ff5b09f45c4a7a2d310a16f34857b749d863701e626d8c75ec31",
+      "speechLeadFrames": 17539,
+      "speechTrailFrames": 17128,
+      "text": "Number 66. If the sill is ready but the balcony is still windy tomorrow, why would it make sense to move only the mint to the sill?"
+    },
+    {
+      "phase": "response",
+      "question": 66,
+      "startFrame48k": 4637665,
+      "endFrame48k": 5021665,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 67,
+      "startFrame48k": 5021665,
+      "endFrame48k": 5517703,
+      "pcmSha256": "4c205ea586bde829694c8775e4629b5f1a88f099958e527f7270165b45c51252",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 38828,
+      "text": "Number 67. When the neighbour gets home and helps with the full tray, which plan avoids interfering with the laundry without leaving the basil sitting in water?"
+    },
+    {
+      "phase": "response",
+      "question": 67,
+      "startFrame48k": 5517703,
+      "endFrame48k": 5901703,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5901703,
+      "endFrame48k": 5997703,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g065/media/audio/formal-groups/test-13/t13-g065.ogg",
+      "pcmSamples": 5997703,
+      "pcmSha256": "3aa52dc0a9adf442f2b8a2c581e8ba60a65609e6e8d6548c650a3c997e05c489",
+      "decodedSamples": 5997703,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 518564,
+      "bytes": 685795,
+      "sha256": "3ae86827a51e79dffa5d5d308c7ebe88ec897eeb3ee513bbcc369003cc353429",
+      "averageKbps": 43.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g065/media/audio/practice-groups/test-13/t13-g065.ogg",
+      "pcmSamples": 3341176,
+      "pcmSha256": "c368b7b4b324b40fbbe910581132e34b731f509d129eba020697154f339414ab",
+      "decodedSamples": 3341176,
+      "leadingQuietSamples": 104021,
+      "trailingQuietSamples": 137281,
+      "bytes": 453552,
+      "sha256": "e28154ff47fcae8ee74376171621bc35e1426c6edf361382786ecf8431d49450",
+      "averageKbps": 52.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

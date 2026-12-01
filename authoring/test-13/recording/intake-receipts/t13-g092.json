@@ -1,0 +1,201 @@
+{
+  "testId": "test-13",
+  "edition": "t13",
+  "lockVersion": "t13-q-lock-v1",
+  "questionLockCommit": "435322e34fa0ab55c31beaccb7ae41852a31b939",
+  "groupId": "t13-g092",
+  "questionNumbers": [
+    92,
+    93,
+    94
+  ],
+  "manuscript": {
+    "file": "authoring/test-13/recording/manuscript-071-100.json",
+    "sha256": "80e31a658d2da0832523afad04ce17972004e49ccaa5b60d25f5905ea77e80ec"
+  },
+  "lockedGroupSource": "authoring/test-13/groups/t13-g092/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at the middle of its long pauses.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d744d525a6150c1b9ae7467988b82d036d3295db88355d26da8e2acdb0057c2c",
+      "wavSha256": "25508a2692f29e959dc77ce6498b8746e890a6dea80d1b88022a75b159840c3e",
+      "pcmSha256": "cc226306f52f117e3cab436666c2117c8da06041c4915b1a1415f2e3b2a2592a",
+      "samples": 4191600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "a72d120c6fbe89378dde81df9000c9dc8559ee17858cdf040a3d06bd642dbe1c",
+      "wavSha256": "ad2dc22658b4bcdc1f00be1c80127c1a7fea0daa4d2b34af8f280ae4352dfccf",
+      "pcmSha256": "cf1f5085a5a12e8c4a11924115de172df624702a9fd8a0b06d409b2dc707f326",
+      "samples": 2215680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+      "wavSha256": "fa588f646030dd322f7c2a80634d661fa71a446e21425920cf0a00a7806c376b",
+      "pcmSha256": "880bba8ec0f791873a44f5f972afa607642fa0132a844260c6a29318cc81cc09",
+      "samples": 217200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      790416
+    ],
+    [
+      906852,
+      1389109
+    ],
+    [
+      1505408,
+      2215680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4287600,
+      "pcmSha256": "cc226306f52f117e3cab436666c2117c8da06041c4915b1a1415f2e3b2a2592a",
+      "speechLeadFrames": 6958,
+      "speechTrailFrames": 40383
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4287600,
+      "endFrame48k": 4383600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 313200,
+      "pcmSha256": "880bba8ec0f791873a44f5f972afa607642fa0132a844260c6a29318cc81cc09",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 92 through 94 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 313200,
+      "endFrame48k": 330000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 330000,
+      "endFrame48k": 4521600,
+      "pcmSha256": "cc226306f52f117e3cab436666c2117c8da06041c4915b1a1415f2e3b2a2592a",
+      "speechLeadFrames": 6958,
+      "speechTrailFrames": 40383
+    },
+    {
+      "phase": "question-stem",
+      "question": 92,
+      "startFrame48k": 4521600,
+      "endFrame48k": 5312016,
+      "pcmSha256": "5a0d8c2c71f631a6d8016632444b990cc9aa3663758e1e9b503425b516eb5b36",
+      "speechLeadFrames": 6622,
+      "speechTrailFrames": 17986,
+      "text": "Number 92. A storyteller’s photograph shows a worker pulling a chain to ring the old market bell. The storyteller wants listeners to understand why the sound is from the market, not from a passing cyclist. Which recording plan would work best?"
+    },
+    {
+      "phase": "response",
+      "question": 92,
+      "startFrame48k": 5312016,
+      "endFrame48k": 5696016,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 93,
+      "startFrame48k": 5696016,
+      "endFrame48k": 6178273,
+      "pcmSha256": "41a2e85a3f270b4e34bc61cf3767e7608986c8906a964d86b50aee075cb7169f",
+      "speechLeadFrames": 17016,
+      "speechTrailFrames": 16857,
+      "text": "Number 93. Two storytellers’ voices are heard in the same story segment. Why doesn't that necessarily mean they stood together in the hall?"
+    },
+    {
+      "phase": "response",
+      "question": 93,
+      "startFrame48k": 6178273,
+      "endFrame48k": 6562273,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 94,
+      "startFrame48k": 6562273,
+      "endFrame48k": 7272545,
+      "pcmSha256": "83d388ba0a04548ca986b3d9f9fe7893b15e9260d1c4d209abe2c96d476a0b50",
+      "speechLeadFrames": 16952,
+      "speechTrailFrames": 38841,
+      "text": "Number 94. A storyteller's earlier card allowed online posting. Her new signed card leaves the online line blank and gives permission to print her story title. What may the organisers do now?"
+    },
+    {
+      "phase": "response",
+      "question": 94,
+      "startFrame48k": 7272545,
+      "endFrame48k": 7656545,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7656545,
+      "endFrame48k": 7752545,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-13/groups/t13-g092/media/audio/formal-groups/test-13/t13-g092.ogg",
+      "pcmSamples": 7752545,
+      "pcmSha256": "b24ef48c2bfd5831dd8c82ac98ee297261c1b50a34a0f0731c5c598dae28aafc",
+      "decodedSamples": 7752545,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518455,
+      "bytes": 986529,
+      "sha256": "cf2b569433488e5480b3dab23fdbb8e6d7214a4b751a000e14b00c9bcee9608b",
+      "averageKbps": 48.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-13/groups/t13-g092/media/audio/practice-groups/test-13/t13-g092.ogg",
+      "pcmSamples": 4383600,
+      "pcmSha256": "31f93901d9d0cf888cdd2001c196358b43f90c1eca9826e14e6f141d747bcdb5",
+      "decodedSamples": 4383600,
+      "leadingQuietSamples": 102867,
+      "trailingQuietSamples": 135382,
+      "bytes": 639931,
+      "sha256": "9f6a7f20a325bdf1df07aab6e1a0315cc67c2f02b1b22c2f2697253a3dfcec3f",
+      "averageKbps": 56.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
