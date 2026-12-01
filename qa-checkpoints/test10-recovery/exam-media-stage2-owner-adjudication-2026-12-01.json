@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "testId": "test-10",
+  "questionLockVersion": "t10-q-lock-v1",
+  "questionLockCommit": "64bc544244939c0e35f1615bc70c4eba61c04fbe",
+  "status": "both-audio-findings-accepted-by-owner",
+  "date": "2026-12-01",
+  "priorReceipt": {
+    "commit": "eeb7f0a713ba6eb423620691599e2afbc3662350",
+    "path": "qa-checkpoints/test10-recovery/exam-media-stage2-hold-2026-12-01.json"
+  },
+  "disposition": "Retain the existing pronunciation and exact audio bytes in both findings; no re-recording. This closes both speech findings, does not change the independent ASR result and does not authorize release.",
+  "findings": [
+    {
+      "group": "t10-g065",
+      "question": 66,
+      "secondsByMode": {
+        "formal": [
+          72.925,
+          73.065
+        ],
+        "practice": [
+          67.45,
+          67.59
+        ]
+      },
+      "lockedPhrase": "the whole sheet and both doors",
+      "ownerDecision": "業主判定「and」是口語弱讀 /ən/，不是念錯字，接受為鎖定稿的正確發音。正解 A 不受影響：全景拍得到伸出桌緣的底角，屏風會遮住其中一扇門。",
+      "recommendation": "retain-exact-audio"
+    },
+    {
+      "group": "t10-g056",
+      "question": 57,
+      "secondsByMode": {
+        "formal": [
+          100.8,
+          101.4
+        ]
+      },
+      "timestampPrecision": "approximate",
+      "lockedPhrase": "shop cord",
+      "ownerDecision": "業主判定 0.92 倍速辨識為「chord」，與「cord」同音 /kɔːrd/；正常速度辨為「court」是辨識器選字，接受為鎖定稿的正確發音。同組對話的「shop cord」在兩種模式都辨識正確，正解 D 不受影響。",
+      "recommendation": "retain-exact-audio"
+    }
+  ],
+  "unchanged": [
+    "locked question content and answers",
+    "images",
+    "audio"
+  ],
+  "releaseAuthorized": false
+}
