@@ -1,0 +1,392 @@
+{
+  "edition": "t11-ed2",
+  "status": "editorial-draft-awaiting-independent-review-not-for-recording",
+  "sourceCommit": "c6864c1a878ad29b2e3309ceff074485ee3fe60a",
+  "part": 2,
+  "questions": [
+    {
+      "number": 7,
+      "id": "t11-q007-v20261201",
+      "groupId": "t11-ed2-g007",
+      "source": {
+        "name": "shift-test11-p2-q007-010-r4",
+        "sha256": "83305c921fd786600749ccc15062216b4a05bb40a568ea6ba0e6f6d41e48ad94",
+        "blockOrdinal": 1,
+        "decision": "R4 是對應題號唯一完整匯出；R5 不涵蓋本題。",
+        "selectedVersion": "t11-ed2-g007-script-r1"
+      },
+      "spokenPrompt": "Who is covering the lobby desk while you count the keycards?",
+      "spokenPromptZh": "你清點門禁卡時，誰會代顧大廳櫃檯？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nina is.",
+          "zh": "妮娜會。",
+          "whyZh": "妮娜是代班人，直接回答「誰」。"
+        },
+        {
+          "id": "B",
+          "text": "There are twelve keycards.",
+          "zh": "一共有十二張門禁卡。",
+          "whyZh": "題目問代班人，不問卡片數量。"
+        },
+        {
+          "id": "C",
+          "text": "The cabinet is behind the desk.",
+          "zh": "櫃子在櫃檯後方。",
+          "whyZh": "櫃子位置與代顧者身分無關。"
+        }
+      ],
+      "answer": "A",
+      "explanationZh": "妮娜是代班人，直接回答「誰」。",
+      "vocabulary": [
+        {
+          "term": "covering the lobby desk",
+          "zh": "代顧櫃檯",
+          "note": "cover 在這裡指代人值班，不是把東西蓋住。"
+        }
+      ],
+      "difficulty": "foundation"
+    },
+    {
+      "number": 8,
+      "id": "t11-q008-v20261201",
+      "groupId": "t11-ed2-g008",
+      "source": {
+        "name": "shift-test11-p2-q007-010-r4",
+        "sha256": "83305c921fd786600749ccc15062216b4a05bb40a568ea6ba0e6f6d41e48ad94",
+        "blockOrdinal": 2,
+        "decision": "R4 是對應題號唯一完整匯出；R5 不涵蓋本題。",
+        "selectedVersion": "t11-ed2-g008-script-r1"
+      },
+      "spokenPrompt": "Is there a quieter place to practice my trumpet this afternoon?",
+      "spokenPromptZh": "今天下午有沒有比較安靜的地方可以練小號？",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The concert starts at seven.",
+          "zh": "音樂會七點開始。",
+          "whyZh": "提到演出時間，沒回答去哪練習。"
+        },
+        {
+          "id": "B",
+          "text": "The rehearsal booth downstairs is free.",
+          "zh": "樓下的排練室沒人用。",
+          "whyZh": "指出一個空著、可供排練的地方。"
+        },
+        {
+          "id": "C",
+          "text": "The entrance faces the main road.",
+          "zh": "入口面向大馬路。",
+          "whyZh": "入口朝向不等於提供排練地點。"
+        }
+      ],
+      "answer": "B",
+      "explanationZh": "指出一個空著、可供排練的地方。",
+      "vocabulary": [
+        {
+          "term": "rehearsal booth",
+          "zh": "排練室",
+          "note": "booth 在此是較小、獨立的隔間。"
+        }
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 9,
+      "id": "t11-q009-v20261201",
+      "groupId": "t11-ed2-g009",
+      "source": {
+        "name": "shift-test11-p2-q009-010-clarity-r5",
+        "sha256": "ff0c120a7c06c49f461723aedd9283f3fda79f40839e52e815434f86a150ec33",
+        "blockOrdinal": 1,
+        "decision": "採局部 R5，B 改為 marker 以清楚區隔用來書寫與簽名本身的效力；相同提問及 A／C。",
+        "selectedVersion": "t11-ed2-g009-script-r1"
+      },
+      "spokenPrompt": "I can sign the delivery sheet, but I didn't check what was inside the carton.",
+      "spokenPromptZh": "我可以在送貨單上簽名，但我沒檢查紙箱裡有什麼。",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The courier can wait until you've repacked it.",
+          "zh": "你重新裝箱以前，快遞員可以等。",
+          "whyZh": "說話者是收件人，並沒有要重新裝箱。"
+        },
+        {
+          "id": "B",
+          "text": "I'll bring you a marker that works on cardboard.",
+          "zh": "我會拿一支能在紙板上寫字的麥克筆給你。",
+          "whyZh": "需要釐清簽名代表什麼，不是筆能在哪裡寫。"
+        },
+        {
+          "id": "C",
+          "text": "That signature only confirms the carton arrived.",
+          "zh": "這個簽名只確認紙箱已送達。",
+          "whyZh": "簽名只確認收件，不表示已查驗內容，解決說話者的疑慮。"
+        }
+      ],
+      "answer": "C",
+      "explanationZh": "簽名只確認收件，不表示已查驗內容，解決說話者的疑慮。",
+      "vocabulary": [
+        {
+          "term": "delivery sheet",
+          "zh": "送貨單",
+          "note": "此處的 sign the delivery sheet 是在單據上簽名，不一定代表認可內容。"
+        }
+      ],
+      "difficulty": "advanced"
+    },
+    {
+      "number": 10,
+      "id": "t11-q010-v20261201",
+      "groupId": "t11-ed2-g010",
+      "source": {
+        "name": "shift-test11-p2-q009-010-clarity-r5",
+        "sha256": "ff0c120a7c06c49f461723aedd9283f3fda79f40839e52e815434f86a150ec33",
+        "blockOrdinal": 2,
+        "decision": "採局部 R5，三個選項標籤明確且內容不變；正式版仍按整回規格統一標籤。",
+        "selectedVersion": "t11-ed2-g010-script-r1"
+      },
+      "spokenPrompt": "Were you able to pick up the folding chairs this morning?",
+      "spokenPromptZh": "你今天早上有拿到折疊椅嗎？",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I’ll have to go back when the hall opens.",
+          "zh": "等會堂開門，我得再跑一趟。",
+          "whyZh": "得再去一次表示早上還沒有領到。"
+        },
+        {
+          "id": "B",
+          "text": "They fold down on both sides.",
+          "zh": "它們兩邊都能折下來。",
+          "whyZh": "說明如何折疊，沒交代是否領到。"
+        },
+        {
+          "id": "C",
+          "text": "The chairs are for the afternoon class.",
+          "zh": "那些椅子是給下午的課用的。",
+          "whyZh": "提到椅子的用途，沒有回答是否已拿到。"
+        }
+      ],
+      "answer": "A",
+      "explanationZh": "得再去一次表示早上還沒有領到。",
+      "vocabulary": [
+        {
+          "term": "go back",
+          "zh": "再回去一趟",
+          "note": "have to go back 表示仍有事情需要回原地處理。"
+        }
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 11,
+      "id": "t11-q011-v20261201",
+      "groupId": "t11-ed2-g011",
+      "source": {
+        "name": "shift-test11-p2-q011-013-explicit-labels",
+        "sha256": "4c4e5cc6b491e8ba5c4275c49f96a555806c059099c6edf2a04213667ea88a55",
+        "blockOrdinal": 1,
+        "decision": "對應題號的基礎稿完整，無另存替代版本；沿用台詞，不沿用舊驗收結論。",
+        "selectedVersion": "t11-ed2-g011-script-r1"
+      },
+      "spokenPrompt": "Could we circulate the seating plan even though the rear row isn't confirmed?",
+      "spokenPromptZh": "後排還沒確認，我們能先把座位表傳出去嗎？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "We've already chosen where the rear row goes.",
+          "zh": "我們已經選好後排的位置了。",
+          "whyZh": "與題幹的「後排還沒確認」衝突，也不回答可否傳閱。"
+        },
+        {
+          "id": "B",
+          "text": "Only to our own staff, not to ticket holders.",
+          "zh": "只能傳給我們自己的工作人員，不要給持票人。",
+          "whyZh": "可以有條件地先傳閱，對象只限內部。"
+        },
+        {
+          "id": "C",
+          "text": "Use the same seat numbers as last time.",
+          "zh": "沿用上次的座位編號。",
+          "whyZh": "提出編號做法，但沒有回答是否能發送。"
+        }
+      ],
+      "answer": "B",
+      "explanationZh": "可以有條件地先傳閱，對象只限內部。",
+      "vocabulary": [
+        {
+          "term": "circulate",
+          "zh": "傳閱；分送",
+          "note": "circulate a plan 是把一份計畫傳給相關人員。"
+        }
+      ],
+      "difficulty": "advanced"
+    },
+    {
+      "number": 12,
+      "id": "t11-q012-v20261201",
+      "groupId": "t11-ed2-g012",
+      "source": {
+        "name": "shift-test11-p2-q011-013-explicit-labels",
+        "sha256": "4c4e5cc6b491e8ba5c4275c49f96a555806c059099c6edf2a04213667ea88a55",
+        "blockOrdinal": 2,
+        "decision": "對應題號的基礎稿完整，無另存替代版本；沿用台詞，不沿用舊驗收結論。",
+        "selectedVersion": "t11-ed2-g012-script-r1"
+      },
+      "spokenPrompt": "Do I have to bring my own cup to the picnic?",
+      "spokenPromptZh": "野餐時我一定要自己帶杯子嗎？",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "We’ll rinse the bottles at home.",
+          "zh": "我們會在家沖洗瓶子。",
+          "whyZh": "清洗瓶子不等於備有可借用的杯子。"
+        },
+        {
+          "id": "B",
+          "text": "It’s supposed to be sunny all day.",
+          "zh": "預報說一整天都會是晴天。",
+          "whyZh": "天氣跟要不要帶杯子無關。"
+        },
+        {
+          "id": "C",
+          "text": "There’ll be extras at the drinks table.",
+          "zh": "飲料桌那裡會有備用杯子。",
+          "whyZh": "飲料桌會有備用杯，表示不必自己帶。"
+        }
+      ],
+      "answer": "C",
+      "explanationZh": "飲料桌會有備用杯，表示不必自己帶。",
+      "vocabulary": [
+        {
+          "term": "extras",
+          "zh": "備用品；多準備的份數",
+          "note": "這裡省略了 cups，指額外準備的杯子。"
+        }
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 13,
+      "id": "t11-q013-v20261201",
+      "groupId": "t11-ed2-g013",
+      "source": {
+        "name": "shift-test11-p2-q011-013-explicit-labels",
+        "sha256": "4c4e5cc6b491e8ba5c4275c49f96a555806c059099c6edf2a04213667ea88a55",
+        "blockOrdinal": 3,
+        "decision": "對應題號的基礎稿完整，無另存替代版本；沿用台詞，不沿用舊驗收結論。",
+        "selectedVersion": "t11-ed2-g013-script-r1"
+      },
+      "spokenPrompt": "Where's the sign-in sheet for today's craft class?",
+      "spokenPromptZh": "今天手作課的簽到表在哪裡？",
+      "voices": {
+        "prompt": "en-US-JennyNeural",
+        "options": "en-US-DavisNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "On the table by the entrance.",
+          "zh": "在入口旁的桌上。",
+          "whyZh": "直接指出簽到表所在的位置。"
+        },
+        {
+          "id": "B",
+          "text": "It's a beginners' class.",
+          "zh": "這是初學者課程。",
+          "whyZh": "回答的是程度，不是地點。"
+        },
+        {
+          "id": "C",
+          "text": "We meet every other week.",
+          "zh": "我們每隔一週上一次課。",
+          "whyZh": "回答的是上課頻率，不是簽到表位置。"
+        }
+      ],
+      "answer": "A",
+      "explanationZh": "直接指出簽到表所在的位置。",
+      "vocabulary": [
+        {
+          "term": "sign-in sheet",
+          "zh": "簽到表",
+          "note": "用來登記到場者姓名，不等於事前的報名表。"
+        }
+      ],
+      "difficulty": "foundation"
+    },
+    {
+      "number": 14,
+      "id": "t11-q014-v20261201",
+      "groupId": "t11-ed2-g014",
+      "source": {
+        "name": "shift-test11-p2-q014-016-explicit-labels",
+        "sha256": "7d1981cc95de7a362aa21f3dc102fba72bfa8add6c1f7548acd9588845091c48",
+        "blockOrdinal": 1,
+        "decision": "對應題號的基礎稿完整，無另存替代版本；沿用台詞，不沿用舊驗收結論。",
+        "selectedVersion": "t11-ed2-g014-script-r1"
+      },
+      "spokenPrompt": "Shall I leave the sample folders here for the morning crew?",
+      "spokenPromptZh": "我要把樣品資料夾留在這裡給早班人員嗎？",
+      "voices": {
+        "prompt": "en-US-GuyNeural",
+        "options": "en-US-AriaNeural"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The morning crew makes the samples.",
+          "zh": "早班人員會製作這些樣品。",
+          "whyZh": "談製作樣品的人，不回答放在哪裡。"
+        },
+        {
+          "id": "B",
+          "text": "Put them in the mailroom instead.",
+          "zh": "改放郵務室吧。",
+          "whyZh": "instead 明確表示不留在這裡，改放郵務室。"
+        },
+        {
+          "id": "C",
+          "text": "We have three different sample folders.",
+          "zh": "我們有三種不同的樣品資料夾。",
+          "whyZh": "說明種類數量，未指示要把資料夾放哪裡。"
+        }
+      ],
+      "answer": "B",
+      "explanationZh": "instead 明確表示不留在這裡，改放郵務室。",
+      "vocabulary": [
+        {
+          "term": "mailroom",
+          "zh": "郵務室",
+          "note": "公司內收發信件、文件與包裹的處所。"
+        }
+      ],
+      "difficulty": "intermediate"
+    }
+  ]
+}
