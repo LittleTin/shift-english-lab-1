@@ -88,12 +88,16 @@ def build(snapshot, output):
             page=re.sub(r'('+re.escape(p)+r'\?v=)[^"]+',lambda m:m[1]+v,page)
         (output/name).write_text(page,encoding='utf-8', newline='\n')
     qa=output/'_runtime-qa';qa.mkdir()
-    for name in ('witness.html','witness.js','witness-read.js'):
+    for name in ('witness.html','witness.js','witness-read.js','last-group-fixture.js'):
         (qa/name).write_bytes((HERE/name).read_bytes())
     page=(output/'index.html').read_text(encoding='utf-8')
     page=page.replace('<audio id=','<div><a href="_runtime-qa/witness.html" target="_blank" rel="noopener">Open native witness in a new tab</a></div>\n<audio id=',1)
     page=page.replace('<script src="assets/app.js','<script src="_runtime-qa/witness.js"></script>\n<script src="assets/app.js',1)
     (output/'visibility-qa.html').write_text(page,encoding='utf-8', newline='\n')
+    last=page.replace('<audio id=', '<div><button id="qa-start-last" type="button">Prepare final listening group (QA only)</button><p id="qa-last-status"></p></div>\n<audio id=',1)
+    last=last.replace('</body>', '<script src="_runtime-qa/last-group-fixture.js"></script>\n</body>',1)
+    (output/'last-listening-qa.html').write_text(last,encoding='utf-8', newline='\n')
+
     run(sys.executable,intake/'tools/validate_exam.py','--site',output,'--authoring',intake/'authoring','test-16.json')
     data={p:sha((output/p).read_bytes()) for p in ('index.html','question-debug.html','assets/app.js','data/catalog.js','data/test-16.js','data/test-16.json')}
     (output/'_runtime-qa/build-evidence.json').write_text(json.dumps({'baseMain':MAIN,'sourceTools':TOOL,'media':MEDIA,'sha256':data},indent=2)+'\n',encoding='utf-8', newline='\n')
