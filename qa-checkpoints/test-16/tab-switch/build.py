@@ -95,9 +95,18 @@ def build(snapshot, output):
     page=page.replace('<script src="assets/app.js','<script src="_runtime-qa/witness.js"></script>\n<script src="assets/app.js',1)
     (output/'visibility-qa.html').write_text(page,encoding='utf-8', newline='\n')
     last=page.replace('<audio id=', '<div><button id="qa-start-last" type="button">Prepare final listening group (QA only)</button><p id="qa-last-status"></p></div>\n<audio id=',1)
-    last=last.replace('</body>', '<script src="_runtime-qa/last-group-fixture.js"></script>\n</body>',1)
+    # The shipped runtime is closed over an IIFE. Inject only the launcher in a
+    # separate QA copy so it uses the production startSession implementation.
+    hook=(HERE/'last-group-fixture.js').read_text(encoding='utf-8')
+    footer='})();\n'
+    if not candidate.endswith(footer):raise SystemExit('Unrecognized QA runtime wrapper')
+    qa_runtime=candidate[:-len(footer)]+hook+'\n'+footer
+    if qa_runtime.replace(hook+'\n','',1)!=candidate:raise SystemExit('Unintended QA runtime changes')
+    (output/'assets/app-final-qa.js').write_bytes(qa_runtime.encode('utf-8'))
+    j=sha(qa_runtime.encode('utf-8'))
+    last=re.sub(r'assets/app\.js\?v=[^"]+',f'assets/app-final-qa.js?v={j[:16]}',last,count=1)
     (output/'last-listening-qa.html').write_text(last,encoding='utf-8', newline='\n')
-
+    (qa/'last-group-evidence.json').write_text(json.dumps({'productionAppSha256':sha(candidate.encode('utf-8')),'qaAppSha256':j,'fixtureSha256':sha(hook.encode('utf-8'))},indent=2)+'\n',encoding='utf-8',newline='\n')
     run(sys.executable,intake/'tools/validate_exam.py','--site',output,'--authoring',intake/'authoring','test-16.json')
     data={p:sha((output/p).read_bytes()) for p in ('index.html','question-debug.html','assets/app.js','data/catalog.js','data/test-16.js','data/test-16.json')}
     (output/'_runtime-qa/build-evidence.json').write_text(json.dumps({'baseMain':MAIN,'sourceTools':TOOL,'media':MEDIA,'sha256':data},indent=2)+'\n',encoding='utf-8', newline='\n')

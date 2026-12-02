@@ -29,4 +29,4 @@ Windows 如使用 `py`，請以 `py -3` 替換 `python`。目的地必須是尚�
 
 兩個短切頁案例不涵蓋「最後一組在背景自然播完」。使用同一個重建目錄和測試專用 Chrome，開新的無痕視窗至 `http://127.0.0.1:8765/last-listening-qa.html`。按 **Prepare final listening group (QA only)**，再按 **Start Formal Listening**。這會用實際考試播放器和完整 200 題啟動測試訪客會話，但從最後的 G098 自然起播（非播放中跳轉，不改播放器、媒體、作答時間、時鐘或通知）。不登入正式帳號。
 
-等 G098 游標至約 2:24–2:30（全長約 2:40.712），手動點 Chrome 分頁列切至見證頁，等 25 秒後回測驗頁。通過須在紀錄中看到：G098 的可信 ended 出現在 hidden；返回前沒有到期提示；返回後有完整至少五秒的可見提示，接著才進閱讀第一題 Q101，顯示約 75:00。若沒有可信 hidden／visible 事件，只回報未驗，不以模擬代替。回傳見證頁 JSON 及 build-evidence.json；不必順播前 53 組。
+等 G098 游標至約 2:24–2:30（全長約 2:40.712），手動點 Chrome 分頁列切至見證頁，等 25 秒後回測驗頁。通過須在紀錄中看到：G098 的可信 ended 出現在 hidden；返回前沒有到期提示；返回後有完整至少五秒的可見提示，接著才進閱讀第一題 Q101，顯示約 75:00。若沒有可信 hidden／visible 事件，只回報未驗，不以模擬代替。回傳見證頁 JSON、build-evidence.json 及 last-group-evidence.json；不必順播前 53 組。專用頁使用另存的 app-final-qa.js，唯一增加的程式是讓測試會話從 G098 啟動；正式候選的 app.js 保持原樣。
