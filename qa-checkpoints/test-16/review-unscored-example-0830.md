@@ -1,0 +1,3 @@
+# Test 16 Part 1 unscored demonstration
+
+Independent visual-only blind A at 1200 and 280px. The strap meets the wall hook; blue bin atop counter; no people. Original ChatGPT ImageGen JPG SHA-256 cdefb73809b2697b5a0dc42465c91986342c66cf8122fcf23692b300bf949fb3, 76099 bytes, 1200×800, neutral alt. Four examples ordered A→D with 3×16800 sample gaps, 192000 sample demonstration response period, correct explanation and hide event. Only for mock Part 1 intro of G001; this is not Q001, not present in practice recording and never counts toward scoring or difficulty. No recording authorization; actual integration and stage2 playback must be checked after the full question lock and media intake. Prior main unchanged. Stage remains 111 scored items only.
