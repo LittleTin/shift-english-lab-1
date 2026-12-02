@@ -1,0 +1,62 @@
+{
+  "id": "t17-q181",
+  "testId": "test-17",
+  "number": 181,
+  "part": 7,
+  "topic": "business",
+  "groupId": "t17-r-q181-185",
+  "revision": 1,
+  "difficulty": "advanced",
+  "answer": "A",
+  "prompt": "What is the smallest set of changes that would give booth searches the right facility without breaking the useful old links?",
+  "promptZh": "要讓搜尋正確顯示安靜工作隔間，又不讓舊連結失去用途，最少需要做哪些調整？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Remove Ash’s booth tag, publish Lime’s tagged entry, and keep the Ash page available.",
+      "zh": "移除 Ash 的工作隔間標籤，發布已加標籤的 Lime 項目，保留 Ash 頁面。",
+      "whyZh": "排除過期搜尋結果，讓 Lime 出現在公開搜尋，同時保留供舊連結使用的搬遷指引。"
+    },
+    {
+      "id": "B",
+      "text": "Remove Ash’s booth tag and keep its page available, but leave Lime hidden until the next directory refresh.",
+      "zh": "移除 Ash 的工作隔間標籤並保留頁面，但先讓 Lime 保持隱藏，等到下一次更新目錄。",
+      "whyZh": "移除 Ash 的標籤並不能解除 Lime 的隱藏狀態；在更新之前，結果裡找不到真正有隔間的 Lime。"
+    },
+    {
+      "id": "C",
+      "text": "Publish Lime’s tagged entry and leave Ash tagged so old confirmations can still find the move notice.",
+      "zh": "發布已有標籤的 Lime 項目，並保留 Ash 的標籤，讓舊確認通知仍能連到搬遷公告。",
+      "whyZh": "舊通知直接連到 Ash 頁面，不靠標籤。保留標籤反而會讓 Ash 仍出現在隔間的搜尋結果。"
+    },
+    {
+      "id": "D",
+      "text": "Publish Lime’s entry and replace the Ash page with a redirect, leaving the Ash tags as they are.",
+      "zh": "發布 Lime 的項目，把 Ash 頁面改成重新導向，但保留原有標籤。",
+      "whyZh": "Ash 仍會被誤列為有工作隔間；原頁面另有可用的會議室和搬遷指引，無須改成重新導向。"
+    }
+  ],
+  "explanationZh": "要分開處理搜尋標籤、公開狀態和頁面網址。Ash 的標籤已過時，但頁面仍有用；Lime 已有正確標籤，只差解除隱藏。",
+  "evidence": "Search reads the tags on each facility’s list entry. A facility page can stay available to people who saved its address even after a tag is removed. Some tagged facilities are kept off public search while work is underway; correcting a tag alone will not release an entry.\nQuiet booths moved from Ash to Lime on Friday; Ash still has meeting rooms. Our oldest confirmations link directly to Ash’s booth information, rather than to the directory. The Ash page already tells visitors where the booths went. Yesterday I assigned the quiet-booth tag to Lime and left the existing tag on Ash. Lime is still marked hidden from when booths were being installed; its page is otherwise ready.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 0,
+      "charEnd": 272,
+      "quote": "Search reads the tags on each facility’s list entry. A facility page can stay available to people who saved its address even after a tag is removed. Some tagged facilities are kept off public search while work is underway; correcting a tag alone will not release an entry."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 0,
+      "charEnd": 410,
+      "quote": "Quiet booths moved from Ash to Lime on Friday; Ash still has meeting rooms. Our oldest confirmations link directly to Ash’s booth information, rather than to the directory. The Ash page already tells visitors where the booths went. Yesterday I assigned the quiet-booth tag to Lime and left the existing tag on Ash. Lime is still marked hidden from when booths were being installed; its page is otherwise ready."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "kept off public search",
+      "zh": "不顯示於公開搜尋",
+      "note": "在此指即使有標籤，項目也可能暫時不出現在公開搜尋結果。"
+    }
+  ]
+}
