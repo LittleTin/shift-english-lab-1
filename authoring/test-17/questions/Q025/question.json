@@ -1,0 +1,60 @@
+{
+  "id": "t17-q025",
+  "groupId": "t17-g025",
+  "testId": "test-17",
+  "number": 25,
+  "part": 2,
+  "topic": "business",
+  "prompt": "Can I file this refund copy automatically? The scanner picks the number at the top, which is the credit reference. We search by purchase number. The customer needs their original receipt unchanged.",
+  "promptZh": "我可以讓這張退款副本自動歸檔嗎？掃描器讀的是最上面的編號，但那是退款參考號。我們用原交易收據編號查詢。顧客需要原樣的收據正本。",
+  "answer": "A",
+  "revision": 1,
+  "difficulty": "intermediate",
+  "explanationZh": "要分清歸檔查找所需的原交易收據編號，以及掃描器會抓到的退款參考號。直接在索引輸入正確號碼，並原樣退回收據正本，兩個要求都符合。",
+  "options": [
+    {
+      "id": "A",
+      "text": "File the copy by entering the purchase number in the index yourself, and give back the original receipt unchanged.",
+      "zh": "歸檔副本時自行在索引輸入原交易收據編號，再原樣退回收據正本。",
+      "whyZh": "改用可查到原交易的正確索引，同時不改動顧客要的正本。"
+    },
+    {
+      "id": "B",
+      "text": "Note the purchase number elsewhere on the copy, but let the scanner file it. Then return the original.",
+      "zh": "在副本其他位置註記原交易收據編號，仍讓掃描器歸檔，再退回正本。",
+      "whyZh": "正本也能保留，但掃描器仍抓最上方退款參考號，不會以另處的收據編號建立索引。"
+    },
+    {
+      "id": "C",
+      "text": "Put the credit reference on the original receipt before returning it, and file the stamped copy.",
+      "zh": "退還前把退款參考號寫在收據正本上，再歸檔有蓋章的副本。",
+      "whyZh": "會更動顧客需要原樣保留的正本，也不能讓副本按原交易收據編號建立索引。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "credit reference",
+      "zh": "退款參考號",
+      "note": "指出一筆退款或貸記的識別號，可能不同於原交易的收據編號。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 0,
+      "charEnd": 197,
+      "passageStart": 0,
+      "passageEnd": 197,
+      "quote": "Can I file this refund copy automatically? The scanner picks the number at the top, which is the credit reference. We search by purchase number. The customer needs their original receipt unchanged."
+    },
+    {
+      "turn": 2,
+      "charStart": 0,
+      "charEnd": 114,
+      "passageStart": 201,
+      "passageEnd": 315,
+      "quote": "File the copy by entering the purchase number in the index yourself, and give back the original receipt unchanged."
+    }
+  ],
+  "evidence": "Can I file this refund copy automatically? The scanner picks the number at the top, which is the credit reference. We search by purchase number. The customer needs their original receipt unchanged.\nFile the copy by entering the purchase number in the index yourself, and give back the original receipt unchanged."
+}
