@@ -5,38 +5,50 @@
   "number": 162,
   "part": 7,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "Before treating the three sheets as evidence of a pattern across audiences, what should Morgan check first?",
-  "promptZh": "在把三張圖當作不同場次觀眾有共同入座模式的證據前，Morgan 應先確認什麼？",
+  "difficulty": "advanced",
+  "prompt": "Two sheets with the same performance code show the same east-wall seat: one has a white square and the other a bar. A third sheet, with another performance code, has a white square for that seat. What can Morgan defensibly report from these sheets?",
+  "promptZh": "有兩張場次代碼相同的表，都標了東側牆邊的同一個座位：一張是白色方格，一張劃了橫線。另一張場次代碼不同的表，也把該座位標為白色方格。根據這些表，Morgan 可以合理報告什麼？",
   "answer": "B",
   "options": [
     {
       "id": "A",
-      "text": "Finding out whether the ushers held their last count at the same point in each performance",
-      "zh": "確認各場引座員是否在同一時點進行最後一次清點",
-      "whyZh": "這是後續比較時點的檢查，不能先證明圖是不同場的。"
+      "text": "The seat went unused at two performances because it appears as a white square twice.",
+      "zh": "這個座位在兩場演出都沒人使用，因為它兩次標為白色方格。",
+      "whyZh": "白色方格只表示最後一次清點時沒人坐，不能推論整場都沒人坐。"
     },
     {
       "id": "B",
-      "text": "Checking how many separate performances the three sheets actually represent",
-      "zh": "確認三張圖實際涵蓋多少場不同演出",
-      "whyZh": "圖按引座崗位收錄，共管區重疊；先按場次代碼確認是否真的有不同場。"
+      "text": "At the performance with only one sheet, the seat was empty at the last count. The two sheets for the other performance do not establish that the empty seat was available to the audience.",
+      "zh": "只有一張表的場次，這個座位在最後一次清點時沒人坐。另一場的兩張表不能證明那個空位原本開放給觀眾。",
+      "whyZh": "不同代碼是另一場。白格只記當時有沒有人坐；同一場的另一個標記還表示刻意排除，不能當成可坐但無人選擇的觀察。"
     },
     {
       "id": "C",
-      "text": "Comparing the number of usher stations assigned to the east and west walls",
-      "zh": "比較東、西牆邊各分配多少個引座崗位",
-      "whyZh": "崗位數不等於場次數，無法確認樣本是否獨立。"
+      "text": "The white square and bar show two empty seats at the shared performance.",
+      "zh": "白色方格和橫線代表同一場有兩個空位。",
+      "whyZh": "同場的兩個引座崗位可以記錄同一座位；不是兩個不同的空位。"
     },
     {
       "id": "D",
-      "text": "Checking whether the east-wall squares occupy the same position on each sheet",
-      "zh": "確認圖上東側方格的位置是否一致",
-      "whyZh": "位置一致可能是同一場的重複紀錄，不能區分場次。"
+      "text": "The bar identifies a seat removed from the theater’s seating plan for both performances.",
+      "zh": "橫線表示這個座位從兩場演出的座位配置中都移除。",
+      "whyZh": "橫線只能說明該份紀錄所對應的場次，不能把限制延伸到另一場。"
     }
   ],
-  "evidence": "The binder holds one sheet for each usher station, not one for each performance.\nWhen two stations cover a shared section, their sheets can show some of the same seats.\nThe performance code at the top, rather than the binder tab, tells you which sheets belong together.",
+  "evidence": "A white square, though, only means that no one was sitting there when the usher made the last count.\nA bar through a square means the seat was left out of the seating plan on purpose.\nThe binder holds one sheet for each usher station, not one for each performance.\nWhen two stations cover a shared section, their sheets can show some of the same seats.\nThe performance code at the top, rather than the binder tab, tells you which sheets belong together.",
   "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 175,
+      "charEnd": 275,
+      "quote": "A white square, though, only means that no one was sitting there when the usher made the last count."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 276,
+      "charEnd": 358,
+      "quote": "A bar through a square means the seat was left out of the seating plan on purpose."
+    },
     {
       "documentId": "doc1",
       "charStart": 502,
@@ -56,7 +68,7 @@
       "quote": "The performance code at the top, rather than the binder tab, tells you which sheets belong together."
     }
   ],
-  "explanationZh": "圖按引座崗位收錄，共管區重疊；先按場次代碼確認是否真的有不同場。",
+  "explanationZh": "先用場次代碼合併同場紀錄，而不是把兩張表當成兩場。白格表示最後一次清點時沒人坐，不代表整場未使用，也不代表曾開放。橫線是排除標記，不是第二個空位，且不能跨場套用。",
   "vocabulary": [
     {
       "term": "usher station",
@@ -64,5 +76,5 @@
       "note": "同一場可有多個崗位，所以不能把每張圖當作不同場。"
     }
   ],
-  "revision": 1
+  "revision": 2
 }
