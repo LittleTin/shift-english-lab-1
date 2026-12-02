@@ -1,0 +1,56 @@
+{
+  "id": "t17-q162",
+  "testId": "test-17",
+  "number": 162,
+  "part": 7,
+  "topic": "business",
+  "groupId": "t17-r-q162-164",
+  "revision": 1,
+  "difficulty": "advanced",
+  "answer": "B",
+  "prompt": "Which calculation compares the machines’ afternoon customer work?",
+  "promptZh": "哪種算式能比較兩台機器下午處理的客戶訂單量？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Subtract the first machine’s lunch reading from its final count, but compare that result directly with the second machine’s final count.",
+      "zh": "先用第一台的最終讀數扣掉午休讀數，再直接和第二台的最終讀數比較。",
+      "whyZh": "第一台雖扣掉上午，還包含午休後摺的測試紙。"
+    },
+    {
+      "id": "B",
+      "text": "Subtract both the lunch reading and the test sheets from the first machine’s final count; use the second machine’s final count as shown.",
+      "zh": "從第一台最終讀數扣掉午休讀數和測試紙張數；第二台使用顯示的最終讀數即可。",
+      "whyZh": "第一台從未在測試後歸零，兩部分都要扣。第二台測試後才歸零，最後讀數不含上午或測試量。"
+    },
+    {
+      "id": "C",
+      "text": "Subtract the lunch reading and the test sheets from the first machine’s final count and also subtract the test sheets from the second machine’s final count.",
+      "zh": "從第一台最終讀數扣掉午休讀數與測試紙張數，也從第二台最終讀數扣掉測試紙張數。",
+      "whyZh": "第一台調整正確，但第二台的測試紙已因歸零排除，不能扣第二次。"
+    },
+    {
+      "id": "D",
+      "text": "Subtract the test sheets from the first machine’s final count and use the second figure as shown, without using the lunch reading.",
+      "zh": "第一台最終讀數只扣測試紙張數，第二台照顯示的數字；不使用午休讀數。",
+      "whyZh": "第一台還包含上午工作，未扣午休讀數不能把兩台的下午量放在同一基準比較。"
+    }
+  ],
+  "explanationZh": "不能因為兩台都摺過測試紙，就以同一方式扣除。第一台最終讀數從開工累計，須扣上午與測試；第二台在測試後歸零，直接讀取即可。",
+  "evidence": "Redfield uses two folding machines. Each counter shows sheets folded since its last reset. For Tuesday’s comparison, the first counter was reset at opening. At the lunch break the operator noted its count without resetting it. Both machines then folded the same number of test sheets. The operator reset only the second counter after that test, just before both returned to customer work. The number of test sheets per machine is in the test log. The service app gives each machine’s final count. Redfield wants its afternoon totals to include customer work only.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 0,
+      "charEnd": 563,
+      "quote": "Redfield uses two folding machines. Each counter shows sheets folded since its last reset. For Tuesday’s comparison, the first counter was reset at opening. At the lunch break the operator noted its count without resetting it. Both machines then folded the same number of test sheets. The operator reset only the second counter after that test, just before both returned to customer work. The number of test sheets per machine is in the test log. The service app gives each machine’s final count. Redfield wants its afternoon totals to include customer work only."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "final count",
+      "zh": "最終計數",
+      "note": "查報表前最後顯示的累計量，含不含較早紀錄由歸零時間決定。"
+    }
+  ]
+}
