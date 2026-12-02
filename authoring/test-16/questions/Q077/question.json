@@ -1,0 +1,62 @@
+{
+  "id": "t16-q077",
+  "testId": "test-16",
+  "number": 77,
+  "part": 4,
+  "topic": "business",
+  "difficulty": "intermediate",
+  "prompt": "The spreadsheet includes the new department name but not the old one. Priya wants to import it before the desk opens. What should she do?",
+  "promptZh": "試算表有新部門名稱，卻沒有舊稱。Priya 想在服務台開放前匯入。她該怎麼做？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Import the sheet as it is and use the public record to look up callers who give the old name.",
+      "zh": "照原樣匯入，並利用公開紀錄處理使用舊稱的來電查詢。",
+      "whyZh": "原樣匯入會蓋掉舊搜尋詞，改查公開紀錄不符合保留員工索引搜尋功能的要求。"
+    },
+    {
+      "id": "B",
+      "text": "Add the earlier name as a search term in that row before importing.",
+      "zh": "在匯入前，把舊稱加入該列的搜尋詞。",
+      "whyZh": "匯入會用該列資料取代原搜尋詞，先加上舊稱，才能同時更新部門名稱與保留舊稱查詢。"
+    },
+    {
+      "id": "C",
+      "text": "Replace the old name in the public record before importing the spreadsheet.",
+      "zh": "匯入試算表前，先替換公開紀錄裡的舊名稱。",
+      "whyZh": "此時不需要更改公開紀錄，改了也無法保留內部索引的搜尋詞。"
+    },
+    {
+      "id": "D",
+      "text": "Delay the import until approval and then import the row as it is.",
+      "zh": "等核准後再把該列照原樣匯入。",
+      "whyZh": "內部索引不必等核准；照原樣匯入還是會失去舊搜尋詞。"
+    }
+  ],
+  "answer": "B",
+  "evidence": "Leave the old name there as a search term\nit replaces all the search terms in a row",
+  "explanationZh": "匯入會用該列資料取代原搜尋詞，先加上舊稱，才能同時更新部門名稱與保留舊稱查詢。",
+  "vocabulary": [
+    {
+      "term": "search term",
+      "zh": "搜尋詞",
+      "note": "員工輸入舊稱時，用它找到現行條目。"
+    }
+  ],
+  "revision": 1,
+  "groupId": "t16-g077",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 374,
+      "endChar": 415,
+      "exactQuote": "Leave the old name there as a search term"
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 516,
+      "endChar": 557,
+      "exactQuote": "it replaces all the search terms in a row"
+    }
+  ]
+}

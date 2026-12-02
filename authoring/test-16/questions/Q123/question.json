@@ -1,0 +1,47 @@
+{
+  "id": "t16-q123",
+  "testId": "test-16",
+  "number": 123,
+  "part": 5,
+  "topic": "daily",
+  "difficulty": "intermediate",
+  "prompt": "A town counts visits to the new outdoor exercise station using a sensor that resets at midnight. A maintenance crew tested it at dawn; the system records those passes in the same total but separately labels entries from a crew badge. A report comparing this Tuesday with last Tuesday should _____.",
+  "promptZh": "某鎮用一個午夜歸零的感測器，統計新戶外運動站的到訪人次。維護人員在清晨做了測試，系統把這些通過次數納入同一總數，但會另外標記以工作證識別的紀錄。比較本週二和上週二時，兩天都應扣除工作人員的紀錄，保留其他紀錄。",
+  "options": [
+    {
+      "id": "A",
+      "text": "compare unadjusted totals from the two Tuesdays",
+      "zh": "比較兩個星期二未調整的總數",
+      "whyZh": "總數仍包含維護測試，不完全是訪客人次。"
+    },
+    {
+      "id": "B",
+      "text": "exclude crew entries from both days and keep all remaining entries",
+      "zh": "兩天都排除工作人員的紀錄，保留其餘紀錄",
+      "whyZh": "以同一準則比較兩天，排除有識別標籤的測試人次，不刪除正常來訪紀錄。"
+    },
+    {
+      "id": "C",
+      "text": "omit the first hour of both Tuesdays even if regular visitors used it",
+      "zh": "兩天都捨棄一開始的一小時，即使有一般訪客使用",
+      "whyZh": "會刪除正常訪客，也沒有根據斷定所有測試都落在那一小時。"
+    },
+    {
+      "id": "D",
+      "text": "remove only the passes logged on this Tuesday's crew badge",
+      "zh": "只扣除本週二這張工作證所記錄的通過次數",
+      "whyZh": "只能清除本週一部分非訪客紀錄，未對兩天使用同一準則。"
+    }
+  ],
+  "answer": "B",
+  "evidence": "A town counts visits to the new outdoor exercise station using a sensor that resets at midnight. A maintenance crew tested it at dawn; the system records those passes in the same total but separately labels entries from a crew badge. A report comparing this Tuesday with last Tuesday should exclude crew entries from both days and keep all remaining entries.",
+  "explanationZh": "以同一準則比較兩天，排除有識別標籤的測試人次，不刪除正常來訪紀錄。",
+  "vocabulary": [
+    {
+      "term": "unadjusted totals",
+      "zh": "未調整的總數",
+      "note": "尚未扣除測試或其他不適用資料的計數。"
+    }
+  ],
+  "revision": 1
+}
