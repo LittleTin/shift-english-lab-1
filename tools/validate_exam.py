@@ -131,7 +131,12 @@ def exam(root,filename,durations,allow_no_plan,authoring=None):
     expected=list(dict.fromkeys(x['groupId'] for x in q if x['part']<5))
     check(order==expected,f'{filename.name}: wrong group playback order')
     direction_parts=[]
-    exact_direction_validation=p['testId'] in ('test-13','test-15')
+    # Current authoring puts an exact two-second lead before each Part direction.
+    # Older releases keep their existing contract rather than being retrofitted.
+    test_id=p['testId']
+    current_round=re.fullmatch(r'test-([0-9]{2,})',test_id)
+    exact_direction_validation=(test_id in ('test-13','test-15')
+                                or (current_round is not None and int(current_round[1])>=16))
     if exact_direction_validation:
         first_group_by_part={}
         for gid in expected:

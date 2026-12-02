@@ -1,0 +1,64 @@
+{
+  "testId": "test-16",
+  "questionLock": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "mediaDelivery": "ace08af15693ec8e4f9e742fbacbbcb6a0e8bb7a",
+  "stage": "stage2 incomplete; no exam-lock; do not publish",
+  "readback": {
+    "manuscriptsVerified": 3,
+    "lockAndIntakeVerified": true,
+    "receiptsVerified": 54,
+    "oggOpusBytesVerified": 108,
+    "rate": 48000,
+    "channels": 1,
+    "formalSamples": 228170325,
+    "practiceSamples": 152163430,
+    "formalSeconds": 4753.5484375,
+    "practiceSeconds": 3170.0714583333333,
+    "minimumLeadingQuietSamples": 98400,
+    "minimumTrailingQuietSamples": 97803,
+    "responseWindows": "99 × 384000 and Q100 × 480000, followed by closing",
+    "formalStems": 69
+  },
+  "gapNote": {
+    "group": "t16-g001",
+    "mode": "formal",
+    "phase": "unscored-example gap after first statement",
+    "fromSeconds": 32.02804166666667,
+    "exactFrames": 16800,
+    "sourceSilenceHash": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5",
+    "decodedPeakLSB": 4,
+    "decodedRmsLSB": 1.0423188434584552,
+    "qualification": "Source receipt binds exact silence; decoded residual is ~−78.3 dBFS peak and ~−90 dBFS RMS, confined to beginning of the 350 ms cue. No gate failure attributed to this quantization-level residual."
+  },
+  "chrome": {
+    "engine": "Chrome/156.0.0.0 Linux private candidate (not production)",
+    "allNativeOpusDecoded": true,
+    "matchedSamples": 108,
+    "viewportCssPx": 1363,
+    "mediaMime": "audio/ogg",
+    "formal": {
+      "start": "G001 reported 0.000 s, playbackRate 1",
+      "pause": "G001 25.029286 seconds stable",
+      "resume": "same G001 resumed at 25.109333 seconds",
+      "example": "Own example visible at 35.189177s and removed by 49.890422s, when scored Q1 photo returned",
+      "adjacent": "G001 reached natural end at 97.790292s; G002 observed at 0.014502s, playbackRate 1"
+    },
+    "notYetVerified": [
+      "trusted document visibilitychange under real split tabs",
+      "viewport-mobile practice start/pause/resume/adjacent and full remaining website acceptance set"
+    ]
+  },
+  "asr": {
+    "pocketsphinxBlindFiles": 108,
+    "runtimeErrors": 0,
+    "roughMedianTokenMatching": 0.6445,
+    "conclusion": "Recognizer text too noisy to independently confirm all details; no specific re-record determination yet. Browser on-device pack installed, native stream detected speech but produced no text; not an independent confirming ASR."
+  },
+  "validatorTests": {
+    "positive": "Test16 fixture: 200 questions / 54 listening groups / 454 timeline frames / 108 distinct ranged audio assets",
+    "negative": "Invalid G007 leading silence role rejected with exact two-second lead error",
+    "scope": "Extend strict already-existing T13/T15 gate to ongoing built-ins 16+, leave older contracts unchanged"
+  },
+  "publish": false
+}
