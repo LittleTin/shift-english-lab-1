@@ -1,0 +1,62 @@
+{
+  "id": "t18-q034",
+  "testId": "test-18",
+  "groupId": "t18-g032",
+  "number": 34,
+  "part": 3,
+  "topic": "business",
+  "difficulty": "intermediate",
+  "prompt": "What should today’s email tell customers?",
+  "promptZh": "今天的電子郵件該怎麼告訴顧客？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Their replacements are packed, but they should wait for a separate collection text.",
+      "zh": "替換品已包好，但請等另一封取件簡訊。",
+      "whyZh": "回報目前已包裝的進度，不把它誤說成顧客可以來領。"
+    },
+    {
+      "id": "B",
+      "text": "Their replacements are packed, so they can collect them from the service desk today.",
+      "zh": "替換品已包好，所以今天就可以到服務櫃檯領取。",
+      "whyZh": "包好不等於已送到取件櫃檯；今天不能這樣承諾。"
+    },
+    {
+      "id": "C",
+      "text": "Their replacements will be packed tomorrow, and they should wait for a collection text.",
+      "zh": "替換品明天才會包好，請等取件簡訊。",
+      "whyZh": "應等簡訊沒錯，但商品現在就已經包好了。"
+    },
+    {
+      "id": "D",
+      "text": "Their replacements will be available tomorrow whether or not they receive a text.",
+      "zh": "不管有沒有收到簡訊，明天都可以來領替換品。",
+      "whyZh": "明天只是最快到櫃檯，不是保證可領；要等掃描發簡訊。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "舊信的 ready 易被看成可領取，但目前進度只是已包裝。真正可領的通知由取件櫃檯掃描後另外發出，因此信中不承諾今天或明天可領。",
+  "revision": 1,
+  "evidence": "We still owe customers an update today. Their replacements are already packed. The old email says “Your replacement is ready,” and people came to collect when they saw that.\nThe pickup desk won’t get the cartons until tomorrow at the earliest. That desk sends a separate collection text only after it scans a carton.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 5,
+      "startChar": 0,
+      "endChar": 173,
+      "exactQuote": "We still owe customers an update today. Their replacements are already packed. The old email says “Your replacement is ready,” and people came to collect when they saw that."
+    },
+    {
+      "turnOrdinal": 6,
+      "startChar": 0,
+      "endChar": 142,
+      "exactQuote": "The pickup desk won’t get the cartons until tomorrow at the earliest. That desk sends a separate collection text only after it scans a carton."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "collection text",
+      "zh": "取件簡訊",
+      "note": "櫃檯確認箱子已掃描後才發出的通知。"
+    }
+  ]
+}

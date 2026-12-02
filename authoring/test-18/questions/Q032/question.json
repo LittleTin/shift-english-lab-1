@@ -1,0 +1,62 @@
+{
+  "id": "t18-q032",
+  "testId": "test-18",
+  "groupId": "t18-g032",
+  "number": 32,
+  "part": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "Which statement can the team make in the report?",
+  "promptZh": "團隊可以在報告裡寫哪項說法？",
+  "options": [
+    {
+      "id": "A",
+      "text": "All the original forms were complete, but the number of corrective calls is unknown.",
+      "zh": "原始表單都填齊了，但無法知道補正電話打了多少通。",
+      "whyZh": "電話總數確實無法得知，但有原始表單空欄，不能說所有原件完整。"
+    },
+    {
+      "id": "B",
+      "text": "The copies sent had all their numbers, but there is no complete count of corrective calls.",
+      "zh": "送出的副本都有訂單號，但補正電話沒有完整統計。",
+      "whyZh": "倉庫只能證實收到完整的副本；星期三前的電話沒有紀錄，無法得出整週總數。"
+    },
+    {
+      "id": "C",
+      "text": "The copies sent had no missing numbers, and the phone log gives the exact total of calls for the week.",
+      "zh": "送出的副本沒有漏號，通話紀錄可給出整週電話的確切總數。",
+      "whyZh": "副本完整沒錯，但紀錄未涵蓋星期一、二。"
+    },
+    {
+      "id": "D",
+      "text": "The number of calls is unknown, so the team cannot say whether the sent copies were complete.",
+      "zh": "電話數不明，因此團隊無法說送出的副本是否完整。",
+      "whyZh": "電話數與副本是否齊全是兩份不同的證據；倉庫統計能支持後者。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "要區分傳給倉庫的補正副本與顧客剛提交的原件。副本都填好了，但星期三才開始記電話，不能說知道整週補正通話數。",
+  "revision": 1,
+  "evidence": "The warehouse summary shows zero cases with a missing order number. The first draft says every customer supplied one. I saw blank boxes on the returns as they came in, before the desk made any calls.\nThe warehouse only gets the corrected copies. People here were already phoning customers on Monday, but the call log starts on Wednesday.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 199,
+      "exactQuote": "The warehouse summary shows zero cases with a missing order number. The first draft says every customer supplied one. I saw blank boxes on the returns as they came in, before the desk made any calls."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 137,
+      "exactQuote": "The warehouse only gets the corrected copies. People here were already phoning customers on Monday, but the call log starts on Wednesday."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "corrected copy",
+      "zh": "補正後的副本",
+      "note": "指早前可能缺東西，補上後才送出的版本。"
+    }
+  ]
+}
