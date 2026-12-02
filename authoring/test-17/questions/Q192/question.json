@@ -1,0 +1,68 @@
+{
+  "id": "t17-q192",
+  "testId": "test-17",
+  "number": 192,
+  "part": 7,
+  "topic": "daily",
+  "groupId": "t17-r-q191-195",
+  "revision": 1,
+  "difficulty": "advanced",
+  "answer": "C",
+  "prompt": "How should the cashier complete the sale record?",
+  "promptZh": "收銀員應該如何補正最後的銷售紀錄？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Keep Jo’s dish and Mina’s tile because the payment slip has both initials.",
+      "zh": "保留 Jo 的盤子與 Mina 的磁磚，因為付款單上有兩人的縮寫。",
+      "whyZh": "原單列的盤子已退回；只照原縮寫入帳會漏掉換貨。"
+    },
+    {
+      "id": "B",
+      "text": "Replace Mina’s green tile with her yellow bowl and keep Jo’s dish.",
+      "zh": "把 Mina 的綠色磁磚改成她的黃色碗，保留 Jo 的盤子那一項。",
+      "whyZh": "顧客保留了磁磚，退回的是 Jo 的盤子，不能改錯那一項。"
+    },
+    {
+      "id": "C",
+      "text": "Replace Jo’s blue dish with Mina’s yellow bowl and keep Mina’s green tile.",
+      "zh": "把 Jo 的藍色盤子改為 Mina 的黃色碗，並保留 Mina 的綠色磁磚。",
+      "whyZh": "只改核准換貨的那一項，並按顧客最後帶走的作品記給正確攤商。"
+    },
+    {
+      "id": "D",
+      "text": "Keep Mina’s tile but add the bowl as a second line for Jo because Jo hosted the demonstration.",
+      "zh": "保留 Mina 的磁磚，但因 Jo 主持示範，把碗列成 Jo 的第二項。",
+      "whyZh": "示範主持人及表頭不決定銷售歸屬；碗屬於 Mina，也不是新增一筆額外購買。"
+    }
+  ],
+  "explanationZh": "只改退掉的藍色盤子那一列，把它換成 Mina 的黃色碗。綠色磁磚沒有退，仍列 Mina；沿用表頭不代表把 Mina 的銷售記給 Jo。",
+  "evidence": "Sales records. A payment slip can cover pieces from several sellers. Credit the initials beside each piece the customer finally takes. If the cashier approves an equal-price exchange, replace that line only; the slip header and all other lines stay as they were.\nAt Jo’s demonstration the payment slip showed a blue dish marked J and a green tile marked M. The header shows Jo’s table. The cashier accepted the dish back and approved an equal-price exchange but did not have time to write the replacement on the slip.\nThe customer returned the blue dish and took Mina’s yellow bowl in exchange. They kept Mina’s green tile. The cashier had already approved the equal-price exchange. Please credit the final sale without asking either seller to pay the other later.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 321,
+      "charEnd": 583,
+      "quote": "Sales records. A payment slip can cover pieces from several sellers. Credit the initials beside each piece the customer finally takes. If the cashier approves an equal-price exchange, replace that line only; the slip header and all other lines stay as they were."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 396,
+      "charEnd": 650,
+      "quote": "At Jo’s demonstration the payment slip showed a blue dish marked J and a green tile marked M. The header shows Jo’s table. The cashier accepted the dish back and approved an equal-price exchange but did not have time to write the replacement on the slip."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 177,
+      "charEnd": 423,
+      "quote": "The customer returned the blue dish and took Mina’s yellow bowl in exchange. They kept Mina’s green tile. The cashier had already approved the equal-price exchange. Please credit the final sale without asking either seller to pay the other later."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "equal-price exchange",
+      "zh": "等價換貨",
+      "note": "以同價作品交換，只更動被退回的那項。"
+    }
+  ]
+}
