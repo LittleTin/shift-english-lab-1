@@ -1,0 +1,111 @@
+{
+  "stage": "G050 retake exact readback and computed-verification; G050 owner/producer disposition still pending; no lock or release",
+  "delivery": "c2a6e3070f4a454968888cb5aaee15810347193d",
+  "parent": "1611c530591348647f925ea61db4735c0a16e33c",
+  "questionLock": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "previousMedia": "d5c1a54d9f0468c16bd8244cdba86c26ba6d7498",
+  "verifiedChangedFiles": "Exactly two G050 audio blobs and its receipt; no source edits, no changes to G092 or remaining 52 groups.",
+  "noTTSorHumanListeningByDot": true,
+  "g050": {
+    "structural": {
+      "formal": {
+        "file": "authoring/test-17/groups/t17-g050/media/audio/formal-groups/test-17/t17-g050.ogg",
+        "decoded": 6776675,
+        "sha256": "cb2caa9b75d86e3bce6b66d9828c0c9d00f6e3671e6146b9ca7b599577664dd9",
+        "shared": [
+          335400,
+          4449000
+        ],
+        "deltaFrames": 12000
+      },
+      "practice": {
+        "file": "authoring/test-17/groups/t17-g050/media/audio/practice-groups/test-17/t17-g050.ogg",
+        "decoded": 4305600,
+        "sha256": "6cb269159c8b9924cb48becc1ed0487d4294e3d7c4bc65cf9795bbc7e5378582",
+        "shared": [
+          96000,
+          4209600
+        ],
+        "deltaFrames": 12000
+      }
+    },
+    "formalRoundFramesIfAdopted": 225686705,
+    "asrArtifactSha256": {
+      "base-retake.jsonl": "0e1579087f48313cb6517fc028de13407d94c9c33cc7c19b08c163c92f7ded24",
+      "small-retake.jsonl": "5574266dc9516f3032e93c9e9cd85b32ddaa3b6302fda503c2108ce5e2d63b3d",
+      "zip-retake.jsonl": "c97fd61c3530b331a59fee61aa7c0968c8f62e5865eb21f6034f0e0f77643270"
+    },
+    "producerAcousticContext": "Producer reports voiced stop closure, about 60 dB wide vs 34–37 dB white, and only prosody rate -25% SSML on four en-KE occurrences. Those are producer measurements, not reproduced here.",
+    "locations": [
+      {
+        "text": "the wide bag",
+        "formal": [
+          34.867,
+          35.148
+        ],
+        "practice": [
+          29.88,
+          30.16
+        ],
+        "base": "white both",
+        "small": "white both",
+        "zip": "white both"
+      },
+      {
+        "text": "too wide",
+        "formal": [
+          61.427,
+          61.807
+        ],
+        "practice": [
+          56.44,
+          56.82
+        ],
+        "base": "wide both",
+        "small": "wide both",
+        "zip": "wide both"
+      },
+      {
+        "text": "grey wide sample",
+        "formal": [
+          82.248,
+          82.528
+        ],
+        "practice": [
+          77.26,
+          77.56
+        ],
+        "base": "white both",
+        "small": "white both",
+        "zip": "unclear in both"
+      },
+      {
+        "text": "a wide blue bag",
+        "formal": [
+          85.528,
+          85.787
+        ],
+        "practice": [
+          80.54,
+          80.82
+        ],
+        "base": "white both",
+        "small": "white both",
+        "zip": "white both"
+      }
+    ],
+    "femaleWide": "en-CA 'wide blue bags' exact across two outputs per engine.",
+    "otherScoringEvidence": "Q052 B fails wide display requirement; A fails only small blue bags delivered and wide cannot be taken home; D fails current link takes small body number; new link chooses size first before color. This preserves best answer C even with lexical ambiguity, but does not independently prove target tokens exact.",
+    "result": "No endless re-render recommended. Keep exact c2a6e307 candidate pending explicit contextual retention vs further action. Do not mark ASR as correct at the three listed places."
+  },
+  "g092": {
+    "unchangedSHA256": {
+      "formal": "338c237acf7cbc4f1f8c99a1a775df61a8446a3dd0e42dfee0528f82c163b8e1",
+      "practice": "f67d7a4a6f4236f5b31ae4f13a16317b1c8970650a3a25364afa8d118e1ec8c0"
+    },
+    "decision": "Retain exact d5c1a54d audio by owner-designated producer’s scoped pronunciation judgment; no voice or source edits.",
+    "lexicalUncertainty": "caps/cups overlap as measured by producer, F1 700–750 Hz and F2 1290–1390 Hz; alternate same-voice SSML attempts did not establish distinction. Not an ASR pass for that token.",
+    "fairnessCheck": "The keyed printed option A includes the caps; audible shallow jug lacks lid (excludes B), Pat arrives after deadline (excludes C), hall tap is not the potable source (excludes D), with the other timing and water coverage constraints independently supported. Context-retention is defensible without silently claiming the acoustics separated."
+  },
+  "releaseHold": "T16 release order remains first; T17 Part 7 display amendment requires owner’s decision and full integrated runtime gate. No main/app change."
+}
