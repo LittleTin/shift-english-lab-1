@@ -1,0 +1,64 @@
+{
+  "testId": "test-16",
+  "status": "hold-visible-notice-shorter-than-required",
+  "source": {
+    "kind": "owner-performed manual Windows Chrome; direct browser log, independently read and recomputed",
+    "path": "owner-last-group-2026-12-03.raw.json",
+    "sha256": "44f5f86dbf80cd9c52f15bc44c34d80d9c3b11b346a954c48826a001ef580fa8",
+    "commit": "57bae5bbef7bae114d755f1e1cd62500cdba3e7d",
+    "fixtureSha256": "d2a85ebb1c50a3696a07c0a07cdb3864d8de3781d709bab92ff3e698f4da9f81",
+    "reportedQaAppSha256": "d1a2c32fd7a738e050948dc33a5a164dc176248b3213355a016648125dfd17dc",
+    "canonicalBuild": {
+      "baseMain": "2140e09f263cf2831f4837270e3998ca5a027260",
+      "sourceTools": "3cb5f944f54e42a095a72e3efa6bfab4ff62c6d2",
+      "media": "31651b659cf544d62f3074f2c33990f522127813",
+      "sha256": {
+        "index.html": "fa8137888de4667d58ca72f1ab54943967553665fb51bf73bcb51e825bcee413",
+        "question-debug.html": "6f492cc7b59d67e1323fdb9de02f5e3c6f3258d5c19d59366071de29e054de01",
+        "assets/app.js": "9ca0f178d14ccf2caa6675456492da2e3537ed101a1bb47fedac05057a97357b",
+        "data/catalog.js": "dac6572443c675f0e484e834e43ce3cec82ccab28870a52531f1b1625e3998cc",
+        "data/test-16.js": "e7362549158ff134296276e02461c6a88ea9f7291a8d0d12fd183f367babe207",
+        "data/test-16.json": "4e0c3074a448bd4a5d7556121e7e482ecfaa52b1a88331d61f5425e4224b77f3"
+      }
+    },
+    "manifestComparison": "All six canonical output hashes match smoke-build.json. The exact launcher source hash matches the reported fixture hash.",
+    "documentationCorrectionCommit": "fcc75a22d179878087262969247c78e279f10a0d"
+  },
+  "observed": {
+    "events": 341,
+    "hiddenMs": 30753,
+    "endedDelayMs": 14954,
+    "endedHidden": true,
+    "monotonic": true,
+    "backgroundCountdown": [
+      "0:33"
+    ],
+    "fullRate": [
+      1
+    ],
+    "seekOrRateEvents": 0,
+    "modalWhileHidden": 0,
+    "showAfterReturnMs": 945,
+    "noticeMs": 4998,
+    "visibleDuringNotice": true,
+    "readingAfterCloseMs": 8,
+    "readingAfterShowMs": 5006,
+    "readingTime": "75:00"
+  },
+  "timingGate": {
+    "result": "not passed",
+    "requiredVisibleMs": 5000,
+    "observedOpenToCloseMs": 4998,
+    "missingMs": 2,
+    "precision": "DOM transitions timestamped with Date.now() in observer; not an independent visual/frame-duration measurement. Do not round or treat reading start as notice end.",
+    "sourceEvidence": "The verified 2140e09f showFormalExpiryNotice implementation computes listening until and schedules advance before modal() synchronously opens the dialog. This can spend part of the five seconds before opening.",
+    "baseMainAppSha256": "d18d0e3f9c1f4b987996ece03a93b35c5b00c19a18c3761c949c9dceab8536f1",
+    "recommended": "Have the owning player workstream start elapsed time only after the visible dialog is open (if using frames, after it can be displayed); verify at least 5,000 ms before closing and moving to independent Reading clock. Retest with raw event evidence from a newly pinned candidate.",
+    "codeInterpretation": "Code inspection indicates the deadline is set before opening; this is a possible explanation, not a measured causal finding. showFormalExpiryNotice is byte-identical between 5b6aa4a8 and 2140e09f; this was not introduced by the latter.",
+    "otherForegroundRun": "Separate earlier private Chrome foreground QA measured 5,008 ms through Reading Q101 entry; it neither invalidates this raw background observation nor establishes a universal five-second dialog floor."
+  },
+  "other": "Trusted hidden natural ending and correct subsequent reading transition observed. 0.018 s media difference is not evidence for the official 2-second tolerance. No physical iPhone Safari result. Earlier mid-group transcript provenance remains unchanged.",
+  "productionChanges": false,
+  "examLock": false,
+  "published": false
+}
