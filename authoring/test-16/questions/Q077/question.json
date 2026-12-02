@@ -4,59 +4,71 @@
   "number": 77,
   "part": 4,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "The spreadsheet includes the new department name but not the old one. Priya wants to import it before the desk opens. What should she do?",
-  "promptZh": "試算表有新部門名稱，卻沒有舊稱。Priya 想在服務台開放前匯入。她該怎麼做？",
+  "difficulty": "advanced",
+  "prompt": "Priya’s incoming row names the department Sound Collections. It has School Voices, a new school project, in its search column and Community Listening in its notes. How should she import it so all and only the needed older and new search terms work?",
+  "promptZh": "Priya 要匯入的新列將部門命名為 Sound Collections。搜尋欄有新校園專案 School Voices，備註欄則有 Community Listening。她應怎麼匯入，才能搜尋到所有需要的新舊名稱，又不誤帶已不適用的搜尋詞？",
   "options": [
     {
       "id": "A",
-      "text": "Import the sheet as it is and use the public record to look up callers who give the old name.",
-      "zh": "照原樣匯入，並利用公開紀錄處理使用舊稱的來電查詢。",
-      "whyZh": "原樣匯入會蓋掉舊搜尋詞，改查公開紀錄不符合保留員工索引搜尋功能的要求。"
+      "text": "Import the row unchanged; the currently searchable terms will still be available.",
+      "zh": "照原樣匯入；目前可搜尋的詞之後仍然可用。",
+      "whyZh": "匯入會取代整個搜尋欄，不保留現有搜尋詞。Community Listening 只在備註裡，匯入後搜尋不到。"
     },
     {
       "id": "B",
-      "text": "Add the earlier name as a search term in that row before importing.",
-      "zh": "在匯入前，把舊稱加入該列的搜尋詞。",
-      "whyZh": "匯入會用該列資料取代原搜尋詞，先加上舊稱，才能同時更新部門名稱與保留舊稱查詢。"
+      "text": "Add Community Listening to the row’s search column, keep School Voices there, and do not enter Field Notes.",
+      "zh": "把 Community Listening 加到搜尋欄，保留 School Voices，不輸入 Field Notes。",
+      "whyZh": "這會保留有用的舊稱及新專案，又不讓已屬另一組的搜尋詞找到本部門。"
     },
     {
       "id": "C",
-      "text": "Replace the old name in the public record before importing the spreadsheet.",
-      "zh": "匯入試算表前，先替換公開紀錄裡的舊名稱。",
-      "whyZh": "此時不需要更改公開紀錄，改了也無法保留內部索引的搜尋詞。"
+      "text": "Add both previously searchable phrases to the row’s search column without removing School Voices.",
+      "zh": "先前的兩個搜尋詞都加進搜尋欄，並保留 School Voices。",
+      "whyZh": "可以保住 Community Listening，也有新專案；但 Field Notes 已屬另一組，不該再被帶入。"
     },
     {
       "id": "D",
-      "text": "Delay the import until approval and then import the row as it is.",
-      "zh": "等核准後再把該列照原樣匯入。",
-      "whyZh": "內部索引不必等核准；照原樣匯入還是會失去舊搜尋詞。"
+      "text": "Move Community Listening into the search column and School Voices to the notes.",
+      "zh": "把 Community Listening 移進搜尋欄，把 School Voices 移到備註。",
+      "whyZh": "可查到有用的舊稱，但備註不提供搜尋，新專案會查不到。"
     }
   ],
   "answer": "B",
-  "evidence": "Leave the old name there as a search term\nit replaces all the search terms in a row",
-  "explanationZh": "匯入會用該列資料取代原搜尋詞，先加上舊稱，才能同時更新部門名稱與保留舊稱查詢。",
+  "evidence": "For the staff index, the department’s current name is Wave Desk, with Community Listening and Field Notes in its search column.\nSome school callers still say Community Listening, so we need them to find the same record after it becomes Sound Collections.\nField Notes is now the name of a different group and must no longer bring up ours.\nOur import ignores notes and replaces the entire search column with whatever is on the incoming row.",
+  "explanationZh": "匯入的搜尋欄會完全取代現有欄位，備註不會成為搜尋詞。因此要把仍有人使用的 Community Listening 搬到搜尋欄，保留新專案 School Voices，並不帶入已改由其他小組使用的 Field Notes。",
   "vocabulary": [
     {
-      "term": "search term",
-      "zh": "搜尋詞",
-      "note": "員工輸入舊稱時，用它找到現行條目。"
+      "term": "incoming row",
+      "zh": "待匯入的資料列",
+      "note": "指試算表中即將讀取、用來取代現有欄位的那一列。"
     }
   ],
-  "revision": 1,
+  "revision": 2,
   "groupId": "t16-g077",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
-      "startChar": 374,
-      "endChar": 415,
-      "exactQuote": "Leave the old name there as a search term"
+      "startChar": 313,
+      "endChar": 440,
+      "exactQuote": "For the staff index, the department’s current name is Wave Desk, with Community Listening and Field Notes in its search column."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 516,
-      "endChar": 557,
-      "exactQuote": "it replaces all the search terms in a row"
+      "startChar": 441,
+      "endChar": 567,
+      "exactQuote": "Some school callers still say Community Listening, so we need them to find the same record after it becomes Sound Collections."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 568,
+      "endChar": 650,
+      "exactQuote": "Field Notes is now the name of a different group and must no longer bring up ours."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 651,
+      "endChar": 751,
+      "exactQuote": "Our import ignores notes and replaces the entire search column with whatever is on the incoming row."
     }
   ]
 }
