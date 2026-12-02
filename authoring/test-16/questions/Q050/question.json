@@ -6,69 +6,81 @@
   "topic": "daily",
   "number": 50,
   "answer": "B",
-  "difficulty": "intermediate",
-  "prompt": "Which renewal arrangement meets Vera’s parking needs for both terms?",
-  "promptZh": "哪項續約安排能同時符合 Vera 這期和下期的車位需求？",
+  "difficulty": "advanced",
+  "prompt": "What should Vera arrange before leaving?",
+  "promptZh": "Vera 出發前應先做什麼安排？",
   "options": [
     {
       "id": "A",
-      "text": "Release the space now, then renew online.",
-      "zh": "現在退還車位，再上網續約。",
-      "whyZh": "立即退還會讓她在這一期結束前就失去仍要用的車位。"
+      "text": "Have her partner sign a flat-only renewal before the cutoff and leave the current space untouched.",
+      "zh": "請伴侶在截止前只簽公寓的續約，這期車位不動。",
+      "whyZh": "項目選對，但伴侶只能交書面說明，不能替她簽租約。"
     },
     {
       "id": "B",
-      "text": "Ask the office to renew only the flat, leaving the current parking term in place.",
-      "zh": "請辦公室只續租公寓，讓目前的車位合約照原期程到期。",
-      "whyZh": "她這期繼續用車位，但下期只續租住處，不再租車位。"
+      "text": "Have her partner deliver the written flat-only instruction before the cutoff. Sign the flat-only lease herself on return, leaving current parking unchanged.",
+      "zh": "請伴侶在截止前交上只續公寓的書面指示；回來後本人只簽公寓，不改這一期的車位。",
+      "whyZh": "在期限前指定只續住處、保留本人簽署到回來，並讓當期車位照常使用。"
     },
     {
       "id": "C",
-      "text": "Renew both online and keep the space unused after the term ends.",
-      "zh": "在線上一起續約，期滿以後不使用車位。",
-      "whyZh": "可以保留現期使用權，但把下期車位也續下來，即便不使用也不是她要的。"
+      "text": "Have her partner deliver the flat-only instruction on time and use ‘release parking’ to keep it off the next renewal.",
+      "zh": "請伴侶按時交只續公寓的指示，另外按「退還車位」，以免續到下期。",
+      "whyZh": "書面流程可保留續約，但退還按鈕會立即取消目前仍需要的車位。"
     },
     {
       "id": "D",
-      "text": "Use ‘release parking’ now and wait to submit a flat-only renewal through the office.",
-      "zh": "現在按「退還車位」，之後再到辦公室只續租公寓。",
-      "whyZh": "只續租公寓這一步對，但立即退還會提早失去這期的車位。"
+      "text": "Renew online now and ask the office to drop the next-term space after she returns.",
+      "zh": "現在上網續約，回來再請辦公室取消下期車位。",
+      "whyZh": "藍色按鈕會一併確定下期車位，不能假設之後仍可把已續項目取消。"
     }
   ],
-  "explanationZh": "Vera 的兩個條件是「目前用到合約期滿」和「下期不再租」。線上整組續約會把車位續下去，退還按鈕又會立刻停用。只有請辦公室單獨續租住處，兩期的需求才能同時滿足。",
+  "explanationZh": "留住續約機會和本人簽約是兩個步驟。先由伴侶交只續公寓的書面指示，可把續約保留到 Vera 回來本人簽署。不續下期車位也不等於立刻退還，這期要照常保留。",
   "vocabulary": [
     {
-      "term": "term",
-      "zh": "合約期間；一期",
-      "note": "up to the end of this term 指持續使用到這一期合約期滿，不是立刻停止。"
+      "term": "cutoff",
+      "zh": "截止時間",
+      "note": "在期限前提交書面續約指示，才可把實際簽署留到本人回來。"
     }
   ],
-  "evidence": "I said I wouldn’t keep the parking space next year.\nWe’re staying, and I still need my space up to the end of this term.\nThe blue button renews everything; ‘release parking’ gives the space back to us today.\nThe office can renew the flat alone without changing this term.",
+  "evidence": "We’re staying, but I’ll be away when renewals close.\nMy partner can bring in my note, though he can’t sign the lease for me.\nHe still needs the current parking space, but we won’t keep it next term.\nThe office can keep a renewal open until you return next week if we get a written instruction before the cutoff, specifying what’s to be renewed.\nThe blue button locks in everything for next term.\nThe ‘release parking’ button ends the current space on the day you click.",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
       "startChar": 0,
-      "endChar": 51,
-      "exactQuote": "I said I wouldn’t keep the parking space next year."
+      "endChar": 52,
+      "exactQuote": "We’re staying, but I’ll be away when renewals close."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 52,
-      "endChar": 120,
-      "exactQuote": "We’re staying, and I still need my space up to the end of this term."
+      "startChar": 53,
+      "endChar": 124,
+      "exactQuote": "My partner can bring in my note, though he can’t sign the lease for me."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 125,
+      "endChar": 198,
+      "exactQuote": "He still needs the current parking space, but we won’t keep it next term."
     },
     {
       "turnOrdinal": 2,
       "startChar": 0,
-      "endChar": 86,
-      "exactQuote": "The blue button renews everything; ‘release parking’ gives the space back to us today."
+      "endChar": 145,
+      "exactQuote": "The office can keep a renewal open until you return next week if we get a written instruction before the cutoff, specifying what’s to be renewed."
     },
     {
       "turnOrdinal": 2,
-      "startChar": 87,
-      "endChar": 150,
-      "exactQuote": "The office can renew the flat alone without changing this term."
+      "startChar": 146,
+      "endChar": 196,
+      "exactQuote": "The blue button locks in everything for next term."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 197,
+      "endChar": 270,
+      "exactQuote": "The ‘release parking’ button ends the current space on the day you click."
     }
   ],
-  "revision": 2
+  "revision": 3
 }
