@@ -5,37 +5,37 @@
   "number": 164,
   "part": 7,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "Suppose the indoor tree appears in the same place on the production-wide sketch as on Wednesday’s sketch. What can be concluded about an east-wall seat marked with a white square on another performance’s chart?",
-  "promptZh": "假設全劇共用草圖與週三場次的草圖都把樹放在同一處。另一場座位圖上，有一個東側座位標成白色方格。能得出什麼結論？",
+  "difficulty": "advanced",
+  "prompt": "The clerk sees the same tree location on the production-wide sketch and the floor sketch bearing the Wednesday evening code. The evening sketch marks two seats as omitted. The same seats have white squares on both Wednesday charts, afternoon and evening. What update can be made now?",
+  "promptZh": "製圖人員發現，全劇共用草圖與週三晚場代碼的平面圖上，道具樹在同一位置。晚場圖標了兩個不列入配置的座位。週三午場與晚場座位圖上，兩個座位目前都畫白方格。現在可以做什麼更新？",
   "answer": "D",
   "options": [
     {
       "id": "A",
-      "text": "An usher must have recorded the seat before the tree was put in place.",
-      "zh": "引座員一定在樹放上去之前就記下該座位的情況。",
-      "whyZh": "白色只反映清點時沒人，不能證明記錄和道具擺放先後。"
+      "text": "Add bars to both charts because both sketches show the same tree position.",
+      "zh": "因兩張草圖上的樹位置相同，在兩場座位圖都加橫線。",
+      "whyZh": "共用草圖可供比對，但沒有午場代碼，不能做午場的修訂依據。"
     },
     {
       "id": "B",
-      "text": "A bar can be added if the two drawings show the same seats.",
-      "zh": "只要兩份草圖畫出相同的座位，就可以補劃一道線。",
-      "whyZh": "還缺另一場的指定草圖，位置相同也不能代替。"
+      "text": "Remove the white squares and add bars on the evening chart only.",
+      "zh": "只改晚場座位圖，移除白方格，改成橫線。",
+      "whyZh": "只改晚場的判斷對了；但新的配置註記不能取代原來的清點記錄。"
     },
     {
       "id": "C",
-      "text": "The seat was intentionally unused, but its mark must remain white.",
-      "zh": "該座位確定有意不使用，但標記必須維持白色。",
-      "whyZh": "沒有確證另一場也故意停用該座位；未來取得該場草圖仍可能補改標記。"
+      "text": "Leave both charts unchanged since an usher’s count has already been recorded.",
+      "zh": "兩張都不改，因為引座員已經記了清點。",
+      "whyZh": "原始人數應保留，但有場次代碼的圖可讓製圖人員額外加註配置資訊。"
     },
     {
       "id": "D",
-      "text": "The drawings are not enough to say whether the seat was intentionally unused.",
-      "zh": "這些圖不足以判斷該座位是否有意停用。",
-      "whyZh": "週三的圖只能證明週三；全劇共用圖可找線索，不能直接證明另一場的配置。"
+      "text": "Add bars for those seats only on the evening chart, keeping the original white squares and counts on both charts.",
+      "zh": "只在晚場那兩個座位加橫線，兩場的原始白方格與點算都保留。",
+      "whyZh": "有場次憑據的只有晚場；可疊加座位未配置註記，同時保留原始清點。"
     }
   ],
-  "evidence": "A white square, though, only means that no one was sitting there when the usher made the last count.\nIf the clerk receives a floor sketch that names the performance, the clerk can add a bar to the matching chart without changing its original count.\nA production-wide sketch is useful for finding likely matches, but it cannot be used on its own to amend any chart.",
+  "evidence": "A white square, though, only means that no one was sitting there when the usher made the last count.\nA bar through a square means the seat was left out of the seating plan on purpose.\nThe technical crew has sent me a floor sketch with the code for Wednesday evening.\nIt shows that two east-wall seats were omitted to make space for the tree used in the play.\nThe clerk can add a bar from a floor sketch with the performance’s code.\nKeep any original white square and count visible.\nA production-wide sketch is useful for finding likely matches, but cannot be used on its own to amend a chart.",
   "evidenceSpans": [
     {
       "documentId": "doc1",
@@ -45,24 +45,48 @@
     },
     {
       "documentId": "doc1",
-      "charStart": 1320,
-      "charEnd": 1467,
-      "quote": "If the clerk receives a floor sketch that names the performance, the clerk can add a bar to the matching chart without changing its original count."
+      "charStart": 276,
+      "charEnd": 358,
+      "quote": "A bar through a square means the seat was left out of the seating plan on purpose."
     },
     {
       "documentId": "doc1",
-      "charStart": 1468,
-      "charEnd": 1583,
-      "quote": "A production-wide sketch is useful for finding likely matches, but it cannot be used on its own to amend any chart."
+      "charStart": 1141,
+      "charEnd": 1223,
+      "quote": "The technical crew has sent me a floor sketch with the code for Wednesday evening."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1224,
+      "charEnd": 1315,
+      "quote": "It shows that two east-wall seats were omitted to make space for the tree used in the play."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1316,
+      "charEnd": 1388,
+      "quote": "The clerk can add a bar from a floor sketch with the performance’s code."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1389,
+      "charEnd": 1438,
+      "quote": "Keep any original white square and count visible."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1439,
+      "charEnd": 1549,
+      "quote": "A production-wide sketch is useful for finding likely matches, but cannot be used on its own to amend a chart."
     }
   ],
-  "explanationZh": "週三的圖只能證明週三；全劇共用圖可找線索，不能直接證明另一場的配置。",
+  "explanationZh": "配置註記要有同一場的代碼。全劇草圖雖看出樹在相同位置，也不能把晚場的資訊套到午場。晚場可以另加橫線表示刻意不配置該座；白方格與原清點紀錄仍然不動。",
   "vocabulary": [
     {
-      "term": "production-wide",
-      "zh": "適用整齣戲的",
-      "note": "與標明某一場演出的配置草圖不同。"
+      "term": "production-wide sketch",
+      "zh": "整齣戲共用的草圖",
+      "note": "可提示可能相同的佈局；不等同對某一場次可作正式變更的憑據。"
     }
   ],
-  "revision": 1
+  "revision": 2
 }
