@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g038",
+  "questionNumbers": [
+    38,
+    39,
+    40
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g038/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "efae003df6f7a24c846b20471f0b2c60aed26b0fc47c109a96459c311564c246",
+      "wavSha256": "49ca2b2121303cb0dc0ba463e976b8d174c6306b90841c2fb4eea8dfc435843e",
+      "pcmSha256": "325edb3dfd5ddb7f7e484afca6db9e270a11f9372d31383fc7803ddc12cd4c78",
+      "samples": 4423800,
+      "attempt": 2
+    },
+    "stems": {
+      "ssmlSha256": "eb1a91602e7bd22c6835cca0b5c3ed56edc8184274b1171c726dc5d5f703737f",
+      "wavSha256": "5baaaccc4a05d7dfeb45b2d4477ce40f11ba3ea7a1ae3a4a2df58d15ec404d83",
+      "pcmSha256": "496d1b9422c78df3badd93f9833444a685a17caced7cc91a0026ee080bf542ec",
+      "samples": 1398480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "73ee7d37a70966869133df85a78d799b33c0eaafe7a9f9c88e15dcbb50ac2290",
+      "wavSha256": "91c966007da094b0f7ac1dec5230798fae6d7fcecb2ad8462737f1f6525fd008",
+      "pcmSha256": "85fcc0501ab23c6449f5737801a7f44268b7b04d8b9f8679e80cd4c4ea353d04",
+      "samples": 216000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      355238
+    ],
+    [
+      472032,
+      874032
+    ],
+    [
+      990384,
+      1398480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4519800,
+      "pcmSha256": "325edb3dfd5ddb7f7e484afca6db9e270a11f9372d31383fc7803ddc12cd4c78",
+      "speechLeadFrames": 6791,
+      "speechTrailFrames": 41676
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4519800,
+      "endFrame48k": 4615800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 312000,
+      "pcmSha256": "85fcc0501ab23c6449f5737801a7f44268b7b04d8b9f8679e80cd4c4ea353d04",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 38 through 40 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 312000,
+      "endFrame48k": 328800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 328800,
+      "endFrame48k": 4752600,
+      "pcmSha256": "325edb3dfd5ddb7f7e484afca6db9e270a11f9372d31383fc7803ddc12cd4c78",
+      "speechLeadFrames": 6791,
+      "speechTrailFrames": 41676
+    },
+    {
+      "phase": "question-stem",
+      "question": 38,
+      "startFrame48k": 4752600,
+      "endFrame48k": 5107838,
+      "pcmSha256": "09641fe4e4cfb8fecb0c6d606634e7f5c07c57e38f168242fad5544d29a28f36",
+      "speechLeadFrames": 7040,
+      "speechTrailFrames": 17643,
+      "text": "Number 38. If Patel keeps her plan to walk between the stations, which repair meets her requirements?"
+    },
+    {
+      "phase": "response",
+      "question": 38,
+      "startFrame48k": 5107838,
+      "endFrame48k": 5491838,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 39,
+      "startFrame48k": 5491838,
+      "endFrame48k": 5893838,
+      "pcmSha256": "80556db204d89f4a487cc899aa58dcca1d58d7bd99f1c81fa9dd74e43b4cfd34",
+      "speechLeadFrames": 17075,
+      "speechTrailFrames": 17187,
+      "text": "Number 39. Which arrangement would make the smaller wheel workable for the trip, without arranging any more help on the stairs?"
+    },
+    {
+      "phase": "response",
+      "question": 39,
+      "startFrame48k": 5893838,
+      "endFrame48k": 6277838,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 40,
+      "startFrame48k": 6277838,
+      "endFrame48k": 6685934,
+      "pcmSha256": "817cf33863901b61af7286ba265ca38bd132a830cfb9c774b512f50ffea3b14e",
+      "speechLeadFrames": 16935,
+      "speechTrailFrames": 39381,
+      "text": "Number 40. Which change would make one of the shop’s loan cases usable for the trip without leaving the instrument exposed?"
+    },
+    {
+      "phase": "response",
+      "question": 40,
+      "startFrame48k": 6685934,
+      "endFrame48k": 7069934,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7069934,
+      "endFrame48k": 7165934,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g038/media/audio/formal-groups/test-17/t17-g038.ogg",
+      "pcmSamples": 7165934,
+      "pcmSha256": "0e97b8f9e0c132ab590f2c62e3f278a83709d2c749c167fbcacbd36367137bab",
+      "decodedSamples": 7165934,
+      "leadingQuietSamples": 103353,
+      "trailingQuietSamples": 518867,
+      "bytes": 839303,
+      "sha256": "cfb58e9463d4f9dbec93af3fac9e0f5c6062ecb8e18bfb068ffcd3edbbddd413",
+      "averageKbps": 45.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g038/media/audio/practice-groups/test-17/t17-g038.ogg",
+      "pcmSamples": 4615800,
+      "pcmSha256": "e3016c02d23e533d4f51c092d338eba768ad7ce50dab17e13c45a50b55c1ad7e",
+      "decodedSamples": 4615800,
+      "leadingQuietSamples": 102650,
+      "trailingQuietSamples": 135897,
+      "bytes": 623164,
+      "sha256": "d6249f730150babed8d6693f8982c5a63f98fcfc0fbb732f6e2e9c86c40dbdba",
+      "averageKbps": 51.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

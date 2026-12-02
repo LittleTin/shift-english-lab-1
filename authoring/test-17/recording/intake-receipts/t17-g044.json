@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d211bd10b3ddc53d1a3e15af0c2c19b974caf928d2122cf10e8de2d8cc4278a5",
+      "wavSha256": "da8163d29897f35112bcf0469f491faf4074467422e2089ddf4d0ab49f64ee8a",
+      "pcmSha256": "e5832a275db0ad4d428430def8332524ed7fef8397ab139969632a0f776fdb8d",
+      "samples": 4303800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "2bc713374dc2ec7d958f8303c07f0943cbcdc002f9505257dcd582aaee68ed09",
+      "wavSha256": "7a18fe1795ccfb8962a6613b05dd605548d26c2915b7295d6a7e5c21374bab98",
+      "pcmSha256": "952cdd494236768e02f4bcd00cb7c9a8e820d578b74084ddd3d7395c4a00e280",
+      "samples": 1362480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "1ba88bbe1f8769e985be7c76464e3b43212b256347467c4c73b9f1b89c18dba9",
+      "pcmSha256": "b8b1e4790ad183bdf62378c033760f4140e34888052a3595518ae5755dbc7535",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      371437
+    ],
+    [
+      487551,
+      860461
+    ],
+    [
+      976701,
+      1362480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4399800,
+      "pcmSha256": "e5832a275db0ad4d428430def8332524ed7fef8397ab139969632a0f776fdb8d",
+      "speechLeadFrames": 6562,
+      "speechTrailFrames": 38250
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4399800,
+      "endFrame48k": 4495800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "b8b1e4790ad183bdf62378c033760f4140e34888052a3595518ae5755dbc7535",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 4651200,
+      "pcmSha256": "e5832a275db0ad4d428430def8332524ed7fef8397ab139969632a0f776fdb8d",
+      "speechLeadFrames": 6562,
+      "speechTrailFrames": 38250
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 4651200,
+      "endFrame48k": 5022637,
+      "pcmSha256": "7d20d83069e9d8ada21ed5b6212b275a62ea9c591a9fcaaade4f31ce9b2c2392",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17013,
+      "text": "Number 44. How can the co-op keep the quiet room available for Milo without exceeding Mrs Shah’s permission?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 5022637,
+      "endFrame48k": 5406637,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 5406637,
+      "endFrame48k": 5779547,
+      "pcmSha256": "9815501b96def179e067ad921d834e83bc31cb52e7ffb7a2295ca21b682c0c39",
+      "speechLeadFrames": 16964,
+      "speechTrailFrames": 17191,
+      "text": "Number 45. Which suggestion lets the builder measure the hall now under Mrs Shah’s current access rules?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 5779547,
+      "endFrame48k": 6163547,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 6163547,
+      "endFrame48k": 6549326,
+      "pcmSha256": "934a3887f5a34d453f27f8e2ac3620bd48d87a2ee529016f61f71685a399e300",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 38871,
+      "text": "Number 46. Why is the man cautious about using the sitter’s report to judge Milo’s reaction to drilling?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 6549326,
+      "endFrame48k": 6933326,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6933326,
+      "endFrame48k": 7029326,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g044/media/audio/formal-groups/test-17/t17-g044.ogg",
+      "pcmSamples": 7029326,
+      "pcmSha256": "5c6219c57daad6100ce492c0cb030f3424b0b339e1e332cfc0badaf141a28a2e",
+      "decodedSamples": 7029326,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518566,
+      "bytes": 821056,
+      "sha256": "0663b8c282beb848c7e484b6b60c781a34b608bf8e547ea673eff1bdcb8d4aa2",
+      "averageKbps": 44.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g044/media/audio/practice-groups/test-17/t17-g044.ogg",
+      "pcmSamples": 4495800,
+      "pcmSha256": "60021695b3d51a358ca94ea0ae004c9c94a3354bd532ab85fc47a1969edd3553",
+      "decodedSamples": 4495800,
+      "leadingQuietSamples": 102636,
+      "trailingQuietSamples": 134136,
+      "bytes": 609112,
+      "sha256": "6fe068e2e6c51d0d79d086c10a3df34cc81b70c87a7201a251fc560a981b0643",
+      "averageKbps": 52.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

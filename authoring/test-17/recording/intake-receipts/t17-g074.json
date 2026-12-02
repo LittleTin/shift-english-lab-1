@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g074",
+  "questionNumbers": [
+    74,
+    75,
+    76
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-071-100.json",
+    "sha256": "a4ba9e0305927d70e601866e330a3a52371f8c57e50908210d254543f16c824c"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g074/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "f22b376cb27bbb679908c06b0b53431729fc25fad7843b6e257630d27d576e14",
+      "wavSha256": "1e45bfbaadbcb058958401a28d666632ab55b37077526c41737d4eef6318c49c",
+      "pcmSha256": "a605e4a0ae2ed6233a9b4ed733e8a2a901d77db2ea0460edd435781395e2f31c",
+      "samples": 4617600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "2eaebbec5ddcc79b31ac47486401086ee66202f720dbfe71e9f055ab29445eca",
+      "wavSha256": "d9343c16cd7292cf99327850cc44f842785f191e3cbb66fea1f07350d36945ef",
+      "pcmSha256": "21b33a99c3bef6d15e8655d90926b74cac020e73526239b0e1d6def8923de1a9",
+      "samples": 1375080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0fe47d6b8e2bdff5557ee9c6bc4d1b04e6fbf3b0a223a1715f08c3088f86d4c0",
+      "wavSha256": "16b92b96c4e24b767cb54a08672e33737c1110aca3f122f031e9f9aa74940c10",
+      "pcmSha256": "8341906b85f224fb27033e40b93ce4d3cfc861451c43118a547c33be821e7d60",
+      "samples": 225600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      286061
+    ],
+    [
+      402362,
+      839590
+    ],
+    [
+      955700,
+      1375080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4713600,
+      "pcmSha256": "a605e4a0ae2ed6233a9b4ed733e8a2a901d77db2ea0460edd435781395e2f31c",
+      "speechLeadFrames": 9389,
+      "speechTrailFrames": 39841
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4713600,
+      "endFrame48k": 4809600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 321600,
+      "pcmSha256": "8341906b85f224fb27033e40b93ce4d3cfc861451c43118a547c33be821e7d60",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 74 through 76 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 321600,
+      "endFrame48k": 338400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 338400,
+      "endFrame48k": 4956000,
+      "pcmSha256": "a605e4a0ae2ed6233a9b4ed733e8a2a901d77db2ea0460edd435781395e2f31c",
+      "speechLeadFrames": 9389,
+      "speechTrailFrames": 39841
+    },
+    {
+      "phase": "question-stem",
+      "question": 74,
+      "startFrame48k": 4956000,
+      "endFrame48k": 5242061,
+      "pcmSha256": "9674909f89935586aad459d4a98be11b723da12e2100ffcdd5024884ac687761",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17112,
+      "text": "Number 74. Which preparation meets the requirements for the entrance display?"
+    },
+    {
+      "phase": "response",
+      "question": 74,
+      "startFrame48k": 5242061,
+      "endFrame48k": 5626061,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 75,
+      "startFrame48k": 5626061,
+      "endFrame48k": 6063289,
+      "pcmSha256": "ab759864488acb436c30f4c5e9acfa1af1c2250e4513e4f0cb5a3f24d835cb18",
+      "speechLeadFrames": 16953,
+      "speechTrailFrames": 16984,
+      "text": "Number 75. A visitor without an apron wants to prepare blue ribbon for the entrance bunches. What should they do?"
+    },
+    {
+      "phase": "response",
+      "question": 75,
+      "startFrame48k": 6063289,
+      "endFrame48k": 6447289,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 76,
+      "startFrame48k": 6447289,
+      "endFrame48k": 6866669,
+      "pcmSha256": "ce61e46a39cd7671c2311c5110b2234550ad1d4b5c650629c6bf876572aa1e56",
+      "speechLeadFrames": 17168,
+      "speechTrailFrames": 39238,
+      "text": "Number 76. Which plan lets the dinner guests remove the sleeve and display their bunches without changing the arrangement?"
+    },
+    {
+      "phase": "response",
+      "question": 76,
+      "startFrame48k": 6866669,
+      "endFrame48k": 7250669,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7250669,
+      "endFrame48k": 7346669,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g074/media/audio/formal-groups/test-17/t17-g074.ogg",
+      "pcmSamples": 7346669,
+      "pcmSha256": "20a686eee9b4306c3952b46addae405bbc7e0c86d3ae99a1589b5f82abf0f6b7",
+      "decodedSamples": 7346669,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518567,
+      "bytes": 1023800,
+      "sha256": "f98a92a4dc7008f0ce34ee2f54019a922ee43b269a6c4bf511e95d3988212de5",
+      "averageKbps": 53.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g074/media/audio/practice-groups/test-17/t17-g074.ogg",
+      "pcmSamples": 4809600,
+      "pcmSha256": "87d5e1240300bc8bd4c53356854c7a46a00e4793fbd0344701cd5aecbb0e9d6d",
+      "decodedSamples": 4809600,
+      "leadingQuietSamples": 105109,
+      "trailingQuietSamples": 135338,
+      "bytes": 813061,
+      "sha256": "c651e69a93495561dd4dca6aa25d1225fb0991dbd079fd2095e40071990e5414",
+      "averageKbps": 64.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

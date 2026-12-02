@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-071-100.json",
+    "sha256": "a4ba9e0305927d70e601866e330a3a52371f8c57e50908210d254543f16c824c"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "24a82a4a88b820a6dcbf5d9cbaec479978a28ebabd35c36a3dbb2666b7bd589a",
+      "wavSha256": "787bf0a604ec8ad4ccf485462af67b0ae875edd6f2c7bfbabccbc80fb004ac55",
+      "pcmSha256": "622033a1ab86638396508a2a6ee64c2fd11c7f3ab256c37a5967a6306f28caca",
+      "samples": 4619837,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "7ddc84a1043687280ad538c20aafd74039e6ce66fceee17007faf0feff412e54",
+      "wavSha256": "9624707d866a33a77e9be080d527fef717ecca142e120af0a225c831e1fec5e8",
+      "pcmSha256": "50af655a7020d80c160bc609626cf2689140b34fb6c5f991481788eb85dfd11c",
+      "samples": 1196880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "833dadca650e99a44d7ce9161b2f949308554915489eea16b1dbe85225a712ec",
+      "wavSha256": "b9101d4aaef74e05438a7459ccbeeb78da5aa21e57e526da3b64ea980524cda3",
+      "pcmSha256": "01cd2503e1fece72b4b42c7b3d077b393d16f3b939ea404f5510251a9ee1dc3e",
+      "samples": 195600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      239857
+    ],
+    [
+      356061,
+      720410
+    ],
+    [
+      836896,
+      1196880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4715837,
+      "pcmSha256": "622033a1ab86638396508a2a6ee64c2fd11c7f3ab256c37a5967a6306f28caca",
+      "speechLeadFrames": 6478,
+      "speechTrailFrames": 40424
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4715837,
+      "endFrame48k": 4811837,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 291600,
+      "pcmSha256": "01cd2503e1fece72b4b42c7b3d077b393d16f3b939ea404f5510251a9ee1dc3e",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 80 through 82 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 291600,
+      "endFrame48k": 308400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 308400,
+      "endFrame48k": 4928237,
+      "pcmSha256": "622033a1ab86638396508a2a6ee64c2fd11c7f3ab256c37a5967a6306f28caca",
+      "speechLeadFrames": 6478,
+      "speechTrailFrames": 40424
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 4928237,
+      "endFrame48k": 5168094,
+      "pcmSha256": "a2d4a56f2c09d80b8055dfdd376f3f4e7cd0cc537748b9e02442d2d4f5376a6a",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 17114,
+      "text": "Number 80. What should the team do with the replies about the fruit stall?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 5168094,
+      "endFrame48k": 5552094,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 5552094,
+      "endFrame48k": 5916443,
+      "pcmSha256": "d63315c92435791426104eedd3fa6f2e238a799c0e73481476dc5e514961147e",
+      "speechLeadFrames": 17220,
+      "speechTrailFrames": 17350,
+      "text": "Number 81. Which preparation would let the station read the picnic note as agreed and still take live calls?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 5916443,
+      "endFrame48k": 6300443,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 6300443,
+      "endFrame48k": 6660427,
+      "pcmSha256": "d357d0cb8f674d91c9ffe559b4d0db22e750f5d12770ba6ea2bbb26535e25230",
+      "speechLeadFrames": 16908,
+      "speechTrailFrames": 39146,
+      "text": "Number 82. Which edit keeps Jo’s full interview in the middle and uses the tune only at the end?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 6660427,
+      "endFrame48k": 7044427,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7044427,
+      "endFrame48k": 7140427,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g080/media/audio/formal-groups/test-17/t17-g080.ogg",
+      "pcmSamples": 7140427,
+      "pcmSha256": "3acacd48703e6adb611ce4006c1b3413fcf2492b5d2a138df4987ff818576326",
+      "decodedSamples": 7140427,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518711,
+      "bytes": 865509,
+      "sha256": "7abc1ad9dc80ae344408ed22d817bf86d1f45caef5aacf179fef929073c7e9af",
+      "averageKbps": 46.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g080/media/audio/practice-groups/test-17/t17-g080.ogg",
+      "pcmSamples": 4811837,
+      "pcmSha256": "a38996a8f2e064f2ac627bfce182a1b0b0451b51db71b589f37ce5f5793d2474",
+      "decodedSamples": 4811837,
+      "leadingQuietSamples": 102227,
+      "trailingQuietSamples": 135899,
+      "bytes": 676288,
+      "sha256": "46115229820e18b17a845663f922d056516795248df2d3050470cb6392f6062a",
+      "averageKbps": 54.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

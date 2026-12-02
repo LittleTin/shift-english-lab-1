@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-071-100.json",
+    "sha256": "a4ba9e0305927d70e601866e330a3a52371f8c57e50908210d254543f16c824c"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "fe1c0c9800eac126a9316aa3f6960d19bcb17c0a69201eb75f6462fec505dd3e",
+      "wavSha256": "45bc7c393229d3f67f1b8d0f6083f32e083387ce5e57f1b51717ca862dda0f60",
+      "pcmSha256": "336af50646e61be58ee8b2813bf6ac203971f295e37987670f6589298d3cad7a",
+      "samples": 3452400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "c91ba1c7cb4ba27d5be05114a75adecf4f95422fc401aa2e7e141998159b6f05",
+      "wavSha256": "d73465093265e5607d2d87274456030a166e699ce57411fbdbcca2e1bd74cafc",
+      "pcmSha256": "0292ae79e9619372b02498725b93f2d86a94d59a552b061a61ee5cf5d462c02e",
+      "samples": 1390080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "30420cc6360a13922fc17edb01c5fa6e368796dffad7a675664c65ce54f4399e",
+      "wavSha256": "c4bd1f400ef612fed4cfc3a34464f478eac5c536174016d235da70a4a49d4969",
+      "pcmSha256": "d181a328df258909aabcea7a8b18b6fdddb4525b795eb384ec7df12cf4517d2f",
+      "samples": 247800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      405889
+    ],
+    [
+      522254,
+      1010474
+    ],
+    [
+      1126813,
+      1390080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3548400,
+      "pcmSha256": "336af50646e61be58ee8b2813bf6ac203971f295e37987670f6589298d3cad7a",
+      "speechLeadFrames": 7191,
+      "speechTrailFrames": 16666
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3548400,
+      "endFrame48k": 3644400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 343800,
+      "pcmSha256": "d181a328df258909aabcea7a8b18b6fdddb4525b795eb384ec7df12cf4517d2f",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 38784,
+      "text": "Questions 95 through 97 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 343800,
+      "endFrame48k": 360600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 360600,
+      "endFrame48k": 3813000,
+      "pcmSha256": "336af50646e61be58ee8b2813bf6ac203971f295e37987670f6589298d3cad7a",
+      "speechLeadFrames": 7191,
+      "speechTrailFrames": 16666
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 3813000,
+      "endFrame48k": 4218889,
+      "pcmSha256": "b75b22ee3c1ba0045aec6fb16757c745e9e9af7e3ede072044ead74fc4169674",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17133,
+      "text": "Number 95. Look at the graphic. Where should a visitor go to feel a copy that preserves the ammonite’s ridges?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 4218889,
+      "endFrame48k": 4602889,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 4602889,
+      "endFrame48k": 5091109,
+      "pcmSha256": "4bb01bd3ca18c2a3f13e3bb71d0cd75c203154037a04fc0e8719a46c4f37f853",
+      "speechLeadFrames": 16978,
+      "speechTrailFrames": 17127,
+      "text": "Number 96. Look at the graphic. A visitor leaves a blue slip for a dot-marked item. What should the display team infer?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 5091109,
+      "endFrame48k": 5475109,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 5475109,
+      "endFrame48k": 5738376,
+      "pcmSha256": "644dc226559c5d3ca63e21a718fa51001e1fd2a6e1bc9c41dc1d837e0b194faa",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 38606,
+      "text": "Number 97. What should the team change on the screen’s label?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 5738376,
+      "endFrame48k": 6122376,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6122376,
+      "endFrame48k": 6218376,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g095/media/audio/formal-groups/test-17/t17-g095.ogg",
+      "pcmSamples": 6218376,
+      "pcmSha256": "213cd7264b228d930486c1cc899fca1985819783027b29037542b3e15f353166",
+      "decodedSamples": 6218376,
+      "leadingQuietSamples": 103323,
+      "trailingQuietSamples": 518544,
+      "bytes": 814273,
+      "sha256": "34bb78396203d1b56db2d3983ce23d5d4fcc32d97d48d41309a5ded29390a6eb",
+      "averageKbps": 50.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g095/media/audio/practice-groups/test-17/t17-g095.ogg",
+      "pcmSamples": 3644400,
+      "pcmSha256": "b5e8434efb2f7c8acb89727eb65a3a5fba78d3716223ec9673c2932724886da6",
+      "decodedSamples": 3644400,
+      "leadingQuietSamples": 103107,
+      "trailingQuietSamples": 112461,
+      "bytes": 606029,
+      "sha256": "d38ccd9f8125206c0867c729dbfd4045078e268ae8b34dcd1bbd3c66658f7e09",
+      "averageKbps": 63.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

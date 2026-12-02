@@ -1,0 +1,217 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g032",
+  "questionNumbers": [
+    32,
+    33,
+    34
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g032/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "4075e8b168ef5394c08e4a445a97ae9cdb4fcb867b17693b445015fee4f6ba1f",
+      "wavSha256": "849c0930550f2ec8aa234bdb362947226fa1b4411ad7ac345149b299b115034f",
+      "pcmSha256": "62af1bfc5b5fd9edb66a9432771908eaa1992f8504c655d13e06cb7dc72b7a28",
+      "samples": 4438709,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "b6ec130ebd4b34f1b92b7387420d1120ec8e83b1b8524ffb1707da3f851f8d1e",
+      "wavSha256": "f32b04989fc1e81625f1f212fc7a2e943e8d67697f24e7d85041b869e9ae6bbc",
+      "pcmSha256": "e84a47c316bd1be8e91b5fb3d3b57451b6b3b49ffd568adc9792f38f75673f9b",
+      "samples": 1199880,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "e35cd3a01234f2bcf9e0d96baf1a31c440c763d96bf639eab6c2f202a76c8d68",
+      "wavSha256": "767ac6d437e0d049575b83e81561c8763910569ac4f325103c0a14eedc9fe01c",
+      "pcmSha256": "45dc9afc8c646dbfd7cbda17f367a6585481f5255320c0b6449c073fc1787722",
+      "samples": 600600,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "2f250dfcdf9f97d1ae5a0eca17f17a3292ab10e9f23d6b469f912da2f74336b6",
+      "wavSha256": "7331a869bbab4c8f3c8af9a86f7d529429f378b1e161be6a41ba41787d5ac416",
+      "pcmSha256": "6e2cc12bc1d9402aca8d8dac272c49bf2b2c0b519788480be9620fb653c1abdd",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      248172
+    ],
+    [
+      364623,
+      704150
+    ],
+    [
+      820485,
+      1199880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4534709,
+      "pcmSha256": "62af1bfc5b5fd9edb66a9432771908eaa1992f8504c655d13e06cb7dc72b7a28",
+      "speechLeadFrames": 6818,
+      "speechTrailFrames": 42426
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4534709,
+      "endFrame48k": 4630709,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 696600,
+      "pcmSha256": "45dc9afc8c646dbfd7cbda17f367a6585481f5255320c0b6449c073fc1787722",
+      "speechLeadFrames": 7061,
+      "speechTrailFrames": 39840,
+      "text": "Part Three. Listen to each conversation and answer three questions about it. When a question refers to a graphic, use the conversation and the information shown in the graphic."
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 696600,
+      "endFrame48k": 930600,
+      "pcmSha256": "6e2cc12bc1d9402aca8d8dac272c49bf2b2c0b519788480be9620fb653c1abdd",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38864,
+      "text": "Questions 32 through 34 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 930600,
+      "endFrame48k": 947400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 947400,
+      "endFrame48k": 5386109,
+      "pcmSha256": "62af1bfc5b5fd9edb66a9432771908eaa1992f8504c655d13e06cb7dc72b7a28",
+      "speechLeadFrames": 6818,
+      "speechTrailFrames": 42426
+    },
+    {
+      "phase": "question-stem",
+      "question": 32,
+      "startFrame48k": 5386109,
+      "endFrame48k": 5634281,
+      "pcmSha256": "8cd9268a0eb9271061d98418cb1da6f8c7bb756dd752429b692e84a2a55722a9",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17317,
+      "text": "Number 32. What should the speakers suggest to Tom and his dad?"
+    },
+    {
+      "phase": "response",
+      "question": 32,
+      "startFrame48k": 5634281,
+      "endFrame48k": 6018281,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 33,
+      "startFrame48k": 6018281,
+      "endFrame48k": 6357808,
+      "pcmSha256": "1a148d3889a09b6d3e4dc61d11647b5d720e07a7fd3354041c590478a9e12e5c",
+      "speechLeadFrames": 17072,
+      "speechTrailFrames": 17238,
+      "text": "Number 33. Which arrangement would honor Lina’s wishes without promising her someone else’s place?"
+    },
+    {
+      "phase": "response",
+      "question": 33,
+      "startFrame48k": 6357808,
+      "endFrame48k": 6741808,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 34,
+      "startFrame48k": 6741808,
+      "endFrame48k": 7121203,
+      "pcmSha256": "ba7dc05c4313abeb71dad65e87e42c85f099e0b6466c7392f5b9ec84568032c9",
+      "speechLeadFrames": 17878,
+      "speechTrailFrames": 39745,
+      "text": "Number 34. How could the goggles get to Jo in time without taking them away from any of Sunday’s swimmers?"
+    },
+    {
+      "phase": "response",
+      "question": 34,
+      "startFrame48k": 7121203,
+      "endFrame48k": 7505203,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7505203,
+      "endFrame48k": 7601203,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g032/media/audio/formal-groups/test-17/t17-g032.ogg",
+      "pcmSamples": 7601203,
+      "pcmSha256": "98e3be9aa1f85cdc299fdd4dfb21a72db34e183866283836c56d8a8b489d2aca",
+      "decodedSamples": 7601203,
+      "leadingQuietSamples": 102986,
+      "trailingQuietSamples": 518831,
+      "bytes": 891386,
+      "sha256": "66dbe4ddba220a7b1efd1e9b792a50783c6ecd2fc3d745d9b03123bb081b4ce1",
+      "averageKbps": 45.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g032/media/audio/practice-groups/test-17/t17-g032.ogg",
+      "pcmSamples": 4630709,
+      "pcmSha256": "818b683ad0bfb315881a43f958cb43c78dde9ba4b0e61561dc4b10ac3e90b5d9",
+      "decodedSamples": 4630709,
+      "leadingQuietSamples": 102568,
+      "trailingQuietSamples": 137316,
+      "bytes": 608899,
+      "sha256": "4e4a2611d4f14642330e3a5ebcad527d091625d2a719a6e800ec3cd3af09ee70",
+      "averageKbps": 50.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

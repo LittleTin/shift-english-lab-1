@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g047",
+  "questionNumbers": [
+    47,
+    48,
+    49
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g047/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "97cc2955658a7e8047c58491941106dc85838ad9ddf4184e95a725458c31e64e",
+      "wavSha256": "9eab292020d0abc20fa60917fc9decdab0661720f2f94292f9c0f16e8e91cfa0",
+      "pcmSha256": "55f79509a531412fd43e7bbd597a3f19a3e77d185d06152317373eeedca8e48b",
+      "samples": 4701600,
+      "attempt": 2
+    },
+    "stems": {
+      "ssmlSha256": "fa2f16c81fad3fbd7a1438cc51803ec349f26492fb5bf7595ec925bb1adb7b79",
+      "wavSha256": "ec17f8ecb341e5e5b158581b2e8d68691cbf5c9d1c0e740708f45ea0f5cfdf20",
+      "pcmSha256": "578eb3c200dc460f0706f127b52c8aad5040b6ad9c06f6cb5909e1634c37aa81",
+      "samples": 1277880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d56b4de4e3658db573c87410c19afbef0b4c06253e0fb4dc0db0cef92a4d86e4",
+      "wavSha256": "5d198f8a4ad870fa70fe6330b05441f5dfcf585d03412537aca999bbfbf278c9",
+      "pcmSha256": "12503efa6c1cace377dcf6e6c4de6926612c7bdc5f46c1cdccd46bb280f88af8",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      323857
+    ],
+    [
+      440051,
+      777052
+    ],
+    [
+      893304,
+      1277880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4797600,
+      "pcmSha256": "55f79509a531412fd43e7bbd597a3f19a3e77d185d06152317373eeedca8e48b",
+      "speechLeadFrames": 6995,
+      "speechTrailFrames": 16558
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4797600,
+      "endFrame48k": 4893600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "12503efa6c1cace377dcf6e6c4de6926612c7bdc5f46c1cdccd46bb280f88af8",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38852,
+      "text": "Questions 47 through 49 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 5053200,
+      "pcmSha256": "55f79509a531412fd43e7bbd597a3f19a3e77d185d06152317373eeedca8e48b",
+      "speechLeadFrames": 6995,
+      "speechTrailFrames": 16558
+    },
+    {
+      "phase": "question-stem",
+      "question": 47,
+      "startFrame48k": 5053200,
+      "endFrame48k": 5377057,
+      "pcmSha256": "b1cc4943c86ee70fe85ba62287111c4546cd31db7992d6becd0eef1065691a3d",
+      "speechLeadFrames": 7003,
+      "speechTrailFrames": 16907,
+      "text": "Number 47. How should the staff correct the two displays so customers get the same information?"
+    },
+    {
+      "phase": "response",
+      "question": 47,
+      "startFrame48k": 5377057,
+      "endFrame48k": 5761057,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 48,
+      "startFrame48k": 5761057,
+      "endFrame48k": 6098058,
+      "pcmSha256": "b714d2525990d6b1aca3a4059bde7010528de7d5aff28ec35a90a213b7e93639",
+      "speechLeadFrames": 16809,
+      "speechTrailFrames": 17537,
+      "text": "Number 48. How can the bakery fill the walking group’s order without using anyone else’s rolls?"
+    },
+    {
+      "phase": "response",
+      "question": 48,
+      "startFrame48k": 6098058,
+      "endFrame48k": 6482058,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 49,
+      "startFrame48k": 6482058,
+      "endFrame48k": 6866634,
+      "pcmSha256": "ba82e202eac5e881f2f80ce1b0cb79a08b8c9342df4c8f511d42f6846cd29300",
+      "speechLeadFrames": 17232,
+      "speechTrailFrames": 39312,
+      "text": "Number 49. How should staff give every recipient the new address and the ingredient list on their own sleeve?"
+    },
+    {
+      "phase": "response",
+      "question": 49,
+      "startFrame48k": 6866634,
+      "endFrame48k": 7250634,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7250634,
+      "endFrame48k": 7346634,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g047/media/audio/formal-groups/test-17/t17-g047.ogg",
+      "pcmSamples": 7346634,
+      "pcmSha256": "77c00bd1afffafb602195881709f941d9fe27ace06fea60eca2ae505d49d3f80",
+      "decodedSamples": 7346634,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 519150,
+      "bytes": 974911,
+      "sha256": "e5a575a0037a3dae727319cc3b9ef30403c686b0e4c8ac78f1b660dc1df74f0d",
+      "averageKbps": 51.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g047/media/audio/practice-groups/test-17/t17-g047.ogg",
+      "pcmSamples": 4893600,
+      "pcmSha256": "219925088e8cd719d6ee4fd73ce2746fcee90ad255bbff7eb3def259c8b8d3f8",
+      "decodedSamples": 4893600,
+      "leadingQuietSamples": 102832,
+      "trailingQuietSamples": 112189,
+      "bytes": 777271,
+      "sha256": "a6fcf2bfd7c60268c8ede10d1d52d8b21da4678f5c6fca11333143143408fbd4",
+      "averageKbps": 61.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

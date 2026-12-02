@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-071-100.json",
+    "sha256": "a4ba9e0305927d70e601866e330a3a52371f8c57e50908210d254543f16c824c"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "9d1bf1fc43f1c9ac307f2224a8314b32167356407812d3fdb61d9cb8153e1502",
+      "wavSha256": "305cf7c1d6aed96e28c69cfd30bc7afa289af036503ab9d7927f5568e6ef28dd",
+      "pcmSha256": "b8a94181cb60dd7a2678545f91cb324fd91a478682af7cfcff12408ee76aa681",
+      "samples": 3334200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "54c921933e80a0538c7f039810bb24563ade0657aad1d7e5770ec53bba0d789e",
+      "wavSha256": "c16f7d1b37be7871da8459a203a973db565a52c264d0f68e0224df7b426e42aa",
+      "pcmSha256": "f0b0376ee512a7f5fa98e68f832348cfe4a68c3b8ba64c9f53cef683fc4b93b4",
+      "samples": 1309680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "888291b013ba113acbab630aecd773167d02018bce3cb2277fd0b643237dddd9",
+      "wavSha256": "64dd6c7b5d7044431ca51a21e6bcfb86a7d76c863b0745c00f00c0bcd5a10205",
+      "pcmSha256": "5cab7fc0d72febd0042a90bafd9c9914302f5880964e54d1c65287eccda25de4",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      325906
+    ],
+    [
+      442445,
+      896930
+    ],
+    [
+      1013138,
+      1309680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3430200,
+      "pcmSha256": "b8a94181cb60dd7a2678545f91cb324fd91a478682af7cfcff12408ee76aa681",
+      "speechLeadFrames": 7427,
+      "speechTrailFrames": 39021
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3430200,
+      "endFrame48k": 3526200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "5cab7fc0d72febd0042a90bafd9c9914302f5880964e54d1c65287eccda25de4",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39144,
+      "text": "Questions 89 through 91 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 3687000,
+      "pcmSha256": "b8a94181cb60dd7a2678545f91cb324fd91a478682af7cfcff12408ee76aa681",
+      "speechLeadFrames": 7427,
+      "speechTrailFrames": 39021
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 3687000,
+      "endFrame48k": 4012906,
+      "pcmSha256": "78b3dd9ee6b2403fa09cd70426365a4feb58ebd16d5fae6d66a52af04aea3dab",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17826,
+      "text": "Number 89. Look at the graphic. Which bundle should the coordinator ask for?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 4012906,
+      "endFrame48k": 4396906,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 4396906,
+      "endFrame48k": 4851391,
+      "pcmSha256": "f6a821949f42364272c5a56c62256005cd5aef2c37999717b6ac75d9fa49a9e5",
+      "speechLeadFrames": 16811,
+      "speechTrailFrames": 18112,
+      "text": "Number 90. Which copy keeps the character questions usable and the sentence starters available without identifying the person who appears at the end?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 4851391,
+      "endFrame48k": 5235391,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 5235391,
+      "endFrame48k": 5531933,
+      "pcmSha256": "f78fe8bbd87313bc209a1d76a28ed5247df072ea745699eda1d6d118abfe397d",
+      "speechLeadFrames": 16839,
+      "speechTrailFrames": 38864,
+      "text": "Number 91. What can the coordinator record with confidence about Jo?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 5531933,
+      "endFrame48k": 5915933,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5915933,
+      "endFrame48k": 6011933,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g089/media/audio/formal-groups/test-17/t17-g089.ogg",
+      "pcmSamples": 6011933,
+      "pcmSha256": "1323cb51f0f92ef9a564c9bef32be8565ea8e5c7ca323b04979997e0b5780e55",
+      "decodedSamples": 6011933,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518402,
+      "bytes": 686256,
+      "sha256": "07c6720b745daee72c39e3934750b246218eabfb40b1d30b5b472a5c12166355",
+      "averageKbps": 43.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g089/media/audio/practice-groups/test-17/t17-g089.ogg",
+      "pcmSamples": 3526200,
+      "pcmSha256": "e8315a5c93ec1de6852b8522cf72f9af76cc80e860aab538bed1f525d551ab9d",
+      "decodedSamples": 3526200,
+      "leadingQuietSamples": 100724,
+      "trailingQuietSamples": 134302,
+      "bytes": 481909,
+      "sha256": "bb554fb9e70480eb278a6eb3dfca10bebd7a7f49e8476f0dfd0074f090cb448c",
+      "averageKbps": 52.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

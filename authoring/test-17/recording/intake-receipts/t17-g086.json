@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g086",
+  "questionNumbers": [
+    86,
+    87,
+    88
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-071-100.json",
+    "sha256": "a4ba9e0305927d70e601866e330a3a52371f8c57e50908210d254543f16c824c"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g086/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "e640421eee74d80a869fc517154fd1091dc11da637db4cad778434cd512d1769",
+      "wavSha256": "a290f2d373766a0d073bab77b5938ed10a49cba8159a4d4db83cdba56ebadadd",
+      "pcmSha256": "097243db366f6862788425e81f5e429d98f38c9d69f9c3f1f93e537ad0cd3950",
+      "samples": 4679400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "91d3f7281ed9f3ed6641b3a998d3cf1bffee59d0c4a7266e288be15ec2581179",
+      "wavSha256": "bc6ff83d7cbfe14b29c77a4851d1fa0ee7ca13a862efd29e35c8656d1ff97e5e",
+      "pcmSha256": "778d5f260384ea09a22e4de4dccf481628541c4b922bb58c13be46efe806423c",
+      "samples": 977880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "81ab37dbd21b6802714b44506e955aa44be2503ec0ea567aa11789d16ce955a3",
+      "wavSha256": "776ffc39f0acf5086c0824e9d1898d4afb7698a12d26cba96d386f10902636de",
+      "pcmSha256": "fc68000d2fbf3f3b75e60318225e4b08922ba631a74206392f154a5c8c24db41",
+      "samples": 207600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      225769
+    ],
+    [
+      342423,
+      598885
+    ],
+    [
+      715098,
+      977880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4775400,
+      "pcmSha256": "097243db366f6862788425e81f5e429d98f38c9d69f9c3f1f93e537ad0cd3950",
+      "speechLeadFrames": 7261,
+      "speechTrailFrames": 39698
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4775400,
+      "endFrame48k": 4871400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 303600,
+      "pcmSha256": "fc68000d2fbf3f3b75e60318225e4b08922ba631a74206392f154a5c8c24db41",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 86 through 88 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 303600,
+      "endFrame48k": 320400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 320400,
+      "endFrame48k": 4999800,
+      "pcmSha256": "097243db366f6862788425e81f5e429d98f38c9d69f9c3f1f93e537ad0cd3950",
+      "speechLeadFrames": 7261,
+      "speechTrailFrames": 39698
+    },
+    {
+      "phase": "question-stem",
+      "question": 86,
+      "startFrame48k": 4999800,
+      "endFrame48k": 5225569,
+      "pcmSha256": "a7a4dd5627ab7dd9370a57321b73c6c61e79fc890162c5f4682ad4bb859783ea",
+      "speechLeadFrames": 6859,
+      "speechTrailFrames": 16992,
+      "text": "Number 86. Which plate label would meet both aims?"
+    },
+    {
+      "phase": "response",
+      "question": 86,
+      "startFrame48k": 5225569,
+      "endFrame48k": 5609569,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 87,
+      "startFrame48k": 5609569,
+      "endFrame48k": 5866031,
+      "pcmSha256": "2e8edbb0e3b62b41e8bd1beee853cac5ef0ec1bac6cfac8c13e72e3cf31eac20",
+      "speechLeadFrames": 17080,
+      "speechTrailFrames": 17582,
+      "text": "Number 87. What should the guide say about this particular order?"
+    },
+    {
+      "phase": "response",
+      "question": 87,
+      "startFrame48k": 5866031,
+      "endFrame48k": 6250031,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 88,
+      "startFrame48k": 6250031,
+      "endFrame48k": 6512813,
+      "pcmSha256": "f52273699210165143986e4f2886f695ef4bbca9414e151c64325c37ab60af6b",
+      "speechLeadFrames": 17231,
+      "speechTrailFrames": 38967,
+      "text": "Number 88. How should the team use the two sets of handles?"
+    },
+    {
+      "phase": "response",
+      "question": 88,
+      "startFrame48k": 6512813,
+      "endFrame48k": 6896813,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6896813,
+      "endFrame48k": 6992813,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g086/media/audio/formal-groups/test-17/t17-g086.ogg",
+      "pcmSamples": 6992813,
+      "pcmSha256": "8e6616a9e7160b69ac64ac3bd7d6747335f730f711fee5a90d44dba553983f6c",
+      "decodedSamples": 6992813,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518395,
+      "bytes": 842683,
+      "sha256": "35f1a743bc90fa3d914cb0c6cf145263c6b5f2032632f5ceecadcd215a58162d",
+      "averageKbps": 46.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g086/media/audio/practice-groups/test-17/t17-g086.ogg",
+      "pcmSamples": 4871400,
+      "pcmSha256": "ba937c339d253986851284f4d0b696df4fdfa40ce5f969acc31612b154ea9fd2",
+      "decodedSamples": 4871400,
+      "leadingQuietSamples": 103153,
+      "trailingQuietSamples": 134618,
+      "bytes": 691712,
+      "sha256": "b70cb33607ddd4adfc26a040c26f89408716bba2ee1b1ba03500c5df62c32946",
+      "averageKbps": 54.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

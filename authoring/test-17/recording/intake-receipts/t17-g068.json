@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g068",
+  "questionNumbers": [
+    68,
+    69,
+    70
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g068/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "52f98c89d09e5d15ba5b935f0912752f7d37d4e1d4ee40a73dda24ff3702944b",
+      "wavSha256": "8e0e9dcd3bcac723d2ee4913615a6833ff256104db3f99163b552b43a4c780cf",
+      "pcmSha256": "6a13073f40da1b6de869af8cdc43f19e33ce3267848e62620acb3d21ccdddec1",
+      "samples": 4090200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "a2fee2be4784781e5a96eeedf325c30573c6eacbad966aed4b0e74579af23d46",
+      "wavSha256": "9e3838116df5c42a3c3fc7a046c5a421680aa20993698f37ebfa0ec46bba8160",
+      "pcmSha256": "d30435edfab2305bc5378faa069c254e39530a0fb5f5ceeda2b31bdfb8e5c1da",
+      "samples": 1341480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0e4dc1df51a1b3a14a37bc122701d3d515d76e4069463d8ec8f5b7b39bbf5f21",
+      "wavSha256": "14af409dffc2961225fa1198bb9b5efc7e57e5aa57f69d79c08b1e66d36c74af",
+      "pcmSha256": "333c5363f38fde0831cc23b8148a61647ad019821df50ffc8bc911802019c7c9",
+      "samples": 255000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      346754
+    ],
+    [
+      462989,
+      798788
+    ],
+    [
+      914897,
+      1341480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4186200,
+      "pcmSha256": "6a13073f40da1b6de869af8cdc43f19e33ce3267848e62620acb3d21ccdddec1",
+      "speechLeadFrames": 7147,
+      "speechTrailFrames": 40417
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4186200,
+      "endFrame48k": 4282200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 351000,
+      "pcmSha256": "333c5363f38fde0831cc23b8148a61647ad019821df50ffc8bc911802019c7c9",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38781,
+      "text": "Questions 68 through 70 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 351000,
+      "endFrame48k": 367800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 367800,
+      "endFrame48k": 4458000,
+      "pcmSha256": "6a13073f40da1b6de869af8cdc43f19e33ce3267848e62620acb3d21ccdddec1",
+      "speechLeadFrames": 7147,
+      "speechTrailFrames": 40417
+    },
+    {
+      "phase": "question-stem",
+      "question": 68,
+      "startFrame48k": 4458000,
+      "endFrame48k": 4804754,
+      "pcmSha256": "226ddc3e872a2ef1d1fbe59947d59f1edb19757e1d4268af0614410eda581cf0",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17220,
+      "text": "Number 68. Look at the graphic. Which light should they prepare for Sunday’s demonstration?"
+    },
+    {
+      "phase": "response",
+      "question": 68,
+      "startFrame48k": 4804754,
+      "endFrame48k": 5188754,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 69,
+      "startFrame48k": 5188754,
+      "endFrame48k": 5524553,
+      "pcmSha256": "4c39a2efa8b47fbaae949e44ca5e0181c562d53421737af76f33980c3ef501e7",
+      "speechLeadFrames": 16931,
+      "speechTrailFrames": 17504,
+      "text": "Number 69. What plan would let viewers link each colour sample to the marks made with that clay?"
+    },
+    {
+      "phase": "response",
+      "question": 69,
+      "startFrame48k": 5524553,
+      "endFrame48k": 5908553,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 70,
+      "startFrame48k": 5908553,
+      "endFrame48k": 6335136,
+      "pcmSha256": "84f0ed002bf448609466e89c7851bffaf16c666bb9e55738cb83844255433c09",
+      "speechLeadFrames": 17224,
+      "speechTrailFrames": 38580,
+      "text": "Number 70. Which plan both confirms the light works for the full demonstration length and leaves it fully charged for Sunday?"
+    },
+    {
+      "phase": "response",
+      "question": 70,
+      "startFrame48k": 6335136,
+      "endFrame48k": 6719136,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6719136,
+      "endFrame48k": 6815136,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g068/media/audio/formal-groups/test-17/t17-g068.ogg",
+      "pcmSamples": 6815136,
+      "pcmSha256": "e3e7f42ca240aaf8af1a8570e6338cddbed2e1b1a8a30f7e1163c095bc384012",
+      "decodedSamples": 6815136,
+      "leadingQuietSamples": 103352,
+      "trailingQuietSamples": 518544,
+      "bytes": 799384,
+      "sha256": "4d13af169bec7ab15516d530bf8e312843f79e8cd809841ccf817f46313bff29",
+      "averageKbps": 45.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g068/media/audio/practice-groups/test-17/t17-g068.ogg",
+      "pcmSamples": 4282200,
+      "pcmSha256": "83e7a19ec063ce6a034c71dc67e8c48beb9bfa7ad80bd188640d1382863fd397",
+      "decodedSamples": 4282200,
+      "leadingQuietSamples": 102773,
+      "trailingQuietSamples": 135308,
+      "bytes": 587550,
+      "sha256": "4c027f6c353e3729855667417fee36d6de4f432335647fbb4812ada9614447cc",
+      "averageKbps": 52.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

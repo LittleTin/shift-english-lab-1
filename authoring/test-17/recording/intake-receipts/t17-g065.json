@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g065",
+  "questionNumbers": [
+    65,
+    66,
+    67
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g065/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "ecfe1b06dee14e814b784dae899a3a808924b034736d66f7e3a21f712a2222da",
+      "wavSha256": "13bbac2416f795094841953e0992724643a7f945462a021571c3ac2d02712d97",
+      "pcmSha256": "55c6a49a2985f6ce05663ca0a7000b93fd45942613efe608dff98db8d2986225",
+      "samples": 4778404,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "77ed1d1256d36c37ee339cc239ae5286b5c0d1f17c78bc4896cc2dd60ea7e644",
+      "wavSha256": "fd62c70e0334a2546f07ef8be416ced500b29186069d9660fb9d961b25ae0c93",
+      "pcmSha256": "a6972d0c42177f459fdcb130ed43477f6cb746373028bdd7271a788dfdb823e6",
+      "samples": 1373280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "01141a8d977c82422a1cab0e20dd0bda9bb973570a334e66a8b48533b46f4488",
+      "wavSha256": "f522fd811d7f5878c49c6b89a5c05d4c471385e643ea31ac823c3723331511af",
+      "pcmSha256": "36c1bd02c5e04469ab9ec160994c864428ae61dfe370c0c421daac0a50c63c08",
+      "samples": 246000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      390419
+    ],
+    [
+      506660,
+      874876
+    ],
+    [
+      990721,
+      1373280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4874404,
+      "pcmSha256": "55c6a49a2985f6ce05663ca0a7000b93fd45942613efe608dff98db8d2986225",
+      "speechLeadFrames": 6782,
+      "speechTrailFrames": 42909
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4874404,
+      "endFrame48k": 4970404,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 342000,
+      "pcmSha256": "36c1bd02c5e04469ab9ec160994c864428ae61dfe370c0c421daac0a50c63c08",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38852,
+      "text": "Questions 65 through 67 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 342000,
+      "endFrame48k": 358800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 358800,
+      "endFrame48k": 5137204,
+      "pcmSha256": "55c6a49a2985f6ce05663ca0a7000b93fd45942613efe608dff98db8d2986225",
+      "speechLeadFrames": 6782,
+      "speechTrailFrames": 42909
+    },
+    {
+      "phase": "question-stem",
+      "question": 65,
+      "startFrame48k": 5137204,
+      "endFrame48k": 5527623,
+      "pcmSha256": "2976a8c00ab8401610cf982136b2314a1e2c857fe3c14de4c603b6263ed88e83",
+      "speechLeadFrames": 7001,
+      "speechTrailFrames": 17253,
+      "text": "Number 65. How could they give Rosa’s mobile a pattern on both sides while keeping its card shapes and usual clips?"
+    },
+    {
+      "phase": "response",
+      "question": 65,
+      "startFrame48k": 5527623,
+      "endFrame48k": 5911623,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 66,
+      "startFrame48k": 5911623,
+      "endFrame48k": 6279839,
+      "pcmSha256": "7a6df4e9ae451967261c3dc297d6bbe69b78d3edb83f98d41f906f9472b86c51",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 17107,
+      "text": "Number 66. What should staff do to show next week’s class the star’s place without keeping Rosa’s mobile?"
+    },
+    {
+      "phase": "response",
+      "question": 66,
+      "startFrame48k": 6279839,
+      "endFrame48k": 6663839,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 67,
+      "startFrame48k": 6663839,
+      "endFrame48k": 7046398,
+      "pcmSha256": "fa3a30acba19247ce60ad7fabfec9a573cfa1aacde17f6e60bd2bf6f97557162",
+      "speechLeadFrames": 17418,
+      "speechTrailFrames": 38544,
+      "text": "Number 67. After choosing a small frame, what else should the beginner take to finish her mobile at home?"
+    },
+    {
+      "phase": "response",
+      "question": 67,
+      "startFrame48k": 7046398,
+      "endFrame48k": 7430398,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7430398,
+      "endFrame48k": 7526398,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g065/media/audio/formal-groups/test-17/t17-g065.ogg",
+      "pcmSamples": 7526398,
+      "pcmSha256": "91589816cb614739d012a8321be9fd9e81c802247c40f8f3ec7b8bc388d3ba08",
+      "decodedSamples": 7526398,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 518315,
+      "bytes": 859279,
+      "sha256": "ff37c0442edce13e9ea7d65d2165b434a65304d69437f7dcc41905f1c813ca78",
+      "averageKbps": 43.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g065/media/audio/practice-groups/test-17/t17-g065.ogg",
+      "pcmSamples": 4970404,
+      "pcmSha256": "fafbe8e635ca036218c9df37754ea30e522de88a52f152fbc4839bb5ca68a410",
+      "decodedSamples": 4970404,
+      "leadingQuietSamples": 102675,
+      "trailingQuietSamples": 138361,
+      "bytes": 640765,
+      "sha256": "3eee81d54434837eb403a0621e52f3169691441a2b6c66cabaf75a687bd7c8d1",
+      "averageKbps": 49.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

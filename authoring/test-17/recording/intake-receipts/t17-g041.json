@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g041",
+  "questionNumbers": [
+    41,
+    42,
+    43
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g041/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "a5c63d20d483f297a3ba9e6f8b3aaba89f83940ee1261e75b73fc94e3b88da28",
+      "wavSha256": "d60975f10023de97040ebfac0e2d70b923670871b2098438e0fbc7ef380ec347",
+      "pcmSha256": "29db76049d97fad0162a5d7eaea0e6a14b8894fcb12d138803d3836304f0ff9f",
+      "samples": 4654200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d005b92a949ef9307ffeb8c2e75252cac51eb29ef91667b2d5b7e845f5eb3f4d",
+      "wavSha256": "580cf42918eef86fc910449133675808b2f54a2a1bd683a8cc26431f6d9e097d",
+      "pcmSha256": "1e18d837e0e21155d23259ee0d4064463af0e5630e29c6e02fd45f1292235400",
+      "samples": 1268280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "14f12e7942297d1a8fda8c0c1635857968cbfaa18c05d7cda3ec814323c58119",
+      "wavSha256": "30908931eecaeaf5148e6786840acf135788657ccc2d9b1935c6ed1add65d2f3",
+      "pcmSha256": "4869c2f66cbaa1db3577ea0c30da1d706fcfe77931ad3940110ed9ee2e123c91",
+      "samples": 232200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      268168
+    ],
+    [
+      384964,
+      759180
+    ],
+    [
+      875413,
+      1268280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4750200,
+      "pcmSha256": "29db76049d97fad0162a5d7eaea0e6a14b8894fcb12d138803d3836304f0ff9f",
+      "speechLeadFrames": 6508,
+      "speechTrailFrames": 40585
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4750200,
+      "endFrame48k": 4846200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 328200,
+      "pcmSha256": "4869c2f66cbaa1db3577ea0c30da1d706fcfe77931ad3940110ed9ee2e123c91",
+      "speechLeadFrames": 7370,
+      "speechTrailFrames": 39158,
+      "text": "Questions 41 through 43 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 328200,
+      "endFrame48k": 345000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 345000,
+      "endFrame48k": 4999200,
+      "pcmSha256": "29db76049d97fad0162a5d7eaea0e6a14b8894fcb12d138803d3836304f0ff9f",
+      "speechLeadFrames": 6508,
+      "speechTrailFrames": 40585
+    },
+    {
+      "phase": "question-stem",
+      "question": 41,
+      "startFrame48k": 4999200,
+      "endFrame48k": 5267368,
+      "pcmSha256": "90734d2d6b06351cea323ad10cb3d2df1b37728e2e17e2223cc64f35c4bdaeb4",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 17156,
+      "text": "Number 41. What should the arrival note tell the parties on these two bookings?"
+    },
+    {
+      "phase": "response",
+      "question": 41,
+      "startFrame48k": 5267368,
+      "endFrame48k": 5651368,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 42,
+      "startFrame48k": 5651368,
+      "endFrame48k": 6025584,
+      "pcmSha256": "3287f3185b88857b9caa72622491285e40b60297c8a93e94d3378ffdad5b13a8",
+      "speechLeadFrames": 16958,
+      "speechTrailFrames": 17063,
+      "text": "Number 42. How can the speakers give June’s group three adjoining places without affecting either night’s program?"
+    },
+    {
+      "phase": "response",
+      "question": 42,
+      "startFrame48k": 6025584,
+      "endFrame48k": 6409584,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 43,
+      "startFrame48k": 6409584,
+      "endFrame48k": 6802451,
+      "pcmSha256": "f3004c7949f9884d0245d18e78fc681b4c1cc164200fe3fc4be7af14d0ae6859",
+      "speechLeadFrames": 16929,
+      "speechTrailFrames": 39335,
+      "text": "Number 43. What should volunteers book for a guest who has to stay on the scooter all the way to the station lifts?"
+    },
+    {
+      "phase": "response",
+      "question": 43,
+      "startFrame48k": 6802451,
+      "endFrame48k": 7186451,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7186451,
+      "endFrame48k": 7282451,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g041/media/audio/formal-groups/test-17/t17-g041.ogg",
+      "pcmSamples": 7282451,
+      "pcmSha256": "c7eca2806d863e9b2604ace7c5e4c6b290c17392bac226279bc34dae2dfc2ad4",
+      "decodedSamples": 7282451,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518333,
+      "bytes": 856655,
+      "sha256": "ddc1583133232f9346cb539c37c76bebae75a8e25c5a0a78a9a873e6e8be840e",
+      "averageKbps": 45.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g041/media/audio/practice-groups/test-17/t17-g041.ogg",
+      "pcmSamples": 4846200,
+      "pcmSha256": "06b91b0d6fe6c6f65a072256f6dca33a9ccbecbb0f89adc6ab824a1d16ed3bc9",
+      "decodedSamples": 4846200,
+      "leadingQuietSamples": 102419,
+      "trailingQuietSamples": 136120,
+      "bytes": 657030,
+      "sha256": "f995db4bbd0ae297e2b37581b5609dfce1befe97c185f210be087b3cb30e1e42",
+      "averageKbps": 52.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

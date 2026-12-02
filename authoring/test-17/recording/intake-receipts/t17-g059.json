@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g059",
+  "questionNumbers": [
+    59,
+    60,
+    61
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g059/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "fce5695cab4558e51332ad060f18624fe9c44f3208817ac3309418985a39c7f5",
+      "wavSha256": "eac92e3b0330543e2cc6e26f18ca67600a04bcfcf82f848e2a354c1119cc0dfe",
+      "pcmSha256": "b77262e6fc963dcc311c2a3c450a9ba28e1edb4f1659024bba76b2feece43e2b",
+      "samples": 3928800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "dcfea42f36eaceb85b19707f1c96d8432952b6d8a4a1516e9bb94a71c87b6f43",
+      "wavSha256": "fe96f9c2d7d830ff28a3b336906420b78bdb93fb9740f6f2f5ccf9e11e3731bc",
+      "pcmSha256": "62469174e83b0dff4f56f1d7d8bb08344ffd9d38dc60780befe4fd644c3e8b36",
+      "samples": 1088880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "88c1dfe16d1217d33a85b5aedc020b66f7226a28c5806a2c3a83ae1abaef1adb",
+      "wavSha256": "f2e9d64ca228cf278f1297297419cce68745d1583d4a7606728b0975038c5bb2",
+      "pcmSha256": "1864a9e433e2d83705cbdbc626d5426d9373b48c0cdbc132c3bde401009c55a4",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      256802
+    ],
+    [
+      372860,
+      648701
+    ],
+    [
+      765002,
+      1088880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4024800,
+      "pcmSha256": "b77262e6fc963dcc311c2a3c450a9ba28e1edb4f1659024bba76b2feece43e2b",
+      "speechLeadFrames": 6880,
+      "speechTrailFrames": 40150
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4024800,
+      "endFrame48k": 4120800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "1864a9e433e2d83705cbdbc626d5426d9373b48c0cdbc132c3bde401009c55a4",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38844,
+      "text": "Questions 59 through 61 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 4280400,
+      "pcmSha256": "b77262e6fc963dcc311c2a3c450a9ba28e1edb4f1659024bba76b2feece43e2b",
+      "speechLeadFrames": 6880,
+      "speechTrailFrames": 40150
+    },
+    {
+      "phase": "question-stem",
+      "question": 59,
+      "startFrame48k": 4280400,
+      "endFrame48k": 4537202,
+      "pcmSha256": "48d9f84912873435935b00d63a920574485d0d33d5a9c37c710a0bbdb6b312de",
+      "speechLeadFrames": 7049,
+      "speechTrailFrames": 17128,
+      "text": "Number 59. Which version would help the group find things when they get home?"
+    },
+    {
+      "phase": "response",
+      "question": 59,
+      "startFrame48k": 4537202,
+      "endFrame48k": 4921202,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 60,
+      "startFrame48k": 4921202,
+      "endFrame48k": 5197043,
+      "pcmSha256": "964fcd76984efb690cd6da0f66498b367391a3056d7ab40a6655365527edbf9d",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 16840,
+      "text": "Number 60. Which reminder should staff hand out for Bea’s activity?"
+    },
+    {
+      "phase": "response",
+      "question": 60,
+      "startFrame48k": 5197043,
+      "endFrame48k": 5581043,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 61,
+      "startFrame48k": 5581043,
+      "endFrame48k": 5904921,
+      "pcmSha256": "881a27dc81d5b30c6977e66df2c8280942120a6327a3e31249d57ea89236d126",
+      "speechLeadFrames": 17058,
+      "speechTrailFrames": 38634,
+      "text": "Number 61. What should staff arrange so the family can try using a telescope?"
+    },
+    {
+      "phase": "response",
+      "question": 61,
+      "startFrame48k": 5904921,
+      "endFrame48k": 6288921,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6288921,
+      "endFrame48k": 6384921,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g059/media/audio/formal-groups/test-17/t17-g059.ogg",
+      "pcmSamples": 6384921,
+      "pcmSha256": "9c855b7387f0992badf08086855b354b8240f01fe12f86ea73f3017c19f0ab58",
+      "decodedSamples": 6384921,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518381,
+      "bytes": 737791,
+      "sha256": "6c4046eb873d1c6b53a62065880770dea9b167e8664e71a0554197890a9abcff",
+      "averageKbps": 44.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g059/media/audio/practice-groups/test-17/t17-g059.ogg",
+      "pcmSamples": 4120800,
+      "pcmSha256": "7e76957e14af05a2f9bb60729a3e13fa8f5b12c0b1bd9d44c3f0fa23e11b985d",
+      "decodedSamples": 4120800,
+      "leadingQuietSamples": 102575,
+      "trailingQuietSamples": 135701,
+      "bytes": 567873,
+      "sha256": "319360487f63619d263a861de4ce7896dddc6a3fe554e2bf42de0a9c453881cb",
+      "averageKbps": 52.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

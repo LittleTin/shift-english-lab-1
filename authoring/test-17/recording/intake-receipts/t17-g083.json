@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g083",
+  "questionNumbers": [
+    83,
+    84,
+    85
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-071-100.json",
+    "sha256": "a4ba9e0305927d70e601866e330a3a52371f8c57e50908210d254543f16c824c"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g083/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "cda2a2b07d25509bfe980d3ae99e2552e264f5de05d408db077335106e65ebdd",
+      "wavSha256": "4a734b001ddd9ba2c23411cc9010022c6c758e47529ea5c36c6f62a288892e70",
+      "pcmSha256": "d29679c405bfdaeae6e596806bc8a01ab0a354118e0055c425fb8888fc5f2fa6",
+      "samples": 4561072,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "a6756d86f764b66b4df7370b72eb87ec60db0cab8c43715f246da2e594e7e486",
+      "wavSha256": "9146fcab15cc0b93e7dae357d56632deac0220603d6bababa593e7f1e16c6350",
+      "pcmSha256": "46946919d07425e185d5b0ad356357b670f3f501a2d0127eb7ecc07f08c8a775",
+      "samples": 1093680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "22454bde11abb36e3d11291c7e27063d75bad73e85b1af8bae66d2b318aa54f1",
+      "wavSha256": "224c08d6890a82367b2c3cd9836e57a975fd0734fdbbbe1b535a704f4a23064a",
+      "pcmSha256": "a06e0bcaa29aade4261362be8aeedba6d9e97f9a094e696e4baa5babaae66a1c",
+      "samples": 213000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      278677
+    ],
+    [
+      395223,
+      703881
+    ],
+    [
+      819285,
+      1093680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4657072,
+      "pcmSha256": "d29679c405bfdaeae6e596806bc8a01ab0a354118e0055c425fb8888fc5f2fa6",
+      "speechLeadFrames": 8600,
+      "speechTrailFrames": 43199
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4657072,
+      "endFrame48k": 4753072,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 309000,
+      "pcmSha256": "a06e0bcaa29aade4261362be8aeedba6d9e97f9a094e696e4baa5babaae66a1c",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39686,
+      "text": "Questions 83 through 85 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 309000,
+      "endFrame48k": 325800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 325800,
+      "endFrame48k": 4886872,
+      "pcmSha256": "d29679c405bfdaeae6e596806bc8a01ab0a354118e0055c425fb8888fc5f2fa6",
+      "speechLeadFrames": 8600,
+      "speechTrailFrames": 43199
+    },
+    {
+      "phase": "question-stem",
+      "question": 83,
+      "startFrame48k": 4886872,
+      "endFrame48k": 5165549,
+      "pcmSha256": "2aa0a90e3699776f2f8004ce6ddb179662f8aade6355a5876b51533fa8e7e44c",
+      "speechLeadFrames": 7033,
+      "speechTrailFrames": 17045,
+      "text": "Number 83. How should the volunteers handle the blankets for the step-free seats?"
+    },
+    {
+      "phase": "response",
+      "question": 83,
+      "startFrame48k": 5165549,
+      "endFrame48k": 5549549,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 84,
+      "startFrame48k": 5549549,
+      "endFrame48k": 5858207,
+      "pcmSha256": "cf3515e9979013d06d251c3d91b461ae411bfcd171277d7b1d5e9bafdc5ac6ae",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 16847,
+      "text": "Number 84. What should the organizers do to compare the blankets more fairly this time?"
+    },
+    {
+      "phase": "response",
+      "question": 84,
+      "startFrame48k": 5858207,
+      "endFrame48k": 6242207,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 85,
+      "startFrame48k": 6242207,
+      "endFrame48k": 6516602,
+      "pcmSha256": "f582ae5590ee06a659901f69da6916ece07b2bc7b8c4b44371427a6c3d4d7cb3",
+      "speechLeadFrames": 17753,
+      "speechTrailFrames": 40091,
+      "text": "Number 85. What should the morning driver do before setting off?"
+    },
+    {
+      "phase": "response",
+      "question": 85,
+      "startFrame48k": 6516602,
+      "endFrame48k": 6900602,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6900602,
+      "endFrame48k": 6996602,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g083/media/audio/formal-groups/test-17/t17-g083.ogg",
+      "pcmSamples": 6996602,
+      "pcmSha256": "90ce1f8aff6cd8e2a19d76a49ff3df9c87045d92710c2beb65545ec4b6eb1fc2",
+      "decodedSamples": 6996602,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518917,
+      "bytes": 854119,
+      "sha256": "59a3bbdbb612971d68e2ff3b25f7965c8f99089096568cfe43a138af1cbbfb01",
+      "averageKbps": 46.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g083/media/audio/practice-groups/test-17/t17-g083.ogg",
+      "pcmSamples": 4753072,
+      "pcmSha256": "6890119741e0cedf546751f260293002b90ce05a710c7d0c006eea98c6009e97",
+      "decodedSamples": 4753072,
+      "leadingQuietSamples": 104366,
+      "trailingQuietSamples": 138222,
+      "bytes": 689917,
+      "sha256": "afef3371e875f9384f40fac481d6fc1ec6bd53243d81b39be9d595f15b7b8367",
+      "averageKbps": 55.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

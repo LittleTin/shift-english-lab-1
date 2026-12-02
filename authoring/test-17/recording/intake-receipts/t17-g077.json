@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g077",
+  "questionNumbers": [
+    77,
+    78,
+    79
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-071-100.json",
+    "sha256": "a4ba9e0305927d70e601866e330a3a52371f8c57e50908210d254543f16c824c"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g077/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "87cc4ea37a56014c7b94fa84564575c230ed79ff8809719264867d609eb905b8",
+      "wavSha256": "20a51e17fe7d38aa7d40ab415b997352d12f190715dab22c4d647fd21ec897d4",
+      "pcmSha256": "5a2c416f263974fe5cf5ad1ad277c03429c0f396cb6077da1a3593843308a499",
+      "samples": 4181400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "c82676f065f9389377331baacba715230cf573593c19d70ec7bd5be98ae825d5",
+      "wavSha256": "b453240bff45c1f7858b109ff356cedfaf921b68e7df04ecf3ba4a626d3fb727",
+      "pcmSha256": "42ef13bb2fb5b6992e0fb864796ed11dd406747d02c023b72bf2341a1c7cee1b",
+      "samples": 1118880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fbc23794c765d74aa0d83f6b1e0ffe582d99f7930c6f60ba3c4373951c732f22",
+      "wavSha256": "db6c52d9b1c5c3ba0b6e4f927320c7e7237f7f7094e566d30aefd82e17484fc8",
+      "pcmSha256": "c95e5e0316a3eb8ba0fda40a86e4dc96f7d8265f67ce2ef8001ad3177858008c",
+      "samples": 226200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      303770
+    ],
+    [
+      420121,
+      712901
+    ],
+    [
+      828695,
+      1118880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4277400,
+      "pcmSha256": "5a2c416f263974fe5cf5ad1ad277c03429c0f396cb6077da1a3593843308a499",
+      "speechLeadFrames": 6825,
+      "speechTrailFrames": 39359
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4277400,
+      "endFrame48k": 4373400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 322200,
+      "pcmSha256": "c95e5e0316a3eb8ba0fda40a86e4dc96f7d8265f67ce2ef8001ad3177858008c",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39686,
+      "text": "Questions 77 through 79 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 322200,
+      "endFrame48k": 339000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 339000,
+      "endFrame48k": 4520400,
+      "pcmSha256": "5a2c416f263974fe5cf5ad1ad277c03429c0f396cb6077da1a3593843308a499",
+      "speechLeadFrames": 6825,
+      "speechTrailFrames": 39359
+    },
+    {
+      "phase": "question-stem",
+      "question": 77,
+      "startFrame48k": 4520400,
+      "endFrame48k": 4824170,
+      "pcmSha256": "88c336e069fb97ef5cef448aa23bc3e367090897b69c38f9e0db38dd72458b5f",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17358,
+      "text": "Number 77. How can volunteers meet both needs before the short bed reopens?"
+    },
+    {
+      "phase": "response",
+      "question": 77,
+      "startFrame48k": 4824170,
+      "endFrame48k": 5208170,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 78,
+      "startFrame48k": 5208170,
+      "endFrame48k": 5500950,
+      "pcmSha256": "6776d4a52850a3b48b59db83644576280f44e2fa4c9927ed5bee401e9ac1ac74",
+      "speechLeadFrames": 15602,
+      "speechTrailFrames": 17126,
+      "text": "Number 78. How could a volunteer help the photographer while the count goes on?"
+    },
+    {
+      "phase": "response",
+      "question": 78,
+      "startFrame48k": 5500950,
+      "endFrame48k": 5884950,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 79,
+      "startFrame48k": 5884950,
+      "endFrame48k": 6175135,
+      "pcmSha256": "5b834d09f9df6762d9f66c20c786928e01c10313069bb340c49b7a552db227bf",
+      "speechLeadFrames": 16904,
+      "speechTrailFrames": 38974,
+      "text": "Number 79. What should the collection record show after Lila leaves?"
+    },
+    {
+      "phase": "response",
+      "question": 79,
+      "startFrame48k": 6175135,
+      "endFrame48k": 6559135,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6559135,
+      "endFrame48k": 6655135,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g077/media/audio/formal-groups/test-17/t17-g077.ogg",
+      "pcmSamples": 6655135,
+      "pcmSha256": "98883dcca04c7026c04b9da56f68c1ed7db3789f3f18f1604c3cf49d5f4c5fe1",
+      "decodedSamples": 6655135,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518321,
+      "bytes": 775959,
+      "sha256": "0061690d26b9c43c2ca3f2710fb77ef57ffa5b1403e7e7d047b2bb19715aa14e",
+      "averageKbps": 44.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g077/media/audio/practice-groups/test-17/t17-g077.ogg",
+      "pcmSamples": 4373400,
+      "pcmSha256": "992055d86f5c9925c344090baa0919bd786accdd920ad394b5ddc411f73b62bb",
+      "decodedSamples": 4373400,
+      "leadingQuietSamples": 102750,
+      "trailingQuietSamples": 134513,
+      "bytes": 602681,
+      "sha256": "0a9d0334db1dcd4b5cdcb7625dfc9775ef9bdc968d9a2a32796f68b5d18e61ad",
+      "averageKbps": 52.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

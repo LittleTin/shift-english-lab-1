@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g053",
+  "questionNumbers": [
+    53,
+    54,
+    55
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g053/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "430e9523ac2eead88bf427dbf20e280eb72758ce59494d31ab00a28baa287658",
+      "wavSha256": "38d5553da66af7a13927585ed6eeca1883511575e4597b97c839ab1b880fd9f5",
+      "pcmSha256": "7479073d52da3e5f7c111b1dce8876900964623a153ea8b77144d1b06dd173bb",
+      "samples": 4926600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "827c9e04509d9c4c9da332d3b92b18982aac451a53cc34c02b2fbe52d2f34fc9",
+      "wavSha256": "5da281158d42584d29cc373444a58c284cbe8710f128a2a526e5f32ddda7bc7a",
+      "pcmSha256": "ec91ee7a80f33e4b30cee5f8c1a93694ad009784fa67eb01f7d8fa425d11d31f",
+      "samples": 1210080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6719a5c54f95f86e7cb6b5e528decb3c4bfeb6ef0b7338d3353c7bd0fe33438d",
+      "wavSha256": "941ca7f1d022044631d54c4486f4f1053699058ae742abd431b87c98369ce611",
+      "pcmSha256": "e2d270a8d818c4ae35470e4fc2579d971c7f2b903b189ca7e4f296266aa9bbd3",
+      "samples": 238200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      304147
+    ],
+    [
+      420098,
+      698641
+    ],
+    [
+      815407,
+      1210080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5022600,
+      "pcmSha256": "7479073d52da3e5f7c111b1dce8876900964623a153ea8b77144d1b06dd173bb",
+      "speechLeadFrames": 4731,
+      "speechTrailFrames": 38041
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5022600,
+      "endFrame48k": 5118600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334200,
+      "pcmSha256": "e2d270a8d818c4ae35470e4fc2579d971c7f2b903b189ca7e4f296266aa9bbd3",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39022,
+      "text": "Questions 53 through 55 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334200,
+      "endFrame48k": 351000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351000,
+      "endFrame48k": 5277600,
+      "pcmSha256": "7479073d52da3e5f7c111b1dce8876900964623a153ea8b77144d1b06dd173bb",
+      "speechLeadFrames": 4731,
+      "speechTrailFrames": 38041
+    },
+    {
+      "phase": "question-stem",
+      "question": 53,
+      "startFrame48k": 5277600,
+      "endFrame48k": 5581747,
+      "pcmSha256": "517de85326c9c25d3895e1c4d3e0f37ef6b2ce6565111e0e713ea9e801c57a36",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17681,
+      "text": "Number 53. Which arrangement would meet Eva’s requests about moving to the company plan?"
+    },
+    {
+      "phase": "response",
+      "question": 53,
+      "startFrame48k": 5581747,
+      "endFrame48k": 5965747,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 54,
+      "startFrame48k": 5965747,
+      "endFrame48k": 6244290,
+      "pcmSha256": "387e9d22df6fbfb94f75ffcd52b063d24aee3a6e4bc934838f44e9fd84e13b88",
+      "speechLeadFrames": 15619,
+      "speechTrailFrames": 17036,
+      "text": "Number 54. What should the office tell Leo to do when he reaches the start?"
+    },
+    {
+      "phase": "response",
+      "question": 54,
+      "startFrame48k": 6244290,
+      "endFrame48k": 6628290,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 55,
+      "startFrame48k": 6628290,
+      "endFrame48k": 7022963,
+      "pcmSha256": "55277a8cdd3c8f8508fdd7a735b9eb0d1593894bd92d77843c09899a017f222f",
+      "speechLeadFrames": 16960,
+      "speechTrailFrames": 39388,
+      "text": "Number 55. Which plan would stop lunch charges and let Eva arrange a bike with a basket for afterward?"
+    },
+    {
+      "phase": "response",
+      "question": 55,
+      "startFrame48k": 7022963,
+      "endFrame48k": 7406963,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7406963,
+      "endFrame48k": 7502963,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g053/media/audio/formal-groups/test-17/t17-g053.ogg",
+      "pcmSamples": 7502963,
+      "pcmSha256": "4a2ec78188fde78704e26ccccb94b66dceec23bfaaf5d819bf75e8192b5702b9",
+      "decodedSamples": 7502963,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518893,
+      "bytes": 914847,
+      "sha256": "b1c32c5d6437a7f365a2ae3db61bca045c6ca6ff17a95387afd2924067958bbe",
+      "averageKbps": 46.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g053/media/audio/practice-groups/test-17/t17-g053.ogg",
+      "pcmSamples": 5118600,
+      "pcmSha256": "c12947211f3157b65f7f9aee220c2d52fb2985bfe26ca8357f1b3db51d8febf1",
+      "decodedSamples": 5118600,
+      "leadingQuietSamples": 100555,
+      "trailingQuietSamples": 133753,
+      "bytes": 726842,
+      "sha256": "03685e1046f9a062624803f21c872fe6d01c2a8150f035f46d1c2a4973951974",
+      "averageKbps": 54.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g092",
+  "questionNumbers": [
+    92,
+    93,
+    94
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-071-100.json",
+    "sha256": "a4ba9e0305927d70e601866e330a3a52371f8c57e50908210d254543f16c824c"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g092/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "05ecbed33d2e956940de590552c982fb226026f70f476285048d831583253eca",
+      "wavSha256": "0a1b35c5998c0832114433c0a8fb4296d884e7d3636d2dc90fc2fd3c1f64374b",
+      "pcmSha256": "5fb33eb6c5fef3efecfd371b5cc95edf6c11234f202452dc66f79313abbc4038",
+      "samples": 4078800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "9502a674ad8221953c080d4e26db90e4cd967aa1fa65817f052ad107f9d7c146",
+      "wavSha256": "24170432b2cf97c2661d184af3382f740fe373ca4d1e800fc237a293b7d55c27",
+      "pcmSha256": "89799b186c6b4ac04411f8ba9226c730d5aa1168863a5e3fa94cd8b5eb6b64e3",
+      "samples": 1142280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+      "wavSha256": "c97a3ff0dd79991891d1bb93852913ec0c1f134540b7b00e085f6f29188dff82",
+      "pcmSha256": "77d08c94adf74a9692757ecafaae969d9276e18d49d281df1f05bc0d3e13eaa7",
+      "samples": 217200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      319191
+    ],
+    [
+      435245,
+      702952
+    ],
+    [
+      819103,
+      1142280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4174800,
+      "pcmSha256": "5fb33eb6c5fef3efecfd371b5cc95edf6c11234f202452dc66f79313abbc4038",
+      "speechLeadFrames": 7245,
+      "speechTrailFrames": 40994
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4174800,
+      "endFrame48k": 4270800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 313200,
+      "pcmSha256": "77d08c94adf74a9692757ecafaae969d9276e18d49d281df1f05bc0d3e13eaa7",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 92 through 94 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 313200,
+      "endFrame48k": 330000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 330000,
+      "endFrame48k": 4408800,
+      "pcmSha256": "5fb33eb6c5fef3efecfd371b5cc95edf6c11234f202452dc66f79313abbc4038",
+      "speechLeadFrames": 7245,
+      "speechTrailFrames": 40994
+    },
+    {
+      "phase": "question-stem",
+      "question": 92,
+      "startFrame48k": 4408800,
+      "endFrame48k": 4727991,
+      "pcmSha256": "f6d5941e9272982b59524e8373a75ef4efa5f6e9fb2917bcf82f18dfc34bb42a",
+      "speechLeadFrames": 6622,
+      "speechTrailFrames": 17545,
+      "text": "Number 92. Which arrangement would still let the volunteers finish washing and drying cars?"
+    },
+    {
+      "phase": "response",
+      "question": 92,
+      "startFrame48k": 4727991,
+      "endFrame48k": 5111991,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 93,
+      "startFrame48k": 5111991,
+      "endFrame48k": 5379698,
+      "pcmSha256": "8884e1fd468d8d42ee3fab898a828425ac91db731ee7abb4a849c874647aab56",
+      "speechLeadFrames": 16815,
+      "speechTrailFrames": 17294,
+      "text": "Number 93. What changes should the volunteers make to the noticeboard?"
+    },
+    {
+      "phase": "response",
+      "question": 93,
+      "startFrame48k": 5379698,
+      "endFrame48k": 5763698,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 94,
+      "startFrame48k": 5763698,
+      "endFrame48k": 6086875,
+      "pcmSha256": "02f2bad5f4e9d84d7f049d66c4d3124dee442ed5b0d91fb118e374febdb2f68d",
+      "speechLeadFrames": 16826,
+      "speechTrailFrames": 38891,
+      "text": "Number 94. How should the team bring water through the wash bay before Pat arrives?"
+    },
+    {
+      "phase": "response",
+      "question": 94,
+      "startFrame48k": 6086875,
+      "endFrame48k": 6470875,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6470875,
+      "endFrame48k": 6566875,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g092/media/audio/formal-groups/test-17/t17-g092.ogg",
+      "pcmSamples": 6566875,
+      "pcmSha256": "8ffd4900fe4399507ec890e6b032fc30c4c6648b391495378d9d7d36c883575d",
+      "decodedSamples": 6566875,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518787,
+      "bytes": 808152,
+      "sha256": "338c237acf7cbc4f1f8c99a1a775df61a8446a3dd0e42dfee0528f82c163b8e1",
+      "averageKbps": 47.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g092/media/audio/practice-groups/test-17/t17-g092.ogg",
+      "pcmSamples": 4270800,
+      "pcmSha256": "a7bfc0895623365a16bb17454638595935d0ac7cd9d78cb473201a4e21c8ad9a",
+      "decodedSamples": 4270800,
+      "leadingQuietSamples": 102647,
+      "trailingQuietSamples": 136749,
+      "bytes": 628063,
+      "sha256": "f67d7a4a6f4236f5b31ae4f13a16317b1c8970650a3a25364afa8d118e1ec8c0",
+      "averageKbps": 56.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

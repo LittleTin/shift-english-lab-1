@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d7fc0687f7077e2080fa8a258f071aae6b50089013fb2aaaacde0647188bfbce",
+      "wavSha256": "5a5060dea8f4016c7bec9831761003a6c25c5e626349e705ade8f0d1f47f4324",
+      "pcmSha256": "58b3d7595aedf9a6043d8db6165f95c400b0c49bfdd6de738443f3565073662d",
+      "samples": 4956600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "383294ae37167920b6f0878797f69a865fb0f58fa35ffa5342042aab45ae6512",
+      "wavSha256": "ba7edf15c2d97be984aefb5f52aafac108df1af2e3a59f951c1ef68dfba8e731",
+      "pcmSha256": "5d20179ff1f6b0e1e8845179559711cc4da22e5b88a85e1d09d8504320c69eb2",
+      "samples": 1179480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "55aaf3241ca6d539620d265c36ae15f64d94456c50ccdef5d8c10d1c0ba4e7f4",
+      "pcmSha256": "ee0889c501946324378967772a358df8a8b61fa2b12053b47f355c4201aef8c9",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      299353
+    ],
+    [
+      415274,
+      734593
+    ],
+    [
+      850801,
+      1179480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5052600,
+      "pcmSha256": "58b3d7595aedf9a6043d8db6165f95c400b0c49bfdd6de738443f3565073662d",
+      "speechLeadFrames": 9356,
+      "speechTrailFrames": 40377
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5052600,
+      "endFrame48k": 5148600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "ee0889c501946324378967772a358df8a8b61fa2b12053b47f355c4201aef8c9",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 5309400,
+      "pcmSha256": "58b3d7595aedf9a6043d8db6165f95c400b0c49bfdd6de738443f3565073662d",
+      "speechLeadFrames": 9356,
+      "speechTrailFrames": 40377
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 5309400,
+      "endFrame48k": 5608753,
+      "pcmSha256": "8638fd1f8a3180f8152362b0efab193428ef8ca048adbcbc34fd8366c7d9a3de",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17965,
+      "text": "Number 62. How should the woman estimate the missing afternoon guide sales at the shop?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 5608753,
+      "endFrame48k": 5992753,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 5992753,
+      "endFrame48k": 6312072,
+      "pcmSha256": "b989732f17a4cc41237a487cd53bff5b74122bf6df1911e613eae166912110ca",
+      "speechLeadFrames": 17157,
+      "speechTrailFrames": 17741,
+      "text": "Number 63. What should the team combine to count today’s new guide sales at the ticket desk?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 6312072,
+      "endFrame48k": 6696072,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 6696072,
+      "endFrame48k": 7024751,
+      "pcmSha256": "21dc53a93fd13593a7810d63bb69b6e4891533c714c392e17eb51aba7d65ecbe",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 39967,
+      "text": "Number 64. Which record would best answer the woman’s question about next weekend?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 7024751,
+      "endFrame48k": 7408751,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7408751,
+      "endFrame48k": 7504751,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g062/media/audio/formal-groups/test-17/t17-g062.ogg",
+      "pcmSamples": 7504751,
+      "pcmSha256": "cdf95769520f6a55ee6844c4894e612bf06df838bc21ece1a0d6adea98c91ac5",
+      "decodedSamples": 7504751,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518712,
+      "bytes": 949969,
+      "sha256": "e887321ee7b6285683705024cde845da9629aa4dd6d0b5ed863152b4d77695eb",
+      "averageKbps": 48.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g062/media/audio/practice-groups/test-17/t17-g062.ogg",
+      "pcmSamples": 5148600,
+      "pcmSha256": "375ce76b9a700d3bd2797d37691bdeabb615b558e9bf3d77c7390d961d39b9f5",
+      "decodedSamples": 5148600,
+      "leadingQuietSamples": 105268,
+      "trailingQuietSamples": 135830,
+      "bytes": 764820,
+      "sha256": "b2d02c13607335acb74c7f1a9da5ee8dc503997e48a308e107efe7c0019e1df5",
+      "averageKbps": 57.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-17",
+  "edition": "t17",
+  "lockVersion": "t17-q-lock-v1",
+  "questionLockCommit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+  "groupId": "t17-g035",
+  "questionNumbers": [
+    35,
+    36,
+    37
+  ],
+  "manuscript": {
+    "file": "authoring/test-17/recording/manuscript-032-070.json",
+    "sha256": "d99c01775479eee790179b5b651371da9fd0b60eafda918bdcf05ce34302cbb1"
+  },
+  "lockedGroupSource": "authoring/test-17/groups/t17-g035/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order, row text and locales match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "581cf980eb413c094032ddc41c848a40438742073bc585373f2b671c441abfb1",
+      "wavSha256": "85f7456d1ceceb64aa0a922377adc9e7f408ac70b0e8c607b8679ee550f4c4b1",
+      "pcmSha256": "3520a4fe27efca895b343868f6dfa01bb1ede406c3e560c4821df706dc06f2c4",
+      "samples": 3672000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "bed033f4346df2e77e4b09bcde1bfb91eea09e193ec175dc8f082de2b6da94d4",
+      "wavSha256": "3e81c931c2b12033f499c6efbc3a5163b098ca34d970ab50f2c9d999231eeb60",
+      "pcmSha256": "43b7a01b7549860c88959b4a66595ef553d91355768c43705fe3dfbbd030fef4",
+      "samples": 2074080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "df98e014ce5d47df3c5e5455ec5f014b066eaaa25867177ecf8e3e91e261f127",
+      "wavSha256": "239d57c46030fc378091d2ffa24a5d61a8f10581acf553b6f547d68388eaf725",
+      "pcmSha256": "c8597a240e8066db4fd18f878d9c7095d35f13347515f020e5c7278182374f87",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      633102
+    ],
+    [
+      749661,
+      1453990
+    ],
+    [
+      1569464,
+      2074080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3768000,
+      "pcmSha256": "3520a4fe27efca895b343868f6dfa01bb1ede406c3e560c4821df706dc06f2c4",
+      "speechLeadFrames": 9207,
+      "speechTrailFrames": 40120
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3768000,
+      "endFrame48k": 3864000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "c8597a240e8066db4fd18f878d9c7095d35f13347515f020e5c7278182374f87",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 35 through 37 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 4023600,
+      "pcmSha256": "3520a4fe27efca895b343868f6dfa01bb1ede406c3e560c4821df706dc06f2c4",
+      "speechLeadFrames": 9207,
+      "speechTrailFrames": 40120
+    },
+    {
+      "phase": "question-stem",
+      "question": 35,
+      "startFrame48k": 4023600,
+      "endFrame48k": 4656702,
+      "pcmSha256": "88d514781462240fce1f389b0ee3b5741ca8c4752d22d6cfa79c59cca4664886",
+      "speechLeadFrames": 7052,
+      "speechTrailFrames": 17363,
+      "text": "Number 35. Suppose the next trial reproduces the problem. Which earlier trial should the staff compare it with to check whether writing at a slant affected the result, without also changing the nib?"
+    },
+    {
+      "phase": "response",
+      "question": 35,
+      "startFrame48k": 4656702,
+      "endFrame48k": 5040702,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 36,
+      "startFrame48k": 5040702,
+      "endFrame48k": 5745031,
+      "pcmSha256": "1260de1f869da8e80b6d252d3eef2906c5d4c53d06fca69c9718329d66197d72",
+      "speechLeadFrames": 17136,
+      "speechTrailFrames": 17117,
+      "text": "Number 36. The original nib skips in the trial on Lorna’s pad on the binder. Her spare writes cleanly on the flat bench and the shop nib works on the binder. What should the staff do before offering pickup?"
+    },
+    {
+      "phase": "response",
+      "question": 36,
+      "startFrame48k": 5745031,
+      "endFrame48k": 6129031,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 37,
+      "startFrame48k": 6129031,
+      "endFrame48k": 6633647,
+      "pcmSha256": "209d13152e41f4c3cac452e4be955fcdbd579b6cd786dfd9de4ef28c561b6e9f",
+      "speechLeadFrames": 17882,
+      "speechTrailFrames": 38831,
+      "text": "Number 37. If the next trial with the original nib is smooth and the problem remains unidentified, how should the man record the result and help Lorna?"
+    },
+    {
+      "phase": "response",
+      "question": 37,
+      "startFrame48k": 6633647,
+      "endFrame48k": 7017647,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7017647,
+      "endFrame48k": 7113647,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-17/groups/t17-g035/media/audio/formal-groups/test-17/t17-g035.ogg",
+      "pcmSamples": 7113647,
+      "pcmSha256": "490c34ee9395e88af3e4b65d4b444465b3e55eb3813bf9bdfd586826cb76d07f",
+      "decodedSamples": 7113647,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518531,
+      "bytes": 913754,
+      "sha256": "79fd041b16c66b7f69c18a709e6748a6e3c5d8b678c508311c6f799ab730b4db",
+      "averageKbps": 49.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-17/groups/t17-g035/media/audio/practice-groups/test-17/t17-g035.ogg",
+      "pcmSamples": 3864000,
+      "pcmSha256": "fc5e2c71f30e6d04b8d228ac47100fe8e98efef303fb48128a7eb772a9c960cd",
+      "decodedSamples": 3864000,
+      "leadingQuietSamples": 105002,
+      "trailingQuietSamples": 135350,
+      "bytes": 588318,
+      "sha256": "720891f45a2c8717bfb07be78b3930f82427a09e7b3485a1012033ff1f06e73b",
+      "averageKbps": 58.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
