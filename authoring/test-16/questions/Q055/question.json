@@ -5,70 +5,70 @@
   "part": 3,
   "topic": "business",
   "difficulty": "intermediate",
-  "prompt": "Suppose the coordinator instead confirms that the east gate was correct and the availability condition still applies. What should the newspaper do?",
-  "promptZh": "假設負責人反而確認東門沒寫錯，且仍以有車才能借用為條件。校報應怎麼做？",
+  "prompt": "Suppose instead that the pickup point really was the east gate when the articles appeared. It then moved to the west gate. The English condition was accurate, and the translated edition still mistakenly guaranteed every weekday reader a bike. Which plan should the newspaper use?",
+  "promptZh": "假設文章發布時取車點真的是東門，之後才移到西門。英文條件正確，但翻譯版仍誤寫成保證每位平日來的讀者都有車可借。校報應採取哪種做法？",
   "options": [
     {
       "id": "A",
-      "text": "Leave the English article unchanged and publish a translator’s note with a corrected translation",
-      "zh": "英文文稿維持原樣，更正譯文並附上譯者說明",
-      "whyZh": "取車地點若原本正確，共同錯誤就不存在；譯文把條件改成保證，仍須更正並附註。"
+      "text": "In both editions say the original articles gave the wrong gate. On the translated article add a note explaining the missing availability condition.",
+      "zh": "兩版都說原文章把取車點寫錯，在翻譯版加一則說明，解釋漏掉有車才借得到的條件。",
+      "whyZh": "譯者說明的作法對，但在這個假設下，文章當時沒有寫錯取車點。"
     },
     {
       "id": "B",
-      "text": "Leave the English article unchanged and correct the translation without a public note",
-      "zh": "英文不動，只更正譯文，不發布說明",
-      "whyZh": "譯文更改了承諾，無論英文是否有錯，仍要求發譯者說明。"
+      "text": "Tell both editions that pickup has moved and that the guarantee has been withdrawn. Do not add a separate note.",
+      "zh": "兩版都說取車點已搬移、保證已取消，不另附說明。",
+      "whyZh": "取車點異動是事實，但借車保證從未正確成立，不能說是後來取消，也不能省掉譯者說明。"
     },
     {
       "id": "C",
-      "text": "Leave the English article unchanged but publish a shared correction about availability in both editions",
-      "zh": "英文不動，但兩版都發布借車條件的共用更正",
-      "whyZh": "借車條件不是兩版都錯，不符合共用公告條件。"
+      "text": "Tell both editions that pickup has moved. On the corrected translated article add a note explaining that it left out the availability condition.",
+      "zh": "兩版通知取車點已搬移；在修正過的翻譯版附說明，解釋原譯文漏掉有車才借得到的條件。",
+      "whyZh": "異動通知給兩版，翻譯錯誤則在更正譯文的同時由該版說明。"
     },
     {
       "id": "D",
-      "text": "Remove the availability condition from the English article so it matches the translation",
-      "zh": "刪除英文版的借車條件，讓它符合譯文",
-      "whyZh": "英文的條件經確認正確，不能為了配合錯誤譯文改掉原文。"
+      "text": "Tell both editions that pickup has moved. Add the same note to both articles saying they left out the availability condition.",
+      "zh": "兩版通知取車點已搬移，再於兩篇文章附同一說明，說它們都漏掉有車才可借的條件。",
+      "whyZh": "取車點通知對，但英文版原本已有條件，不能把翻譯錯誤說成兩篇文章共同漏寫。"
     }
   ],
-  "answer": "A",
-  "evidence": "if one is available\npromises a bike to every student who comes on a weekday.\nonly the translated edition changes what readers were promised\nThen we fix that edition and put a separate translator’s note on that article.",
-  "explanationZh": "取車地點若原本正確，共同錯誤就不存在；譯文把條件改成保證，仍須更正並附註。",
+  "answer": "C",
+  "evidence": "if one is available.\nit promises a bike to every student who comes on a weekday.\nIf a shared fact was right then and changed afterward, both editions get a service update instead.\nIf only the translation changes what we promised, we fix the translation and put a translator’s note on it.",
+  "explanationZh": "取車點在發布當時沒寫錯，後來移動是服務異動，兩版都應通知。借車保證在翻譯版才出現，是譯文原有的錯誤；應更正譯文並在修正版附上譯者說明。",
   "vocabulary": [
     {
-      "term": "translated edition",
-      "zh": "翻譯版",
-      "note": "與英文版分開維護；只涉及翻譯承諾時另做譯者說明。"
+      "term": "service update",
+      "zh": "服務異動通知",
+      "note": "說明服務在發布後有變動，不代表當時的文章有錯。"
     }
   ],
-  "revision": 1,
+  "revision": 2,
   "groupId": "t16-g053",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
       "startChar": 182,
-      "endChar": 201,
-      "exactQuote": "if one is available"
+      "endChar": 202,
+      "exactQuote": "if one is available."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 270,
-      "endChar": 326,
-      "exactQuote": "promises a bike to every student who comes on a weekday."
+      "startChar": 250,
+      "endChar": 309,
+      "exactQuote": "it promises a bike to every student who comes on a weekday."
     },
     {
-      "turnOrdinal": 4,
-      "startChar": 9,
-      "endChar": 71,
-      "exactQuote": "only the translated edition changes what readers were promised"
+      "turnOrdinal": 3,
+      "startChar": 122,
+      "endChar": 220,
+      "exactQuote": "If a shared fact was right then and changed afterward, both editions get a service update instead."
     },
     {
       "turnOrdinal": 5,
-      "startChar": 0,
-      "endChar": 78,
-      "exactQuote": "Then we fix that edition and put a separate translator’s note on that article."
+      "startChar": 71,
+      "endChar": 178,
+      "exactQuote": "If only the translation changes what we promised, we fix the translation and put a translator’s note on it."
     }
   ]
 }

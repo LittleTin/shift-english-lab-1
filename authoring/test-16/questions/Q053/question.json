@@ -4,65 +4,71 @@
   "number": 53,
   "part": 3,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "What should the shared correction notice address?",
-  "promptZh": "共用的更正公告應該說明什麼？",
+  "difficulty": "advanced",
+  "prompt": "Taken on its own, what would the proposed wording most likely convey to readers of the translated edition?",
+  "promptZh": "只看所提議的公告文字，讀翻譯版的人最可能怎麼理解？",
   "options": [
     {
       "id": "A",
-      "text": "Both the pickup location and the weekday availability condition",
-      "zh": "取車地點和平日借車條件都說明",
-      "whyZh": "共用公告只更正兩版共有的錯誤；借車條件只有譯文寫錯。"
+      "text": "It would correct the pickup point but suggest that the weekday program had ended.",
+      "zh": "它會修正取車地點，但暗示平日借用方案已結束。",
+      "whyZh": "西門的修正正確，但沒有任何內容說平日借用結束。"
     },
     {
       "id": "B",
-      "text": "The weekday availability condition only",
-      "zh": "只說明平日借車條件",
-      "whyZh": "這是譯文獨有的誤差，不是共用公告的範圍。"
+      "text": "It would correct the pickup point but appear to confirm the guarantee given in the translated article.",
+      "zh": "它會修正取車地點，卻也像是在確認翻譯版文章的借車保證。",
+      "whyZh": "翻譯版讀者看到「其餘內容仍適用」，會以該語言的原文章為準，因而誤信借車保證。"
     },
     {
       "id": "C",
-      "text": "The pickup location only",
-      "zh": "只說明取車地點",
-      "whyZh": "兩版都把早已改到西門的取車地點寫成東門；借車條件則只有譯文寫錯。"
+      "text": "It would preserve the English availability condition but leave the original pickup point unchanged for translated readers.",
+      "zh": "它會保留英文版的有車限制，但翻譯版仍維持原取車點。",
+      "whyZh": "英文版確實原有正確限制，但共用公告也會給翻譯版讀者，西門異動同樣會告知。"
     },
     {
       "id": "D",
-      "text": "Neither point, since both web articles can be edited",
-      "zh": "兩項都不說明，因為兩篇網路文章都能修改",
-      "whyZh": "文章可改，不代表共同的事實錯誤不必公告。"
+      "text": "It would correct the pickup point and confirm the same conditional offer to both sets of readers.",
+      "zh": "它會修正取車地點，並向兩種語言的讀者確認相同的有條件借車方案。",
+      "whyZh": "兩篇原文章對是否保證有車的承諾不同，『其餘內容』不會讓兩版自動一致。"
     }
   ],
-  "answer": "C",
-  "evidence": "The translated edition says east gate too\npickup actually moved to the west gate before we published\nwe should mention only the error both editions made",
-  "explanationZh": "兩版都把早已改到西門的取車地點寫成東門；借車條件則只有譯文寫錯。",
+  "answer": "B",
+  "evidence": "if one is available.\nit promises a bike to every student who comes on a weekday.\nEverything else in the original article still applies\nReaders will get that notice in the language of the edition they read.",
+  "explanationZh": "共用公告會用讀者所讀版本的語言公布。翻譯版原本說每位平日來的學生都借得到；對那批讀者說「其餘內容仍適用」，會讓人以為這項錯誤保證也被確認。",
   "vocabulary": [
     {
-      "term": "correction notice",
-      "zh": "更正公告",
-      "note": "這裡是公開告知讀者兩版共同的事實錯誤。"
+      "term": "still applies",
+      "zh": "仍然適用、繼續有效",
+      "note": "須依讀者正在看的原文決定哪些內容仍有效，不見得在不同版本中指同一承諾。"
     }
   ],
-  "revision": 1,
+  "revision": 2,
   "groupId": "t16-g053",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
-      "startChar": 203,
-      "endChar": 244,
-      "exactQuote": "The translated edition says east gate too"
+      "startChar": 182,
+      "endChar": 202,
+      "exactQuote": "if one is available."
     },
     {
-      "turnOrdinal": 2,
-      "startChar": 44,
-      "endChar": 102,
-      "exactQuote": "pickup actually moved to the west gate before we published"
+      "turnOrdinal": 1,
+      "startChar": 250,
+      "endChar": 309,
+      "exactQuote": "it promises a bike to every student who comes on a weekday."
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 58,
+      "endChar": 111,
+      "exactQuote": "Everything else in the original article still applies"
     },
     {
       "turnOrdinal": 5,
-      "startChar": 112,
-      "endChar": 163,
-      "exactQuote": "we should mention only the error both editions made"
+      "startChar": 0,
+      "endChar": 70,
+      "exactQuote": "Readers will get that notice in the language of the edition they read."
     }
   ]
 }
