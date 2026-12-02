@@ -1,0 +1,86 @@
+{
+  "id": "t16-q147",
+  "testId": "test-16",
+  "groupId": "t16-r-q147-149",
+  "number": 147,
+  "part": 7,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "prompt": "Which plan makes the requested changes without altering the areas the architect wants to keep?",
+  "promptZh": "哪個方案能做出指定改動，又不更動建築師想維持不變的區域？",
+  "answer": "A",
+  "options": [
+    {
+      "id": "A",
+      "text": "Use Slate only for the display-bay tiles, and Reed for the wall joints.",
+      "zh": "Slate 只套用在展示區瓷磚，靠牆填縫用 Reed。",
+      "whyZh": "展示區加寬色帶而非填縫，牆邊只加寬填縫；不需要新模具。"
+    },
+    {
+      "id": "B",
+      "text": "Use Slate for every tile, and Reed for the wall joints.",
+      "zh": "每塊瓷磚都套用 Slate，靠牆填縫用 Reed。",
+      "whyZh": "靠牆填縫作法正確，但也會改動靠牆瓷磚原有的色帶寬度。"
+    },
+    {
+      "id": "C",
+      "text": "Use Moss only for the display-bay tiles, and Reed for the wall joints.",
+      "zh": "Moss 只套用在展示區瓷磚，靠牆填縫用 Reed。",
+      "whyZh": "Moss 將交界往外推，會使外側深色帶更窄，而不是加寬。"
+    },
+    {
+      "id": "D",
+      "text": "Use Slate only for the display-bay tiles, and Ash for the bay joints.",
+      "zh": "Slate 只套用在展示區瓷磚，展示區填縫用 Ash。",
+      "whyZh": "展示區色帶改對了，但 Ash 加寬區內縫，違反建築師的要求，也沒有處理牆邊指定的縫。"
+    }
+  ],
+  "evidence": "The architect wants a wider dark band around the pale center on the display-bay tiles.\nWall tiles are to keep their existing bands, since a trim strip covers their outer edge.\nThe architect also wants wider grout joints under that trim, but not between the tiles in the bay.\nThe dark band extends from a tile’s outside edge to the line where the glazes meet.\nSlate moves the meeting line between the glazes toward the center. Moss moves that line toward the outside edge.\nReed widens only the grout lines under the wall trim, and Ash widens the grout lines between tiles in the bay.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 98,
+      "charEnd": 184,
+      "quote": "The architect wants a wider dark band around the pale center on the display-bay tiles."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 185,
+      "charEnd": 273,
+      "quote": "Wall tiles are to keep their existing bands, since a trim strip covers their outer edge."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 274,
+      "charEnd": 372,
+      "quote": "The architect also wants wider grout joints under that trim, but not between the tiles in the bay."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 373,
+      "charEnd": 456,
+      "quote": "The dark band extends from a tile’s outside edge to the line where the glazes meet."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 584,
+      "charEnd": 696,
+      "quote": "Slate moves the meeting line between the glazes toward the center. Moss moves that line toward the outside edge."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 747,
+      "charEnd": 857,
+      "quote": "Reed widens only the grout lines under the wall trim, and Ash widens the grout lines between tiles in the bay."
+    }
+  ],
+  "explanationZh": "深色帶從外緣到交界。把交界向內移，展示區的深色帶才變寬；只在展示區套 Slate，不改靠牆的邊帶。用 Reed 單獨加寬收邊條下面的縫，不改展示區填縫。",
+  "vocabulary": [
+    {
+      "term": "glazes",
+      "zh": "釉色、釉料",
+      "note": "moving the meeting line 只改兩種釉色交界，並非更動瓷磚邊緣。"
+    }
+  ],
+  "revision": 1
+}

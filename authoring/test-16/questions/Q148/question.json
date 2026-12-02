@@ -1,0 +1,74 @@
+{
+  "id": "t16-q148",
+  "testId": "test-16",
+  "groupId": "t16-r-q147-149",
+  "number": 148,
+  "part": 7,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "prompt": "Which entry would record the two samples accurately without implying that the finished combination has been accepted?",
+  "promptZh": "哪個紀錄能準確說明兩塊樣品，又不讓人以為最後的組合已經核准？",
+  "answer": "B",
+  "options": [
+    {
+      "id": "A",
+      "text": "Approved: Band width and surface shown on the coated sample. For review: Uncoated surface.",
+      "zh": "已核准：有塗層樣品的邊帶寬度與表面。待審：無塗層表面。",
+      "whyZh": "塗層的光澤已遭拒絕，無塗層的表面反而已被接受。"
+    },
+    {
+      "id": "B",
+      "text": "Approved: Surface shown on the uncoated sample. Band-width reference only: Coated sample. For review: That width on the uncoated surface.",
+      "zh": "已核准：無塗層樣品顯示的表面。僅供邊帶寬度參考：有塗層樣品。待審：相同寬度做在無塗層表面上。",
+      "whyZh": "分別記錄已接受的表面、展示用的寬度與尚未審核的組合。"
+    },
+    {
+      "id": "C",
+      "text": "Approved: Surface and band width shown on the uncoated sample. For review: Wider band shown on the coated sample.",
+      "zh": "已核准：無塗層樣品的表面和邊帶寬度。待審：有塗層樣品顯示的較寬邊帶。",
+      "whyZh": "無塗層樣品的窄邊帶不符要求，不能和表面一起用章核准。"
+    },
+    {
+      "id": "D",
+      "text": "Approved: Band width shown on the coated sample. For review: Whether to use that width with the uncoated surface.",
+      "zh": "已核准：有塗層樣品顯示的邊帶寬度。待審：是否要用相同寬度搭配無塗層表面。",
+      "whyZh": "把用來參考的寬度先寫成核准，卻沒記錄已被接受的無塗層表面。"
+    }
+  ],
+  "evidence": "the coated sample shows the requested band width, but its shine was rejected.\nThe uncoated sample shows the approved surface, but its band is too narrow.\nThe folder stamp “Approved” applies to every feature listed beside it.\nThe client accepted the uncoated surface, but still wants to see the requested width on a tile with that surface before approving the combination.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 951,
+      "charEnd": 1028,
+      "quote": "the coated sample shows the requested band width, but its shine was rejected."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1029,
+      "charEnd": 1104,
+      "quote": "The uncoated sample shows the approved surface, but its band is too narrow."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1105,
+      "charEnd": 1175,
+      "quote": "The folder stamp “Approved” applies to every feature listed beside it."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1276,
+      "charEnd": 1422,
+      "quote": "The client accepted the uncoated surface, but still wants to see the requested width on a tile with that surface before approving the combination."
+    }
+  ],
+  "explanationZh": "已核准的是無塗層的表面。加了塗層的樣品只供確認要求的寬度，光澤沒獲接受。把新寬度做在無塗層表面上的組合還須讓客戶看，不能先標成已核准。",
+  "vocabulary": [
+    {
+      "term": "for review",
+      "zh": "待審、供審閱",
+      "note": "這裡只標未解決的特徵或搭配，不等於核准章，也不重開已接受的單一特徵。"
+    }
+  ],
+  "revision": 1
+}
