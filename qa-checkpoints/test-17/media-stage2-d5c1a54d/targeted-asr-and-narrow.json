@@ -1,0 +1,135 @@
+{
+  "status": "partial QA evidence; no exam lock",
+  "delivery": "d5c1a54d9f0468c16bd8244cdba86c26ba6d7498",
+  "noHumanAudition": true,
+  "weekNote": "Offline machine recognition; pinned independent model, no expected text used as a prompt or hotword.",
+  "q006": {
+    "binding": {
+      "formal": {
+        "sha256": "a69d233052948bbe23a1b68ff47c38d55b69c9b8bf5cbd4d745714479e07135d",
+        "bytes": 194809,
+        "samples": 1947000,
+        "quietLead": 102442,
+        "quietTail": 498843,
+        "codec": "Opus",
+        "source": "authoring/test-17/questions/Q006/media/audio/formal-groups/test-17/t17-g006.ogg"
+      },
+      "practice": {
+        "sha256": "53a1dba424d09141fed5fc9f66fd7539187981fc54e70f7873656a784fd21aa2",
+        "bytes": 179972,
+        "samples": 1455000,
+        "quietLead": 98408,
+        "quietTail": 114843,
+        "codec": "Opus",
+        "source": "authoring/test-17/questions/Q006/media/audio/practice-groups/test-17/t17-g006.ogg"
+      }
+    },
+    "phaseAbsoluteSpansSeconds": {
+      "formal": [
+        [
+          8.15,
+          8.45
+        ],
+        [
+          14.49,
+          14.83
+        ],
+        [
+          21.17,
+          21.41
+        ]
+      ],
+      "practice": [
+        [
+          5.9,
+          6.2
+        ],
+        [
+          12.24,
+          12.58
+        ],
+        [
+          18.92,
+          19.16
+        ]
+      ]
+    },
+    "whisperBase": "formal whole nearer; other runs mirror",
+    "whisperSmall": "near in both phase clips; paddle in both",
+    "zipformer": "nearer in all three intended statements in both files; confuses standalone word paddle with pedal/petal in some statements, while both Whisper models recognized paddle",
+    "decision": "nearer confirmed independently; blade vs handle and the image preserve unambiguous key A"
+  },
+  "zipformerOutputs": [
+    {
+      "id": "t17-g006-formal-03",
+      "clip": {
+        "id": "t17-g006-formal-03",
+        "file": "authoring/test-17/questions/Q006/media/audio/formal-groups/test-17/t17-g006.ogg",
+        "startFrame48k": 204000,
+        "endFrame48k": 1467000
+      },
+      "text": "OPTIONE A PETAL IS LYING ON THE BENCH SEAT WITH ITS BLADE NEARER THE LIFE JACKET OPTION B A PEDAL IS LYING ON THE BENCH SEAT WITH ITS HANDLE NEARER THE LIFE JACKET OBSTINC A PEDAL IS LEANING AGAINST THE BACK REST WITH ITS BLADE NEARER THE LIFE DECKET OPTION D A PADDLE IS LYING ON THE BENCH SEAT WHILE THE LIFE JACKET RESTS AGAINST THE RAILING BEHIND IT"
+    },
+    {
+      "id": "t17-g006-practice-01",
+      "clip": {
+        "id": "t17-g006-practice-01",
+        "file": "authoring/test-17/questions/Q006/media/audio/practice-groups/test-17/t17-g006.ogg",
+        "startFrame48k": 96000,
+        "endFrame48k": 1359000
+      },
+      "text": "OPTIONE A PETAL IS LYING ON THE BENCH SEAT WITH ITS BLADE NEARER THE LIFE JACKET OPTION B A PEDAL IS LYING ON THE BENCH SEAT WITH ITS HANDLE NEARER THE LIFE JACKET OBSTINC A PEDAL IS LEANING AGAINST THE BACK REST WITH ITS BLADE NEARER THE LIFE DECKET OPTION D A PADDLE IS LYING ON THE BENCH SEAT WHILE THE LIFE JACKET RESTS AGAINST THE RAILING BEHIND IT"
+    },
+    {
+      "id": "t17-g089-formal-01",
+      "clip": {
+        "id": "t17-g089-formal-01",
+        "file": "authoring/test-17/groups/t17-g089/media/audio/formal-groups/test-17/t17-g089.ogg",
+        "startFrame48k": 96000,
+        "endFrame48k": 336000
+      },
+      "text": "QUESTIONS EIGHTY NINE THROUGH NINETY ONE REFER TO THE FOLLOWING TALK IN GRAPHIC"
+    },
+    {
+      "id": "t17-g092-formal-06",
+      "clip": {
+        "id": "t17-g092-formal-06",
+        "file": "authoring/test-17/groups/t17-g092/media/audio/formal-groups/test-17/t17-g092.ogg",
+        "startFrame48k": 5111991,
+        "endFrame48k": 5379698
+      },
+      "text": "NUMBER NINETY THREE WHAT CHANGES SHOULD THE VOLUNTEERS MAKE TO THE NOTICE BOARD"
+    }
+  ],
+  "quietGapDiagnostic": {
+    "g001Formal": {
+      "rangesFrames": [
+        [
+          1535043,
+          1551843
+        ],
+        [
+          1823866,
+          1840666
+        ]
+      ],
+      "expectedEach16800Frames": true,
+      "eachSourcePcmHashExactlyZero": true,
+      "decodedPeakAbsInt16": 2,
+      "peakDbfs": -84.29,
+      "interpretation": "near-zero Opus decode residual, not adjacent audible speech evidence; no timing error"
+    }
+  },
+  "nativeNarrow": {
+    "engine": "same managed Chrome Linux as browser-native-media.json",
+    "frameCssPx": [
+      320,
+      560
+    ],
+    "documentClientWidth": 305,
+    "documentScrollWidth": 305,
+    "visibleTitle": "Clear Signals, Better Choices",
+    "visibleFormalModal": "78 min 22 sec; 75 min reading",
+    "scope": "candidate rendered in native 320 CSS pixel iframe, not physical phone; did not replace unfinished guest workspace or run formal session"
+  }
+}
