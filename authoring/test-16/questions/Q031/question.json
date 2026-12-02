@@ -1,0 +1,60 @@
+{
+  "id": "t16-q031",
+  "groupId": "t16-g031",
+  "testId": "test-16",
+  "number": 31,
+  "part": 2,
+  "topic": "daily",
+  "prompt": "I’ve already paid for the six o’clock airport bus, but our hotel gave me a pass that covers the fare. Can I cancel my booking and use the pass instead?",
+  "promptZh": "我已付了六點那班機場巴士的車資，但飯店給我一張可抵車資的票。我可以取消訂位，改用這張票嗎？",
+  "answer": "B",
+  "revision": 1,
+  "difficulty": "intermediate",
+  "explanationZh": "題目問能否取消六點班次的訂位又照搭。飯店票只付車資，不保留座位；取消後位子會循候補分配，不能把抵車資當成有座。",
+  "options": [
+    {
+      "id": "A",
+      "text": "The hotel can tell you where to catch the airport bus.",
+      "zh": "飯店可以告訴你在哪裡搭機場巴士。",
+      "whyZh": "只提供搭車地點的資訊，不處理取消後是否有座位。"
+    },
+    {
+      "id": "B",
+      "text": "The pass covers the fare, not the seat. If you cancel, your seat goes to the waiting list.",
+      "zh": "這張票抵車資，但不保留座位。你一取消，座位就會給候補的人。",
+      "whyZh": "車資和座位是兩回事。雖可抵車資，取消已訂的座位後不能靠這張票保住原班車。"
+    },
+    {
+      "id": "C",
+      "text": "The next bus also accepts the hotel pass.",
+      "zh": "下一班巴士也可用飯店的票。",
+      "whyZh": "只說明下一班能用票，沒有回答六點那班取消後是否仍能搭。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "waiting list",
+      "zh": "候補名單",
+      "note": "滿位後若有空缺，依名單安排。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 0,
+      "charEnd": 151,
+      "passageStart": 0,
+      "passageEnd": 151,
+      "quote": "I’ve already paid for the six o’clock airport bus, but our hotel gave me a pass that covers the fare. Can I cancel my booking and use the pass instead?"
+    },
+    {
+      "turn": 3,
+      "charStart": 0,
+      "charEnd": 90,
+      "passageStart": 213,
+      "passageEnd": 303,
+      "quote": "The pass covers the fare, not the seat. If you cancel, your seat goes to the waiting list."
+    }
+  ],
+  "evidence": "I’ve already paid for the six o’clock airport bus, but our hotel gave me a pass that covers the fare. Can I cancel my booking and use the pass instead?\nThe pass covers the fare, not the seat. If you cancel, your seat goes to the waiting list."
+}

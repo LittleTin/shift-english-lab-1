@@ -5,70 +5,58 @@
   "number": 48,
   "part": 3,
   "topic": "manufacturing",
-  "difficulty": "intermediate",
+  "difficulty": "advanced",
   "prompt": "What should the supervisor see on the corrected record for Thursday?",
-  "promptZh": "主管在更正後的星期四紀錄上應看到什麼？",
+  "promptZh": "星期四修正過的紀錄上，主管應看到哪兩個時間？",
   "options": [
     {
       "id": "A",
-      "text": "A release at five fifty-six and a reset at six twelve.",
-      "zh": "放行五點五十六分，重設六點十二分。",
-      "whyZh": "按新表規則登錄卡車實際離站及確認的重設時間。"
+      "text": "Actual departure at five fifty-six and a successful reset at six fifteen.",
+      "zh": "實際出發五點五十六分，重設成功六點十五分。",
+      "whyZh": "重設時間對，但選到原排定的四號車，不是實際載運的七號車。"
     },
     {
       "id": "B",
-      "text": "A release at five fifty-three and a reset at six twelve.",
-      "zh": "放行五點五十三分，重設六點十二分。",
-      "whyZh": "重設對了，但五點五十三分是司機簽名時間，不是車輛離站時間。"
+      "text": "Actual departure at six oh eight and a successful reset at six twelve.",
+      "zh": "實際出發六點零八分，重設成功六點十二分。",
+      "whyZh": "出發時間對，但六點十二分只試過重設，當時沒成功。"
     },
     {
       "id": "C",
-      "text": "Both events at six twelve, with the dispatch slip kept separately.",
-      "zh": "兩項都填寫六點十二分，把出貨單另外存放。",
-      "whyZh": "不能把舊表格混用的時間抄到兩欄；新表應用出貨單的離站時間。"
+      "text": "Actual departure at six oh eight and a successful reset at six fifteen.",
+      "zh": "實際出發六點零八分，重設成功六點十五分。",
+      "whyZh": "三角形指向七號備用車；實際出發六點零八分，重設成功六點十五分。"
     },
     {
       "id": "D",
-      "text": "A release at five fifty-six, with the reset time left blank.",
-      "zh": "只填放行五點五十六分，重設時間留白。",
-      "whyZh": "離站時間正確，但重設時間已被確認，有資料可以填。"
+      "text": "Actual departure at five fifty-six and a successful reset at six twelve.",
+      "zh": "實際出發五點五十六分，重設成功六點十二分。",
+      "whyZh": "兩者都採用不適用的舊資訊，忽略改車和重設未成功。"
     }
   ],
-  "answer": "A",
-  "explanationZh": "出貨單上的五點五十三分是簽名，五點五十六分才是卡車實際離站。新表格把離站時間登錄為放行；舊表的六點十二分已被確認是重設時間，應分別填在兩欄。",
-  "revision": 2,
-  "evidence": "The signed dispatch slip has five fifty-three next to the driver’s name and five fifty-six next to the truck’s departure.\nThe old form puts six twelve in its one box for both release and reset.\nIs that when you finished the reset?\nYes. The new form uses the time the truck actually left for release, not the time the driver signed.",
+  "answer": "C",
+  "explanationZh": "三角形表示實際上改裝七號備用車，所以要填七號車六點零八分出發的時間。六點十二分重設未成功，成功時間是六點十五分。",
+  "revision": 3,
+  "evidence": "Thursday’s slip has two departures: five fifty-six for truck four and six oh eight for truck seven. The load list puts these pallets on truck four, but they have a triangle beside them. The old form has six twelve in its single box for release and reset.\nTriangles on Thursday’s list show loads that went on the spare instead. Seven was the spare. Six twelve was my first attempt at resetting the machine; it didn’t take. I got the settings to hold at six fifteen. The supervisor wants the time these pallets actually left and the time the reset worked in separate boxes.",
   "evidenceSpans": [
     {
       "turnOrdinal": 3,
       "startChar": 0,
-      "endChar": 121,
-      "exactQuote": "The signed dispatch slip has five fifty-three next to the driver’s name and five fifty-six next to the truck’s departure."
-    },
-    {
-      "turnOrdinal": 3,
-      "startChar": 122,
-      "endChar": 193,
-      "exactQuote": "The old form puts six twelve in its one box for both release and reset."
-    },
-    {
-      "turnOrdinal": 3,
-      "startChar": 194,
-      "endChar": 230,
-      "exactQuote": "Is that when you finished the reset?"
+      "endChar": 254,
+      "exactQuote": "Thursday’s slip has two departures: five fifty-six for truck four and six oh eight for truck seven. The load list puts these pallets on truck four, but they have a triangle beside them. The old form has six twelve in its single box for release and reset."
     },
     {
       "turnOrdinal": 4,
       "startChar": 0,
-      "endChar": 100,
-      "exactQuote": "Yes. The new form uses the time the truck actually left for release, not the time the driver signed."
+      "endChar": 316,
+      "exactQuote": "Triangles on Thursday’s list show loads that went on the spare instead. Seven was the spare. Six twelve was my first attempt at resetting the machine; it didn’t take. I got the settings to hold at six fifteen. The supervisor wants the time these pallets actually left and the time the reset worked in separate boxes."
     }
   ],
   "vocabulary": [
     {
-      "term": "dispatch slip",
-      "zh": "出貨單",
-      "note": "在這段有司機簽名及實際車輛離站時間，不是兩個時間都代表放行。"
+      "term": "spare",
+      "zh": "備用的；備用品",
+      "note": "此處指取代原排定車輛的備用貨車。"
     }
   ]
 }

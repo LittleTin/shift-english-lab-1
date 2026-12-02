@@ -4,65 +4,53 @@
   "number": 68,
   "part": 3,
   "topic": "daily",
-  "difficulty": "intermediate",
-  "prompt": "Look at the graphic. Which is the first complete song Priya can hear after the door opens?",
-  "promptZh": "看圖表。開門後，Priya 最早能完整聽到哪一首歌？",
+  "difficulty": "advanced",
+  "prompt": "Look at the graphic. Which songs will Priya hear, in order?",
+  "promptZh": "請看圖。Priya 依序會聽到哪些歌？",
   "options": [
     {
       "id": "A",
-      "text": "By the Water",
-      "zh": "By the Water",
-      "whyZh": "這仍是 Tom 的歌；他從原印第三位換到第一位，已在開門前演出。"
+      "text": "Paper Moons, then Northbound Lights.",
+      "zh": "先 Paper Moons，再 Northbound Lights。",
+      "whyZh": "第三首正確，但 Bea 已換唱 Ren 原本的歌，不會唱 Northbound Lights。"
     },
     {
       "id": "B",
-      "text": "The First Snow",
-      "zh": "The First Snow",
-      "whyZh": "Ren 的第二首沒有變，門要等這首唱完才開。"
+      "text": "By the Water, then The First Snow.",
+      "zh": "先 By the Water，再 The First Snow。",
+      "whyZh": "第四首正確，但 Tom 已改在第一個上場，Priya 進門前就唱完了。"
     },
     {
       "id": "C",
-      "text": "Northbound Lights",
-      "zh": "Northbound Lights",
-      "whyZh": "Bea 的第四首沒有變，會在 Ada 之後演出。"
+      "text": "Paper Moons, then The First Snow.",
+      "zh": "先 Paper Moons，再 The First Snow。",
+      "whyZh": "她只聽到第三、四首，分別是交換上場時間後的 Ada，以及改唱 Ren 曲目的 Bea。"
     },
     {
       "id": "D",
-      "text": "Paper Moons",
-      "zh": "Paper Moons",
-      "whyZh": "原本第一位的 Ada 換到第三位，仍唱原來的 Paper Moons。"
+      "text": "Northbound Lights, then Paper Moons.",
+      "zh": "先 Northbound Lights，再 Paper Moons。",
+      "whyZh": "Northbound Lights 改到第二首，開門時已唱完；不能把第二首納入。"
     }
   ],
-  "answer": "D",
-  "evidence": "The printed order is still in the window, but Ada and Tom have traded places.\nNeither is changing songs.\nWe’ll open the door when the second number is finished.",
-  "explanationZh": "開門時第二首已經唱完，所以第一首能完整聽到的是實際順序的第三首。Ada 和 Tom 互換演出位置，不互換歌曲；原本第一個上場的 Ada 改到第三，唱的是 Paper Moons。",
+  "answer": "C",
+  "evidence": "The printed order is still in the window. Ada and Tom have swapped times, but they’re each keeping their own song. Ren and Bea are doing the opposite: they’re singing each other’s songs but staying where they are in the order. The door opens after the second number finishes. Priya asked what she’ll hear if she stays from then until the end.",
+  "explanationZh": "Ada 和 Tom 交換的是上場順序，因此第三首改由 Ada 唱自己的 Paper Moons。Ren 和 Bea 只交換歌曲，因此第四個上場的 Bea 改唱 The First Snow。第二首結束才開門，Priya 會聽到第三、四首。",
   "vocabulary": [
     {
-      "term": "traded places",
-      "zh": "互換位置或順序",
-      "note": "兩位演出者換出場順序，但各自保留原來的曲目。"
+      "term": "swap times",
+      "zh": "互換時段",
+      "note": "此處指互換上台時間，不是互相改唱對方的歌。"
     }
   ],
-  "revision": 1,
+  "revision": 2,
   "groupId": "t16-g068",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
       "startChar": 0,
-      "endChar": 77,
-      "exactQuote": "The printed order is still in the window, but Ada and Tom have traded places."
-    },
-    {
-      "turnOrdinal": 1,
-      "startChar": 78,
-      "endChar": 104,
-      "exactQuote": "Neither is changing songs."
-    },
-    {
-      "turnOrdinal": 1,
-      "startChar": 105,
-      "endChar": 160,
-      "exactQuote": "We’ll open the door when the second number is finished."
+      "endChar": 342,
+      "exactQuote": "The printed order is still in the window. Ada and Tom have swapped times, but they’re each keeping their own song. Ren and Bea are doing the opposite: they’re singing each other’s songs but staying where they are in the order. The door opens after the second number finishes. Priya asked what she’ll hear if she stays from then until the end."
     }
   ],
   "requiresGraphic": true
