@@ -1,0 +1,80 @@
+{
+  "id": "t16-q035",
+  "testId": "test-16",
+  "groupId": "t16-g035",
+  "number": 35,
+  "part": 3,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "prompt": "What should the counter do about the clips currently fitted to the two trays?",
+  "promptZh": "這兩個托盤目前裝的扣夾，櫃檯該怎麼處理？",
+  "answer": "C",
+  "options": [
+    {
+      "id": "A",
+      "text": "Replace both: the June tray’s clip is from the first run, and the May tray was bought earlier.",
+      "zh": "兩個都換：六月托盤的扣夾是第一批，五月那個買得更早。",
+      "whyZh": "六月那個的現裝件確實是第一批；但五月的購買日期不代表現在也裝第一批。"
+    },
+    {
+      "id": "B",
+      "text": "Replace the June clip now, but wait for the May owner to bring in the discarded clip before deciding about the clip fitted now.",
+      "zh": "現在換六月那個；五月那個等顧客帶來已拆下的扣夾，再決定目前裝的要不要換。",
+      "whyZh": "六月的處理對，但五月的新版實線件已在托盤上，無需查看被拆下的舊件。"
+    },
+    {
+      "id": "C",
+      "text": "Replace the June tray’s clip and leave the May tray’s clip in place.",
+      "zh": "換六月托盤的扣夾；五月托盤的現裝扣夾留著。",
+      "whyZh": "這同時符合六月還裝第一批，且五月已改裝實線新版的現況。"
+    },
+    {
+      "id": "D",
+      "text": "Leave the May tray’s clip in place, but wait for the June receipt to verify when its current clip was made.",
+      "zh": "五月托盤的現裝扣夾留著；等六月購買收據來確認現裝件的生產時間。",
+      "whyZh": "五月的處理對，但收據是原購買紀錄，不能證明後來裝的備件何時生產。"
+    }
+  ],
+  "evidence": "It’s only the tray clips from the first run that we’re replacing.\nIt’s the clip fitted now that matters, not what came with the tray.\nThe June owner brought the solid-line original loose in a bag.\nTo get the tray home, we’d fitted one of the first-run spares from our display stock.\nThe May owner showed me a photo of the dashed-line original, but the solid-line spare from last week is still fitted.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 65,
+      "exactQuote": "It’s only the tray clips from the first run that we’re replacing."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 161,
+      "endChar": 228,
+      "exactQuote": "It’s the clip fitted now that matters, not what came with the tray."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 62,
+      "exactQuote": "The June owner brought the solid-line original loose in a bag."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 63,
+      "endChar": 148,
+      "exactQuote": "To get the tray home, we’d fitted one of the first-run spares from our display stock."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 149,
+      "endChar": 266,
+      "exactQuote": "The May owner showed me a photo of the dashed-line original, but the solid-line spare from last week is still fitted."
+    }
+  ],
+  "explanationZh": "判斷要看現裝件，不是購買日期或手上另帶的原件。六月購買的托盤裝了第一批展示備件，該換；五月購買的托盤現裝的是實線新版備件，不用換。",
+  "vocabulary": [
+    {
+      "term": "fitted",
+      "zh": "裝上的",
+      "note": "這裡指目前安裝在托盤的扣夾，不是顧客另外帶來的原件。"
+    }
+  ],
+  "revision": 1
+}

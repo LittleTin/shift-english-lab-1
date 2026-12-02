@@ -1,0 +1,74 @@
+{
+  "id": "t16-q036",
+  "testId": "test-16",
+  "groupId": "t16-g035",
+  "number": 36,
+  "part": 3,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "prompt": "If the swap counter closes early, how can Theo get the parcel collected today with the correct address?",
+  "promptZh": "如果換件櫃檯提早關閉，Theo 怎麼做才能讓包裹以正確地址在今天被快遞收走？",
+  "answer": "D",
+  "options": [
+    {
+      "id": "A",
+      "text": "Use the original address and have the front desk put the parcel on today’s trolley.",
+      "zh": "沿用原址，請前檯把包裹放上今天的推車。",
+      "whyZh": "雖可能趕上現有路線，原地址已被客戶更正。"
+    },
+    {
+      "id": "B",
+      "text": "Copy the corrected address, send it to the front desk after the trolley leaves, and ask for today’s pickup.",
+      "zh": "複製更新地址，在推車離開後交給前檯，請他們排今天收件。",
+      "whyZh": "地址對，但前檯錯過推車後要等明天收件。"
+    },
+    {
+      "id": "C",
+      "text": "Have Dev finish using the original address and put the parcel at the packing bench before four.",
+      "zh": "請 Dev 用原地址包好，四點前放到包裝檯。",
+      "whyZh": "能趕上原定收件，但用了已被更正的地址。"
+    },
+    {
+      "id": "D",
+      "text": "Send the corrected address copy to Dev after the trolley has left; have him finish for the packing bench pickup.",
+      "zh": "前檯推車走後，把更新地址副本給 Dev，請他在包裝檯完成趕上收件。",
+      "whyZh": "能取得正確地址，又還來得及用包裝檯的直接收件路線。"
+    }
+  ],
+  "evidence": "Dev can finish the parcel at the packing bench, where the courier collects at four.\nAfter that, front desk parcels go tomorrow.\nThe corrected address card won’t be available to us until after their trolley leaves, but we can get a copy to Dev with enough time for him to finish before the courier comes.\nDev cannot see that card himself.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 3,
+      "startChar": 33,
+      "endChar": 116,
+      "exactQuote": "Dev can finish the parcel at the packing bench, where the courier collects at four."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 238,
+      "endChar": 281,
+      "exactQuote": "After that, front desk parcels go tomorrow."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 326,
+      "endChar": 501,
+      "exactQuote": "The corrected address card won’t be available to us until after their trolley leaves, but we can get a copy to Dev with enough time for him to finish before the courier comes."
+    },
+    {
+      "turnOrdinal": 3,
+      "startChar": 502,
+      "endChar": 535,
+      "exactQuote": "Dev cannot see that card himself."
+    }
+  ],
+  "explanationZh": "正確地址在較早的前檯推車離開後才取得，不能及時走前檯路線；包裝檯四點仍有直接收件。Dev 無法自行查看更正卡，所以要把副本給他，讓他在包裝檯趕上這趟。",
+  "vocabulary": [
+    {
+      "term": "trolley",
+      "zh": "手推車",
+      "note": "前檯靠較早的手推車把包裹送到同一個收件點；包裝檯可直接交快遞。"
+    }
+  ],
+  "revision": 1
+}
