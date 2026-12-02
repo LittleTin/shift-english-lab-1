@@ -1,0 +1,62 @@
+{
+  "testId": "test-16",
+  "stage": "stage2-screened-not-accepted",
+  "deliveryCommit": "ace08af15693ec8e4f9e742fbacbbcb6a0e8bb7a",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "kit": {
+    "archiveBytes": 266803200,
+    "partsVerified": 28,
+    "payloadFilesVerified": 29,
+    "sha256": "22497edf400a399e8fd470785b51f677a8a5bdea70fb354cad7263d3e9f80257"
+  },
+  "recognizer": {
+    "name": "faster-whisper 1.2.1",
+    "runtime": "CTranslate2 4.9.1 CPU int8",
+    "model": "base.en",
+    "modelSha256": "2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef",
+    "runnerSha256": "3e723a3586a10331f140b01b4533f6116c6f36bf51c666b5e52248596a5cb5a2",
+    "initialPrompt": null,
+    "fullyOffline": true
+  },
+  "screening": {
+    "format": "independent ASR, expected scripts compared only after transcription",
+    "whole": {
+      "formal": 54,
+      "practice": 54,
+      "nonempty": 108,
+      "sha256": "a45c345c83eefc4e416303b7a6ed41e61dc9613b5f0255494efb4ac21b25bc6e"
+    },
+    "segment": {
+      "total": 242,
+      "nonempty": 242,
+      "sha256": "e7a15acd6aa3e711b2f121f2d8551c65a2abbc208dd2591c2a782ecc7cd31af4",
+      "punctuationAndNumberNormalizedExact": 102,
+      "withStringDeltas": 140,
+      "warning": "String differences are triage, not errors or retake decisions."
+    },
+    "cueNumbers": {
+      "single": 100,
+      "ranges": 23,
+      "unresolvedNumericValues": 0,
+      "shorterBlindCropRecovered": [
+        36,
+        43,
+        66,
+        96
+      ],
+      "sha256": "8a46c3b5431febaedba40ff6baf19a92ffe484fd5c8b56ca9fa59801295df5f7"
+    },
+    "extraCrops": {
+      "total": 18,
+      "sha256": "2aa9e86b89d5fd9b6df3a9159cfdef930c85ff752c9d0b85e3eb798e39fe1832",
+      "examples": "Confirmed longer payment instruction in G092, booth sentence in G086, opening count of notes in G098, and heat phrase in G025; same model with changed audio windows, not a second model."
+    }
+  },
+  "pending": [
+    "Audit scoring-relevant words and phonetic variants against actual audio, including G038, G056 and G068 candidates.",
+    "Check how cue prefixes and option letters are actually spoken beyond numeric-value readback.",
+    "Complete applicable browser/packaging gates before final media decision. Do not publish on the strength of this record."
+  ],
+  "mainChanged": false,
+  "examLockCreated": false
+}
