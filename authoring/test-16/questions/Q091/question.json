@@ -1,0 +1,68 @@
+{
+  "id": "t16-q091",
+  "testId": "test-16",
+  "number": 91,
+  "part": 4,
+  "topic": "manufacturing",
+  "difficulty": "advanced",
+  "prompt": "One glass breaks after inspection. Packing uses a spare immediately, but a second order that needed that spare must now wait for a replacement. Another glass slips but stays whole. A crew pauses loading that tray to secure it, but keeps loading another tray. How should we record these events?",
+  "promptZh": "一個玻璃杯在檢查後破了。包裝組立刻用了備品，但原本需要那個備品的另一筆訂單現在得等補貨。另一個杯子滑動但沒破。團隊暫停裝載那盤，等它固定好，期間仍繼續裝另一盤。這兩件該怎麼記錄？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Put only the first on the breakage list and put both on the interruption report.",
+      "zh": "破損清單只記第一件，中斷報告兩件都記。",
+      "whyZh": "只有第一件破了；兩件都各影響了一項原先能繼續的工作。"
+    },
+    {
+      "id": "B",
+      "text": "Put only the first incident on each list.",
+      "zh": "兩份清單都只記第一件。",
+      "whyZh": "第一件分類對了，但第二件的裝載也停了，不能省略工作中斷。"
+    },
+    {
+      "id": "C",
+      "text": "Put both on the breakage list and only the second on the interruption report.",
+      "zh": "破損清單兩件都記，中斷報告只記第二件。",
+      "whyZh": "第二件沒有破；第一件雖立刻有備品，仍讓另一筆原定工作延後。"
+    },
+    {
+      "id": "D",
+      "text": "Put only the first on the breakage list and only the second on the interruption report.",
+      "zh": "破損清單只記第一件，中斷報告只記第二件。",
+      "whyZh": "破損分類正確，但忽略第一件後來也造成另一工序或訂單中斷。"
+    }
+  ],
+  "answer": "A",
+  "evidence": "the incident list is for breakages, not every slip.\nCount an interruption when a planned task cannot go on, even if this happens later or at another station.\nContinuing a different task doesn’t erase that hold.",
+  "explanationZh": "第一件有破損，而且後續另一筆訂單因此等待，算破損也算中斷。第二件沒破，不列破損，但那一盤的原定裝載暫停，要列中斷，即使團隊同時還能裝另一盤。",
+  "vocabulary": [
+    {
+      "term": "planned task",
+      "zh": "原定工作",
+      "note": "報告關心哪件原本安排的工作因此停下，不只看是否有人仍有工作在做。"
+    }
+  ],
+  "revision": 1,
+  "groupId": "t16-g089",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 1046,
+      "endChar": 1097,
+      "exactQuote": "the incident list is for breakages, not every slip."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1098,
+      "endChar": 1203,
+      "exactQuote": "Count an interruption when a planned task cannot go on, even if this happens later or at another station."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1204,
+      "endChar": 1256,
+      "exactQuote": "Continuing a different task doesn’t erase that hold."
+    }
+  ]
+}
