@@ -5,52 +5,76 @@
   "part": 7,
   "topic": "business",
   "groupId": "t17-r-q168-170",
-  "revision": 1,
-  "difficulty": "intermediate",
+  "revision": 2,
+  "difficulty": "advanced",
   "answer": "D",
-  "prompt": "What should Paz infer from the coach’s comment?",
-  "promptZh": "Paz 可以從教練的回饋得出什麼？",
+  "prompt": "The draft sheet lists a new example in Paz’s second attempt. What should the staff do before sending his sheet?",
+  "promptZh": "草稿把 Paz 第二次的表達列成新例子。工作人員在寄出回饋單前應怎麼做？",
   "options": [
     {
       "id": "A",
-      "text": "The example should be replaced because it became clear only when the result was added.",
-      "zh": "那個例子要換掉，因為加上結果後才說得清楚。",
-      "whyZh": "教練談的是用兩句表達比較清楚，不是說例子本身有問題。"
+      "text": "Keep the new-example entry and record the coach’s comment under delivery.",
+      "zh": "保留新增例子的標記，並把教練的評語列在表達方式欄。",
+      "whyZh": "評語的分類正確，但第二段仍是同一筆訂單，不是新增例子。"
     },
     {
       "id": "B",
-      "text": "The result does not belong in the answer because it was separated by a pause.",
-      "zh": "結果在停頓後才說，所以不該放在答案裡。",
-      "whyZh": "停頓是拆成兩段表達的方式；教練沒有建議刪掉結果。"
+      "text": "Remove the duplicate example label and the delivery comment because the example did not change.",
+      "zh": "刪除重複的例子標記與表達評語，因為例子沒換。",
+      "whyZh": "例子相同，卻不影響教練認為分成短句更清楚的評語。"
     },
     {
       "id": "C",
-      "text": "The coach preferred the substance of the second version because it contained a better example.",
-      "zh": "教練比較喜歡第二版的內容，因為用了更合適的例子。",
-      "whyZh": "逐字稿顯示兩次用的是同樣的例子，沒有換。"
+      "text": "Remove the duplicate example label but put the coach’s comment under choice of material.",
+      "zh": "刪除重複的例子標記，但把教練評語列在素材選擇欄。",
+      "whyZh": "教練談的是分句和說法，不是在評估所選故事。"
     },
     {
       "id": "D",
-      "text": "The example can stay; the comment supports changing how the answer is broken up and delivered.",
-      "zh": "例子可以保留；回饋支持調整分句和口頭表達方式。",
-      "whyZh": "兩次內容相同，第二次的停頓和分句才是教練有提到的差別。"
+      "text": "Remove the duplicate example label and keep the coach’s comment under delivery.",
+      "zh": "刪除重複的例子標記，把教練評語保留在表達方式欄。",
+      "whyZh": "逐字稿另起一段讓軟體多算了同一個事件；教練的有效評語應保留作表達建議。"
     }
   ],
-  "explanationZh": "第二次並沒有換例子，而是停頓再說結果。回饋說兩個短句比較清楚，可用來調整表達，不足以推論應該更換內容。",
-  "evidence": "For the take-home sheet, we are separating comments about what clients said from comments about how they delivered it. Yesterday, Paz’s coach wrote, ‘Clearer when said in two short sentences.’ The transcript confirms Paz used the same examples in both attempts. In the second attempt, he paused before adding the result. He wants to know whether he should replace his example before the next rehearsal, not simply whether he received a positive comment.",
+  "explanationZh": "停頓改變了逐字稿分段，卻沒有換掉訂單的故事。應修正軟體誤加的標記，同時保留教練對兩個短句較清楚的表達回饋。",
+  "evidence": "Yesterday, Paz’s coach wrote, “Clearer when said in two short sentences.”\nIn his second attempt, he paused after explaining the delay, then described getting that same order to the customer.\nThe transcript puts the part after the pause in a new paragraph.\nThe software treats each transcript paragraph as a separate example.\nKeep feedback on how clients spoke separate from judgments about what they said.",
   "evidenceSpans": [
     {
       "documentId": "doc1",
       "charStart": 934,
-      "charEnd": 1387,
-      "quote": "For the take-home sheet, we are separating comments about what clients said from comments about how they delivered it. Yesterday, Paz’s coach wrote, ‘Clearer when said in two short sentences.’ The transcript confirms Paz used the same examples in both attempts. In the second attempt, he paused before adding the result. He wants to know whether he should replace his example before the next rehearsal, not simply whether he received a positive comment."
+      "charEnd": 1007,
+      "quote": "Yesterday, Paz’s coach wrote, “Clearer when said in two short sentences.”"
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1115,
+      "charEnd": 1231,
+      "quote": "In his second attempt, he paused after explaining the delay, then described getting that same order to the customer."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1232,
+      "charEnd": 1296,
+      "quote": "The transcript puts the part after the pause in a new paragraph."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1635,
+      "charEnd": 1703,
+      "quote": "The software treats each transcript paragraph as a separate example."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1816,
+      "charEnd": 1896,
+      "quote": "Keep feedback on how clients spoke separate from judgments about what they said."
     }
   ],
   "vocabulary": [
     {
       "term": "delivery",
       "zh": "表達方式",
-      "note": "面試時怎麼組織、停頓和說出句子，不等於選哪個例子。"
+      "note": "面試時怎麼分句、停頓和說出內容，不等於所選例子。"
     }
   ]
 }
