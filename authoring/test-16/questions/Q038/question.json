@@ -1,0 +1,86 @@
+{
+  "id": "t16-q038",
+  "testId": "test-16",
+  "groupId": "t16-g038",
+  "part": 3,
+  "topic": "business",
+  "number": 38,
+  "answer": "B",
+  "difficulty": "advanced",
+  "prompt": "What check would let staff keep ‘picked Tuesday’ on bags for which that claim is supported?",
+  "promptZh": "要確認什麼，才能只在有證據支持的袋子上保留「週二採收」？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Verify that the bag number belongs to the first batch, whether or not the bag was packed again.",
+      "zh": "只確認袋子編號是第一批，不管是否曾重新裝袋。",
+      "whyZh": "原批號能追到第一次裝袋，卻不能證明重新裝袋後的內容沒變。"
+    },
+    {
+      "id": "B",
+      "text": "Confirm that the number belongs to the first batch and that the bag was not filled again from the display.",
+      "zh": "確認袋子編號屬於第一批，且沒有從後來的混裝展示區重新裝過。",
+      "whyZh": "第一批原本只用已確認的淺箱梨；確認沒有重新裝，才知道袋裡仍是同一批來源。"
+    },
+    {
+      "id": "C",
+      "text": "Verify that the bag still has a blue tie and was not listed for repacking.",
+      "zh": "確認袋子仍用藍束帶，而且沒有列在重新裝的紀錄上。",
+      "whyZh": "後來的袋子也可能有重複使用的藍束帶；光靠束帶不能辨識原來是哪一批。"
+    },
+    {
+      "id": "D",
+      "text": "Use the repacking log alone and label every bag not listed in it.",
+      "zh": "只看重新裝的紀錄，凡沒登記的袋子都加上標籤。",
+      "whyZh": "後期一開始就從混裝區裝出的袋子不一定曾重裝；沒在名單上也不能證明週二採收。"
+    }
+  ],
+  "explanationZh": "第一批編號識別的是原始裝袋時刻；只有淺箱中的梨有採收日證明。若第一批的袋子曾從混裝區重裝，它可能含有未知採收日的梨，而編號沒變。要同時查第一批編號和未曾重裝，不能靠後來又用過的藍色束帶。",
+  "vocabulary": [
+    {
+      "term": "packed again",
+      "zh": "重新裝袋；重裝",
+      "note": "表示原袋內容物被換過，不能據原編號認定現在的來源。"
+    }
+  ],
+  "evidence": "Beck confirms Tuesday picking for the shallow crate only.\nThe first numbered batch used only the shallow crate.\nWhen we added the deep crate, the display was mixed, and we filled the later bags from that display.\nThe volunteer reused the first batch’s blue ties.\nIn the log, though, two bags from the first batch were emptied and packed again from the display.\nTheir numbers didn’t change.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 57,
+      "exactQuote": "Beck confirms Tuesday picking for the shallow crate only."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 58,
+      "endChar": 111,
+      "exactQuote": "The first numbered batch used only the shallow crate."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 112,
+      "endChar": 212,
+      "exactQuote": "When we added the deep crate, the display was mixed, and we filled the later bags from that display."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 49,
+      "exactQuote": "The volunteer reused the first batch’s blue ties."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 50,
+      "endChar": 147,
+      "exactQuote": "In the log, though, two bags from the first batch were emptied and packed again from the display."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 148,
+      "endChar": 176,
+      "exactQuote": "Their numbers didn’t change."
+    }
+  ],
+  "revision": 3
+}
