@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tarfile
@@ -65,6 +66,8 @@ def pin(path, wanted):
     return b
 
 def build(snapshot, output):
+    if not shutil.which('ffprobe'):
+        raise SystemExit('ffprobe (FFmpeg) must be on PATH before building.')
     main, intake=(snapshot/d for d in ('main','intake'))
     original={p:pin(main/p,w) for p,w in MAIN_PINS.items()}
     for p,w in TOOL_PINS.items():pin(intake/p,w)
@@ -83,17 +86,17 @@ def build(snapshot, output):
         page=(output/name).read_text(encoding='utf-8')
         for p,v in versions.items():
             page=re.sub(r'('+re.escape(p)+r'\?v=)[^"]+',lambda m:m[1]+v,page)
-        (output/name).write_text(page,encoding='utf-8')
+        (output/name).write_text(page,encoding='utf-8', newline='\n')
     qa=output/'_runtime-qa';qa.mkdir()
     for name in ('witness.html','witness.js','witness-read.js'):
         (qa/name).write_bytes((HERE/name).read_bytes())
     page=(output/'index.html').read_text(encoding='utf-8')
     page=page.replace('<audio id=','<div><a href="_runtime-qa/witness.html" target="_blank" rel="noopener">Open native witness in a new tab</a></div>\n<audio id=',1)
     page=page.replace('<script src="assets/app.js','<script src="_runtime-qa/witness.js"></script>\n<script src="assets/app.js',1)
-    (output/'visibility-qa.html').write_text(page,encoding='utf-8')
+    (output/'visibility-qa.html').write_text(page,encoding='utf-8', newline='\n')
     run(sys.executable,intake/'tools/validate_exam.py','--site',output,'--authoring',intake/'authoring','test-16.json')
     data={p:sha((output/p).read_bytes()) for p in ('index.html','question-debug.html','assets/app.js','data/catalog.js','data/test-16.js','data/test-16.json')}
-    (output/'_runtime-qa/build-evidence.json').write_text(json.dumps({'baseMain':MAIN,'sourceTools':TOOL,'media':MEDIA,'sha256':data},indent=2)+'\n',encoding='utf-8')
+    (output/'_runtime-qa/build-evidence.json').write_text(json.dumps({'baseMain':MAIN,'sourceTools':TOOL,'media':MEDIA,'sha256':data},indent=2)+'\n',encoding='utf-8', newline='\n')
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

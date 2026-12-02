@@ -4,7 +4,7 @@
 
 ## 建站
 
-需 Python 3.12+、Git、Chrome。於乾淨、已更新至 work-reading-qa 的專案 checkout 執行（不在既有工作目錄切分支，可另用 `git worktree add --detach ../shift-t16-qa-src origin/work-reading-qa`）：
+需 Python 3.12+、Git、Chrome，另須安裝 FFmpeg 並將 `ffprobe` 放入 `PATH`（可先執行 `ffprobe -version` 確認）。於乾淨、已更新至 work-reading-qa 的專案 checkout 執行（不在既有工作目錄切分支，可另用 `git worktree add --detach ../shift-t16-qa-src origin/work-reading-qa`）：
 
 ```sh
 git fetch origin main work-reading-qa
@@ -12,7 +12,7 @@ python qa-checkpoints/test-16/tab-switch/build.py --repo . --out ../shift-t16-ta
 python -m http.server 8765 --bind 127.0.0.1 --directory ../shift-t16-tab-qa
 ```
 
-Windows 如使用 `py`，請以 `py -3` 替換 `python`。目的地必須是尚未存在的資料夾。腳本從釘選 Git 物件讀取，不改 checkout；音檔均來自分支上現有檔案。成功時應看到 **200 題、54 組、454 frames、4746.493 秒、108 個獨立音檔**。若檔案雜湊或驗證不符即停。
+Windows 如使用 `py`，請以 `py -3` 替換 `python`。目的地必須是尚未存在的資料夾。腳本從釘選 Git 物件讀取，不改 checkout；音檔均來自分支上現有檔案。成功時應看到 **200 題、54 組、454 frames、4746.493 秒、108 個獨立音檔**。若檔案雜湊或驗證不符即停。生成的 HTML 與見證雜湊檔在 Windows、macOS、Linux 均使用 LF 換行，不必手動轉換。
 
 ## Chrome 實測
 
