@@ -1784,27 +1784,49 @@ function audioFrame(f,token,offset,progress){
 }
 // One file includes directions, speech and exact answer silence. The native clock drives
 // chapters/UI/journal; a chapter transition never restarts media or uses currentTime=.
+const FORMAL_END_SLACK=2, FORMAL_END_IDLE=1500;
 function playContinuousGroup(m,token,position,isResume,progress,trustedBuiltIn=false){
  return new Promise((resolve,reject)=>{
   const epsilon=.05;
-  let timer,seekTimeout,settled=false,metadata=false,controls;
+  let timer,seekTimeout,endTimer,settled=false,metadata=false,ending=false,lastAt=-1,movedAt=performance.now(),controls;
   let seekPending=isResume&&position>0,seekRequested=false,observedPlayback=false;
   const sourceUrl=new URL(m.src,document.baseURI).href;
   const selected=()=>player.currentSrc===sourceUrl;
   const finish=error=>{
    if(settled)return;
-   settled=true;clearInterval(timer);clearTimeout(seekTimeout);controls?.clear();
+   settled=true;clearInterval(timer);clearTimeout(seekTimeout);clearTimeout(endTimer);controls?.clear();
    for(const [event,handler] of events)player.removeEventListener(event,handler);
    error?reject(error):resolve();
   };
   const validDuration=()=>Number.isFinite(player.duration)&&Math.abs(player.duration-m.duration)<=epsilon;
+  // Browsers can end a group a little early or late, or stop at its end without
+  // a usable 'ended' event. Every group file closes with silence, so the end is
+  // accepted within FORMAL_END_SLACK; missing time is waited out so no answer
+  // window is shortened and the next group always follows.
+  const nearEnd=()=>trustedBuiltIn&&metadata&&player.currentTime>=m.duration-FORMAL_END_SLACK;
+  const settleEnd=()=>{
+   if(settled||ending)return;
+   ending=true;
+   const short=Math.min(FORMAL_END_SLACK,Math.max(0,m.duration-player.currentTime));
+   endTimer=setTimeout(()=>{
+    if(settled)return;
+    if(token!==audioRun)return finish();
+    progress(m.duration);finish();
+   },short*1000);
+  };
   const check=()=>{
    if(token!==audioRun)return finish();
-   if(settled||!metadata||!selected()||player.seeking||seekPending)return;
+   if(settled||ending||!metadata||!selected()||player.seeking||seekPending)return;
    if(player.currentTime<position-.025)return;
-   if(trustedBuiltIn&&player.currentTime>m.duration+epsilon)
-    return finish(new Error('Continuous group playback exceeded the planned duration'));
+   if(trustedBuiltIn&&player.currentTime>m.duration+epsilon){
+    if(player.currentTime>m.duration+FORMAL_END_SLACK)
+     return finish(new Error('Continuous group playback exceeded the planned duration'));
+    return settleEnd();
+   }
    if(!player.paused&&player.currentTime>position+.0001)observedPlayback=true;
+   // Progress can stop right at the end without another media event.
+   if(player.currentTime!==lastAt){lastAt=player.currentTime;movedAt=performance.now()}
+   else if(observedPlayback&&!formalPaused&&nearEnd()&&performance.now()-movedAt>FORMAL_END_IDLE)return settleEnd();
    // Never journal completion until the browser dispatches verified EOS.
    progress(Math.min(m.duration-.001,player.currentTime));
   };
@@ -1824,19 +1846,24 @@ function playContinuousGroup(m,token,position,isResume,progress,trustedBuiltIn=f
    check();
   };
   const ended=()=>{
-   if(!selected()||!metadata||settled||!player.ended||(!observedPlayback&&!controls?.confirmed()))return;
-   check();if(settled)return;
+   if(!selected()||!metadata||settled||ending||!player.ended||(!observedPlayback&&!controls?.confirmed()))return;
+   check();if(settled||ending)return;
    if(token!==audioRun)return finish();
    if(seekPending)return finish(new Error('Unable to resume at the saved audio position'));
-   if((!trustedBuiltIn&&!validDuration())||player.currentTime<m.duration-epsilon)return finish(new Error('Continuous group audio ended early'));
-   if(player.currentTime>m.duration+epsilon)return finish(new Error('Continuous group playback exceeded the planned duration'));
+   if(!trustedBuiltIn&&!validDuration())return finish(new Error('Continuous group audio ended early'));
+   const missing=m.duration-player.currentTime;
+   if(missing>(trustedBuiltIn?FORMAL_END_SLACK:epsilon))return finish(new Error('Continuous group audio ended early'));
+   if(-missing>(trustedBuiltIn?FORMAL_END_SLACK:epsilon))return finish(new Error('Continuous group playback exceeded the planned duration'));
+   if(Math.abs(missing)>epsilon)return settleEnd();
    progress(m.duration);finish();
   };
   const paused=()=>{
+   if(settled||ending)return;
+   if(!formalPaused&&controls?.confirmed()&&observedPlayback&&!player.ended&&!player.seeking&&selected()&&nearEnd())return settleEnd();
    check();
    // Ignore unload/reset notifications before the current play actually
    // starts; an active play rejection still reports its real failure.
-   if(!settled&&selected()&&controls?.confirmed())mediaPaused(token);
+   if(!settled&&!ending&&selected()&&controls?.confirmed())mediaPaused(token);
   };
   const failed=()=>{if(player.error)finish(new Error('Unable to load the continuous audio file'))};
   const seeked=()=>{
@@ -1898,8 +1925,7 @@ async function runFormalGroup(g,{prepareOnly=false}={}){
     if(formalRole!==displayRole){formalRole=displayRole;syncFormalStage(g);}
     if(now()-savedAt>=2000){savedAt=now();void persist()}
    };
-   if(position>=continuous.duration-.000001)throw new Error('Unable to resume at the saved audio position');
-   await playContinuousGroup(continuous,token,position,!!prior,progress,
+   if(position<continuous.duration-.000001)await playContinuousGroup(continuous,token,position,!!prior,progress,
      Boolean(officialEntry(g.testId))&&continuous.src===`audio/formal-groups/${g.testId}/${g.id}.ogg`);
    if(token!==audioRun)return;
    captureFormal=null;formalElapsed=continuous.duration;u.frame=frames.length;u.offset=0;
