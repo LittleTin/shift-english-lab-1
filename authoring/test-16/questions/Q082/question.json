@@ -4,71 +4,89 @@
   "number": 82,
   "part": 4,
   "topic": "business",
-  "difficulty": "intermediate",
+  "difficulty": "advanced",
   "prompt": "Which account of the walnut cabinet can the workshop give accurately?",
   "promptZh": "關於胡桃木櫃，工作坊可以如何準確說明？",
   "options": [
     {
       "id": "A",
-      "text": "Elliot installed a hinge from the workshop’s stock using a drill Noor lent.",
-      "zh": "Elliot 使用 Noor 借的電鑽裝上工作坊庫存的鉸鏈。",
-      "whyZh": "施工人員、鉸鏈來源和電鑽出借者都與原文一致。"
+      "text": "Noor lent the drill; shop stock provided the hinge; Elliot installed it and Mia checked it.",
+      "zh": "Noor 借出電鑽，鉸鏈來自店內庫存，Elliot 安裝、Mia 檢查。",
+      "whyZh": "工具和零件來源正確，但把第一欄的安裝與最後一欄的檢查簽名顛倒。"
     },
     {
       "id": "B",
-      "text": "Noor used her own drill to install a hinge supplied by the workshop.",
-      "zh": "Noor 用自己的電鑽裝上工作坊提供的鉸鏈。",
-      "whyZh": "鉸鏈和電鑽來源對，但 Noor 是借工具的人，不是安裝人員。"
+      "text": "Noor lent the drill; Mia installed a hinge from shop stock and Elliot checked it.",
+      "zh": "Noor 借出電鑽；Mia 安裝店內庫存的鉸鏈，Elliot 檢查。",
+      "whyZh": "同時符合地面卡片、實際領料和安裝／檢查的簽名順序。"
     },
     {
       "id": "C",
-      "text": "Elliot installed a hinge that Noor provided, using her drill.",
-      "zh": "Elliot 用 Noor 的電鑽裝上她提供的鉸鏈。",
-      "whyZh": "人員與工具對，但 Noor 的鉸鏈尺寸不同，實際用的是庫存鉸鏈。"
+      "text": "Noor lent the drill and supplied the hinge; Mia installed it and Elliot checked it.",
+      "zh": "Noor 借出電鑽也提供鉸鏈；Mia 安裝，Elliot 檢查。",
+      "whyZh": "人員角色都對，但把原本計畫用的鉸鏈說成實際裝上的零件。"
     },
     {
       "id": "D",
-      "text": "Elliot installed a hinge from the workshop’s stock without using a borrowed tool.",
-      "zh": "Elliot 裝上工作坊庫存的鉸鏈，沒有用借來的工具。",
-      "whyZh": "施工與鉸鏈來源正確，但確實用了 Noor 借出的電鑽。"
+      "text": "Noor lent the drill; Mia installed a hinge from stock and checked it herself.",
+      "zh": "Noor 借出電鑽，Mia 安裝庫存鉸鏈，並由她本人檢查。",
+      "whyZh": "實際裝用與安裝人正確，最後一欄的檢查簽名卻是 Elliot。"
     }
   ],
-  "answer": "A",
-  "evidence": "the name on each floor card is the person who lent us a tool.\nHer drill was used on the hinge.\nThe hinge itself came from our own stock; hers were a different size.\nElliot signed the work record as the installer.",
-  "explanationZh": "Noor 借的是電鑽，鉸鏈來自工作坊庫存，安裝人員則是工單上簽名的 Elliot。",
+  "answer": "B",
+  "evidence": "Finally, a word about the walnut cabinet.\nThe floor card names the person who lent a tool; Noor lent her drill.\nThe job plan listed Noor’s hinge and Elliot as installer.\nNoor’s hinge didn’t fit, so use the checkout slip for the part that actually went on.\nFor this job the slip shows the cabinet’s hinge was drawn from our own stock.\nThe work record has two lines: one for who fitted the hinge and one for who checked it.\nMia put her initials on the first line after the work; Elliot initialed the last one.",
+  "explanationZh": "地上的卡片只證明 Noor 借了工具。她的鉸鏈尺寸不合，領料單記的才是實際裝上的庫存鉸鏈。工作紀錄第一欄是安裝，由 Mia 簽；最後一欄是檢查，由 Elliot 簽。不能把計畫中的零件來源或工作分派當成實績。",
   "vocabulary": [
     {
-      "term": "installer",
-      "zh": "安裝人員",
-      "note": "與出借工具的人、提供零件的人角色不同；通常可從施工紀錄辨識。"
+      "term": "checkout slip",
+      "zh": "領料單",
+      "note": "記錄從庫存取出的零件，在這則語音用來追溯實際裝上的鉸鏈。"
     }
   ],
-  "revision": 1,
+  "revision": 2,
   "groupId": "t16-g080",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
-      "startChar": 1051,
-      "endChar": 1112,
-      "exactQuote": "the name on each floor card is the person who lent us a tool."
+      "startChar": 1042,
+      "endChar": 1083,
+      "exactQuote": "Finally, a word about the walnut cabinet."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 1167,
-      "endChar": 1199,
-      "exactQuote": "Her drill was used on the hinge."
+      "startChar": 1084,
+      "endChar": 1153,
+      "exactQuote": "The floor card names the person who lent a tool; Noor lent her drill."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 1200,
-      "endChar": 1269,
-      "exactQuote": "The hinge itself came from our own stock; hers were a different size."
+      "startChar": 1154,
+      "endChar": 1211,
+      "exactQuote": "The job plan listed Noor’s hinge and Elliot as installer."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 1270,
-      "endChar": 1317,
-      "exactQuote": "Elliot signed the work record as the installer."
+      "startChar": 1212,
+      "endChar": 1297,
+      "exactQuote": "Noor’s hinge didn’t fit, so use the checkout slip for the part that actually went on."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1298,
+      "endChar": 1375,
+      "exactQuote": "For this job the slip shows the cabinet’s hinge was drawn from our own stock."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1376,
+      "endChar": 1463,
+      "exactQuote": "The work record has two lines: one for who fitted the hinge and one for who checked it."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1464,
+      "endChar": 1549,
+      "exactQuote": "Mia put her initials on the first line after the work; Elliot initialed the last one."
     }
   ]
 }
