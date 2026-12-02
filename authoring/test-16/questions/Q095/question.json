@@ -1,0 +1,75 @@
+{
+  "id": "t16-q095",
+  "testId": "test-16",
+  "number": 95,
+  "part": 4,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "Look at the graphic. Which hall assignment meets today’s cart rules?",
+  "promptZh": "看圖表。推車怎麼分配走廊才符合今天的規定？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Incoming via East Hall; outgoing via East Hall",
+      "zh": "送進走東走廊，送出也走東走廊",
+      "whyZh": "東走廊確實連得起兩段路，但送進和送出不能走同一條。"
+    },
+    {
+      "id": "B",
+      "text": "Incoming via West Hall; outgoing via North Hall",
+      "zh": "送進走西走廊，送出走北走廊",
+      "whyZh": "第一段可行；北走廊今天關閉，不能走第二段。"
+    },
+    {
+      "id": "C",
+      "text": "Incoming via West Hall; outgoing via East Hall",
+      "zh": "送進走西走廊，送出走東走廊",
+      "whyZh": "出站的第二段只剩東走廊可走。第一段可走西走廊，兩條路就能分開。"
+    },
+    {
+      "id": "D",
+      "text": "Incoming via East Hall; outgoing via West Hall",
+      "zh": "送進走東走廊，送出走西走廊",
+      "whyZh": "西走廊沒有門通往儲存區，第二段走不通。"
+    }
+  ],
+  "answer": "C",
+  "evidence": "Bring returned counters from Returns to Inspection.\nOnce they’ve been checked, take them from Inspection to Storage.\nIncoming and outgoing carts need separate halls so the equipment stays apart.\nNorth Hall is closed today.",
+  "explanationZh": "看圖表可知，從檢查區到儲存區可經東或北走廊；音訊說北走廊關閉，所以第二段只能用東走廊。因為兩段不可共用走廊，從歸還區到檢查區就必須走兩區都直通的西走廊。",
+  "vocabulary": [
+    {
+      "term": "returned",
+      "zh": "歸還的",
+      "note": "returned counters 指已送回倉站的計數器。"
+    }
+  ],
+  "revision": 1,
+  "groupId": "t16-g095",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 39,
+      "endChar": 90,
+      "exactQuote": "Bring returned counters from Returns to Inspection."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 91,
+      "endChar": 155,
+      "exactQuote": "Once they’ve been checked, take them from Inspection to Storage."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 156,
+      "endChar": 233,
+      "exactQuote": "Incoming and outgoing carts need separate halls so the equipment stays apart."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 234,
+      "endChar": 261,
+      "exactQuote": "North Hall is closed today."
+    }
+  ],
+  "requiresGraphic": true
+}
