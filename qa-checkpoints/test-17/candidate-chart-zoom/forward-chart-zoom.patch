@@ -1,0 +1,27 @@
+--- a/assets/app.js
++++ b/assets/app.js
+@@ -1632,8 +1632,23 @@
+   !!officialEntry('test-15')&&typeof g.imageAlt==='string'&&!!g.imageAlt.trim()&&
+   (!q||(q.id===c[1]&&q.groupId===g.id&&q.testId===g.testId&&q.part===g.part&&q.graphicRequired===true));
+ }
++// Part 3/4 graphics verified at question intake for these editions.
++// The group graphic is shared; do not put it under only one question.
++const T16_PLUS_REVIEWED_CHARTS=new Map([
++ ['t16-g065',['test-16',3,'assets/scenes/test-16/q065-graphic.jpg',1200]],
++ ['t16-g068',['test-16',3,'assets/scenes/test-16/q068-graphic.jpg',1200]],
++ ['t16-g095',['test-16',4,'assets/scenes/test-16/q095-graphic.jpg',1200]],
++ ['t17-g068',['test-17',3,'assets/scenes/test-17/q068-graphic.jpg',1200]],
++ ['t17-g089',['test-17',4,'assets/scenes/test-17/q089-graphic.jpg',1200]],
++ ['t17-g095',['test-17',4,'assets/scenes/test-17/q095-graphic.jpg',1200]],
++]);
++function t16PlusReviewedChart(g){
++ const review=T16_PLUS_REVIEWED_CHARTS.get(g?.id);
++ return !!review&&g.testId===review[0]&&g.part===review[1]&&g.image===review[2]&&g.chartWidthPx===review[3]&&
++  !!officialEntry(g.testId)&&typeof g.imageAlt==='string'&&!!g.imageAlt.trim();
++}
+ function officialReviewedChart(g){
+- return t11ScopedChart(g)||t12ScopedChart(g)||t13ScopedChart(g)||t14ScopedChart(g)||t15ScopedChart(g)||g?.testId==='test-04'&&['t04-g041','t04-g053'].includes(g.id)||
++ return t16PlusReviewedChart(g)||t11ScopedChart(g)||t12ScopedChart(g)||t13ScopedChart(g)||t14ScopedChart(g)||t15ScopedChart(g)||g?.testId==='test-04'&&['t04-g041','t04-g053'].includes(g.id)||
+   g?.testId==='test-05'&&g.id==='t05-g092'&&!!officialEntry('test-05')&&
+   g.image==='assets/scenes/test-05/dispatch-map.jpg'&&g.chartWidthPx===1020||
+   g?.testId==='test-06'&&g.id==='t06-g056'&&!!officialEntry('test-06')&&

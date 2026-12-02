@@ -1,0 +1,43 @@
+{
+  "state": "candidate-only; not released, no runtime files changed",
+  "baseline": {
+    "branch": "main",
+    "commit": "5b6aa4a8d476295daba48e76c354ed592b0f328c",
+    "appGitBlob": "df28b60f246c3374274b945f103b99202fd71ab7",
+    "appSha256": "31cf2a11cebb4452a5a73b1358b3d245eb4014bcf20665881abe137cda6514fc"
+  },
+  "artifacts": [
+    {
+      "path": "qa-checkpoints/test-17/candidate-chart-zoom/forward-chart-zoom.patch",
+      "sha256": "0bf279bcc9308b8355edf8019ec93fbfaed34c40c09cb34649c95f4d16c1cc6a"
+    },
+    {
+      "path": "qa-checkpoints/test-17/candidate-chart-zoom/check.cjs",
+      "sha256": "ec5932a317d69d7400e64050612deee7e2a83a37b80432c8918ae099926c4707"
+    },
+    {
+      "path": "qa-checkpoints/test-17/candidate-chart-zoom/bindings.json",
+      "sha256": "baa73d0163ea853da82ff2fe707e821d212299b16b5dadbf5a92f272ed719aed"
+    }
+  ],
+  "testEvidence": {
+    "status": "passed synthetic logic and git apply replay",
+    "cases": [
+      "six group admissions seeded; requested paths, correct official entry, proper Part and width, plus nonempty neutral alt required",
+      "altered group, test, Part, path, width and missing alt rejected",
+      "existing Test15 case unchanged",
+      "same group/session detail restores scroll; different group/session or manually closed omit state"
+    ],
+    "stillRequired": "Actual candidate Chrome on desktop and narrow layouts: full-size control, nonzero keyboard/touch scroll, answer and change answer retention, manually close and ensure no auto-open, switch group/test without old offsets; confirm result draft sources match version."
+  },
+  "releasePackaging": [
+    "Apply only after verifying against current main and release authorization. The development branch’s assets/app.js is a different historical base, not a merge source.",
+    "In derived pack bind chartWidthPx to 1200 and use exact graphicBrief.alt and graphicBrief.altZh, not generic captions. Revalidate chart JPG SHA-256 from question-stage record.",
+    "Translate authoring requiresGraphic to runtime graphicRequired. The graph for Test 17 G095 is group-level and required by both Q095 and Q096; do not narrow it to one question.",
+    "Do not alter question locks or release Test 16 while held."
+  ],
+  "sourceCompatibleGraphs": [
+    "test-16 G065, G068, G095",
+    "test-17 G068, G089, G095"
+  ]
+}
