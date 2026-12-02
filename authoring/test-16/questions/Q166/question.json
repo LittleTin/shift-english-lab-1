@@ -1,0 +1,80 @@
+{
+  "id": "t16-q166",
+  "testId": "test-16",
+  "groupId": "t16-r-q165-167",
+  "number": 166,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "What can the team tell her before opening?",
+  "promptZh": "開門前，團隊可以怎麼回覆這位顧客？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Quote the large table’s separate price, ask for a separate valuation for the small one, and wait for a fit check before confirming the pair figure.",
+      "zh": "告知大桌的單獨價格，另外詢問小桌估價，確認可以套疊後再承諾成套價格。",
+      "whyZh": "大桌另有有效標價；小桌未單獨估價；成套金額須等實際配置符合估價照片。"
+    },
+    {
+      "id": "B",
+      "text": "Quote the large price; quote the remainder of the pair figure as the small-table price, and hold the pair price until fit is checked.",
+      "zh": "報出大桌價格，把成套價格扣掉大桌後的餘額視為小桌售價，等待套疊檢查再確定成套價。",
+      "whyZh": "大桌和等候確認套疊都正確；但兩桌相套的估價不能倒推出小桌的單獨價格。"
+    },
+    {
+      "id": "C",
+      "text": "Withhold separate quotes but guarantee the pair figure if the new handle is reversed.",
+      "zh": "不提供個別報價，但保證只要將新把手轉向，就能按成套金額買到。",
+      "whyZh": "大桌已有單獨報價；而且把手轉向尚未試，不能保證便能恢復套疊。"
+    },
+    {
+      "id": "D",
+      "text": "Use the large table price now and offer the pair figure now, because both items have the pair’s reference number.",
+      "zh": "現在提供大桌及成套的價格，因為兩件都帶有成套的參考編號。",
+      "whyZh": "品項編號不是配置證明；現在小桌塞不進去，還不能確認照片中配置的價格適用。"
+    }
+  ],
+  "answer": "A",
+  "evidence": "The older appraisal sheet lists a separate price for the large table and another figure beside a photo of two tables nested together.\nThe appraiser’s note says to use the photographed setup when quoting that figure.\nIt no longer slides under the large table; reversing the new handle might restore the fit, but we cannot try that until after opening.\nThe price tag on the small table has the pair’s reference number, not a figure of its own.\nA customer asked for a separate quote today and whether the pair could still be bought at the price in the photo.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 640,
+      "charEnd": 773,
+      "quote": "The older appraisal sheet lists a separate price for the large table and another figure beside a photo of two tables nested together."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 774,
+      "charEnd": 855,
+      "quote": "The appraiser’s note says to use the photographed setup when quoting that figure."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 910,
+      "charEnd": 1044,
+      "quote": "It no longer slides under the large table; reversing the new handle might restore the fit, but we cannot try that until after opening."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1045,
+      "charEnd": 1135,
+      "quote": "The price tag on the small table has the pair’s reference number, not a figure of its own."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1136,
+      "charEnd": 1249,
+      "quote": "A customer asked for a separate quote today and whether the pair could still be bought at the price in the photo."
+    }
+  ],
+  "explanationZh": "大桌有獨立估價，可直接報；小桌標籤只有成對編號，沒有自己的價格。成套金額對應照片裡兩桌套在一起的配置，現在把手改了、能否恢復仍未測試，不能以名目相同就承諾成套價，也不能拿成套價減大桌倒推小桌價。",
+  "vocabulary": [
+    {
+      "term": "appraisal sheet",
+      "zh": "估價表",
+      "note": "例示的兩桌成套金額取決於照片所示配置，並非兩張個別價格相加。"
+    }
+  ],
+  "revision": 2
+}
