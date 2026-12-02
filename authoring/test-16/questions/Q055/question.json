@@ -4,38 +4,38 @@
   "number": 55,
   "part": 3,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "Suppose instead that the pickup point really was the east gate when the articles appeared. It then moved to the west gate. The English condition was accurate, and the translated edition still mistakenly guaranteed every weekday reader a bike. Which plan should the newspaper use?",
-  "promptZh": "假設文章發布時取車點真的是東門，之後才移到西門。英文條件正確，但翻譯版仍誤寫成保證每位平日來的讀者都有車可借。校報應採取哪種做法？",
+  "difficulty": "advanced",
+  "prompt": "Suppose the gate was already wrong when both articles appeared, but weekday borrowing was accurate then. The program has since cut borrowing to Wednesdays. The translated article also promised everyone a bike, which was never true. How should the newspaper explain these differences?",
+  "promptZh": "假設兩篇文章發布時取車門就寫錯了，但當時確實是平日可以借車。計畫後來才把借車日減為星期三。翻譯版還曾保證每個人都有車可借，但這從未成立。校報該怎麼說明這些差異？",
   "options": [
     {
       "id": "A",
-      "text": "In both editions say the original articles gave the wrong gate. On the translated article add a note explaining the missing availability condition.",
-      "zh": "兩版都說原文章把取車點寫錯，在翻譯版加一則說明，解釋漏掉有車才借得到的條件。",
-      "whyZh": "譯者說明的作法對，但在這個假設下，文章當時沒有寫錯取車點。"
+      "text": "Correct the gate and the original borrowing days in both editions; add a note to the translated article about the promise.",
+      "zh": "在兩版更正取車門和原先的借車日，並在翻譯版附註說明保證一事。",
+      "whyZh": "借車日當初沒有寫錯，應刊為服務異動而非更正。"
     },
     {
       "id": "B",
-      "text": "Tell both editions that pickup has moved and that the guarantee has been withdrawn. Do not add a separate note.",
-      "zh": "兩版都說取車點已搬移、保證已取消，不另附說明。",
-      "whyZh": "取車點異動是事實，但借車保證從未正確成立，不能說是後來取消，也不能省掉譯者說明。"
+      "text": "Announce the gate and the new borrowing days as service changes in both editions; add a note to the translated article about the promise.",
+      "zh": "在兩版把取車門和新的借車日都列為服務異動，並在翻譯版附註說明保證一事。",
+      "whyZh": "取車門在兩版刊出時就寫錯，不能當成之後的服務異動。"
     },
     {
       "id": "C",
-      "text": "Tell both editions that pickup has moved. On the corrected translated article add a note explaining that it left out the availability condition.",
-      "zh": "兩版通知取車點已搬移；在修正過的翻譯版附說明，解釋原譯文漏掉有車才借得到的條件。",
-      "whyZh": "異動通知給兩版，翻譯錯誤則在更正譯文的同時由該版說明。"
+      "text": "Correct the gate in both editions, announce the new borrowing days as a service change in both, and explain the old promise in a note attached to the translated article.",
+      "zh": "兩版都更正取車門，把新的借車日列為服務異動，並在翻譯版附註說明原保證。",
+      "whyZh": "依實際發生時點及出錯範圍採用兩版更正、兩版異動通知及僅在翻譯版的譯者說明。"
     },
     {
       "id": "D",
-      "text": "Tell both editions that pickup has moved. Add the same note to both articles saying they left out the availability condition.",
-      "zh": "兩版通知取車點已搬移，再於兩篇文章附同一說明，說它們都漏掉有車才可借的條件。",
-      "whyZh": "取車點通知對，但英文版原本已有條件，不能把翻譯錯誤說成兩篇文章共同漏寫。"
+      "text": "Correct the gate and announce the new borrowing days in both editions; add a translator’s note about the promise to both articles.",
+      "zh": "兩版都更正取車門並公告新的借車日，但在兩篇文章都附譯者說明，解釋保證一事。",
+      "whyZh": "前兩項處置正確，但錯誤的借車保證只出現在翻譯版。"
     }
   ],
   "answer": "C",
-  "evidence": "if one is available.\nit promises a bike to every student who comes on a weekday.\nIf a shared fact was right then and changed afterward, both editions get a service update instead.\nIf only the translation changes what we promised, we fix the translation and put a translator’s note on it.",
-  "explanationZh": "取車點在發布當時沒寫錯，後來移動是服務異動，兩版都應通知。借車保證在翻譯版才出現，是譯文原有的錯誤；應更正譯文並在修正版附上譯者說明。",
+  "evidence": "If the same fact was already wrong in both editions when they went out, we publish the same correction in both languages.\nIf a shared fact was right then and changed afterward, both editions get a service update instead.\nIf only the translation changes what we promised, we fix the translation and put a translator’s note on it.",
+  "explanationZh": "先判斷發布時是否就有錯，再判斷有幾個版本受影響。兩版發布時就寫錯取車門，應同刊更正；借車日是後續才改，所以兩版都刊異動。保證有車的錯誤只出現在翻譯版，譯者說明應附在該篇。",
   "vocabulary": [
     {
       "term": "service update",
@@ -43,20 +43,14 @@
       "note": "說明服務在發布後有變動，不代表當時的文章有錯。"
     }
   ],
-  "revision": 2,
+  "revision": 3,
   "groupId": "t16-g053",
   "evidenceSpans": [
     {
-      "turnOrdinal": 1,
-      "startChar": 182,
-      "endChar": 202,
-      "exactQuote": "if one is available."
-    },
-    {
-      "turnOrdinal": 1,
-      "startChar": 250,
-      "endChar": 309,
-      "exactQuote": "it promises a bike to every student who comes on a weekday."
+      "turnOrdinal": 3,
+      "startChar": 0,
+      "endChar": 121,
+      "exactQuote": "If the same fact was already wrong in both editions when they went out, we publish the same correction in both languages."
     },
     {
       "turnOrdinal": 3,

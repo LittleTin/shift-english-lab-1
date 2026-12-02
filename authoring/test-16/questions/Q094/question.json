@@ -5,82 +5,76 @@
   "number": 94,
   "part": 4,
   "topic": "technology",
-  "difficulty": "intermediate",
-  "prompt": "What should the organizer say about the first-hour attendance?",
-  "promptZh": "主辦人該怎麼說明第一個小時的到場情形？",
+  "difficulty": "advanced",
+  "prompt": "How should the organizer reconstruct the first-hour arrivals?",
+  "promptZh": "主辦人應如何還原第一小時的到場名單？",
   "options": [
     {
       "id": "A",
-      "text": "The total now includes the paper names, but the report cannot recover how many of those names arrived within that hour.",
-      "zh": "總數已包含紙本名單的人，但不能從報表還原其中多少人在第一小時到場。",
-      "whyZh": "整張名單已輸入；但時間是輸入時間，名單也沒標第一小時的界線，所以不能還原該小時的人數。"
+      "text": "Use the names above the line, adding Cal once from below it.",
+      "zh": "採用劃線上方的姓名，再補入線下的 Cal 一次。",
+      "whyZh": "劃線等於第一小時結束；其餘姓名是到場即登記，唯有 Cal 在線劃下前到場、在線下才補登。"
     },
     {
       "id": "B",
-      "text": "The first-hour total is now correct because we entered the complete paper list.",
-      "zh": "第一小時的數字已正確，因為紙本名單已輸入完整。",
-      "whyZh": "整體人數正確不代表每個時段的數字也正確；輸入並不會把人放回抵達時段。"
+      "text": "Use the names above the line only, keeping every name below it for later.",
+      "zh": "只用劃線上方的姓名，線下的姓名全留到下一時段。",
+      "whyZh": "這會漏掉在線劃下前進場的 Cal。"
     },
     {
       "id": "C",
-      "text": "No one arrived in the first hour because the app report is still blank for that hour.",
-      "zh": "第一小時沒人到，因為 App 報表那個時段仍空白。",
-      "whyZh": "第一小時使用紙本，App 沒有同時登錄不等於實際沒有人抵達。"
+      "text": "Use the names above the line and add every paper name entered together with Cal’s in the app.",
+      "zh": "採用劃線上方的姓名，再加入 App 裡與 Cal 同批輸入的所有紙本姓名。",
+      "whyZh": "同批輸入只代表一起登錄，不代表在同一時段實際到場。"
     },
     {
       "id": "D",
-      "text": "We can move all paper arrivals back into the first hour because the app was unavailable when the door opened.",
-      "zh": "開門時 App 打不開，因此紙本名單的人都能移回第一小時。",
-      "whyZh": "紙本在第一小時之後仍繼續使用，不能把整張名單算進第一小時。"
+      "text": "Use the app’s first-hour entries and add only Cal from the paper list.",
+      "zh": "採用 App 第一小時的登錄項目，紙本只加 Cal。",
+      "whyZh": "App 記錄輸入時間，不是到場時間，這樣會漏掉已可確認抵達時間的線上名單。"
     }
   ],
   "answer": "A",
-  "evidence": "The door volunteer was using paper then because they hadn’t been able to open the app.\nThey kept using the same paper list after the first hour, with no line to mark when that hour ended.\nThe app adds the paper names to the total after someone types them in.\nIt puts those names under the time they were entered, not the time the person arrived.\nThe volunteer recorded the sequence but not the time of arrival for each name.\nWe have entered the whole list now.",
+  "evidence": "The volunteer was on paper, and the app puts those names under the time we typed them in.\nJust as the first hour ended, the volunteer drew a line on the paper before letting anyone else in and started below it.\nOne exception: Cal had already been let in just before the line was drawn.\nHis name wasn’t written until afterward, when someone could check its spelling, so it appears only below the line.\nThe volunteer confirms the other names were all written as people arrived.",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
       "startChar": 1366,
-      "endChar": 1452,
-      "exactQuote": "The door volunteer was using paper then because they hadn’t been able to open the app."
+      "endChar": 1455,
+      "exactQuote": "The volunteer was on paper, and the app puts those names under the time we typed them in."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 1453,
-      "endChar": 1553,
-      "exactQuote": "They kept using the same paper list after the first hour, with no line to mark when that hour ended."
+      "startChar": 1456,
+      "endChar": 1576,
+      "exactQuote": "Just as the first hour ended, the volunteer drew a line on the paper before letting anyone else in and started below it."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 1554,
-      "endChar": 1624,
-      "exactQuote": "The app adds the paper names to the total after someone types them in."
+      "startChar": 1577,
+      "endChar": 1651,
+      "exactQuote": "One exception: Cal had already been let in just before the line was drawn."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 1625,
-      "endChar": 1711,
-      "exactQuote": "It puts those names under the time they were entered, not the time the person arrived."
+      "startChar": 1652,
+      "endChar": 1766,
+      "exactQuote": "His name wasn’t written until afterward, when someone could check its spelling, so it appears only below the line."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 1712,
-      "endChar": 1790,
-      "exactQuote": "The volunteer recorded the sequence but not the time of arrival for each name."
-    },
-    {
-      "turnOrdinal": 1,
-      "startChar": 1791,
-      "endChar": 1826,
-      "exactQuote": "We have entered the whole list now."
+      "startChar": 1767,
+      "endChar": 1841,
+      "exactQuote": "The volunteer confirms the other names were all written as people arrived."
     }
   ],
-  "explanationZh": "輸入整張名單可以補回總人數，不能重建到場時段。系統保存的是輸入時點，紙本只留順序、沒有前後小時分界，因此不能用報表空白推論第一小時沒人，也不能把所有紙本來賓都算在第一小時。",
+  "explanationZh": "先用紙本上恰好落在第一小時結束的分界，再處理唯一跨過分界才補登的例外。Cal 實際於劃線前進場，因此要從下方補入一次；App 的輸入時間不是到場時間。",
   "vocabulary": [
     {
-      "term": "entered",
-      "zh": "輸入；登錄",
-      "note": "報表在這裡記登錄時點，與實際到場時點不同。"
+      "term": "draw a line on the paper",
+      "zh": "在紙上劃一條線",
+      "note": "此處用劃線標記時段的分界。"
     }
   ],
-  "revision": 2
+  "revision": 3
 }
