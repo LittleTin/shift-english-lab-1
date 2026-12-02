@@ -1,0 +1,80 @@
+{
+  "id": "t16-q178",
+  "testId": "test-16",
+  "groupId": "t16-r-q176-180",
+  "number": 178,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "How many people should the bookstore count as needing a student copy in front of them?",
+  "promptZh": "書店應該算幾位上課時自己面前需要一本教材的人？",
+  "answer": "B",
+  "options": [
+    {
+      "id": "A",
+      "text": "Four",
+      "zh": "四位",
+      "whyZh": "如果只算收據對到的四位學生，會漏掉自備書的 Jules。"
+    },
+    {
+      "id": "B",
+      "text": "Five",
+      "zh": "五位",
+      "whyZh": "Bea 一位、Park 兩位、Patel 一位、Jules 一位。"
+    },
+    {
+      "id": "C",
+      "text": "Six",
+      "zh": "六位",
+      "whyZh": "若把 Diaz 和 Nolan 當不同學生，或把只協助示範的 Lee 加進去，就會多算。"
+    },
+    {
+      "id": "D",
+      "text": "Seven",
+      "zh": "七位",
+      "whyZh": "不能把收據、桌上備品及已擁有書的人直接相加；要排除重複和不需學生用書的人。"
+    }
+  ],
+  "evidence": "For the head count, count only participants who will need one copy in front of them in class.\nInclude people bringing their own books.\nDiaz is collecting for her daughter, Bea Nolan, who also ordered under her own name.\nThe Park order is for two students, the Patel order is for one, and the Ellis copy is my desk spare.\nJules is enrolled; Lee is helping Owen demonstrate and won’t need a student copy.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 752,
+      "charEnd": 845,
+      "quote": "For the head count, count only participants who will need one copy in front of them in class."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 846,
+      "charEnd": 886,
+      "quote": "Include people bringing their own books."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 939,
+      "charEnd": 1023,
+      "quote": "Diaz is collecting for her daughter, Bea Nolan, who also ordered under her own name."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 1024,
+      "charEnd": 1124,
+      "quote": "The Park order is for two students, the Patel order is for one, and the Ellis copy is my desk spare."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 1185,
+      "charEnd": 1266,
+      "quote": "Jules is enrolled; Lee is helping Owen demonstrate and won’t need a student copy."
+    }
+  ],
+  "explanationZh": "Diaz 是替另有訂單的同一位 Bea 領書，只算一位。Park 包含兩位、Patel 一位，再加自備教材的已報名學生 Jules。教桌備品和只協助示範的 Lee 都不算，所以共五人。",
+  "vocabulary": [
+    {
+      "term": "head count",
+      "zh": "人數統計",
+      "note": "指實際的人數，而非收據、訂單或教材的份數。"
+    }
+  ],
+  "revision": 1
+}
