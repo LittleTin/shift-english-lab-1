@@ -1,0 +1,2 @@
+function display(){const raw=JSON.parse(localStorage.getItem('shift-private-t16-v2-native-visibility')||'[]');const transitions=raw.filter(x=>x.type!=='sample');const recent=raw.slice(-18);document.getElementById('show').textContent=JSON.stringify({trustedHidden:transitions.filter(e=>e.type==='visibilitychange'&&e.trusted&&e.vis==='hidden').length,transitions,recent},null,2);}
+setInterval(display,900);display();
