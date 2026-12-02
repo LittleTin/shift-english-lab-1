@@ -1,0 +1,86 @@
+{
+  "id": "t16-q170",
+  "testId": "test-16",
+  "groupId": "t16-r-q168-170",
+  "part": 7,
+  "topic": "daily",
+  "number": 170,
+  "answer": "B",
+  "difficulty": "advanced",
+  "prompt": "Which rule would find everyone who should automatically receive a Sunday talk place?",
+  "promptZh": "哪條規則可以找出所有應自動保留週日講座名額的觀眾？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Include every early booking and later orders marked with talk, regardless of changes.",
+      "zh": "納入所有早期訂位和後來標示含講座的訂單，不管是否變更過。",
+      "whyZh": "涵蓋最早兩種來源，但包含後來已把講座移除的人。"
+    },
+    {
+      "id": "B",
+      "text": "Look up each booking’s current confirmed choice and include it only if the talk is still part of that booking.",
+      "zh": "查每一筆現行已確認的訂位選擇，只納入仍包含講座的訂位。",
+      "whyZh": "同時涵蓋最初套票與改版後的含講座票，並按真正已生效的變更排除只看電影。"
+    },
+    {
+      "id": "C",
+      "text": "Use the latest message sent for each booking and include anyone who has the talk on that message.",
+      "zh": "每筆訂位用最後寄出的信，信裡有講座就納入。",
+      "whyZh": "重寄副本的郵件時間較新，內容卻可能是變更前的舊票。"
+    },
+    {
+      "id": "D",
+      "text": "Include only people who picked film with talk on the revised page.",
+      "zh": "只納入在改版頁上選了電影加講座的人。",
+      "whyZh": "漏掉改版前就已含講座、目前也仍包含講座的訂位。"
+    }
+  ],
+  "explanationZh": "附講座的票可能來自早期包在票裡，也可能是後來主動選的。若換過方案，要看已確認的當前訂位，不看售價或最後寄信時間。Sam 最新的信是為報帳重寄舊副本，並未恢復講座。",
+  "vocabulary": [
+    {
+      "term": "resending copies",
+      "zh": "重寄副本",
+      "note": "把之前信件再送一次，不會改變目前訂位內容或核准狀態。"
+    }
+  ],
+  "evidence": "Early afternoon bookings included the talk with the film.\nA revised page offered film with talk and film only at the same price.\nWe’ve moved the talk to Sunday and will keep a place for people whose booking includes it.\nSam originally booked with the talk but later changed to film only.\nHe asked us to resend his first confirmation for expenses yesterday; that e-mail is now the latest one in his inbox, even though it did not change his ticket.\nOur booking log records confirmed changes separately from resending copies.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 1420,
+      "charEnd": 1477,
+      "quote": "Early afternoon bookings included the talk with the film."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1478,
+      "charEnd": 1548,
+      "quote": "A revised page offered film with talk and film only at the same price."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1549,
+      "charEnd": 1639,
+      "quote": "We’ve moved the talk to Sunday and will keep a place for people whose booking includes it."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1640,
+      "charEnd": 1707,
+      "quote": "Sam originally booked with the talk but later changed to film only."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1708,
+      "charEnd": 1866,
+      "quote": "He asked us to resend his first confirmation for expenses yesterday; that e-mail is now the latest one in his inbox, even though it did not change his ticket."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1867,
+      "charEnd": 1942,
+      "quote": "Our booking log records confirmed changes separately from resending copies."
+    }
+  ],
+  "revision": 3
+}
