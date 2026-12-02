@@ -1,0 +1,80 @@
+{
+  "id": "t16-q134",
+  "testId": "test-16",
+  "groupId": "t16-r-q131-134",
+  "number": 134,
+  "part": 6,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "Choose the best completion for blank 134.",
+  "promptZh": "選出最適合填入第 134 格的答案。",
+  "answer": "C",
+  "options": [
+    {
+      "id": "A",
+      "text": "correct Zara’s punctuality only and leave Amir’s record alone because it was entered before five",
+      "zh": "只改 Zara 的準時狀態；Amir 五點前已登記，所以維持不變",
+      "whyZh": "Amir 登記時間不能取代最後一條束帶交回的時間。"
+    },
+    {
+      "id": "B",
+      "text": "correct both renters’ punctuality and replace the booking-page times with the times the sets actually became complete",
+      "zh": "更正兩人的準時狀態，再把預約頁的時間改成器材實際到齊的時間",
+      "whyZh": "準時狀態要修正，但改公開頁紀錄會抹掉當時真的何時顯示可預約。"
+    },
+    {
+      "id": "C",
+      "text": "correct both punctuality records, preserve the booking-page times, and flag Amir’s set for having appeared available before it was complete",
+      "zh": "更正兩人的準時紀錄，保留預約頁原時間，並標記 Amir 的器材未還齊就顯示為可預約",
+      "whyZh": "這保留歷史紀錄，正確更改兩人的狀態，也保留待查的提早上架狀況。"
+    },
+    {
+      "id": "D",
+      "text": "flag Amir’s early listing and correct his punctuality, but leave Zara’s punctuality unchanged because she was not charged",
+      "zh": "標記 Amir 提早上架並改正他的準時狀態；因 Zara 沒被扣費，就不改她的狀態",
+      "whyZh": "Amir 的處理對，但免扣遲還費不代表 Zara 可以保留錯誤的遲還標記。"
+    }
+  ],
+  "evidence": "The second records when the set actually appeared as available on the public booking page.\nOnly the first determines whether it was back on time.\nFor the audit, flag any set that appeared available before it was complete.\nThe system shows that the clerk entered the return at 5:07.\nZara’s file has her as late, but she booked with a voucher under which she would not incur a late fee.\nThe last strap on his rental slip arrived at 5:02, although his file has him as on time.",
+  "evidenceSpans": [
+    {
+      "charStart": 215,
+      "charEnd": 305,
+      "quote": "The second records when the set actually appeared as available on the public booking page."
+    },
+    {
+      "charStart": 306,
+      "charEnd": 360,
+      "quote": "Only the first determines whether it was back on time."
+    },
+    {
+      "charStart": 361,
+      "charEnd": 436,
+      "quote": "For the audit, flag any set that appeared available before it was complete."
+    },
+    {
+      "charStart": 1381,
+      "charEnd": 1440,
+      "quote": "The system shows that the clerk entered the return at 5:07."
+    },
+    {
+      "charStart": 1902,
+      "charEnd": 2004,
+      "quote": "Zara’s file has her as late, but she booked with a voucher under which she would not incur a late fee."
+    },
+    {
+      "charStart": 2093,
+      "charEnd": 2181,
+      "quote": "The last strap on his rental slip arrived at 5:02, although his file has him as on time."
+    }
+  ],
+  "explanationZh": "若證實 Zara 五點前已還齊，她應改列準時；沒收費不等於遲還紀錄正確。Amir 在 5:02 才還齊，應改列逾時。兩人公開頁當時顯示的時間只能保留；Amir 4:57 就上架、早於還齊時間，所以另做稽核標記。",
+  "vocabulary": [
+    {
+      "term": "incur a late fee",
+      "zh": "產生遲還費",
+      "note": "固定搭配 incur a fee，產生費用。免收費與是否準時是兩件事。"
+    }
+  ],
+  "revision": 1
+}
