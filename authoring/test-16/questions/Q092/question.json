@@ -1,0 +1,86 @@
+{
+  "id": "t16-q092",
+  "testId": "test-16",
+  "groupId": "t16-g092",
+  "number": 92,
+  "part": 4,
+  "topic": "technology",
+  "difficulty": "advanced",
+  "prompt": "Which preparation avoids affecting the public event or contacting actual guests?",
+  "promptZh": "哪種準備方式既不影響正式活動，也不會聯絡到真正的來賓？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Open Demo on the home screen and empty its recipient list.",
+      "zh": "從首頁開啟 Demo，清空它的收件人名單。",
+      "whyZh": "換了捷徑名稱不等於改了指向，從首頁打開仍會改到正式的活動紀錄。"
+    },
+    {
+      "id": "B",
+      "text": "Open the copy from Training’s own list and use its existing guest addresses.",
+      "zh": "從「培訓」的獨立清單打開副本，沿用已有的來賓地址。",
+      "whyZh": "打開了正確的副本，但 Rene 填的真實地址會覆蓋預設信箱，因此仍會寄給真正的來賓。"
+    },
+    {
+      "id": "C",
+      "text": "Open the copy from Training’s own list and clear the copied guest addresses before sending.",
+      "zh": "從「培訓」的獨立清單開啟副本，寄送前清除副本的來賓地址。",
+      "whyZh": "不會進入正式活動；清掉預填地址後，提醒才會送到預設的練習信箱。"
+    },
+    {
+      "id": "D",
+      "text": "Use Demo on the home screen, then add the practice mailbox to its guest addresses.",
+      "zh": "使用首頁上的 Demo，把練習信箱加到它的來賓地址。",
+      "whyZh": "首頁依然開正式活動；加信箱也不表示其他真實地址會被移除。"
+    }
+  ],
+  "answer": "C",
+  "evidence": "Tapping an event from the home screen opens the record that the shortcut was originally made for, even after you switch to Training.\nYesterday I copied the example event into Training and then changed the home-screen shortcut’s title to Demo.\nI didn’t remake the shortcut.\nRene also pasted the real recipients into the copy so he could test how the list looked.\nTraining reminders go to the practice mailbox by default, but prefilled guest addresses in the event take priority.\nToday we need the copied event’s layout with a message only in the practice mailbox; the app has a separate event list inside Training.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 56,
+      "endChar": 188,
+      "exactQuote": "Tapping an event from the home screen opens the record that the shortcut was originally made for, even after you switch to Training."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 189,
+      "endChar": 298,
+      "exactQuote": "Yesterday I copied the example event into Training and then changed the home-screen shortcut’s title to Demo."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 299,
+      "endChar": 328,
+      "exactQuote": "I didn’t remake the shortcut."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 329,
+      "endChar": 417,
+      "exactQuote": "Rene also pasted the real recipients into the copy so he could test how the list looked."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 418,
+      "endChar": 533,
+      "exactQuote": "Training reminders go to the practice mailbox by default, but prefilled guest addresses in the event take priority."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 534,
+      "endChar": 669,
+      "exactQuote": "Today we need the copied event’s layout with a message only in the practice mailbox; the app has a separate event list inside Training."
+    }
+  ],
+  "explanationZh": "顯示名稱 Demo 只改了誰看到什麼名稱，原捷徑仍連到正式紀錄。應從「培訓」自己的清單開副本，先清掉 Rene 貼入的真實地址，讓預設練習信箱才是唯一目的地。",
+  "vocabulary": [
+    {
+      "term": "prefilled",
+      "zh": "預先填入的",
+      "note": "指現在已寫在活動欄位裡的地址，優先於練習的預設信箱。"
+    }
+  ],
+  "revision": 2
+}

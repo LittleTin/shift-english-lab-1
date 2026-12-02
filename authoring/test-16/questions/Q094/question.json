@@ -1,0 +1,86 @@
+{
+  "id": "t16-q094",
+  "testId": "test-16",
+  "groupId": "t16-g092",
+  "number": 94,
+  "part": 4,
+  "topic": "technology",
+  "difficulty": "intermediate",
+  "prompt": "What should the organizer say about the first-hour attendance?",
+  "promptZh": "主辦人該怎麼說明第一個小時的到場情形？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The total now includes the paper names, but the report cannot recover how many of those names arrived within that hour.",
+      "zh": "總數已包含紙本名單的人，但不能從報表還原其中多少人在第一小時到場。",
+      "whyZh": "整張名單已輸入；但時間是輸入時間，名單也沒標第一小時的界線，所以不能還原該小時的人數。"
+    },
+    {
+      "id": "B",
+      "text": "The first-hour total is now correct because we entered the complete paper list.",
+      "zh": "第一小時的數字已正確，因為紙本名單已輸入完整。",
+      "whyZh": "整體人數正確不代表每個時段的數字也正確；輸入並不會把人放回抵達時段。"
+    },
+    {
+      "id": "C",
+      "text": "No one arrived in the first hour because the app report is still blank for that hour.",
+      "zh": "第一小時沒人到，因為 App 報表那個時段仍空白。",
+      "whyZh": "第一小時使用紙本，App 沒有同時登錄不等於實際沒有人抵達。"
+    },
+    {
+      "id": "D",
+      "text": "We can move all paper arrivals back into the first hour because the app was unavailable when the door opened.",
+      "zh": "開門時 App 打不開，因此紙本名單的人都能移回第一小時。",
+      "whyZh": "紙本在第一小時之後仍繼續使用，不能把整張名單算進第一小時。"
+    }
+  ],
+  "answer": "A",
+  "evidence": "The door volunteer was using paper then because they hadn’t been able to open the app.\nThey kept using the same paper list after the first hour, with no line to mark when that hour ended.\nThe app adds the paper names to the total after someone types them in.\nIt puts those names under the time they were entered, not the time the person arrived.\nThe volunteer recorded the sequence but not the time of arrival for each name.\nWe have entered the whole list now.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 1366,
+      "endChar": 1452,
+      "exactQuote": "The door volunteer was using paper then because they hadn’t been able to open the app."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1453,
+      "endChar": 1553,
+      "exactQuote": "They kept using the same paper list after the first hour, with no line to mark when that hour ended."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1554,
+      "endChar": 1624,
+      "exactQuote": "The app adds the paper names to the total after someone types them in."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1625,
+      "endChar": 1711,
+      "exactQuote": "It puts those names under the time they were entered, not the time the person arrived."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1712,
+      "endChar": 1790,
+      "exactQuote": "The volunteer recorded the sequence but not the time of arrival for each name."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1791,
+      "endChar": 1826,
+      "exactQuote": "We have entered the whole list now."
+    }
+  ],
+  "explanationZh": "輸入整張名單可以補回總人數，不能重建到場時段。系統保存的是輸入時點，紙本只留順序、沒有前後小時分界，因此不能用報表空白推論第一小時沒人，也不能把所有紙本來賓都算在第一小時。",
+  "vocabulary": [
+    {
+      "term": "entered",
+      "zh": "輸入；登錄",
+      "note": "報表在這裡記登錄時點，與實際到場時點不同。"
+    }
+  ],
+  "revision": 2
+}

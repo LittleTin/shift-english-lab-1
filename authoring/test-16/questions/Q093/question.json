@@ -1,0 +1,86 @@
+{
+  "id": "t16-q093",
+  "testId": "test-16",
+  "groupId": "t16-g092",
+  "number": 93,
+  "part": 4,
+  "topic": "technology",
+  "difficulty": "advanced",
+  "prompt": "Which change meets the organizer’s request?",
+  "promptZh": "哪項調整能符合主辦人的要求？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Leave the neighborhood code active and change its saved ticket price to zero.",
+      "zh": "保留社區代碼的啟用狀態，並把該代碼登記的票價改為零。",
+      "whyZh": "原先留位不會取消，代碼從下一筆付款開始改用零元；不用重開已付款的票。"
+    },
+    {
+      "id": "B",
+      "text": "Turn off the neighborhood code, since the same seats can now be booked for zero on the public form.",
+      "zh": "停用社區代碼，因為現在可從公開表單以零元訂相同的座位。",
+      "whyZh": "公開表單零元沒錯，但停用會讓使用代碼的人失去既有留位。"
+    },
+    {
+      "id": "C",
+      "text": "Keep the neighborhood code as it is but set the public form’s price to zero again.",
+      "zh": "保留社區代碼的設定，只再把公開表單的價格設成零。",
+      "whyZh": "公開價本來就已是零；使用代碼時，收的仍是代碼裡登記的十美元。"
+    },
+    {
+      "id": "D",
+      "text": "Leave the code unchanged for its current holders and create a second zero-price code for new ones.",
+      "zh": "維持現有代碼給原持有人使用，再給新使用者建立另一個零元代碼。",
+      "whyZh": "新使用者可免付費，原代碼留位而尚未付款的人仍會被收費。"
+    }
+  ],
+  "answer": "A",
+  "evidence": "For tickets, the public form says free and has a zero price, but customers entering the old neighborhood code are still charged ten dollars.\nEach code replaces the public ticket price with the amount saved alongside that code.\nSome residents have reserved seats with the code without paying yet; their seats stay reserved only while that code remains active.\nThe code price is checked when payment goes through.\nPaid tickets keep their original amount unless an editor reissues them.\nThe organizer wants everyone who signs up or finishes paying from now on to pay nothing, but has no permission to change tickets already paid for.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 671,
+      "endChar": 811,
+      "exactQuote": "For tickets, the public form says free and has a zero price, but customers entering the old neighborhood code are still charged ten dollars."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 812,
+      "endChar": 897,
+      "exactQuote": "Each code replaces the public ticket price with the amount saved alongside that code."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 898,
+      "endChar": 1029,
+      "exactQuote": "Some residents have reserved seats with the code without paying yet; their seats stay reserved only while that code remains active."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1030,
+      "endChar": 1082,
+      "exactQuote": "The code price is checked when payment goes through."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1083,
+      "endChar": 1154,
+      "exactQuote": "Paid tickets keep their original amount unless an editor reissues them."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1155,
+      "endChar": 1301,
+      "exactQuote": "The organizer wants everyone who signs up or finishes paying from now on to pay nothing, but has no permission to change tickets already paid for."
+    }
+  ],
+  "explanationZh": "公開表單已免費，但代碼會覆蓋公開價。停用舊代碼會使留位失效；保留啟用並改掉代碼的金額，才能同時保留留位並使之後所有付款結算為零。已付款票券不會自動重開。",
+  "vocabulary": [
+    {
+      "term": "reissues",
+      "zh": "重新開立；重新發行",
+      "note": "此處指把既有票券重新開立，不是改未來付款時查到的票價。"
+    }
+  ],
+  "revision": 2
+}
