@@ -5,58 +5,58 @@
   "number": 33,
   "part": 3,
   "topic": "daily",
-  "difficulty": "intermediate",
-  "prompt": "What can the organizers tell Lina now?",
-  "promptZh": "主辦人現在可以怎麼告訴 Lina？",
+  "difficulty": "advanced",
+  "prompt": "Which arrangement would honor Lina’s wishes without promising her someone else’s place?",
+  "promptZh": "哪個安排能符合 Lina 的意願，又不會把已提供給別人的名額承諾給她？",
   "options": [
     {
       "id": "A",
-      "text": "The swim is off, but her place is available until noon.",
-      "zh": "游泳取消了，但她的名額可以保留到中午。",
-      "whyZh": "風暴貼文不是取消指示，保留到中午的是已給候補的名額。"
+      "text": "Put Lina at the end of the outdoor list and wait for the lifeguard’s decision before requesting an indoor place.",
+      "zh": "把 Lina 排到戶外候補最後，等救生員決定後才申請室內名額。",
+      "whyZh": "保留她的戶外候補沒錯，但救生員下午才決定，到時已過中午的室內備用名額申請截止。"
     },
     {
       "id": "B",
-      "text": "The storm post doesn’t settle whether the swim will go ahead, and her old place can’t be promised now.",
-      "zh": "風暴貼文不能確定游泳辦不辦，現在也不能保證她能拿回原名額。",
-      "whyZh": "公告是咖啡廳的，不是救生員的判定；候補已獲得限時邀請。"
+      "text": "Put Lina at the end of the outdoor list, request a backup before noon, and confirm it only if the lifeguard calls off the swim.",
+      "zh": "把 Lina 排到戶外候補最後，中午前申請備用名額，只有救生員宣布取消才確認。",
+      "whyZh": "不搶回已發出邀約的舊名額，也不等到超過室內申請期限；確認時點依戶外活動是否取消。"
     },
     {
       "id": "C",
-      "text": "The swim is definitely going ahead, so she can take back her place.",
-      "zh": "游泳確定照辦，所以她可以拿回原本的名額。",
-      "whyZh": "救生員還會另行通知，名額也還在候補邀約中，兩者都不能保證。"
+      "text": "Put Lina at the end of the outdoor list, request a backup before noon, and confirm it after someone else takes her old place.",
+      "zh": "把 Lina 排到戶外候補最後，中午前申請室內備用名額，但別人拿到她原名額後就確認。",
+      "whyZh": "申請時間正確，但別人拿原名額不代表戶外活動取消。確認室內名額會把她從戶外候補移除。"
     },
     {
       "id": "D",
-      "text": "The café’s decision is pending, but her place can be restored while nobody has accepted it.",
-      "zh": "咖啡廳還沒作決定；趁沒人接受，可以先恢復她的名額。",
-      "whyZh": "該等的是救生員的通知；候補沒回覆不代表已失效或可收回。"
+      "text": "Give Lina her old outdoor place now and use the café’s storm post to confirm a backup.",
+      "zh": "現在就把舊戶外名額還給 Lina，並用咖啡廳的風暴貼文確認室內備用名額。",
+      "whyZh": "已給下一位的名額尚在保留期，且咖啡廳的通知只關於露天區，不是戶外游泳取消。"
     }
   ],
   "answer": "B",
-  "explanationZh": "Lina 把咖啡廳的貼文當成游泳決定；實際由救生員通知。她退出後名額已提供給候補，邀約仍有效，不能先承諾返還。",
-  "revision": 1,
-  "evidence": "Lina saw the storm post and removed herself from the list. She wants back in if we’re still swimming. There’s a waiting list now, and the next person hasn’t replied to our offer.\nThe café wrote that post about its terrace. We’ll hear from the lifeguard this afternoon. Lina can ask to rejoin, but the offer we’ve already made stays open until noon.",
+  "explanationZh": "下午才知道戶外活動是否取消，但室內備用名額中午就截止申請。先排回戶外候補最後，並在中午前提出室內備用申請；不必提前確認。只有救生員取消活動才確認室內名額。",
+  "revision": 2,
+  "evidence": "Lina gave up her outdoor place after seeing the café’s storm post. She’d swim indoors only if our outdoor event is canceled. If we go ahead, she’d rather stay on the outdoor list even if someone else takes her old place.\nThe café meant its terrace. The offer to the next swimmer is open until noon. Anyone who comes back joins the end of the list. The indoor pool takes backup requests until noon and lets us confirm them later. Only confirmation removes the outdoor entry. The lifeguard decides this afternoon.",
   "evidenceSpans": [
     {
       "turnOrdinal": 3,
       "startChar": 0,
-      "endChar": 178,
-      "exactQuote": "Lina saw the storm post and removed herself from the list. She wants back in if we’re still swimming. There’s a waiting list now, and the next person hasn’t replied to our offer."
+      "endChar": 220,
+      "exactQuote": "Lina gave up her outdoor place after seeing the café’s storm post. She’d swim indoors only if our outdoor event is canceled. If we go ahead, she’d rather stay on the outdoor list even if someone else takes her old place."
     },
     {
       "turnOrdinal": 4,
       "startChar": 0,
-      "endChar": 169,
-      "exactQuote": "The café wrote that post about its terrace. We’ll hear from the lifeguard this afternoon. Lina can ask to rejoin, but the offer we’ve already made stays open until noon."
+      "endChar": 290,
+      "exactQuote": "The café meant its terrace. The offer to the next swimmer is open until noon. Anyone who comes back joins the end of the list. The indoor pool takes backup requests until noon and lets us confirm them later. Only confirmation removes the outdoor entry. The lifeguard decides this afternoon."
     }
   ],
   "vocabulary": [
     {
-      "term": "go ahead",
-      "zh": "如期舉行；繼續進行",
-      "note": "此處問活動是否在天候情況下照常舉行。"
+      "term": "backup requests",
+      "zh": "備用名額申請",
+      "note": "先提出候補或備案，和後來確認要用並不是同一步。"
     }
   ]
 }
