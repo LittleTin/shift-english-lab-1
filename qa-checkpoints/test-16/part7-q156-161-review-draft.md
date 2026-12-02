@@ -1,0 +1,32 @@
+# Test 16 · Q156–161 single-passage drafts
+Status: independent blind key A D B B C A; held. First-pass tier foundation/intermediate/intermediate/foundation/intermediate/intermediate. documentCount=1 per group. No question lock.
+
+## Q156–158 · staff notice · technology
+CITY OF HARTWELL — STREET SERVICES / Redesigned reporting kiosks
+Beginning Monday, residents can use the street-services kiosks to add photographs to a report without visiting the service counter. Reports filed from Monday onward can be retrieved at a kiosk using the reference number printed on the receipt. Reports filed before Monday remain in the previous system until the end of the month. A resident adding a photograph to one of those reports should bring it to the service counter. Staff can attach it to the original record, even if the resident no longer has the receipt. Please discourage residents from opening a second report simply to add a photograph.
+
+A photograph attached to a report is available to the crew assigned to the repair. The crew may use details such as a house number to locate the damage. The communications office may also request photographs for the public repair map. It is preparing several map entries from older reports, so do not assume that such a request is limited to photographs submitted at the redesigned kiosks. Before an image can be posted, the resident who submitted it must give permission, and any identifying details, such as house numbers, must be obscured on the copy prepared for the map. The version attached to the report should remain unchanged.
+
+156 What change does the notice announce?
+A Residents will be able to submit photographs for certain existing reports at a kiosk. B Repair crews will begin verifying report locations through a public map. C Residents will receive a new reference number when they add a photograph. D Staff will begin entering reports from the service counter into the kiosk system.
+157 A resident reported a damaged curb last Friday, lost the receipt, and takes a photograph of the curb on Tuesday. What should the resident do?
+A Take the photograph to the counter and obtain a new reference number to enter at a kiosk. B Start a new kiosk report on Tuesday and indicate that the damage was reported on Friday. C Wait until the end of the month to submit the photograph with the original report. D Take the photograph to the counter so that staff can add it to the earlier report.
+158 A photograph in an older report shows a house number. What can be inferred about the photograph?
+A The communications office must use the image from the report if the resident gives permission. B The repair crew and members of the public may eventually see different versions of the same image. C The repair crew may view the house number only while the report is in the previous system. D The communications office can post an edited copy if the repair crew verifies the location.
+
+Review: 156 direct opening lookup; reframe audience or range of scope, do not cue 157. 157 middle: original date selects workflow, missing receipt does not bar counter. 158 middle: original unchanged and optional redacted public copy; replace false options with alternatives that are allowed under only one domain. Here public access is not a legal claim, just a fictional office policy. Vocab: retrieve 叫出；reference number 案件編號；obscure 遮住；previous system 舊系統.
+
+## Q159–161 · retail email · business
+From: Elise Park / To: Jonah Reed / Subject: Order 4186
+Ms. Moreno came in for her six-piece Tern serving set yesterday. She took the four side plates she needed for a Saturday lunch. The serving bowl was missing from the carton, so I left the platter here. Our supplier will send a replacement only as a complete set, not as individual pieces. The new shipment is described as “chalk white”; the finish on Ms. Moreno’s original order is listed as “warm ivory.” The supplier told me the measurements are the same, but couldn’t confirm whether the two finishes look alike.
+
+Please tell Ms. Moreno about the two finish names before you ask her to choose. She can exchange all the original pieces for the complete new set, or she can keep the plates she already took and decide whether to keep the original platter after comparing it with the new bowl. She asked us not to make that decision for her. I’m having the supplier send the new set to the shop rather than to her home. Once it arrives, put the new bowl beside the original platter where she can see them together. If she chooses the complete exchange, she can bring the plates back when she comes to collect it.
+
+159 Why did Ms. Moreno take four plates yesterday?
+A She wanted to compare them with a serving bowl she already owned. B She needed them for a meal she was hosting. C She had decided to exchange only the platter and bowl. D She was asked to check whether the plates matched their listed dimensions.
+160 Why would sending the new set directly to Ms. Moreno make it harder to follow Elise’s instructions?
+A Ms. Moreno would have to return the plates before she could see the replacement. B The supplier would have to ship the replacement bowl as a separate item. C Ms. Moreno would not have both the original platter and the new bowl in front of her when the set arrived. D The shop would no longer be able to confirm that the new set had the same measurements.
+161 Before the new set arrives, which message would be most appropriate for Jonah to send Ms. Moreno?
+A “The replacement is listed as ‘chalk white’ rather than ‘warm ivory.’ We don’t yet know how close the finishes are, so we’ll have the pieces ready for you to compare.” B “The replacement has the same dimensions, so you can keep your four plates. We’ll put the new bowl and platter aside for you.” C “The replacement is listed as ‘chalk white.’ Please bring your four plates in before the shipment arrives so we can set up an exchange.” D “Since the supplier is sending a complete set, we’ll reserve it for a full exchange. Please let us know which day you’d like to collect it.”
+
+Review: 159 B says she hosts, not established. Revise before use and build a deeper measure. 160 and 161 repeat the same comparison decision; separate the reason for supplier shipment from a distinct post-choice pickup consequence. Do not equate finish names with proven incompatibility. Vocab: platter 大餐盤；side plate 小餐盤；finish 表面色澤；individual pieces 個別件. Exact English preserved here while author bilingual draft remains unapproved; translate after rewrite.

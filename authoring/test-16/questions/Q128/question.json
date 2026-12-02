@@ -1,0 +1,47 @@
+{
+  "id": "t16-q128",
+  "testId": "test-16",
+  "number": 128,
+  "part": 5,
+  "topic": "technology",
+  "difficulty": "advanced",
+  "prompt": "Staff may overwrite a duplicate customer record only if neither copy has a completed transaction; once either has one, they must link the records and preserve the transaction history. Ana's older record has no completed transactions. Her replacement record was empty when created, but the charge it displayed as pending yesterday cleared this morning. To consolidate Ana’s records now, staff should _____.",
+  "promptZh": "只有兩份客戶紀錄都沒有已完成的交易時，員工才可覆寫重複紀錄。一旦任一份有已完成交易，就得連結兩份並保留交易歷史。Ana 的舊紀錄沒有已完成的交易。替代紀錄建立時是空的，但昨天仍待處理的扣款今天早上已結算。現在應只連結兩份紀錄，不覆寫任何一份。",
+  "options": [
+    {
+      "id": "A",
+      "text": "overwrite the older record with the replacement because the older record has no completed transaction",
+      "zh": "因舊紀錄沒有已完成交易，用替代紀錄覆寫舊紀錄",
+      "whyZh": "舊紀錄沒交易只滿足一半；替代紀錄已有結算交易，覆寫規則不適用。"
+    },
+    {
+      "id": "B",
+      "text": "overwrite the newer record with the older one because the charge was pending when they last checked",
+      "zh": "因上次查看時扣款仍待處理，用舊紀錄覆寫新紀錄",
+      "whyZh": "不能用昨天狀態代替今天已結算的狀態，且覆寫可能使已完成交易失去原紀錄。"
+    },
+    {
+      "id": "C",
+      "text": "keep both records separate until the first record also has a completed transaction",
+      "zh": "等舊紀錄也有已完成交易，才處理兩份紀錄",
+      "whyZh": "任一份已有交易就須連結，不必等兩份都有交易。"
+    },
+    {
+      "id": "D",
+      "text": "link the two records without overwriting either",
+      "zh": "連結兩份紀錄，不覆寫任何一份",
+      "whyZh": "替代紀錄已由待處理轉為已結算，觸發連結且保留歷史的規則。"
+    }
+  ],
+  "answer": "D",
+  "evidence": "Staff may overwrite a duplicate customer record only if neither copy has a completed transaction; once either has one, they must link the records and preserve the transaction history. Ana's older record has no completed transactions. Her replacement record was empty when created, but the charge it displayed as pending yesterday cleared this morning. To consolidate Ana’s records now, staff should link the two records without overwriting either.",
+  "explanationZh": "替代紀錄已由待處理轉為已結算，觸發連結且保留歷史的規則。",
+  "vocabulary": [
+    {
+      "term": "overwrite",
+      "zh": "覆寫",
+      "note": "用其中一份資料取代另一份內容，與保留兩份並建立連結不同。"
+    }
+  ],
+  "revision": 1
+}
