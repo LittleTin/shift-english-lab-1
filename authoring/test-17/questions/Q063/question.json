@@ -5,58 +5,52 @@
   "part": 3,
   "topic": "business",
   "groupId": "t17-g062",
-  "revision": 1,
-  "difficulty": "intermediate",
-  "answer": "D",
-  "prompt": "Why would the register report alone be inadequate for reporting guide sales at the ticket desk?",
-  "promptZh": "為什麼單靠收銀報表不足以得出售票處的導覽手冊銷量？",
+  "revision": 2,
+  "difficulty": "advanced",
+  "answer": "C",
+  "prompt": "What should the team combine to count today’s new guide sales at the ticket desk?",
+  "promptZh": "團隊應合併哪些資料，才能算出售票處今天新售出的手冊？",
   "options": [
     {
       "id": "A",
-      "text": "It includes school pickups that were mistakenly logged as guide sales at the desk.",
-      "zh": "學校取貨時被誤登成售票處賣出的手冊。",
-      "whyZh": "學校是在商店取貨，不是售票處的新交易，對話也沒說學校被誤記為售票處的銷售。"
+      "text": "Their whole guide tally and all guide-related terminal entries, including prepaid pickups.",
+      "zh": "把手冊計數表全部加上刷卡機裡與手冊有關的紀錄，包括預付取貨。",
+      "whyZh": "計數表可用，但取貨是之前已付費的訂單，不是今天的新銷售。"
     },
     {
       "id": "B",
-      "text": "It did not record sales of any items after the usual souvenir ran out.",
-      "zh": "平常賣的紀念品售完之後，收銀機便沒再記錄任何商品的銷售。",
-      "whyZh": "停止記錄的是商店的收銀機；售票處用同一個收銀鍵繼續登記。"
+      "text": "The shared register key’s count and the prepaid guide pickups.",
+      "zh": "把共用的收銀鍵總數與預付手冊取貨筆數相加。",
+      "whyZh": "共用按鍵混入另一種紀念品，預付取貨也不該算成當日銷售。"
     },
     {
       "id": "C",
-      "text": "It gives guide prices but not the number of guide sales before the usual souvenir sold out.",
-      "zh": "報表有導覽手冊的價格，卻沒有紀念品售完以前售出的手冊本數。",
-      "whyZh": "售票處在紀念品售完以後才改賣手冊，不存在這裡說的售完前手冊銷量。"
+      "text": "Their cash guide tally and card terminal entries marked as guide sales, excluding pickups.",
+      "zh": "把手冊現金銷售表加上刷卡機標為手冊銷售的紀錄，不包括取貨。",
+      "whyZh": "現金與刷卡的真實當日銷售都納入，排除預付取貨。"
     },
     {
       "id": "D",
-      "text": "It combines sales of two products, so a separate tally is needed to isolate guide purchases.",
-      "zh": "報表合計兩種商品的銷量，必須使用另外的計數紀錄才能分辨哪些是手冊。",
-      "whyZh": "兩種商品用同一個鍵登記，單看報表無法分清；工作人員另外記下售票處手冊的銷量。"
+      "text": "Only the terminal entries marked as guide sales, since the cash tally is separate.",
+      "zh": "只算刷卡機標成手冊銷售的紀錄，因為現金另有計數表。",
+      "whyZh": "刷卡紀錄只有其中一種付款方式，會漏掉今天售票處收現金售出的手冊。"
     }
   ],
-  "explanationZh": "售票處先賣紀念品，售完才改賣手冊。兩種商品共用登記鍵，收銀報表單獨不足以拆分銷量；另記的手冊計數才能回答。",
-  "evidence": "The register stopped recording sales after lunch. The shop staff kept selling the guides they had. They didn't send any copies back or take any from the ticket desk. I counted the shop's copies just before lunch and again at closing.\nTheir packs were set aside in the shop that morning, and they collected them after lunch. My first count included those copies. The order form shows how many they took. At the ticket desk, we only started selling guides after the usual souvenir sold out. We used the same register key for both, but I kept a separate tally of guide sales.",
+  "explanationZh": "這裡只算售票處當天新成交。把另外記下的現金銷售，和刷卡機真正標成手冊銷售的刷卡紀錄相加。共用收銀鍵無法區分商品，預付取貨則不是當天的新交易。",
+  "evidence": "Their packs were set aside in the shop that morning, and they collected them after lunch. My first count included those copies. The order form shows how many they took. At the ticket desk, we only started selling guides after the usual souvenir sold out. We used the same register key for both, but I kept a separate tally of guide sales. That tally is cash only. The card terminal marks each card sale of a guide as ‘guide’. It also shows prepaid guides collected at the desk, marked ‘pickup’. Both appear in the history.",
   "evidenceSpans": [
-    {
-      "turnOrdinal": 2,
-      "startChar": 0,
-      "endChar": 233,
-      "exactQuote": "The register stopped recording sales after lunch. The shop staff kept selling the guides they had. They didn't send any copies back or take any from the ticket desk. I counted the shop's copies just before lunch and again at closing."
-    },
     {
       "turnOrdinal": 4,
       "startChar": 0,
-      "endChar": 338,
-      "exactQuote": "Their packs were set aside in the shop that morning, and they collected them after lunch. My first count included those copies. The order form shows how many they took. At the ticket desk, we only started selling guides after the usual souvenir sold out. We used the same register key for both, but I kept a separate tally of guide sales."
+      "endChar": 522,
+      "exactQuote": "Their packs were set aside in the shop that morning, and they collected them after lunch. My first count included those copies. The order form shows how many they took. At the ticket desk, we only started selling guides after the usual souvenir sold out. We used the same register key for both, but I kept a separate tally of guide sales. That tally is cash only. The card terminal marks each card sale of a guide as ‘guide’. It also shows prepaid guides collected at the desk, marked ‘pickup’. Both appear in the history."
     }
   ],
   "vocabulary": [
     {
-      "term": "tally",
-      "zh": "另行記錄的計數",
-      "note": "此處指收銀紀錄之外，另記的售票處手冊銷量。"
+      "term": "terminal history",
+      "zh": "刷卡機的交易紀錄",
+      "note": "此處可能同時顯示刷卡銷售與先前已付款的取貨，須看標記區分。"
     }
   ]
 }
