@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g056",
+  "questionNumbers": [
+    56,
+    57,
+    58
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-032-070.json",
+    "sha256": "b1efbb1332e18278d0665e513b327f51eabe482f3968e267697bb7109a2752df"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g056/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "a0acb90814b83d8860bf6944824319fafac45e927a72bfa323aabdedbaf1f746",
+      "wavSha256": "0a5cbd2d4509317ea67cb08bc94259ae1965a855b72356e88b047acfad39cb60",
+      "pcmSha256": "5684d10285118318ab5ea82214d7e269fe9e94349a3c88ba05ae059276958f2d",
+      "samples": 6057600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "58433646bff725d79ac447a471b7081cf37fce56a0a80ee5bb4972c40409e951",
+      "wavSha256": "1428ff2685a69965f071856cdf861dd506a478c980ac02eb1788fc761628a3b9",
+      "pcmSha256": "80fcc1694a056e03e8e12fe00492ef067c13223251764df6b11d4ed1dd878380",
+      "samples": 1225680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "e96730ce48a9b14f5aabbb99348af51dd01c4da2c3b6b2df63f37b1771283cbb",
+      "wavSha256": "cdf6f59cf0b296f5c9e74190186ad4aadb09d948cfe9290cdf9ed4774caa87d4",
+      "pcmSha256": "5676df87544e076c4866dbbaf760f0f7657e3f644901696de909135ac0e049e3",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      243729
+    ],
+    [
+      360402,
+      706287
+    ],
+    [
+      822096,
+      1225680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 6153600,
+      "pcmSha256": "5684d10285118318ab5ea82214d7e269fe9e94349a3c88ba05ae059276958f2d",
+      "speechLeadFrames": 6527,
+      "speechTrailFrames": 40475
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6153600,
+      "endFrame48k": 6249600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330000,
+      "pcmSha256": "5676df87544e076c4866dbbaf760f0f7657e3f644901696de909135ac0e049e3",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38864,
+      "text": "Questions 56 through 58 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330000,
+      "endFrame48k": 346800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 346800,
+      "endFrame48k": 6404400,
+      "pcmSha256": "5684d10285118318ab5ea82214d7e269fe9e94349a3c88ba05ae059276958f2d",
+      "speechLeadFrames": 6527,
+      "speechTrailFrames": 40475
+    },
+    {
+      "phase": "question-stem",
+      "question": 56,
+      "startFrame48k": 6404400,
+      "endFrame48k": 6648129,
+      "pcmSha256": "1bc2e0a68eebf7cee7d3de3f01971292e0b82f2e936fb97bfe1fc044fb35faaa",
+      "speechLeadFrames": 6994,
+      "speechTrailFrames": 17853,
+      "text": "Number 56. How should they prepare the guide for today’s covers?"
+    },
+    {
+      "phase": "response",
+      "question": 56,
+      "startFrame48k": 6648129,
+      "endFrame48k": 7032129,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 57,
+      "startFrame48k": 7032129,
+      "endFrame48k": 7378014,
+      "pcmSha256": "2f959efc126af36e122b1f6cdd11d07c55234261b774f3302e04ad225c82cffb",
+      "speechLeadFrames": 17040,
+      "speechTrailFrames": 17710,
+      "text": "Number 57. What method should the man teach so everyone can prevent movement without denting a cover?"
+    },
+    {
+      "phase": "response",
+      "question": 57,
+      "startFrame48k": 7378014,
+      "endFrame48k": 7762014,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 58,
+      "startFrame48k": 7762014,
+      "endFrame48k": 8165598,
+      "pcmSha256": "8edd57c80407867f4ae93b531dceb78c8e9a96fe71afc46e0f5b40be8511df8b",
+      "speechLeadFrames": 17342,
+      "speechTrailFrames": 39198,
+      "text": "Number 58. Which sorting plan sets aside everything suitable for next week without wasting the other material?"
+    },
+    {
+      "phase": "response",
+      "question": 58,
+      "startFrame48k": 8165598,
+      "endFrame48k": 8549598,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 8549598,
+      "endFrame48k": 8645598,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g056/media/audio/formal-groups/test-16/t16-g056.ogg",
+      "pcmSamples": 8645598,
+      "pcmSha256": "16dd2c10d52edb5463bd6eadba5b74c149592be4f1253c1dcef04468878dba2c",
+      "decodedSamples": 8645598,
+      "leadingQuietSamples": 103369,
+      "trailingQuietSamples": 518469,
+      "bytes": 1037334,
+      "sha256": "ac33f4477ded477ea65b046f70e0e812b4572bc30c1883e80374132b3acf977d",
+      "averageKbps": 46.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g056/media/audio/practice-groups/test-16/t16-g056.ogg",
+      "pcmSamples": 6249600,
+      "pcmSha256": "d06fb4f95000600e3465fd8a63d8484b4974d2399700151952ac42937e34c771",
+      "decodedSamples": 6249600,
+      "leadingQuietSamples": 101233,
+      "trailingQuietSamples": 135938,
+      "bytes": 844264,
+      "sha256": "a220643941c0ec11c6a8595099a10874f227135106316b306e58fd50292d58ee",
+      "averageKbps": 51.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

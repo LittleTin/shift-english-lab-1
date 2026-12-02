@@ -1,0 +1,279 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g001",
+  "questionNumbers": [
+    1
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-001-031.json",
+    "sha256": "1b8625e88802968c34b8a5998c099f7d399bc56c82feca23c3e934b846c7030f"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g001/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "9a97d73e3025827dbecfc55488dcc2f980d2e71764e59dcfd5715ae1c6191758",
+      "wavSha256": "24ec9d7c38d3b46b3cb306ee38c54fd3f82e9f1ce0e30b21ffccf493b756dd3b",
+      "pcmSha256": "0ad2b108af88b4072901740684765f3fea83360e2d9e51f4de5b45ac794e4f98",
+      "samples": 1720200,
+      "attempt": 1
+    },
+    "opening": {
+      "ssmlSha256": "7625e9c52af96b9475d33321e2f866ad1818ef6a91a7a19e3a07fda837299e3e",
+      "wavSha256": "25379f0912f0777bb865330ba1bf3a1b306fadd37ece2bae2bd54b891113402e",
+      "pcmSha256": "4614fe84682f129c425bc9c6aab4d924fcf95de80294565d29ccce4fbc17fc27",
+      "samples": 610800,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "6a6a67c072e0adb71d90a6f729fc2878ff06514ae8a2b3bbd40a768933f93606",
+      "wavSha256": "bdf9c0ec291116e56a86d5e0414858e3d26d67a338cc6cc9c60fd0cf8650f8c9",
+      "pcmSha256": "8fe161f88973b1ddbf7015ad7104390b02fb7fd1e1236a8cc830de059d127b20",
+      "samples": 708000,
+      "attempt": 1
+    },
+    "unscored-example-feedback": {
+      "ssmlSha256": "71c85eab9e90436d01a0c80c4b4932c7d920b264cf609dc230ca0addc0cb1428",
+      "wavSha256": "b592f5643dbf84a57c07f5a292bc3c246521627ef286a5fd23be22456746c645",
+      "pcmSha256": "da5a460a131047df6c10a2bc11fff531d0638018b800b42092d2efd97457021a",
+      "samples": 234000,
+      "attempt": 1
+    },
+    "question-number": {
+      "ssmlSha256": "886f910a3fd8dd4f637e222eb3bbfe9b1bc5450fbcc36b6c5bb3f3ec27e2e289",
+      "wavSha256": "bca1021547a40cdfd250e9a91934e332fe08b9979a96c9bd0acab0b0c81238ad",
+      "pcmSha256": "6adcc47fc7dafc605a62aaac04368499c1157b6dfc9fe57bd9f2449eb69cba24",
+      "samples": 87360,
+      "attempt": 1
+    },
+    "example-statements": {
+      "ssmlSha256": "547dffa03064a0cd8c552d6c11033aaf97ee17d88580b01a663055011228834b",
+      "wavSha256": "52859cc3761eb95773d48c8889d1e41eb9100e2e0ec1cd8b5f3bc6cfe8305f12",
+      "pcmSha256": "c1bb0ff13463f43a4f91fae094d35002ed7af75045153bb44d2de51378b06710",
+      "samples": 725400,
+      "attempt": 1
+    }
+  },
+  "exampleCutsInRender48k": [
+    [
+      5291,
+      127837
+    ],
+    [
+      190891,
+      317820
+    ],
+    [
+      380327,
+      507134
+    ],
+    [
+      569554,
+      691334
+    ]
+  ],
+  "exampleCutMode": "trimmed to speech (50 ms before, 100 ms after) because the manuscript sets cue-gaps between statements",
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 1816200,
+      "pcmSha256": "0ad2b108af88b4072901740684765f3fea83360e2d9e51f4de5b45ac794e4f98",
+      "speechLeadFrames": 7241,
+      "speechTrailFrames": 40834
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 1816200,
+      "endFrame48k": 1912200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "opening",
+      "startFrame48k": 96000,
+      "endFrame48k": 706800,
+      "pcmSha256": "4614fe84682f129c425bc9c6aab4d924fcf95de80294565d29ccce4fbc17fc27",
+      "speechLeadFrames": 7037,
+      "speechTrailFrames": 38704,
+      "text": "This is the listening section. It has one hundred questions in four parts. You will hear each recording once. Follow the instructions and choose one answer for each question."
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 706800,
+      "endFrame48k": 1414800,
+      "pcmSha256": "8fe161f88973b1ddbf7015ad7104390b02fb7fd1e1236a8cc830de059d127b20",
+      "speechLeadFrames": 7133,
+      "speechTrailFrames": 38866,
+      "text": "Part One. Look at each photograph and listen to four statements. Choose the statement that best describes what you can see. Only the answer letters are shown. First, listen to an unscored example."
+    },
+    {
+      "phase": "show-unscored-example",
+      "startFrame48k": 1414800,
+      "endFrame48k": 1414800
+    },
+    {
+      "phase": "unscored-example-statement",
+      "startFrame48k": 1414800,
+      "endFrame48k": 1537346,
+      "pcmSha256": "4c7e4e0b2e2355d6d56965075735008dc5ca8167fd8d3fffc0357789d62b8970",
+      "speechLeadFrames": 2400,
+      "speechTrailFrames": 4800,
+      "text": "A. A pair of goggles is hanging from a hook."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 1537346,
+      "endFrame48k": 1554146,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "unscored-example-statement",
+      "startFrame48k": 1554146,
+      "endFrame48k": 1681075,
+      "pcmSha256": "5aaed58c87447b30f22669341791781e2e2de17786b782fc1680985bcd211205",
+      "speechLeadFrames": 2400,
+      "speechTrailFrames": 4800,
+      "text": "B. A pair of goggles is lying inside a bin."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 1681075,
+      "endFrame48k": 1697875,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "unscored-example-statement",
+      "startFrame48k": 1697875,
+      "endFrame48k": 1824682,
+      "pcmSha256": "3e5e12e39e5b6fc43a0b3a865f392c77d80f7f0e5248e5130ac4d716dc313637",
+      "speechLeadFrames": 2400,
+      "speechTrailFrames": 4800,
+      "text": "C. An apron is being worn by a worker."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 1824682,
+      "endFrame48k": 1841482,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "unscored-example-statement",
+      "startFrame48k": 1841482,
+      "endFrame48k": 1963262,
+      "pcmSha256": "96dd5c8c6d6946e1c5ab1de6e43a107cfcebb9cafc4311fb278c3bea044f55f9",
+      "speechLeadFrames": 2400,
+      "speechTrailFrames": 4800,
+      "text": "D. The blue bin is under the work counter."
+    },
+    {
+      "phase": "unscored-example-wait",
+      "startFrame48k": 1963262,
+      "endFrame48k": 2155262,
+      "pcmSha256": "fec9afb531a8e036eba1d81651896e1b2c1f78b0234dbadc8e7549563f09407b"
+    },
+    {
+      "phase": "unscored-example-feedback",
+      "startFrame48k": 2155262,
+      "endFrame48k": 2389262,
+      "pcmSha256": "da5a460a131047df6c10a2bc11fff531d0638018b800b42092d2efd97457021a",
+      "speechLeadFrames": 7709,
+      "speechTrailFrames": 39587,
+      "text": "A is the best answer. The goggles are hanging from a hook."
+    },
+    {
+      "phase": "hide-unscored-example",
+      "startFrame48k": 2389262,
+      "endFrame48k": 2389262
+    },
+    {
+      "phase": "question-number",
+      "question": 1,
+      "startFrame48k": 2389262,
+      "endFrame48k": 2476622,
+      "pcmSha256": "6adcc47fc7dafc605a62aaac04368499c1157b6dfc9fe57bd9f2449eb69cba24",
+      "speechLeadFrames": 7037,
+      "speechTrailFrames": 41626,
+      "text": "Number 1."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 2476622,
+      "endFrame48k": 2493422,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 2493422,
+      "endFrame48k": 4213622,
+      "pcmSha256": "0ad2b108af88b4072901740684765f3fea83360e2d9e51f4de5b45ac794e4f98",
+      "speechLeadFrames": 7241,
+      "speechTrailFrames": 40834
+    },
+    {
+      "phase": "response",
+      "question": 1,
+      "startFrame48k": 4213622,
+      "endFrame48k": 4597622,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4597622,
+      "endFrame48k": 4693622,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/questions/Q001/media/audio/formal-groups/test-16/t16-g001.ogg",
+      "pcmSamples": 4693622,
+      "pcmSha256": "588a3d4de5d51626b28a8927e695bd3ca1eb013de758ee5e0d3bcd2f4f6310b4",
+      "decodedSamples": 4693622,
+      "leadingQuietSamples": 103006,
+      "trailingQuietSamples": 519439,
+      "bytes": 589202,
+      "sha256": "d6196e37a3e4967ebda3cb1f05ed7f996fc6612b3268ac584e830aef128d23da",
+      "averageKbps": 48.2,
+      "maxAbsInZeroPhasesDecoded": 3
+    },
+    "practice": {
+      "path": "authoring/test-16/questions/Q001/media/audio/practice-groups/test-16/t16-g001.ogg",
+      "pcmSamples": 1912200,
+      "pcmSha256": "2f03be8a47f0f80c43ab6e4a0334dc14068cb3214642172d63ce35e0bedc2726",
+      "decodedSamples": 1912200,
+      "leadingQuietSamples": 102175,
+      "trailingQuietSamples": 135437,
+      "bytes": 264949,
+      "sha256": "7a7fb9bc8815182443a9e178e6bde602abb306b762a624337ffe0bb6827941ab",
+      "averageKbps": 53.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

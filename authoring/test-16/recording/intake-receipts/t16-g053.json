@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g053",
+  "questionNumbers": [
+    53,
+    54,
+    55
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-032-070.json",
+    "sha256": "b1efbb1332e18278d0665e513b327f51eabe482f3968e267697bb7109a2752df"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g053/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d54a6868f9660095774f25a7750e6bb395fa9643ee2a18510927d07b88b0e83a",
+      "wavSha256": "0c4c20a06fbc86b26c29c160ab24d4b71c38eb888b07206bed74e8f441c28ee9",
+      "pcmSha256": "15c974f5ac4a8f7573444e00fb143bcc5b6885e9eba2f6d9e1540fc9a51fe562",
+      "samples": 4755600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "c0cf6fd5556f396cd999117f919de6d724547072246c07031b561c8582aa287c",
+      "wavSha256": "53eebd153427f7af514fc0f547c85cf9ba3768f43327ac1bbc85564fd252e634",
+      "pcmSha256": "21e0af8df16a97f69e0ac9c0a42c65032fb8863a96f694e9e1c83c41b17cbc3e",
+      "samples": 1891080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6719a5c54f95f86e7cb6b5e528decb3c4bfeb6ef0b7338d3353c7bd0fe33438d",
+      "wavSha256": "f9192e10f532618690d39e2320d5f170e77d91d9d33354a2c2ef494b1c59f326",
+      "pcmSha256": "b54548be41b26593f8f3c60b032a44604640379a1282c3ba7a159a84cc4654e1",
+      "samples": 238200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      388237
+    ],
+    [
+      504423,
+      767423
+    ],
+    [
+      883837,
+      1891080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4851600,
+      "pcmSha256": "15c974f5ac4a8f7573444e00fb143bcc5b6885e9eba2f6d9e1540fc9a51fe562",
+      "speechLeadFrames": 9315,
+      "speechTrailFrames": 40321
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4851600,
+      "endFrame48k": 4947600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334200,
+      "pcmSha256": "b54548be41b26593f8f3c60b032a44604640379a1282c3ba7a159a84cc4654e1",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39022,
+      "text": "Questions 53 through 55 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334200,
+      "endFrame48k": 351000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351000,
+      "endFrame48k": 5106600,
+      "pcmSha256": "15c974f5ac4a8f7573444e00fb143bcc5b6885e9eba2f6d9e1540fc9a51fe562",
+      "speechLeadFrames": 9315,
+      "speechTrailFrames": 40321
+    },
+    {
+      "phase": "question-stem",
+      "question": 53,
+      "startFrame48k": 5106600,
+      "endFrame48k": 5494837,
+      "pcmSha256": "7c7f1a967feba67f7d7ca059ff0e75b93405dfeca3d7a148d3255e36b936769d",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17001,
+      "text": "Number 53. Taken on its own, what would the proposed wording most likely convey to readers of the translated edition?"
+    },
+    {
+      "phase": "response",
+      "question": 53,
+      "startFrame48k": 5494837,
+      "endFrame48k": 5878837,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 54,
+      "startFrame48k": 5878837,
+      "endFrame48k": 6141837,
+      "pcmSha256": "5bfccbc415eed1ac0d19f9f5fd01b5ad917084b727ed5afea820e15499cbe3b9",
+      "speechLeadFrames": 17084,
+      "speechTrailFrames": 17419,
+      "text": "Number 54. Why does the man mention when the translator will be back?"
+    },
+    {
+      "phase": "response",
+      "question": 54,
+      "startFrame48k": 6141837,
+      "endFrame48k": 6525837,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 55,
+      "startFrame48k": 6525837,
+      "endFrame48k": 7533080,
+      "pcmSha256": "3d285f836d236ac7eb13d714b2e9ea60e40d2cafc099dacdc1be5737df7f546a",
+      "speechLeadFrames": 16924,
+      "speechTrailFrames": 39386,
+      "text": "Number 55. Suppose the gate was already wrong when both articles appeared, but weekday borrowing was accurate then. The program has since cut borrowing to Wednesdays. The translated article also promised everyone a bike, which was never true. How should the newspaper explain these differences?"
+    },
+    {
+      "phase": "response",
+      "question": 55,
+      "startFrame48k": 7533080,
+      "endFrame48k": 7917080,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7917080,
+      "endFrame48k": 8013080,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g053/media/audio/formal-groups/test-16/t16-g053.ogg",
+      "pcmSamples": 8013080,
+      "pcmSha256": "e8f00da7c2081f112d6d59fb38f92da5aae243e441a17f04721b06d37fc0e796",
+      "decodedSamples": 8013080,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 519068,
+      "bytes": 1074815,
+      "sha256": "19a0b6fd843213ffaf1ac9ac45eead96d19f2f2c3c2bb1260f2835f766379631",
+      "averageKbps": 51.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g053/media/audio/practice-groups/test-16/t16-g053.ogg",
+      "pcmSamples": 4947600,
+      "pcmSha256": "c109049418999c7d1fd8b56f4bed2249f5a92efab95637d2e74f5ee040417692",
+      "decodedSamples": 4947600,
+      "leadingQuietSamples": 105104,
+      "trailingQuietSamples": 135579,
+      "bytes": 785443,
+      "sha256": "ae5d82670eb7efd057d7d523d5e487cbe55e68c1d872c13809ee9e88ff54d0e3",
+      "averageKbps": 61.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

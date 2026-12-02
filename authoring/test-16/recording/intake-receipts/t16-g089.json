@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-071-100.json",
+    "sha256": "02bddd099166b42bdbf232cee6cde42f815dd22c49a3006ceeca80771be85cc8"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "f64f4c2566969e00119370494448e2e1692ff21ef834562812d23fcb9b90323f",
+      "wavSha256": "187cadb73fca7cc675794037685c0c75037b944de86d04035f6607ae8663439d",
+      "pcmSha256": "b5812a802bf0f09ff0eb4a48d4eb82ba161f2243cacced4cbac482f2b936d2f7",
+      "samples": 4033200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "ef38ca13840eb2523c851fd79b7522e9a48158bb4dc4f1bac4d801c42dadc0c7",
+      "wavSha256": "f4285bb6ffd6c3c4885605fb76cc801e816a12db3b0c1401d3aa37c784807710",
+      "pcmSha256": "d2cdca31ba762d9908234aca865f0b0d8b0682c5cad42b845f427c92960e9740",
+      "samples": 2146680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d0a70bff7b9e493963d27a274cad64dc02d77b871ed29c4ec6b01a6008ca9e8f",
+      "wavSha256": "f1aa744c598d56d389469899c55ed7fa71c3c27cdc06b60bd23252991f3e5e41",
+      "pcmSha256": "c8fd5a1911c0eea4ad6f634808ff53a17b185cd5d7e332065e0aeb48ca492a74",
+      "samples": 214800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      347268
+    ],
+    [
+      463448,
+      938499
+    ],
+    [
+      1055294,
+      2146680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4129200,
+      "pcmSha256": "b5812a802bf0f09ff0eb4a48d4eb82ba161f2243cacced4cbac482f2b936d2f7",
+      "speechLeadFrames": 6053,
+      "speechTrailFrames": 39918
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4129200,
+      "endFrame48k": 4225200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 310800,
+      "pcmSha256": "c8fd5a1911c0eea4ad6f634808ff53a17b185cd5d7e332065e0aeb48ca492a74",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 89 through 91 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 310800,
+      "endFrame48k": 327600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 327600,
+      "endFrame48k": 4360800,
+      "pcmSha256": "b5812a802bf0f09ff0eb4a48d4eb82ba161f2243cacced4cbac482f2b936d2f7",
+      "speechLeadFrames": 6053,
+      "speechTrailFrames": 39918
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 4360800,
+      "endFrame48k": 4708068,
+      "pcmSha256": "756a4c1a15704d6de840f4ee2804eacddde719042b872269ce71ed9b32586afe",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17132,
+      "text": "Number 89. Which two limits of the buyer’s inspection make her conclusion unsafe for the planned display?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 4708068,
+      "endFrame48k": 5092068,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 5092068,
+      "endFrame48k": 5567119,
+      "pcmSha256": "11ce0d7b7484674bbca8becf254abb11448b66b48580e4aba0ecb1c953880f44",
+      "speechLeadFrames": 16812,
+      "speechTrailFrames": 16897,
+      "text": "Number 90. Which plan meets both updated delivery arrangements and lets a shop collection stay in the original box if it can safely be left packed?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 5567119,
+      "endFrame48k": 5951119,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 5951119,
+      "endFrame48k": 7042505,
+      "pcmSha256": "bdd4e86326a76c6ab8768264ab12d0c7ea056469a3e7fca6e363c327aa0229b6",
+      "speechLeadFrames": 17000,
+      "speechTrailFrames": 39194,
+      "text": "Number 91. One glass breaks after inspection. Packing uses a spare immediately, but a second order that needed that spare must now wait for a replacement. Another glass slips but stays whole. A crew pauses loading that tray to secure it, but keeps loading another tray. How should we record these events?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 7042505,
+      "endFrame48k": 7426505,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7426505,
+      "endFrame48k": 7522505,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g089/media/audio/formal-groups/test-16/t16-g089.ogg",
+      "pcmSamples": 7522505,
+      "pcmSha256": "d3bafd375be8ccaf96374aa66eb432c1343e55f7c72624ab68332e9b1408dd6c",
+      "decodedSamples": 7522505,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518398,
+      "bytes": 921289,
+      "sha256": "03cbdb98475f220e2885709f1ac39272d21e6e7d9578576514e0134a9c30ed49",
+      "averageKbps": 47.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g089/media/audio/practice-groups/test-16/t16-g089.ogg",
+      "pcmSamples": 4225200,
+      "pcmSha256": "ca052c8d3fcfe7529b70543f0d5561c4809b6b2f69637770baa049e2e965e78c",
+      "decodedSamples": 4225200,
+      "leadingQuietSamples": 100819,
+      "trailingQuietSamples": 133765,
+      "bytes": 590576,
+      "sha256": "05293a7b45bcb513cbb6a184bea6962f723cd76085cd77041cb369b0eb4842b2",
+      "averageKbps": 53.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

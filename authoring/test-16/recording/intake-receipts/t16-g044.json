@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-032-070.json",
+    "sha256": "b1efbb1332e18278d0665e513b327f51eabe482f3968e267697bb7109a2752df"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8ecafd21e67450db11e39415eba7c138c8e974661055d1245bfd11ab2d133bb8",
+      "wavSha256": "2d8fa7175955e3bf761c5530de777687f02c73e9fce2ab9baecdc8d42d715346",
+      "pcmSha256": "ab7b9a5bf24ab7eab47aa6ce8b3828899ad61be0b999c8e4b872682174825b14",
+      "samples": 4091400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "e2c2afcdf79e8a64bf38c53653311fb955a2d23eb8a00f4186bc73679d925652",
+      "wavSha256": "d752c66321bd15e537a1343432104cbf8f72b79af0dbc4fa91ab67dc49756e15",
+      "pcmSha256": "8d45639fd955f05ab7f4ee2cbfed5ef79a07f4e88e43945b64453f97aead3547",
+      "samples": 1148880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "bbfbed5268bdf9fee8995b2e390651fb8a78ad1ec223bc15982fbbbe2aa1e7f5",
+      "pcmSha256": "65a02c7de8acd935c5784240b941893d8b4f1732b5161537bca84e7f08cce8e9",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      307660
+    ],
+    [
+      423684,
+      753803
+    ],
+    [
+      869901,
+      1148880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4187400,
+      "pcmSha256": "ab7b9a5bf24ab7eab47aa6ce8b3828899ad61be0b999c8e4b872682174825b14",
+      "speechLeadFrames": 7397,
+      "speechTrailFrames": 16221
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4187400,
+      "endFrame48k": 4283400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "65a02c7de8acd935c5784240b941893d8b4f1732b5161537bca84e7f08cce8e9",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 4438800,
+      "pcmSha256": "ab7b9a5bf24ab7eab47aa6ce8b3828899ad61be0b999c8e4b872682174825b14",
+      "speechLeadFrames": 7397,
+      "speechTrailFrames": 16221
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 4438800,
+      "endFrame48k": 4746460,
+      "pcmSha256": "2c6295fd76d60eadec7317eeb151d947ae42da0977bb9a375fcd5ab99d81696f",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 16825,
+      "text": "Number 44. Which plan keeps the group price and gives each household what it needs on time?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 4746460,
+      "endFrame48k": 5130460,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 5130460,
+      "endFrame48k": 5460579,
+      "pcmSha256": "2de2be4e7bef73a7348d55b90013c87e46e2cc5eca1f731f6691d7410e459e39",
+      "speechLeadFrames": 17228,
+      "speechTrailFrames": 17234,
+      "text": "Number 45. Which choice gives Malcolm the right size, support, and washing option?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 5460579,
+      "endFrame48k": 5844579,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 5844579,
+      "endFrame48k": 6123558,
+      "pcmSha256": "0a6d511ded4a21ada72a21f070d6ab2a9a7eb49f56dfa28d42232710006fabe0",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 39145,
+      "text": "Number 46. What should Cleo do to get ready for Pia’s visit?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 6123558,
+      "endFrame48k": 6507558,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6507558,
+      "endFrame48k": 6603558,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g044/media/audio/formal-groups/test-16/t16-g044.ogg",
+      "pcmSamples": 6603558,
+      "pcmSha256": "cd1c57fbdfc1d7efe97d883aa15a7f6cc49d788fd8b23a15d0d43df1dbe26ee6",
+      "decodedSamples": 6603558,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518695,
+      "bytes": 886549,
+      "sha256": "21b1f884b728f3f4e9588050cedb175cfcdc7bf7dcd4e430e68cf697e93c6ae9",
+      "averageKbps": 51.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g044/media/audio/practice-groups/test-16/t16-g044.ogg",
+      "pcmSamples": 4283400,
+      "pcmSha256": "d97f52e0501bed9fc44e1ad03bd0442c24e6064ef85d731561b59d9a2bb74891",
+      "decodedSamples": 4283400,
+      "leadingQuietSamples": 103189,
+      "trailingQuietSamples": 112203,
+      "bytes": 713123,
+      "sha256": "d453f3ae409055c83cec84b63df7b9a7f68d963c66e5c4cc0ebe3f4acabaa98b",
+      "averageKbps": 63.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

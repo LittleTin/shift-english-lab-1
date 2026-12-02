@@ -1,0 +1,217 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g098",
+  "questionNumbers": [
+    98,
+    99,
+    100
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-071-100.json",
+    "sha256": "02bddd099166b42bdbf232cee6cde42f815dd22c49a3006ceeca80771be85cc8"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g098/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "8bb144cd8a6487d75741687f31d845ed7fe2b2cf8a5b2fd4cba77090a16e90f9",
+      "wavSha256": "e0b2ca40f81524289042a96c210d5618c1a1ea0bf2943d54b6c4103f73490156",
+      "pcmSha256": "5389cfe75646ca2cb6aa4cfd8686bfe162815bd511a76d8d1f0a5205f3e62686",
+      "samples": 4985400,
+      "attempt": 2
+    },
+    "stems": {
+      "ssmlSha256": "767dbc6aa5ba6024369e4d3edd4d4831b6aaed0157c646d33d1c94295ff92268",
+      "wavSha256": "e59d96a124953c2f3eb5896f548456c25b2c5ce548873f9423113399d9414164",
+      "pcmSha256": "c592e45ca0d8a0b4dcff06507ec7c6e193ce45190297a951b2141f84f9103a20",
+      "samples": 1016880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fedfb5b04d14ba84d2b6d19a027b7fe0fbecfbdc69e323bad6bc65dea77de995",
+      "wavSha256": "b3911b5b0f132f60ed15f5f31bf2ed45d81d0d88545e820461272b2b21c3f64d",
+      "pcmSha256": "37cf0db95b5e2e715c463fb632dad77e0448f69ede008e52f39d9461e46da649",
+      "samples": 209400,
+      "attempt": 1
+    },
+    "closing": {
+      "ssmlSha256": "f55168ea52c86ca63f635310933e34269801c8a1e7d77567055c85e4553b1249",
+      "wavSha256": "db2bf96a8f360a5b9731ea192cbfb7d469af76527509b1647591f74fa9f08362",
+      "pcmSha256": "cf8cfe0667c1766981963b38dad4ab1ec5a4b60a7e3cd9ec89b95b17e295ba51",
+      "samples": 278400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      278343
+    ],
+    [
+      394453,
+      623675
+    ],
+    [
+      740293,
+      1016880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5081400,
+      "pcmSha256": "5389cfe75646ca2cb6aa4cfd8686bfe162815bd511a76d8d1f0a5205f3e62686",
+      "speechLeadFrames": 9607,
+      "speechTrailFrames": 39812
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5081400,
+      "endFrame48k": 5177400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 305400,
+      "pcmSha256": "37cf0db95b5e2e715c463fb632dad77e0448f69ede008e52f39d9461e46da649",
+      "speechLeadFrames": 7314,
+      "speechTrailFrames": 39372,
+      "text": "Questions 98 through 100 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 305400,
+      "endFrame48k": 322200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 322200,
+      "endFrame48k": 5307600,
+      "pcmSha256": "5389cfe75646ca2cb6aa4cfd8686bfe162815bd511a76d8d1f0a5205f3e62686",
+      "speechLeadFrames": 9607,
+      "speechTrailFrames": 39812
+    },
+    {
+      "phase": "question-stem",
+      "question": 98,
+      "startFrame48k": 5307600,
+      "endFrame48k": 5585943,
+      "pcmSha256": "546d3e894e958caf5beb2b4cc7369025a6ef2f20c67285d6cba44268d766c655",
+      "speechLeadFrames": 6624,
+      "speechTrailFrames": 17311,
+      "text": "Number 98. Which direction takes both editions to the intended sentence?"
+    },
+    {
+      "phase": "response",
+      "question": 98,
+      "startFrame48k": 5585943,
+      "endFrame48k": 5969943,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 99,
+      "startFrame48k": 5969943,
+      "endFrame48k": 6199165,
+      "pcmSha256": "b6d08cff2b4d330a68bba5cc9fa23505daf886f93a470faca5a841499b400dad",
+      "speechLeadFrames": 17239,
+      "speechTrailFrames": 17715,
+      "text": "Number 99. Which preparation meets both needs?"
+    },
+    {
+      "phase": "response",
+      "question": 99,
+      "startFrame48k": 6199165,
+      "endFrame48k": 6583165,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 100,
+      "startFrame48k": 6583165,
+      "endFrame48k": 6859752,
+      "pcmSha256": "93186b5ab354581eb386af44a2dbbb57223f6bbe605d1cc6fecf47e8ad188041",
+      "speechLeadFrames": 17227,
+      "speechTrailFrames": 39686,
+      "text": "Number 100. Which plan meets both Sam’s needs and the group’s?"
+    },
+    {
+      "phase": "response",
+      "question": 100,
+      "startFrame48k": 6859752,
+      "endFrame48k": 7339752,
+      "pcmSha256": "b9163d03c43083a18e6101539b555cb5e363eed61fa4b3a3b54f50ae60eb5b52"
+    },
+    {
+      "phase": "closing",
+      "startFrame48k": 7339752,
+      "endFrame48k": 7618152,
+      "pcmSha256": "cf8cfe0667c1766981963b38dad4ab1ec5a4b60a7e3cd9ec89b95b17e295ba51",
+      "speechLeadFrames": 6921,
+      "speechTrailFrames": 38572,
+      "text": "This is the end of the listening section. Please continue to the reading section."
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7618152,
+      "endFrame48k": 7714152,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g098/media/audio/formal-groups/test-16/t16-g098.ogg",
+      "pcmSamples": 7714152,
+      "pcmSha256": "83e4c94e036afe5b8ae58372118b2c10cb9f98cf88913c5d8e0ce228fe9a5bf8",
+      "decodedSamples": 7714152,
+      "leadingQuietSamples": 103128,
+      "trailingQuietSamples": 134532,
+      "bytes": 928775,
+      "sha256": "57b63875f9c356e269ef32d5cd38ba7ae2256821ddda41bd75ec609a0282162d",
+      "averageKbps": 46.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g098/media/audio/practice-groups/test-16/t16-g098.ogg",
+      "pcmSamples": 5177400,
+      "pcmSha256": "bb0bbb2a42983d02bbb727b137ed9807b5261db8b0dcbdec27fec3492f9ee72d",
+      "decodedSamples": 5177400,
+      "leadingQuietSamples": 105488,
+      "trailingQuietSamples": 135379,
+      "bytes": 728755,
+      "sha256": "8785d1228e568c693eda46122868c0010e95c4985a03c97167f0e06a22a87de5",
+      "averageKbps": 54.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

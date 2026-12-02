@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-071-100.json",
+    "sha256": "02bddd099166b42bdbf232cee6cde42f815dd22c49a3006ceeca80771be85cc8"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "b172ff7f5f27b03e0984e57b38b9977df81a7e7745d55b8ea8aa53943df92945",
+      "wavSha256": "0936497491efb9ddf8bb0629d29467a4febdb2520379eb3956209ebb079a1076",
+      "pcmSha256": "3eb52c16702731a57139bc665089f25260f32421bff62e0983e1328a8da44f55",
+      "samples": 4736400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "eac5e473964b197e1490e2aaacd31891f7dab9570c14dc49e67445e2f9d9f9fc",
+      "wavSha256": "35cb7c386302994cf74da6c30de16005626cad9e6e68884593840f85592b0426",
+      "pcmSha256": "700503eeb42d9a84f1b98e2450dc99a4de5148f10caf8782b1f7f55232ec96ca",
+      "samples": 1141680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "833dadca650e99a44d7ce9161b2f949308554915489eea16b1dbe85225a712ec",
+      "wavSha256": "6651ecef4969d8cd6d0a8a52e877fc4a997e2324e85923ecf0bcc6e58db33af7",
+      "pcmSha256": "5e117fb38e9da526cc78afe218942a14b5c1adfc441a84604ac5adfc6f8c2c3f",
+      "samples": 195600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      347532
+    ],
+    [
+      464061,
+      711203
+    ],
+    [
+      827297,
+      1141680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4832400,
+      "pcmSha256": "3eb52c16702731a57139bc665089f25260f32421bff62e0983e1328a8da44f55",
+      "speechLeadFrames": 6722,
+      "speechTrailFrames": 38590
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4832400,
+      "endFrame48k": 4928400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 291600,
+      "pcmSha256": "5e117fb38e9da526cc78afe218942a14b5c1adfc441a84604ac5adfc6f8c2c3f",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 80 through 82 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 291600,
+      "endFrame48k": 308400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 308400,
+      "endFrame48k": 5044800,
+      "pcmSha256": "3eb52c16702731a57139bc665089f25260f32421bff62e0983e1328a8da44f55",
+      "speechLeadFrames": 6722,
+      "speechTrailFrames": 38590
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 5044800,
+      "endFrame48k": 5392332,
+      "pcmSha256": "ea5442de31dc768f9f39b21e90971137bb79ab1476eea68834034dd745f27c5f",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 17907,
+      "text": "Number 80. Which plan uses the library van’s extra space without disrupting another group’s plans?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 5392332,
+      "endFrame48k": 5776332,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 5776332,
+      "endFrame48k": 6023474,
+      "pcmSha256": "ef432fc33808fde1f0bbd80dd94c41bf145730cf870b9181f9eeeb57c5b562df",
+      "speechLeadFrames": 17220,
+      "speechTrailFrames": 17831,
+      "text": "Number 81. What should staff put in their notes about collection?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 6023474,
+      "endFrame48k": 6407474,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 6407474,
+      "endFrame48k": 6721857,
+      "pcmSha256": "666e48de5bad09a43706d2e575a751daec0544ae5befc0acc9faf1bf7be72ef5",
+      "speechLeadFrames": 16910,
+      "speechTrailFrames": 38454,
+      "text": "Number 82. Which account of the walnut cabinet can the workshop give accurately?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 6721857,
+      "endFrame48k": 7105857,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7105857,
+      "endFrame48k": 7201857,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g080/media/audio/formal-groups/test-16/t16-g080.ogg",
+      "pcmSamples": 7201857,
+      "pcmSha256": "be9092b9bb48a5144dea1937d0e51a133bd3173e6a165729803ed9df0246f1c3",
+      "decodedSamples": 7201857,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518364,
+      "bytes": 897761,
+      "sha256": "cd35af22642686b7c1a90d67d4bfde4daf3b99e7cc9beb2fd59c657f543ad870",
+      "averageKbps": 47.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g080/media/audio/practice-groups/test-16/t16-g080.ogg",
+      "pcmSamples": 4928400,
+      "pcmSha256": "9d90b6be6727e0f008a82172e0f4a4328e2651529823a5bf426ac5088ccf3afc",
+      "decodedSamples": 4928400,
+      "leadingQuietSamples": 102506,
+      "trailingQuietSamples": 134218,
+      "bytes": 720678,
+      "sha256": "7ce230a991da65dfb667beb2b5e1808867e3780104ccf6eca3f5c1cbb0cbd6e2",
+      "averageKbps": 56.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

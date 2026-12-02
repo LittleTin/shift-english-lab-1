@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g074",
+  "questionNumbers": [
+    74,
+    75,
+    76
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-071-100.json",
+    "sha256": "02bddd099166b42bdbf232cee6cde42f815dd22c49a3006ceeca80771be85cc8"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g074/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "404825610f9166cf0c4cf1f7a177d7e5c62761481aa6b35100647725424a4f4d",
+      "wavSha256": "2a3d42011e5c0ad03d5fc6d1d08fc7b7a5726e06cd132b3ca3397de7d11bffc6",
+      "pcmSha256": "9250b8f77149a97ca3dbb61f50feafa5c13e01f1631d69cde995743f7cb1951b",
+      "samples": 4975200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "af31f20e7a0123c2ea3256656a51dc77c45dce6d21ff9dbe2791202c9ed0ee5d",
+      "wavSha256": "84e65d4b66d0e1be3bd56af013ed67f535720c398209ec16ec2929c40b523965",
+      "pcmSha256": "5d11fb76989ca8352b6be0269187448056175fb2ebf5371e416020e8d0dab73b",
+      "samples": 1145280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0fe47d6b8e2bdff5557ee9c6bc4d1b04e6fbf3b0a223a1715f08c3088f86d4c0",
+      "wavSha256": "9f85b1cbd0b27879da02fcfa23532056c35d93df94b46dbfcb5b7bad61a848b8",
+      "pcmSha256": "a99546817bc8696938a184a2883a2af91769b75b5db42caf259f5ad55e09acce",
+      "samples": 225600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      281228
+    ],
+    [
+      397562,
+      703914
+    ],
+    [
+      820101,
+      1145280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5071200,
+      "pcmSha256": "9250b8f77149a97ca3dbb61f50feafa5c13e01f1631d69cde995743f7cb1951b",
+      "speechLeadFrames": 6188,
+      "speechTrailFrames": 38831
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5071200,
+      "endFrame48k": 5167200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 321600,
+      "pcmSha256": "a99546817bc8696938a184a2883a2af91769b75b5db42caf259f5ad55e09acce",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 74 through 76 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 321600,
+      "endFrame48k": 338400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 338400,
+      "endFrame48k": 5313600,
+      "pcmSha256": "9250b8f77149a97ca3dbb61f50feafa5c13e01f1631d69cde995743f7cb1951b",
+      "speechLeadFrames": 6188,
+      "speechTrailFrames": 38831
+    },
+    {
+      "phase": "question-stem",
+      "question": 74,
+      "startFrame48k": 5313600,
+      "endFrame48k": 5594828,
+      "pcmSha256": "284cd87303ef30b2e52b3d8692d1cf940c9ecedb51a338f2861c4fcc69aad03c",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17096,
+      "text": "Number 74. Which instruction should the organizer pass on for Jen’s father?"
+    },
+    {
+      "phase": "response",
+      "question": 74,
+      "startFrame48k": 5594828,
+      "endFrame48k": 5978828,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 75,
+      "startFrame48k": 5978828,
+      "endFrame48k": 6285180,
+      "pcmSha256": "bfa97ccf5f6ed89f585e0da8a22913c34648dead2059827a5b93b0c9bf675ec9",
+      "speechLeadFrames": 16953,
+      "speechTrailFrames": 16840,
+      "text": "Number 75. Which result would provide the strongest evidence of a leak at the join?"
+    },
+    {
+      "phase": "response",
+      "question": 75,
+      "startFrame48k": 6285180,
+      "endFrame48k": 6669180,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 76,
+      "startFrame48k": 6669180,
+      "endFrame48k": 6994359,
+      "pcmSha256": "7d0cdd3b38995fc888f32e408ba999385ee2e4e75cce33a6b8df9b70d3dd90a1",
+      "speechLeadFrames": 16899,
+      "speechTrailFrames": 38783,
+      "text": "Number 76. Which posting would be both useful and respect Ben’s request?"
+    },
+    {
+      "phase": "response",
+      "question": 76,
+      "startFrame48k": 6994359,
+      "endFrame48k": 7378359,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7378359,
+      "endFrame48k": 7474359,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g074/media/audio/formal-groups/test-16/t16-g074.ogg",
+      "pcmSamples": 7474359,
+      "pcmSha256": "fb7c4f138ce4702b3c96369c28445d24c6849b434fc4d6d6f78cd06a0418a2eb",
+      "decodedSamples": 7474359,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518463,
+      "bytes": 903556,
+      "sha256": "7e1ba4e73279a59fb601f06bfc43f82628147b689959a4898ec0aef5a52d2b8c",
+      "averageKbps": 46.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g074/media/audio/practice-groups/test-16/t16-g074.ogg",
+      "pcmSamples": 5167200,
+      "pcmSha256": "de01b75f9623561a8e7e46b13b41728ea739dcb0f8dd9c647bfa53a36c83fd3d",
+      "decodedSamples": 5167200,
+      "leadingQuietSamples": 101830,
+      "trailingQuietSamples": 133884,
+      "bytes": 727911,
+      "sha256": "fa652354365eae7009a12125d5ceafe019877e79441fda8bdee742b3dfc39619",
+      "averageKbps": 54.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

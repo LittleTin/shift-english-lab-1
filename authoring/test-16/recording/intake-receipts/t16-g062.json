@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-032-070.json",
+    "sha256": "b1efbb1332e18278d0665e513b327f51eabe482f3968e267697bb7109a2752df"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d24ffe6b68d3a4ddb90f08243a3e5077fbef97135b7d8bef8925970f03817c02",
+      "wavSha256": "ffa71d2742d472f80abb280a98f28b510292fc89b2e6969a33cca39e7afe71e6",
+      "pcmSha256": "b2c4bc78beeb7922ab132493724a3e491b7fd67724b5f039b13aca7c224e90f5",
+      "samples": 3451200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "8aaf1715e8dbabd09683a5d364a903cfb7ce230fe82a3ba53d4bf3c458ba63ed",
+      "wavSha256": "d4b2945a0a0a56b88fbdad1ec25b98a98bee44d1b51046a2a4c996f3e53e2fba",
+      "pcmSha256": "ebb0cc3a5e6cfb21c6b74da8490ea90a33ab369b02e9e84ab5c70ed3d786be68",
+      "samples": 986280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "906358d9be2ce603493f5b66ca361c1d8a8c10cf0184bb4e6891e2858d5906d5",
+      "pcmSha256": "3f7045e174af3ec8eaf67269c50a06d73a4e50f4953582be1d4cb13627072e24",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      266874
+    ],
+    [
+      383202,
+      628059
+    ],
+    [
+      744601,
+      986280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3547200,
+      "pcmSha256": "b2c4bc78beeb7922ab132493724a3e491b7fd67724b5f039b13aca7c224e90f5",
+      "speechLeadFrames": 7132,
+      "speechTrailFrames": 16129
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3547200,
+      "endFrame48k": 3643200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "3f7045e174af3ec8eaf67269c50a06d73a4e50f4953582be1d4cb13627072e24",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 3804000,
+      "pcmSha256": "b2c4bc78beeb7922ab132493724a3e491b7fd67724b5f039b13aca7c224e90f5",
+      "speechLeadFrames": 7132,
+      "speechTrailFrames": 16129
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 3804000,
+      "endFrame48k": 4070874,
+      "pcmSha256": "1541e7ba682c7462628f7e9ecca744e549fa76cfb3f76684cb5e67ec552a7413",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17107,
+      "text": "Number 62. Which setup justifies putting the box in ‘Four or More’?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 4070874,
+      "endFrame48k": 4454874,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 4454874,
+      "endFrame48k": 4699731,
+      "pcmSha256": "ee82101b8ac149fda233b1118537d40cf4c81c27c25ecfc0557fe610d3831174",
+      "speechLeadFrames": 16897,
+      "speechTrailFrames": 17880,
+      "text": "Number 63. What is the woman most likely concerned about?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 4699731,
+      "endFrame48k": 5083731,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 5083731,
+      "endFrame48k": 5325410,
+      "pcmSha256": "b1bd36bc3d24197d8ab917cc5bf33bbe847a73bcfe15998dcfce6b407d784bd9",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 39238,
+      "text": "Number 64. Which arrangement can Mara make?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 5325410,
+      "endFrame48k": 5709410,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5709410,
+      "endFrame48k": 5805410,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g062/media/audio/formal-groups/test-16/t16-g062.ogg",
+      "pcmSamples": 5805410,
+      "pcmSha256": "5ea882d874ccfa8062c599dc7488736d52b7fd8d2781b3f641fc245db0d8c8f0",
+      "decodedSamples": 5805410,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518696,
+      "bytes": 743380,
+      "sha256": "3b95032b68dd516b7018505ec19338a2b8a224ca7ccc8dd12da724acdf3930e5",
+      "averageKbps": 49.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g062/media/audio/practice-groups/test-16/t16-g062.ogg",
+      "pcmSamples": 3643200,
+      "pcmSha256": "93ce1ea07b2b9fabd4642bed2901fc5cc96b62c10f8a6d8b29daa5384d1fb3ec",
+      "decodedSamples": 3643200,
+      "leadingQuietSamples": 103026,
+      "trailingQuietSamples": 111956,
+      "bytes": 591561,
+      "sha256": "b587734e6f12440372d7175152b714f0ca0c1261745da6c6f52508ee1fd03b5c",
+      "averageKbps": 62.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

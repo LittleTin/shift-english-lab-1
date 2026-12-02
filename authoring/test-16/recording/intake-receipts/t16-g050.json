@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g050",
+  "questionNumbers": [
+    50,
+    51,
+    52
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-032-070.json",
+    "sha256": "b1efbb1332e18278d0665e513b327f51eabe482f3968e267697bb7109a2752df"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g050/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "05279e6fc5a28cad180275fcdb9251b0d6d9c08de6690ffae9389acd4ce368cb",
+      "wavSha256": "803df8b293120e7027a92450fb5975ab6a672df5e3a2441049d76c3c4484f96f",
+      "pcmSha256": "97f5a6a28a3bb23e24ba0c53b9f941a31d67e3e2bd775971b7c985c2ce17671b",
+      "samples": 5029800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "0902534fadf8898564df989c84ce0d976410809ca49a383fa9b5c976dbe93821",
+      "wavSha256": "73e548a71316d7623c1d955ccb5f80bdada9d84f3aea4e150a899b81f7762216",
+      "pcmSha256": "b0990120c52af11c25245cb1b8497527d51b020b99350348cbc3234a642b9e02",
+      "samples": 1097880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6030a48956007a4230824787f8bede294de99e31311056d38e8adbcf10173df8",
+      "wavSha256": "f9b850e2ced9abced7e7560b9250dbe8ac19645ca245345fe7a86ae52d1f08be",
+      "pcmSha256": "263f8216b1acd7b8bb1a335ed54713214fb4735b2863ab42ce43754ccd6137c1",
+      "samples": 222600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      202659
+    ],
+    [
+      319023,
+      668255
+    ],
+    [
+      784700,
+      1097880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5125800,
+      "pcmSha256": "97f5a6a28a3bb23e24ba0c53b9f941a31d67e3e2bd775971b7c985c2ce17671b",
+      "speechLeadFrames": 9221,
+      "speechTrailFrames": 40058
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5125800,
+      "endFrame48k": 5221800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318600,
+      "pcmSha256": "263f8216b1acd7b8bb1a335ed54713214fb4735b2863ab42ce43754ccd6137c1",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39329,
+      "text": "Questions 50 through 52 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318600,
+      "endFrame48k": 335400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 335400,
+      "endFrame48k": 5365200,
+      "pcmSha256": "97f5a6a28a3bb23e24ba0c53b9f941a31d67e3e2bd775971b7c985c2ce17671b",
+      "speechLeadFrames": 9221,
+      "speechTrailFrames": 40058
+    },
+    {
+      "phase": "question-stem",
+      "question": 50,
+      "startFrame48k": 5365200,
+      "endFrame48k": 5567859,
+      "pcmSha256": "c79b8d00320c8aae84bb24d75f028f7281ca35270ea913989892257400b00db1",
+      "speechLeadFrames": 6814,
+      "speechTrailFrames": 17066,
+      "text": "Number 50. What should Vera arrange before leaving?"
+    },
+    {
+      "phase": "response",
+      "question": 50,
+      "startFrame48k": 5567859,
+      "endFrame48k": 5951859,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 51,
+      "startFrame48k": 5951859,
+      "endFrame48k": 6301091,
+      "pcmSha256": "de80b2d5e6b1fc162ac33b021cef285f124af508e55ff599e78ebc8ef708c961",
+      "speechLeadFrames": 17062,
+      "speechTrailFrames": 17581,
+      "text": "Number 51. Which setup would let Vera do everything the interview requires without being overheard?"
+    },
+    {
+      "phase": "response",
+      "question": 51,
+      "startFrame48k": 6301091,
+      "endFrame48k": 6685091,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 52,
+      "startFrame48k": 6685091,
+      "endFrame48k": 6998271,
+      "pcmSha256": "4ee8ec4f755da0c8eae4a1cd59f2c489ca9e6b29436ad49922ff18a3c31eefd4",
+      "speechLeadFrames": 17060,
+      "speechTrailFrames": 40092,
+      "text": "Number 52. Which evidence could the man give her without making her take time off?"
+    },
+    {
+      "phase": "response",
+      "question": 52,
+      "startFrame48k": 6998271,
+      "endFrame48k": 7382271,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7382271,
+      "endFrame48k": 7478271,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g050/media/audio/formal-groups/test-16/t16-g050.ogg",
+      "pcmSamples": 7478271,
+      "pcmSha256": "a1e0856ecaf3b1a084657c7673a570ff6a51284401131257b6c9e2f52f657db4",
+      "decodedSamples": 7478271,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518970,
+      "bytes": 958804,
+      "sha256": "6993965e2a9065bdd80cbbd7a30a2cbba16bf3ba844de0a92e603893dab063b7",
+      "averageKbps": 49.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g050/media/audio/practice-groups/test-16/t16-g050.ogg",
+      "pcmSamples": 5221800,
+      "pcmSha256": "c10726835dce7736cb177d06cc7ef6bd2076e04b5cceeb6948929f097c544684",
+      "decodedSamples": 5221800,
+      "leadingQuietSamples": 105133,
+      "trailingQuietSamples": 135001,
+      "bytes": 791761,
+      "sha256": "b0dfdd2ab5e30fc0101abe963b8397c6eecb5b49431fb86db98f87f48fe8da1b",
+      "averageKbps": 58.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

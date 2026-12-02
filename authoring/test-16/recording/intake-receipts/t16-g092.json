@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g092",
+  "questionNumbers": [
+    92,
+    93,
+    94
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-071-100.json",
+    "sha256": "02bddd099166b42bdbf232cee6cde42f815dd22c49a3006ceeca80771be85cc8"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g092/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "e7fef0be1319d6e5889b75b91a50013ab0895a05d19e084782f450e1d62a2baa",
+      "wavSha256": "0792ab1c2341a441c94b34a1013769cc7590634ac173e5d38b0dad29977d3598",
+      "pcmSha256": "ecf96ffd5bfe2dde773d5f8c4b6674973fa6c73b1604fba9713d10f69dcdd9cf",
+      "samples": 6105824,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "1e0112cf4a2a762e198bb543e361b54f3d8fbc09221334b4c5ff1233574b3d14",
+      "wavSha256": "8753834ae31d426ac609d8afd9eb8172eeb43dca6eb2d87b0e715300e848efb2",
+      "pcmSha256": "12a6ee77e604d7cc84a797bbd39e1e9d80fb0c243d7520273a134acd738510b1",
+      "samples": 1123680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+      "wavSha256": "7d8b4e941e52a5d93e9a53464b2635f9ee1a4b2a39a179481c33d115c52d765d",
+      "pcmSha256": "1cc3d7308f0ca221c1862162f2812b6ce5d4252726e0f0b17bd6775423eb9a11",
+      "samples": 217200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      337295
+    ],
+    [
+      453619,
+      700902
+    ],
+    [
+      817799,
+      1123680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 6201824,
+      "pcmSha256": "ecf96ffd5bfe2dde773d5f8c4b6674973fa6c73b1604fba9713d10f69dcdd9cf",
+      "speechLeadFrames": 5948,
+      "speechTrailFrames": 42254
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6201824,
+      "endFrame48k": 6297824,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 313200,
+      "pcmSha256": "1cc3d7308f0ca221c1862162f2812b6ce5d4252726e0f0b17bd6775423eb9a11",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 92 through 94 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 313200,
+      "endFrame48k": 330000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 330000,
+      "endFrame48k": 6435824,
+      "pcmSha256": "ecf96ffd5bfe2dde773d5f8c4b6674973fa6c73b1604fba9713d10f69dcdd9cf",
+      "speechLeadFrames": 5948,
+      "speechTrailFrames": 42254
+    },
+    {
+      "phase": "question-stem",
+      "question": 92,
+      "startFrame48k": 6435824,
+      "endFrame48k": 6773119,
+      "pcmSha256": "72bfed32ed7fab19c93dbe1976d45a1e91743d717b3075eed85b7466454737c6",
+      "speechLeadFrames": 6622,
+      "speechTrailFrames": 17703,
+      "text": "Number 92. Which preparation avoids affecting the public event or contacting actual guests?"
+    },
+    {
+      "phase": "response",
+      "question": 92,
+      "startFrame48k": 6773119,
+      "endFrame48k": 7157119,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 93,
+      "startFrame48k": 7157119,
+      "endFrame48k": 7404402,
+      "pcmSha256": "8a3d694ab29209647626d8e7b75bcc536074b19c6be4f541f2df424706001d66",
+      "speechLeadFrames": 16949,
+      "speechTrailFrames": 16810,
+      "text": "Number 93. Which change meets the organizer’s request?"
+    },
+    {
+      "phase": "response",
+      "question": 93,
+      "startFrame48k": 7404402,
+      "endFrame48k": 7788402,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 94,
+      "startFrame48k": 7788402,
+      "endFrame48k": 8094283,
+      "pcmSha256": "2682a7aafc4591d267ec99eb3e38e5bcd3fd9ab724a900658dcc65fcc4114e36",
+      "speechLeadFrames": 16829,
+      "speechTrailFrames": 39189,
+      "text": "Number 94. How should the organizer reconstruct the first-hour arrivals?"
+    },
+    {
+      "phase": "response",
+      "question": 94,
+      "startFrame48k": 8094283,
+      "endFrame48k": 8478283,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 8478283,
+      "endFrame48k": 8574283,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g092/media/audio/formal-groups/test-16/t16-g092.ogg",
+      "pcmSamples": 8574283,
+      "pcmSha256": "bb9b4868ef1a5e9a395f753e481ecc40b6399452ef4d7ec89f3918ce8ffe6239",
+      "decodedSamples": 8574283,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518893,
+      "bytes": 1095651,
+      "sha256": "92eb8a5e9fd23a0e713108f2c94cc168577280f7359e9c0a302cf388ceb63692",
+      "averageKbps": 49.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g092/media/audio/practice-groups/test-16/t16-g092.ogg",
+      "pcmSamples": 6297824,
+      "pcmSha256": "cc4392b43244e97fd299522dea9b6791ae065829a96ba1a891d85b9853119588",
+      "decodedSamples": 6297824,
+      "leadingQuietSamples": 100907,
+      "trailingQuietSamples": 136310,
+      "bytes": 919601,
+      "sha256": "1d32ad5ed5c20d7beaa99d5b1abb06269c9d4427101940d870161431c1b6e32b",
+      "averageKbps": 56.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

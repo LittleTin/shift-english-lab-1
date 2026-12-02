@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g077",
+  "questionNumbers": [
+    77,
+    78,
+    79
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-071-100.json",
+    "sha256": "02bddd099166b42bdbf232cee6cde42f815dd22c49a3006ceeca80771be85cc8"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g077/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "62f7f18f9d4a93a3e9ba7ce33c2f5ac0eb5a73f74d64130a0ee56ba62e1b2a8c",
+      "wavSha256": "e93eee7e99281e1b72981eaec2a06fef4e8e22d2bbe1a692ae6b2efa90656c62",
+      "pcmSha256": "4e2fdbcbb365420af586f6bd9ed3f166423aaf7b7d2f304d4662d8f65bdb5374",
+      "samples": 4438741,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "6001b2bada87820218316150c2aa150a05556d05aaa1838db077dd5c4dc2afc6",
+      "wavSha256": "552bd72a79ac328ed0dbc4ede229a6ef5d6142a22345603f36cc4bf9ff82e8f9",
+      "pcmSha256": "08fbb2ba54357bf4ff05b27f5dc975d129e42811113df1c17c7840d29240d7ac",
+      "samples": 2011680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fbc23794c765d74aa0d83f6b1e0ffe582d99f7930c6f60ba3c4373951c732f22",
+      "wavSha256": "5a20df3de1b3be0438365d5c4f9d191c0a239e7d70a573bfbf6224dc7a6abc11",
+      "pcmSha256": "824b9bd84269ec7a44c004f45ea7d60af3913ba17a485338716253df8625b21d",
+      "samples": 226200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      850941
+    ],
+    [
+      967457,
+      1165289
+    ],
+    [
+      1281643,
+      2011680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4534741,
+      "pcmSha256": "4e2fdbcbb365420af586f6bd9ed3f166423aaf7b7d2f304d4662d8f65bdb5374",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 40228
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4534741,
+      "endFrame48k": 4630741,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 322200,
+      "pcmSha256": "824b9bd84269ec7a44c004f45ea7d60af3913ba17a485338716253df8625b21d",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39686,
+      "text": "Questions 77 through 79 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 322200,
+      "endFrame48k": 339000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 339000,
+      "endFrame48k": 4777741,
+      "pcmSha256": "4e2fdbcbb365420af586f6bd9ed3f166423aaf7b7d2f304d4662d8f65bdb5374",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 40228
+    },
+    {
+      "phase": "question-stem",
+      "question": 77,
+      "startFrame48k": 4777741,
+      "endFrame48k": 5628682,
+      "pcmSha256": "bc2fa8f977a81b267b1cc48361b389951fd7e92271bbabdedb998aed02db8172",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17411,
+      "text": "Number 77. Priya’s incoming row names the department Sound Collections. It has School Voices, a new school project, in its search column and Community Listening in its notes. How should she import it so all and only the needed older and new search terms work?"
+    },
+    {
+      "phase": "response",
+      "question": 77,
+      "startFrame48k": 5628682,
+      "endFrame48k": 6012682,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 78,
+      "startFrame48k": 6012682,
+      "endFrame48k": 6210514,
+      "pcmSha256": "0e78abfee2e5c32753e5c523d66ef7df904cf07795957c17763e8e0272334933",
+      "speechLeadFrames": 17052,
+      "speechTrailFrames": 17093,
+      "text": "Number 78. What should Priya do now?"
+    },
+    {
+      "phase": "response",
+      "question": 78,
+      "startFrame48k": 6210514,
+      "endFrame48k": 6594514,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 79,
+      "startFrame48k": 6594514,
+      "endFrame48k": 7324551,
+      "pcmSha256": "26b9568334c26dfb495e6850e9eecbc23893ea65d15bdd5943ec2933dea8c267",
+      "speechLeadFrames": 17093,
+      "speechTrailFrames": 38606,
+      "text": "Number 79. Suppose that in another week, Collections approves a title at ten to three and Priya changes the public record right away. Priya takes an educator’s call at five to three. What should happen?"
+    },
+    {
+      "phase": "response",
+      "question": 79,
+      "startFrame48k": 7324551,
+      "endFrame48k": 7708551,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7708551,
+      "endFrame48k": 7804551,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g077/media/audio/formal-groups/test-16/t16-g077.ogg",
+      "pcmSamples": 7804551,
+      "pcmSha256": "63708f3dfb420d31406a3db2dcf8e3032f0f982701483a59d4f5bf77982886f6",
+      "decodedSamples": 7804551,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518465,
+      "bytes": 951225,
+      "sha256": "0e878479db77f11c59124abe0449abfd215a5a367a8972d67e838b0f8207408c",
+      "averageKbps": 46.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g077/media/audio/practice-groups/test-16/t16-g077.ogg",
+      "pcmSamples": 4630741,
+      "pcmSha256": "c0612f0acae852fcfc132a1317e17221b6f07d8270be60cd7ee79cab535b34d1",
+      "decodedSamples": 4630741,
+      "leadingQuietSamples": 101819,
+      "trailingQuietSamples": 135677,
+      "bytes": 647953,
+      "sha256": "16a3454aff52e9038c76143bdf1adb69f11a92f2ea6d5bcd3fed0d52c6501fe0",
+      "averageKbps": 53.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

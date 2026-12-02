@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g059",
+  "questionNumbers": [
+    59,
+    60,
+    61
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-032-070.json",
+    "sha256": "b1efbb1332e18278d0665e513b327f51eabe482f3968e267697bb7109a2752df"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g059/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "36c73bd895fa778bc66c6fe59a6da8fa471757ebb83ae028fbff93bdb5b29644",
+      "wavSha256": "8a3cdcc2a9ea8478f05f2d9b51177a65006b1b319d6c2ebe72b3f74b85a5ecd9",
+      "pcmSha256": "f59fa5602a12c2f92633fd38b92795250b964df8ce43d8585da48f9ce5440867",
+      "samples": 3937443,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "003506ab597c16225285021e7fe15bddaed6089f02c72967cc47cf054f4f16a4",
+      "wavSha256": "8b879df7da456af9fe9943bf9a7be2fa1848d4123e663fd87ee3050c9c907318",
+      "pcmSha256": "4f6b6f4b81b02e7d1ee539cb6a591a211ecdba683578ab1635dfe970e6674a1a",
+      "samples": 894480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "88c1dfe16d1217d33a85b5aedc020b66f7226a28c5806a2c3a83ae1abaef1adb",
+      "wavSha256": "36d4a308ef4ff39292ea8ad1d3d8463c73d2da569ab62d4f8f8057029155902d",
+      "pcmSha256": "9875d5e201f71d2cd7a5ef20706cadf1e4a25810a4f0230f59b62ff46f1cc172",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      186977
+    ],
+    [
+      303260,
+      535873
+    ],
+    [
+      653402,
+      894480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4033443,
+      "pcmSha256": "f59fa5602a12c2f92633fd38b92795250b964df8ce43d8585da48f9ce5440867",
+      "speechLeadFrames": 6904,
+      "speechTrailFrames": 42511
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4033443,
+      "endFrame48k": 4129443,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "9875d5e201f71d2cd7a5ef20706cadf1e4a25810a4f0230f59b62ff46f1cc172",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38844,
+      "text": "Questions 59 through 61 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 4289043,
+      "pcmSha256": "f59fa5602a12c2f92633fd38b92795250b964df8ce43d8585da48f9ce5440867",
+      "speechLeadFrames": 6904,
+      "speechTrailFrames": 42511
+    },
+    {
+      "phase": "question-stem",
+      "question": 59,
+      "startFrame48k": 4289043,
+      "endFrame48k": 4476020,
+      "pcmSha256": "7af6da5b0b8016feb9eeadf99dd4607a02a1d73ccd463e08fa08aed08b13942d",
+      "speechLeadFrames": 7049,
+      "speechTrailFrames": 17561,
+      "text": "Number 59. What should Mina upload?"
+    },
+    {
+      "phase": "response",
+      "question": 59,
+      "startFrame48k": 4476020,
+      "endFrame48k": 4860020,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 60,
+      "startFrame48k": 4860020,
+      "endFrame48k": 5092633,
+      "pcmSha256": "05003852b903b7137d9de8fb6b4dc464701ac1372657bbdf5bcba1c4193bb25e",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 17049,
+      "text": "Number 60. Why will Jon change the reply-to address?"
+    },
+    {
+      "phase": "response",
+      "question": 60,
+      "startFrame48k": 5092633,
+      "endFrame48k": 5476633,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 61,
+      "startFrame48k": 5476633,
+      "endFrame48k": 5717711,
+      "pcmSha256": "70b4136257a31adb8d82481a75075371ea75d7ba68dc02d7f56b020cc3bc94e8",
+      "speechLeadFrames": 17058,
+      "speechTrailFrames": 39144,
+      "text": "Number 61. What is Jon likely to request?"
+    },
+    {
+      "phase": "response",
+      "question": 61,
+      "startFrame48k": 5717711,
+      "endFrame48k": 6101711,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6101711,
+      "endFrame48k": 6197711,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g059/media/audio/formal-groups/test-16/t16-g059.ogg",
+      "pcmSamples": 6197711,
+      "pcmSha256": "8e0cb87883d3734cb8a98dcbbfc57b4b24ea0bc90f9465a103fc94cc2d32bb10",
+      "decodedSamples": 6197711,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518621,
+      "bytes": 681194,
+      "sha256": "15d4a6053efda8207748eefb915c25b4b94ca1441835140b5bf51b2d04ae8724",
+      "averageKbps": 42.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g059/media/audio/practice-groups/test-16/t16-g059.ogg",
+      "pcmSamples": 4129443,
+      "pcmSha256": "e6aaa3fece55b1d12104b564b86e9803f9862ba638baac7a95a985539da371ec",
+      "decodedSamples": 4129443,
+      "leadingQuietSamples": 100870,
+      "trailingQuietSamples": 137362,
+      "bytes": 546947,
+      "sha256": "54d89320646622266c929592e23a7582095572d3feea4134e21f1804f06000a3",
+      "averageKbps": 50.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

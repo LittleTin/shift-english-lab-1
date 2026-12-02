@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g065",
+  "questionNumbers": [
+    65,
+    66,
+    67
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-032-070.json",
+    "sha256": "b1efbb1332e18278d0665e513b327f51eabe482f3968e267697bb7109a2752df"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g065/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "c721f91ea4f5a124ea62a03533bfdd0585b9b91bb0d1d8607d64361751632336",
+      "wavSha256": "a5f57db48eb39ec9b3b16e71f72ea67b62082eb5fbe0872bc0570f1f8d0cea5e",
+      "pcmSha256": "7fe132a7663dd87afc275237793e77406b9ce5775ab85bef6261a5264c93e810",
+      "samples": 3474000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "5a2aee975a7c0b59c0b373e7557330def7138981f471ad068b4ecad75ebe89b4",
+      "wavSha256": "42bf82f38a7089bb8b557b2b36c6bbd3ab1d2853356842c5e9919136c05ab2e9",
+      "pcmSha256": "82206a42f1ea6d7e75701a2a7268755e4a7755bae595fafe761539fa8a6b4b5d",
+      "samples": 1280880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "1d9de938ba401721ae7126656485b5afce0382d047b6f477e6bee6b6cdcef9c1",
+      "wavSha256": "b1562a5eac3355e5fbc283c3e02a23e5355d36c68bbdcc892cad510d1c72c869",
+      "pcmSha256": "202ab11dd15c5d974e843a9208a9c0fdb968ffb42ed0c75d8867e5863318536e",
+      "samples": 274800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      297857
+    ],
+    [
+      413850,
+      804714
+    ],
+    [
+      921042,
+      1280880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3570000,
+      "pcmSha256": "7fe132a7663dd87afc275237793e77406b9ce5775ab85bef6261a5264c93e810",
+      "speechLeadFrames": 9223,
+      "speechTrailFrames": 41390
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3570000,
+      "endFrame48k": 3666000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 370800,
+      "pcmSha256": "202ab11dd15c5d974e843a9208a9c0fdb968ffb42ed0c75d8867e5863318536e",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39143,
+      "text": "Questions 65 through 67 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 370800,
+      "endFrame48k": 387600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 387600,
+      "endFrame48k": 3861600,
+      "pcmSha256": "7fe132a7663dd87afc275237793e77406b9ce5775ab85bef6261a5264c93e810",
+      "speechLeadFrames": 9223,
+      "speechTrailFrames": 41390
+    },
+    {
+      "phase": "question-stem",
+      "question": 65,
+      "startFrame48k": 3861600,
+      "endFrame48k": 4159457,
+      "pcmSha256": "f639d8bb39e7d6c7e37ceb44c622e5ce67c93a26744cac617d72f75bf807c806",
+      "speechLeadFrames": 7001,
+      "speechTrailFrames": 17028,
+      "text": "Number 65. Look at the graphic. Which kit should Nia choose?"
+    },
+    {
+      "phase": "response",
+      "question": 65,
+      "startFrame48k": 4159457,
+      "endFrame48k": 4543457,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 66,
+      "startFrame48k": 4543457,
+      "endFrame48k": 4934321,
+      "pcmSha256": "4337d455c54cbc5663cbd71d034901a9700cafd37ef5c3197b08c3ade53db768",
+      "speechLeadFrames": 16924,
+      "speechTrailFrames": 16853,
+      "text": "Number 66. Which finding from Jules’s test would most strongly support that the connected feed is supplying the soil?"
+    },
+    {
+      "phase": "response",
+      "question": 66,
+      "startFrame48k": 4934321,
+      "endFrame48k": 5318321,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 67,
+      "startFrame48k": 5318321,
+      "endFrame48k": 5678159,
+      "pcmSha256": "46ab07f5a80914d39a7bc40ed4501d42475b4d144a935f3d0700a9c643730249",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 39228,
+      "text": "Number 67. What can Nia ask her sister to do so that neither of them has to make a special trip?"
+    },
+    {
+      "phase": "response",
+      "question": 67,
+      "startFrame48k": 5678159,
+      "endFrame48k": 6062159,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6062159,
+      "endFrame48k": 6158159,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g065/media/audio/formal-groups/test-16/t16-g065.ogg",
+      "pcmSamples": 6158159,
+      "pcmSha256": "eee413d329c6e3a94cfd8d509e6e8d08549bb031c68a71ecbfd0c4380e5824fa",
+      "decodedSamples": 6158159,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518466,
+      "bytes": 779824,
+      "sha256": "19a28fe424ee9d6ac4d922013fedd801710a86af800e0abe7dd9e0c06fc7e842",
+      "averageKbps": 48.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g065/media/audio/practice-groups/test-16/t16-g065.ogg",
+      "pcmSamples": 3666000,
+      "pcmSha256": "9c151a003504f93ab15b164a199d591eed44aec41825f9a959ba7ab700c3e599",
+      "decodedSamples": 3666000,
+      "leadingQuietSamples": 105007,
+      "trailingQuietSamples": 136168,
+      "bytes": 577628,
+      "sha256": "81521d2f7978b12e09c15780c4cdb79e55a83bfb70134f3e02bea915436ad9c7",
+      "averageKbps": 60.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

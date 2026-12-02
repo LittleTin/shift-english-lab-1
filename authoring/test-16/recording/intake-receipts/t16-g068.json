@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g068",
+  "questionNumbers": [
+    68,
+    69,
+    70
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-032-070.json",
+    "sha256": "b1efbb1332e18278d0665e513b327f51eabe482f3968e267697bb7109a2752df"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g068/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "832e98bbb7bbc81b173f9521e79cfe03b6ba6eb0db6babfec8f1f1c416a7e880",
+      "wavSha256": "69a38e511bdd7b2445ff5c8297a894adefa166a1d9bc5bc34e1d8ed3123abe50",
+      "pcmSha256": "89b55feac909db79e94688981c0c9ebc8bd1647da79d12b13f8305b8ee10122a",
+      "samples": 3576575,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d196551f63dd101977c9b32ae5f612e2611b96b50e581680f70aa93a3ec77326",
+      "wavSha256": "0d9423407ccfe88abcd58b5ad56ee89f5c5a0ea3337289c4366923e7c3585484",
+      "pcmSha256": "eb764eb3ee6169dec31fdc51fc8597e92f4aae56d008686f92a8316229f54cda",
+      "samples": 1216080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0e4dc1df51a1b3a14a37bc122701d3d515d76e4069463d8ec8f5b7b39bbf5f21",
+      "wavSha256": "8a0d9a37c58de23b6d379a7670a9e759450079698d938d4a8f1552c8a9d8b2a5",
+      "pcmSha256": "e52facda7b022c3e3c4c25338be8e95cedffb2bb60aa3cd52ddec5f53fbe5d23",
+      "samples": 255000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      328027
+    ],
+    [
+      444083,
+      717092
+    ],
+    [
+      833435,
+      1216080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3672575,
+      "pcmSha256": "89b55feac909db79e94688981c0c9ebc8bd1647da79d12b13f8305b8ee10122a",
+      "speechLeadFrames": 6432,
+      "speechTrailFrames": 41397
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3672575,
+      "endFrame48k": 3768575,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 351000,
+      "pcmSha256": "e52facda7b022c3e3c4c25338be8e95cedffb2bb60aa3cd52ddec5f53fbe5d23",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38781,
+      "text": "Questions 68 through 70 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 351000,
+      "endFrame48k": 367800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 367800,
+      "endFrame48k": 3944375,
+      "pcmSha256": "89b55feac909db79e94688981c0c9ebc8bd1647da79d12b13f8305b8ee10122a",
+      "speechLeadFrames": 6432,
+      "speechTrailFrames": 41397
+    },
+    {
+      "phase": "question-stem",
+      "question": 68,
+      "startFrame48k": 3944375,
+      "endFrame48k": 4272402,
+      "pcmSha256": "6669df67d15460dac75a5ed202c86e72760a295876252b590cbea32e0472e3f9",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17790,
+      "text": "Number 68. Look at the graphic. Which songs will Priya hear, in order?"
+    },
+    {
+      "phase": "response",
+      "question": 68,
+      "startFrame48k": 4272402,
+      "endFrame48k": 4656402,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 69,
+      "startFrame48k": 4656402,
+      "endFrame48k": 4929411,
+      "pcmSha256": "a70112a109f5df76fd5d9e3b375f1ee4afff8d0f866180347c7bdad73177df9f",
+      "speechLeadFrames": 17222,
+      "speechTrailFrames": 17449,
+      "text": "Number 69. What would be the most appropriate reply to Evan’s message?"
+    },
+    {
+      "phase": "response",
+      "question": 69,
+      "startFrame48k": 4929411,
+      "endFrame48k": 5313411,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 70,
+      "startFrame48k": 5313411,
+      "endFrame48k": 5696056,
+      "pcmSha256": "317b8e35f667f7ee8e94c0a4d3fb1180b6d4fe02933a955510655e892fffafaf",
+      "speechLeadFrames": 16869,
+      "speechTrailFrames": 38580,
+      "text": "Number 70. Which change would let the shop compare the preferences of seated and standing listeners more fairly?"
+    },
+    {
+      "phase": "response",
+      "question": 70,
+      "startFrame48k": 5696056,
+      "endFrame48k": 6080056,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6080056,
+      "endFrame48k": 6176056,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g068/media/audio/formal-groups/test-16/t16-g068.ogg",
+      "pcmSamples": 6176056,
+      "pcmSha256": "d2bb210e078fd287dccb371d1578495d7e9f87dcbf6269d85be5b3c7e866bcff",
+      "decodedSamples": 6176056,
+      "leadingQuietSamples": 103352,
+      "trailingQuietSamples": 518527,
+      "bytes": 695019,
+      "sha256": "45f39c0d4fd42d9cd03f7e96c5031043f9eeec70d1d101dcb02719eb032b3af2",
+      "averageKbps": 43.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g068/media/audio/practice-groups/test-16/t16-g068.ogg",
+      "pcmSamples": 3768575,
+      "pcmSha256": "8ae066f877bdd166419536d00578c68586bb8a93d48622e2b90f62f4f0c504da",
+      "decodedSamples": 3768575,
+      "leadingQuietSamples": 102313,
+      "trailingQuietSamples": 136445,
+      "bytes": 503192,
+      "sha256": "ec06a9839f83693d85531e3761286a5f4086b3934c2f9bff504cd49ec3d61394",
+      "averageKbps": 51.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

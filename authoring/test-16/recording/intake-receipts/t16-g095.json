@@ -1,0 +1,201 @@
+{
+  "testId": "test-16",
+  "edition": "t16",
+  "lockVersion": "t16-q-lock-v1",
+  "questionLockCommit": "f2b6bbce21f510dbf5ea9cc6d2ae66c5cc8066bc",
+  "groupId": "t16-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-16/recording/manuscript-071-100.json",
+    "sha256": "02bddd099166b42bdbf232cee6cde42f815dd22c49a3006ceeca80771be85cc8"
+  },
+  "lockedGroupSource": "authoring/test-16/groups/t16-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "cbcc94e9b084e29221061c5f2d6cd8841ca42570613b1bafd46a6c68917a5d6f",
+      "wavSha256": "e06f321329feb7a3a6351609bb95c18a54fbc55ccec6bd6bdbc1df39d1c93c2e",
+      "pcmSha256": "f2fd196719fe59d2e399a932ecdc2db51144aa00dd926c97c81528545d007fb4",
+      "samples": 4441800,
+      "attempt": 3
+    },
+    "stems": {
+      "ssmlSha256": "37992d79c4b4e6f166a29282200f413e8d00796484f13cb1f003d4983725c8ff",
+      "wavSha256": "ecb6b3f9a4d72f484c3cfd674ce66d4f2e51accc685d1d6e3f491e11c8b1e6c0",
+      "pcmSha256": "b7fd2f8c790e5a0a9a365c5666ff2e33b9f78174727cb374416c077944b93f3f",
+      "samples": 1303080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "30420cc6360a13922fc17edb01c5fa6e368796dffad7a675664c65ce54f4399e",
+      "wavSha256": "a4a3363e6aadc513923aabf961a6fbc2c14f2132b79d06a2b1a18d9009dfb47e",
+      "pcmSha256": "b0ca4194d64e1cff473df2ae186ce3bba3c7a640d9a9945395ecf822e6cd4cea",
+      "samples": 247800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      335409
+    ],
+    [
+      451054,
+      809492
+    ],
+    [
+      926413,
+      1303080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4537800,
+      "pcmSha256": "f2fd196719fe59d2e399a932ecdc2db51144aa00dd926c97c81528545d007fb4",
+      "speechLeadFrames": 7247,
+      "speechTrailFrames": 38595
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4537800,
+      "endFrame48k": 4633800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 343800,
+      "pcmSha256": "b0ca4194d64e1cff473df2ae186ce3bba3c7a640d9a9945395ecf822e6cd4cea",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 38784,
+      "text": "Questions 95 through 97 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 343800,
+      "endFrame48k": 360600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 360600,
+      "endFrame48k": 4802400,
+      "pcmSha256": "f2fd196719fe59d2e399a932ecdc2db51144aa00dd926c97c81528545d007fb4",
+      "speechLeadFrames": 7247,
+      "speechTrailFrames": 38595
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 4802400,
+      "endFrame48k": 5137809,
+      "pcmSha256": "e733a2a7d053077e7c26e060e09373afc2a16babf7a71205dade9df35c8c9536",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17442,
+      "text": "Number 95. Look at the graphic. Which hall assignment meets today’s cart rules?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 5137809,
+      "endFrame48k": 5521809,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 5521809,
+      "endFrame48k": 5880247,
+      "pcmSha256": "1003dfe23a63891ea9aa7e9a61aaebb5613039e0bca1c4cc11d154708eee442a",
+      "speechLeadFrames": 16906,
+      "speechTrailFrames": 16964,
+      "text": "Number 96. Which reply would address what Ruth needs without changing either crew’s long-term assignment?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 5880247,
+      "endFrame48k": 6264247,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 6264247,
+      "endFrame48k": 6640914,
+      "pcmSha256": "b010770d98895d26c65a2e71a5b49109db5ea6dc41ed263ceb3a1b0476d43b0e",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 38759,
+      "text": "Number 97. Which wording would prevent both misunderstandings, whichever side of the door people are on?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 6640914,
+      "endFrame48k": 7024914,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7024914,
+      "endFrame48k": 7120914,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-16/groups/t16-g095/media/audio/formal-groups/test-16/t16-g095.ogg",
+      "pcmSamples": 7120914,
+      "pcmSha256": "5b78fae7ff9a52b9f811895d6ad035542a91662d3c550f888cd1238ac533651c",
+      "decodedSamples": 7120914,
+      "leadingQuietSamples": 103323,
+      "trailingQuietSamples": 518549,
+      "bytes": 896198,
+      "sha256": "1d074250b33f523fc7542de0f7d42dbe19206e8a56fdb8cf4396b2e575c7eb97",
+      "averageKbps": 48.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-16/groups/t16-g095/media/audio/practice-groups/test-16/t16-g095.ogg",
+      "pcmSamples": 4633800,
+      "pcmSha256": "9af97f0e273372477a718e77f42413ab6567955ec0977d19a8bcf5da22c6a153",
+      "decodedSamples": 4633800,
+      "leadingQuietSamples": 103245,
+      "trailingQuietSamples": 134565,
+      "bytes": 693810,
+      "sha256": "a29c0f20173ec7bdfeac78cf2d10201c0da61f5e77d26d1b2c50658b2bb47f43",
+      "averageKbps": 57.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
