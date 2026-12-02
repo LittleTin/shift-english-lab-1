@@ -1,0 +1,70 @@
+{
+  "id": "t17-q146",
+  "testId": "test-17",
+  "groupId": "t17-r-q143-146",
+  "number": 146,
+  "part": 6,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "Choose the best completion for blank 146.",
+  "promptZh": "選出最適合填入第 146 格的答案。",
+  "answer": "D",
+  "revision": 1,
+  "options": [
+    {
+      "id": "A",
+      "text": "recover both figures from the original March records because the system stored all the changes",
+      "zh": "從三月的原始紀錄取出兩個數字，因為系統儲存了所有變更",
+      "whyZh": "系統有變更資料，卻沒有記錄是顧客或客服所為，無法得出兩個數字。"
+    },
+    {
+      "id": "B",
+      "text": "reconstruct the exact cancellation count only after putting March’s changes into the two new columns",
+      "zh": "必須先把三月的變更填進兩個新欄，才能重算精確的取消總數",
+      "whyZh": "取消在匯出檔有獨立記錄，不用先重排顧客與客服變更；三月原先也沒保留分欄需要的資訊。"
+    },
+    {
+      "id": "C",
+      "text": "preserve the old copies and tell customers that neither request can be answered from March’s files",
+      "zh": "保留舊副本，並告知顧客兩個問題都無法從三月檔案回答",
+      "whyZh": "無法重建客服數沒錯，但可以由匯出檔逐列計算完成的取消。"
+    },
+    {
+      "id": "D",
+      "text": "recover March’s exact cancellation count from the export, but not the number of edits made by support",
+      "zh": "從匯出檔取得三月確切的取消筆數，但無法得知客服做了幾筆修改",
+      "whyZh": "完成取消有每筆一列，變更卻沒有操作者分類；只有前者能精確計算。"
+    }
+  ],
+  "evidence": "The system stored each change, but not whether it came from a customer or someone here.\nCancellations were different: each completed cancellation got its own row in the downloadable export.\nThat export still includes those rows, and customers can download March again if they need it.\nThe help desk has asked if we can use the April layout to answer two March questions: how many cancellations went through, and how many changes came from support.",
+  "evidenceSpans": [
+    {
+      "charStart": 186,
+      "charEnd": 273,
+      "quote": "The system stored each change, but not whether it came from a customer or someone here."
+    },
+    {
+      "charStart": 274,
+      "charEnd": 375,
+      "quote": "Cancellations were different: each completed cancellation got its own row in the downloadable export."
+    },
+    {
+      "charStart": 376,
+      "charEnd": 470,
+      "quote": "That export still includes those rows, and customers can download March again if they need it."
+    },
+    {
+      "charStart": 1475,
+      "charEnd": 1637,
+      "quote": "The help desk has asked if we can use the April layout to answer two March questions: how many cancellations went through, and how many changes came from support."
+    }
+  ],
+  "explanationZh": "取消紀錄和變更紀錄保留的資訊不同。可從匯出檔計算已完成的取消；保存舊變更不代表能辨認操作者，換新版面也不會補出客服筆數。",
+  "vocabulary": [
+    {
+      "term": "went through",
+      "zh": "完成；成功處理",
+      "note": "此處指一筆取消已處理完畢，而不是僅提出取消要求。"
+    }
+  ]
+}
