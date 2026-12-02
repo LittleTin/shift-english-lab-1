@@ -1,0 +1,74 @@
+{
+  "id": "t16-q061",
+  "testId": "test-16",
+  "number": 61,
+  "part": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "What is Jon likely to request?",
+  "promptZh": "Jon 可能會提出什麼要求？",
+  "options": [
+    {
+      "id": "A",
+      "text": "A small run of finished labels that the courier can test after three.",
+      "zh": "先印一小批完成品，三點後再給物流業者測試。",
+      "whyZh": "沒有提到要先做小量印刷；優先目的是在正式開印前解除疑慮。"
+    },
+    {
+      "id": "B",
+      "text": "A replacement image that shows the front more clearly.",
+      "zh": "換一張能把正面拍得更清楚的圖片。",
+      "whyZh": "正面已經有打樣，但會影響物流驗收的條碼在背面。"
+    },
+    {
+      "id": "C",
+      "text": "An extension of the delivery deadline without changing the print schedule.",
+      "zh": "延後交貨期限，但不改印刷時間。",
+      "whyZh": "若照原時程開始印，延後交貨仍無法避免印出無法掃描的標籤。"
+    },
+    {
+      "id": "D",
+      "text": "A pause so the barcode on the reverse can be verified.",
+      "zh": "先暫停印刷，好確認背面的條碼。",
+      "whyZh": "這能在正式印製前確認物流業者能掃描，不必冒整批報廢的風險。"
+    }
+  ],
+  "answer": "D",
+  "evidence": "The printer sent a picture of the front.\nThe courier won’t accept a return if its scanner can’t read the barcode on the back.\nThe printer will start the run at three unless we tell them to wait.\nI'd rather pay for one more delivery than risk having to throw the whole batch out.",
+  "explanationZh": "目前的打樣只顯示正面，退貨能否被物流收件卻取決於背面條碼能否掃描。印刷預定自動開始，Jon 又寧願多付運費也不願報廢整批，因此最可能請印刷廠先暫停，等背面條碼確認後再印。",
+  "vocabulary": [
+    {
+      "term": "the run",
+      "zh": "這一批的印製",
+      "note": "在印刷廠的語境，run 是一次印製作業，不是運送行程。"
+    }
+  ],
+  "revision": 1,
+  "groupId": "t16-g059",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 5,
+      "startChar": 59,
+      "endChar": 99,
+      "exactQuote": "The printer sent a picture of the front."
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 100,
+      "endChar": 184,
+      "exactQuote": "The courier won’t accept a return if its scanner can’t read the barcode on the back."
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 185,
+      "endChar": 253,
+      "exactQuote": "The printer will start the run at three unless we tell them to wait."
+    },
+    {
+      "turnOrdinal": 6,
+      "startChar": 0,
+      "endChar": 83,
+      "exactQuote": "I'd rather pay for one more delivery than risk having to throw the whole batch out."
+    }
+  ]
+}

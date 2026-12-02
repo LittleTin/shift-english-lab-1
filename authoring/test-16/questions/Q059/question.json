@@ -1,0 +1,80 @@
+{
+  "id": "t16-q059",
+  "testId": "test-16",
+  "number": 59,
+  "part": 3,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "What should Mina upload?",
+  "promptZh": "Mina 應該上傳哪一份文件？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The card statement that shows the office supply charge.",
+      "zh": "列有辦公用品款項的信用卡帳單。",
+      "whyZh": "雖然帳單可對應到該張卡的款項，但它不是銀行指定的供應商發票。"
+    },
+    {
+      "id": "B",
+      "text": "The corrected invoice the supplier sent by email.",
+      "zh": "供應商以電子郵件寄來的更正發票。",
+      "whyZh": "發票對應由該卡支付的辦公用品訂單，也是為了修正系統中舊名稱而另寄的版本。"
+    },
+    {
+      "id": "C",
+      "text": "The invoice issued in the new name for the paper order.",
+      "zh": "以公司新名稱開立的紙張訂單發票。",
+      "whyZh": "名稱符合要求，但這筆不是用待更名的那張卡付款，而是 Eun 自己付的。"
+    },
+    {
+      "id": "D",
+      "text": "The portal invoice for the office supply order.",
+      "zh": "供應商系統中的辦公用品訂單發票。",
+      "whyZh": "雖然對應正確的卡片交易，發票上仍是舊的公司名稱。"
+    }
+  ],
+  "answer": "B",
+  "evidence": "The bank wants a supplier invoice with our new company name.\nIt has to be for something paid for with the card whose name is changing.\nThe office supply order was on that card, but the invoice in the supplier portal still has the old name.\nThey emailed me a corrected invoice for that order because the portal wouldn't let them replace it.\nbut Eun paid for that one herself.",
+  "explanationZh": "銀行要的是公司新名稱的供應商發票，還要能對應待更名卡片支付的消費。辦公用品是用這張卡付的，供應商寄來的更正發票則修正了公司名稱。",
+  "vocabulary": [
+    {
+      "term": "corrected invoice",
+      "zh": "更正發票",
+      "note": "指修正原始發票錯誤後的版本，不代表發生第二筆交易。"
+    }
+  ],
+  "revision": 1,
+  "groupId": "t16-g059",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 60,
+      "exactQuote": "The bank wants a supplier invoice with our new company name."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 61,
+      "endChar": 134,
+      "exactQuote": "It has to be for something paid for with the card whose name is changing."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 135,
+      "endChar": 239,
+      "exactQuote": "The office supply order was on that card, but the invoice in the supplier portal still has the old name."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 99,
+      "exactQuote": "They emailed me a corrected invoice for that order because the portal wouldn't let them replace it."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 211,
+      "endChar": 245,
+      "exactQuote": "but Eun paid for that one herself."
+    }
+  ]
+}
