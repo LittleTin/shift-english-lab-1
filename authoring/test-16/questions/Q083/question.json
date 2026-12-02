@@ -5,70 +5,100 @@
   "part": 4,
   "groupId": "t16-g083",
   "topic": "daily",
-  "difficulty": "intermediate",
-  "prompt": "The coordinator wants to know whether more items were actually moved after a second check. Which comparison would answer that?",
-  "promptZh": "協調員想知道複檢後實際換箱的物品是否增加。哪項比較能回答這個問題？",
+  "difficulty": "advanced",
+  "prompt": "Which comparison between the two days would show whether more envelopes in Kai’s sample moved to a different bin at the second check?",
+  "promptZh": "兩天的哪些紀錄應拿來比較，才知道 Kai 樣本中於複檢時換箱的信封是否變多？",
   "options": [
     {
       "id": "A",
-      "text": "Compare the number of square-marked entries in the conveyor log on the two days.",
-      "zh": "比較兩天輸送帶旁紀錄中有小方格的筆數。",
-      "whyZh": "紀錄已限定為真的換過箱的物品；從中對照小方格，剛好只計因複檢而換箱的。"
+      "text": "Compare the number of square-marked envelope entries whose two bin numbers differ.",
+      "zh": "比較有小方格、兩側箱號不同的信封紀錄數。",
+      "whyZh": "同時限定 Kai 的信封、確實複檢、以及複檢後實際換箱。"
     },
     {
       "id": "B",
-      "text": "Compare the count of all entries in the conveyor log on those two days.",
-      "zh": "比較那兩天輸送帶旁紀錄的總筆數。",
-      "whyZh": "會把初次分類就換箱、沒複檢的物品也算進去。"
+      "text": "Compare the number of square-marked envelope entries regardless of their bin numbers.",
+      "zh": "比較所有有小方格的信封紀錄，不管箱號。",
+      "whyZh": "限定信封和複檢沒錯，但也算進複檢後沒換箱的物件。"
     },
     {
       "id": "C",
-      "text": "Compare the tallies of everything flagged for a second look because the inspection workloads matched.",
-      "zh": "因檢查的工作量相同，就比較兩天登記為須複檢的全部件數。",
-      "whyZh": "登記複檢不等於實際換箱；同樣工作量也不會消除兩個指標的差異。"
+      "text": "Compare the number of square-marked entries with different bin numbers for all packaging.",
+      "zh": "把所有包裝中有方格且箱號不同的紀錄拿來比較。",
+      "whyZh": "複檢及換箱兩項對了，但混入 Kai 信封以外的包裝。"
     },
     {
       "id": "D",
-      "text": "Compare the number of unmarked entries in the log on the two days.",
-      "zh": "比較紀錄中兩天沒有小方格的筆數。",
-      "whyZh": "沒方格的是初次分類就換箱的物品，與所要測的複檢結果相反。"
+      "text": "Compare the number of envelope entries with different bin numbers regardless of the square.",
+      "zh": "不管有無方格，比較箱號有改的信封紀錄。",
+      "whyZh": "樣本和換箱對了，但沒方格的箱號紀錄的是初次分類，不能和複檢混計。"
     }
   ],
   "answer": "A",
-  "evidence": "The tally includes both items that turn out to have been put in the right bin and items we move to a different bin.\nThe log next to the conveyor shows every item that left the second check in a different bin from the one it was found in.\nIt also lists items staff moved during the initial sort without sending them for a second check.\nEntries from the second check have a small square; those from the initial sort don’t.",
+  "evidence": "Good morning, volunteers.\nYesterday I said, ‘We’re catching more.’ With the new lamp, more items got a second look, but that includes items that stayed where we found them.\nLet’s go back to the forty mailing envelopes Kai looked at each day.\nThe conveyor log has one row for each of those envelopes and for other packaging as well.\nKai was the only one checking mailing envelopes on those two days.\nA square means an item went through the second check; it doesn’t tell you what happened to it.\nEach entry has a bin number on either side of an arrow.\nFor a square-marked entry, those are the bins just before and just after the second check.\nFor the other entries, the numbers show where the item was first put and where it ended the initial sort.",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
-      "startChar": 175,
-      "endChar": 290,
-      "exactQuote": "The tally includes both items that turn out to have been put in the right bin and items we move to a different bin."
+      "startChar": 0,
+      "endChar": 25,
+      "exactQuote": "Good morning, volunteers."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 358,
-      "endChar": 479,
-      "exactQuote": "The log next to the conveyor shows every item that left the second check in a different bin from the one it was found in."
+      "startChar": 26,
+      "endChar": 172,
+      "exactQuote": "Yesterday I said, ‘We’re catching more.’ With the new lamp, more items got a second look, but that includes items that stayed where we found them."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 480,
-      "endChar": 576,
-      "exactQuote": "It also lists items staff moved during the initial sort without sending them for a second check."
+      "startChar": 173,
+      "endChar": 241,
+      "exactQuote": "Let’s go back to the forty mailing envelopes Kai looked at each day."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 577,
-      "endChar": 662,
-      "exactQuote": "Entries from the second check have a small square; those from the initial sort don’t."
+      "startChar": 242,
+      "endChar": 331,
+      "exactQuote": "The conveyor log has one row for each of those envelopes and for other packaging as well."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 332,
+      "endChar": 398,
+      "exactQuote": "Kai was the only one checking mailing envelopes on those two days."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 399,
+      "endChar": 493,
+      "exactQuote": "A square means an item went through the second check; it doesn’t tell you what happened to it."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 494,
+      "endChar": 549,
+      "exactQuote": "Each entry has a bin number on either side of an arrow."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 550,
+      "endChar": 640,
+      "exactQuote": "For a square-marked entry, those are the bins just before and just after the second check."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 641,
+      "endChar": 746,
+      "exactQuote": "For the other entries, the numbers show where the item was first put and where it ended the initial sort."
     }
   ],
-  "explanationZh": "件數表衡量的是要再看多少件，不是換了多少件。輸送帶旁的紀錄列出所有實際換箱的物品，其中只有經複檢的項目有小方格；比較兩天有方格的筆數才是所問的變化。",
+  "explanationZh": "應同時套三個條件。兩天只有 Kai 檢查郵寄信封，所以先排除其他包裝；小方格才表示曾複檢；在那些列裡，箭頭兩側箱號不同才是複檢換箱。不能把申請複檢的總數或初次分類當成結果。",
   "vocabulary": [
     {
-      "term": "tally",
-      "zh": "件數統計",
-      "note": "在這裡是登記要複檢的件數，與實際換箱的紀錄不同。"
+      "term": "square-marked entry",
+      "zh": "有方格標記的紀錄",
+      "note": "表示這筆有經過複檢；是否換箱要再看箭頭兩側的箱號。"
     }
   ],
-  "revision": 2
+  "revision": 3
 }
