@@ -1,0 +1,80 @@
+{
+  "id": "t16-q193",
+  "testId": "test-16",
+  "groupId": "t16-r-q191-195",
+  "number": 193,
+  "part": 7,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "What should the team do to prepare an image for the public recap?",
+  "promptZh": "團隊應如何準備公開活動回顧的照片？",
+  "answer": "B",
+  "options": [
+    {
+      "id": "A",
+      "text": "Use Photo A as it is.",
+      "zh": "直接使用 A 照片。",
+      "whyZh": "兩塊布片雖都同意公開，接縫卻被摺痕遮住，不符合回顧照片的要求。"
+    },
+    {
+      "id": "B",
+      "text": "Crop the edge of Photo B.",
+      "zh": "裁掉 B 照片的邊緣。",
+      "whyZh": "裁掉邊緣未同意公開的那塊，能讓照片保留已同意的布片及接縫。"
+    },
+    {
+      "id": "C",
+      "text": "Crop Photo C along the seam.",
+      "zh": "沿接縫裁切 C 照片。",
+      "whyZh": "接縫一側就是未同意公開的布片，裁掉它，就無法保留兩塊布片在接縫處如何相接的畫面。"
+    },
+    {
+      "id": "D",
+      "text": "Use Photo B as it is.",
+      "zh": "直接使用 B 照片。",
+      "whyZh": "不裁切的話，畫面邊緣仍會有未同意公開的布片。"
+    }
+  ],
+  "evidence": "For the center’s public recap, however, use only squares whose makers opted in.\nA photograph showing an approved square may be cropped to remove an unapproved one.\nIf cropping an image would remove that seam, use another image instead.\nIn Photo B, the seam is visible between two approved squares.\nA separate unapproved square appears at the far edge and can be removed without cutting into either of the two approved squares.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 604,
+      "charEnd": 683,
+      "quote": "For the center’s public recap, however, use only squares whose makers opted in."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 684,
+      "charEnd": 767,
+      "quote": "A photograph showing an approved square may be cropped to remove an unapproved one."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 805,
+      "charEnd": 876,
+      "quote": "If cropping an image would remove that seam, use another image instead."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 999,
+      "charEnd": 1060,
+      "quote": "In Photo B, the seam is visible between two approved squares."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 1061,
+      "charEnd": 1189,
+      "quote": "A separate unapproved square appears at the far edge and can be removed without cutting into either of the two approved squares."
+    }
+  ],
+  "explanationZh": "公開照片不能有未同意的布片，又必須看得到接縫。B 的未同意布片在畫面邊緣，能裁掉而保留中間已同意的兩塊布片和它們之間的接縫。",
+  "vocabulary": [
+    {
+      "term": "joining seam",
+      "zh": "接合縫",
+      "note": "布片在這條縫處相連；並非布片上原有的摺痕。"
+    }
+  ],
+  "revision": 1
+}
