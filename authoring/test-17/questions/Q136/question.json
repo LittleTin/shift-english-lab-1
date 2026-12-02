@@ -5,56 +5,61 @@
   "number": 136,
   "part": 6,
   "topic": "business",
-  "difficulty": "intermediate",
+  "difficulty": "advanced",
   "prompt": "Choose the best completion for blank 136.",
   "promptZh": "選出最適合填入第 136 格的答案。",
-  "answer": "B",
-  "revision": 1,
+  "answer": "D",
+  "revision": 2,
   "options": [
     {
       "id": "A",
-      "text": "an appointment that’s confirmed for the next working day",
-      "zh": "已確認在下個工作日試用的預約",
-      "whyZh": "下個工作日才有人查預約簿，不表示試用已確認在那一天。"
+      "text": "a confirmed change, with the branch expected to cancel the original appointment",
+      "zh": "一項已確認的更改，分店應取消原本的預約",
+      "whyZh": "語音信箱只能收留言，沒有人確認新時段，也沒有改分店的預約簿。"
     },
     {
       "id": "B",
-      "text": "a request for a reply, not a confirmed booking",
-      "zh": "請對方回覆的請求，而不是已確認的預約",
-      "whyZh": "信箱只能收下想要的時段，沒有當場查簿或確認，只能等回覆。"
+      "text": "a changed appointment for the preferred time, provided the branch diary still lists the original time",
+      "zh": "只要分店的預約簿仍記著原時段，就已改到希望的新時段",
+      "whyZh": "原時段還在正表示它未被改掉，不能當成新時段已確認。"
     },
     {
       "id": "C",
-      "text": "a confirmed appointment that can only be moved by a branch",
-      "zh": "只有分店能更動的已確認預約",
-      "whyZh": "有留言不表示已確認，因此也沒有可讓分店更動的預約。"
+      "text": "a request that cancels the old slot immediately and leaves the new one unconfirmed",
+      "zh": "一則立即取消舊時段、但未確認新時段的請求",
+      "whyZh": "新時段未確認是對的，但留言本身也不會取消舊時段。"
     },
     {
       "id": "D",
-      "text": "a way to speak to a member of staff at a branch immediately",
-      "zh": "能立刻與分店人員通話的方法",
-      "whyZh": "新路由啟用後總機接到的是展示間的語音信箱，不是分店人員。"
+      "text": "a request that does not confirm the new time or cancel the original slot",
+      "zh": "一則既不確認新時段，也不取消原時段的請求",
+      "whyZh": "週末留言可先提出希望的時間，但不會改動已在分店預約簿上的時段。"
     }
   ],
-  "evidence": "Our main line starts sending new trial requests to the showroom on Monday. Friday’s calls on that number went to the branches. The showroom will follow up on those Friday requests if the branches haven’t replied by Monday. Calls to a branch’s own number stay with that branch.\nThe showroom desk shuts on Saturdays, but the branches still answer then. The showroom’s voicemail can record a preferred time, but there is nobody at the showroom to check the booking diary until the next working day. Once the new route is live, describe a Saturday voicemail on the main line as ____ [136] ____. The recording tool can schedule a change for any number; it doesn’t change where the calls actually go. ____ [137] ____ We shouldn’t send callers away on Saturday while the branches are still expected to take their calls.",
+  "evidence": "Confirmed branch appointments stay in the branch diary unless someone changes them in that diary.\nThe showroom’s voicemail can record a preferred time, but there is nobody at the showroom to check the booking diary until the next working day.\nOnce the new route is live, describe a main-line caller’s Saturday message about moving a confirmed branch appointment as ____ [136] ____.",
   "evidenceSpans": [
     {
-      "charStart": 73,
-      "charEnd": 349,
-      "quote": "Our main line starts sending new trial requests to the showroom on Monday. Friday’s calls on that number went to the branches. The showroom will follow up on those Friday requests if the branches haven’t replied by Monday. Calls to a branch’s own number stay with that branch."
+      "charStart": 350,
+      "charEnd": 447,
+      "quote": "Confirmed branch appointments stay in the branch diary unless someone changes them in that diary."
     },
     {
-      "charStart": 549,
-      "charEnd": 1084,
-      "quote": "The showroom desk shuts on Saturdays, but the branches still answer then. The showroom’s voicemail can record a preferred time, but there is nobody at the showroom to check the booking diary until the next working day. Once the new route is live, describe a Saturday voicemail on the main line as ____ [136] ____. The recording tool can schedule a change for any number; it doesn’t change where the calls actually go. ____ [137] ____ We shouldn’t send callers away on Saturday while the branches are still expected to take their calls."
+      "charStart": 721,
+      "charEnd": 865,
+      "quote": "The showroom’s voicemail can record a preferred time, but there is nobody at the showroom to check the booking diary until the next working day."
+    },
+    {
+      "charStart": 866,
+      "charEnd": 1004,
+      "quote": "Once the new route is live, describe a main-line caller’s Saturday message about moving a confirmed branch appointment as ____ [136] ____."
     }
   ],
-  "explanationZh": "電話進入的是展示間的週六語音信箱，可以表達希望的時間，但還沒經人確認預約簿。留言只能算是請求回覆。",
+  "explanationZh": "留言可提出想換到哪個時間，但展示間星期六沒有人可以對預約簿，因此該時段尚未確認。原來確認的是分店預約，只要沒人在分店預約簿上更改，舊時段就仍有效。",
   "vocabulary": [
     {
       "term": "booking diary",
       "zh": "預約簿",
-      "note": "用來確認時間是否可安排；錄下意願不等於查過預約簿。"
+      "note": "記錄已確認時段；語音留言不會自行改動這份記錄。"
     }
   ]
 }
