@@ -5,52 +5,58 @@
   "part": 7,
   "topic": "business",
   "groupId": "t17-r-q181-185",
-  "revision": 1,
-  "difficulty": "intermediate",
+  "revision": 2,
+  "difficulty": "advanced",
   "answer": "C",
-  "prompt": "What should the help desk tell a member who wants a desk at 12:30 but has not been invited to a meeting?",
-  "promptZh": "一位沒受邀參加會議的會員想在中午十二點半使用座位，服務台應該怎麼回答她？",
+  "prompt": "What should the help desk do so the visiting member can join the call on site?",
+  "promptZh": "服務櫃檯該怎麼做，才能讓這位來訪會員在現場加入視訊通話？",
   "options": [
     {
       "id": "A",
-      "text": "A reservation is needed before the receptionist can admit her.",
-      "zh": "她必須先預約，接待人員才能讓她進去。",
-      "whyZh": "原文沒說預約就能讓接待處提早開放座位區；接待處的鑰匙也打不開那裡。"
+      "text": "Let him use the guest-desk floor at 12:30 because reception is open.",
+      "zh": "因接待處已開放，十二點半讓他使用共用座位樓層。",
+      "whyZh": "接待處開門不代表共用座位樓層已開；有鑰匙的員工要到兩點才回來。"
     },
     {
       "id": "B",
-      "text": "The receptionist can admit her to a guest desk even before two.",
-      "zh": "不到兩點，接待人員就能讓她進訪客座位區。",
-      "whyZh": "接待處中午已開，但沒有能打開訪客座位區的鑰匙。"
+      "text": "Put the meeting host’s desk in his name because her meeting was cancelled.",
+      "zh": "因主持人的會議已取消，把她預約的座位改登記到這位會員名下。",
+      "whyZh": "會議取消不會釋出座位，而且主持人已表明還需要該座位。"
     },
     {
       "id": "C",
-      "text": "She can ask at reception at noon, but to use a guest desk without booking she’ll have to wait until two.",
-      "zh": "她中午可以去接待處詢問；若要免預約使用訪客座位，得等到下午兩點。",
-      "whyZh": "接待處的服務時間與訪客座位免預約開放的時間不同。"
+      "text": "Put the second desk in his name for 12:30 because its member no longer needs it.",
+      "zh": "原預約會員已不需要第二個座位，把十二點半的預約改登記到這位會員名下。",
+      "whyZh": "原預約人已確認不使用，故可重新登記；會議區中午已開，不需要會議邀請。"
     },
     {
       "id": "D",
-      "text": "The meeting-room host can admit her to a guest desk before two.",
-      "zh": "會議室接待人員可以在兩點前讓她進訪客座位區。",
-      "whyZh": "該人員只能讓受邀者提早進會議室，並不負責訪客座位。"
+      "text": "Tell him to come back at two because both desks still show as booked.",
+      "zh": "因系統仍顯示兩個座位已預約，請他兩點再來。",
+      "whyZh": "系統尚未更新，但第二位原預約人已確認不使用，現在就能改登記，無須等到兩點。"
     }
   ],
-  "explanationZh": "她十二點半可去開門的接待處詢問，但接待處不能替她打開座位區，會議室邀請也不是這個用途。能確定不必預約的訪客座位時間是下午兩點之後。",
-  "evidence": "At Pine, members can use guest desks without reserving after two. Reception opens at noon, but its key does not open the guest desks. The meeting-room host lets invited guests in earlier but does not look after desks.",
+  "explanationZh": "兩點以前不能用共用座位樓層，但十二點起可用會議區本人名下的預約座位。第一個座位的主持人仍要用，第二位原預約人明確說不用。即使系統還沒更新，櫃檯也能把第二個座位改登記到來訪會員名下，讓他十二點半使用。",
+  "evidence": "The guest-desk floor opens only while an employee with the floor key is available. A member can use a reserved desk in the meeting wing before then if the desk itself is booked in their name. An invitation to a meeting is not a desk reservation. Reassign a reserved desk only after the person who booked it confirms they will not use it. Cancelling a meeting does not release a desk booking.\nAt Pine, the employee with the guest-desk floor key returns at two. Reception and the meeting wing open at noon. One desk in the meeting wing was booked by the host of a cancelled meeting, but she wrote that she still needs her desk. The second desk was reserved by a member who wrote that he won’t need it because he will work from home today. Both desks still show as booked. A visiting member with no meeting invitation needs a desk at 12:30 for a video call.",
   "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 1294,
+      "charEnd": 1685,
+      "quote": "The guest-desk floor opens only while an employee with the floor key is available. A member can use a reserved desk in the meeting wing before then if the desk itself is booked in their name. An invitation to a meeting is not a desk reservation. Reassign a reserved desk only after the person who booked it confirms they will not use it. Cancelling a meeting does not release a desk booking."
+    },
     {
       "documentId": "doc2",
       "charStart": 1575,
-      "charEnd": 1792,
-      "quote": "At Pine, members can use guest desks without reserving after two. Reception opens at noon, but its key does not open the guest desks. The meeting-room host lets invited guests in earlier but does not look after desks."
+      "charEnd": 2037,
+      "quote": "At Pine, the employee with the guest-desk floor key returns at two. Reception and the meeting wing open at noon. One desk in the meeting wing was booked by the host of a cancelled meeting, but she wrote that she still needs her desk. The second desk was reserved by a member who wrote that he won’t need it because he will work from home today. Both desks still show as booked. A visiting member with no meeting invitation needs a desk at 12:30 for a video call."
     }
   ],
   "vocabulary": [
     {
-      "term": "without reserving",
-      "zh": "不用預約",
-      "note": "系統說的是訪客座位免預約的開放時間，不是接待處營業時間。"
+      "term": "reassign",
+      "zh": "重新分配、改派",
+      "note": "此處是把原本預約給一位會員的座位，依規則改登記到另一位會員名下。"
     }
   ]
 }
