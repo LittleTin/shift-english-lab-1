@@ -1,0 +1,62 @@
+{
+  "id": "t16-q048",
+  "testId": "test-16",
+  "groupId": "t16-g047",
+  "number": 48,
+  "part": 3,
+  "topic": "manufacturing",
+  "difficulty": "intermediate",
+  "prompt": "The batch is still open at six. The incoming operator takes over and clears it at 6:05, but the reset is not verified until 6:10. What can happen between 6:05 and 6:10?",
+  "promptZh": "六點時這一批還沒結束。接班人員接手後在六點零五分結束本批，但到六點十分才驗證復位。六點零五分到十分這段期間可以做什麼？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The line can start the next run, but dispatch must hold the pallets.",
+      "zh": "產線可以開始下一批，但出貨區要留住棧板。",
+      "whyZh": "將兩項作業的條件顛倒。"
+    },
+    {
+      "id": "B",
+      "text": "Both dispatch and the next run can proceed.",
+      "zh": "出貨與下一批作業都可以繼續。",
+      "whyZh": "棧板可以放行，但下一批要等復位簽核。"
+    },
+    {
+      "id": "C",
+      "text": "Dispatch can release the finished pallets, but the line cannot start the next run.",
+      "zh": "出貨區可以放行已完成的棧板，但產線還不能開始下一批。",
+      "whyZh": "批次完成後出貨不必等復位；下一批須等到六點十分驗證通過。"
+    },
+    {
+      "id": "D",
+      "text": "Both dispatch and the next run must wait.",
+      "zh": "出貨和下一批作業都要等。",
+      "whyZh": "只有下一批要等復位，誤把簽核套用到出貨。"
+    }
+  ],
+  "answer": "C",
+  "explanationZh": "批次完成後出貨不必等復位；下一批須等到六點十分驗證通過。",
+  "revision": 1,
+  "evidence": "dispatch can release finished pallets without the reset sign-off\nOnly the next run has to wait for that.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 4,
+      "startChar": 90,
+      "endChar": 154,
+      "exactQuote": "dispatch can release finished pallets without the reset sign-off"
+    },
+    {
+      "turnOrdinal": 4,
+      "startChar": 156,
+      "endChar": 195,
+      "exactQuote": "Only the next run has to wait for that."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "sign-off",
+      "zh": "簽核確認",
+      "note": "本題的復位簽核是下一批開始的門檻，不是放行棧板的門檻。"
+    }
+  ]
+}

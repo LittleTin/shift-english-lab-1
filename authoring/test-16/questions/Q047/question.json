@@ -1,0 +1,62 @@
+{
+  "id": "t16-q047",
+  "testId": "test-16",
+  "groupId": "t16-g047",
+  "number": 47,
+  "part": 3,
+  "topic": "manufacturing",
+  "difficulty": "intermediate",
+  "prompt": "If the last batch clears at 5:55, what should the man do?",
+  "promptZh": "如果最後一批在五點五十五分結束，男士應怎麼做？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Enter the clearance and reset together if the panel displays “Ready.”",
+      "zh": "如果面板顯示「就緒」，同時登錄批次結束和復位。",
+      "whyZh": "即使顯示就緒，復位還是由接班人員驗證。"
+    },
+    {
+      "id": "B",
+      "text": "Record the clearance before six and leave the reset for the incoming operator.",
+      "zh": "六點前登錄批次結束時間，復位留給接班人員。",
+      "whyZh": "這批在六點前結束，就登錄實際結束時間；復位欄留給接班人員。"
+    },
+    {
+      "id": "C",
+      "text": "Call the incoming operator to take over, since the rollers may still be moving at six.",
+      "zh": "導輪到六點可能還在動，打電話請接班人員接手。",
+      "whyZh": "要打電話的條件是批次本身到六點還未結束，不是導輪仍在動。"
+    },
+    {
+      "id": "D",
+      "text": "Leave both fields blank so the incoming operator can make a single entry.",
+      "zh": "兩欄都留白，讓接班人員合併登錄。",
+      "whyZh": "只有復位欄要留白；實際批次結束時間要由交班人員登錄。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "這批在六點前結束，就登錄實際結束時間；復位欄留給接班人員。",
+  "revision": 1,
+  "evidence": "enter the actual clearance time before six\nLeave the reset field blank.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 15,
+      "endChar": 57,
+      "exactQuote": "enter the actual clearance time before six"
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 59,
+      "endChar": 87,
+      "exactQuote": "Leave the reset field blank."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "clearance time",
+      "zh": "批次結束時間",
+      "note": "在對話裡指本批作業實際已結束的時間，不等於驗證導輪復位。"
+    }
+  ]
+}

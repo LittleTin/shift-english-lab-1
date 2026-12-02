@@ -1,0 +1,74 @@
+{
+  "id": "t16-q049",
+  "testId": "test-16",
+  "groupId": "t16-g047",
+  "number": 49,
+  "part": 3,
+  "topic": "manufacturing",
+  "difficulty": "intermediate",
+  "prompt": "What most likely explains the 6:12 entry in Thursday’s dispatch log?",
+  "promptZh": "星期四的出貨紀錄為何最可能顯示六點十二分？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The line’s reset sign-off was used as the release time for the pallets.",
+      "zh": "產線復位簽核的時間被當成棧板放行時間。",
+      "whyZh": "司機確認棧板已於五點五十六分離開；六點十二分與另一項簽核相同，舊表又把不同狀態放在一起。"
+    },
+    {
+      "id": "B",
+      "text": "Priya verified the reset before the pallets reached dispatch.",
+      "zh": "棧板到出貨區前，Priya 就確認了復位。",
+      "whyZh": "棧板已在五點五十六分離開出貨區，復位簽核卻在六點十二分。"
+    },
+    {
+      "id": "C",
+      "text": "The batch remained open until the incoming operator took it over at 6:12.",
+      "zh": "這一批到六點十二分接班時還沒結束。",
+      "whyZh": "六點十二分是復位簽核；棧板此前已離開，不能將此時間解成批次才結束。"
+    },
+    {
+      "id": "D",
+      "text": "The pallets were released as soon as they arrived, but the recorded time came from the batch clearance field.",
+      "zh": "棧板一到就放行，但登錄的是批次結束欄上的時間。",
+      "whyZh": "雖然棧板確曾更早離開，紀錄的時刻卻對應復位驗證，不是批次結束。"
+    }
+  ],
+  "answer": "A",
+  "explanationZh": "司機確認棧板已於五點五十六分離開；六點十二分與另一項簽核相同，舊表又把不同狀態放在一起。",
+  "revision": 1,
+  "evidence": "the pallets left dispatch at 5:56\nthe dispatch log put their release at 6:12\nthe same minute Priya signed for the reset\nunder the same heading",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 5,
+      "startChar": 55,
+      "endChar": 88,
+      "exactQuote": "the pallets left dispatch at 5:56"
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 94,
+      "endChar": 136,
+      "exactQuote": "the dispatch log put their release at 6:12"
+    },
+    {
+      "turnOrdinal": 5,
+      "startChar": 145,
+      "endChar": 187,
+      "exactQuote": "the same minute Priya signed for the reset"
+    },
+    {
+      "turnOrdinal": 6,
+      "startChar": 69,
+      "endChar": 91,
+      "exactQuote": "under the same heading"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "dispatch log",
+      "zh": "出貨紀錄",
+      "note": "紀錄此處應填棧板的實際放行時間。"
+    }
+  ]
+}
