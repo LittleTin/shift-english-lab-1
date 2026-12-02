@@ -1,0 +1,7 @@
+# Test 16 Q022 and Q023, plus G059 language polish
+
+Both Part 2 items independently blind-tested unique and Advanced. Q022 C links the timing of the two-key deposit return to the need for access through the final lesson and permission to offset a separate fee. Q023 A distinguishes the club's picture from the aunt's loaned frame and notices that having enough money to replace it does not confer permission to sell it. C and A respectively in the distractor tests referred to facts but did not satisfy the relevant prerequisite.
+
+Novelty across the 15 released packs and Test 16 drafts: Q022 compared especially with T16 G008 (spare-key custody after a closed desk, not refundable deposits), T10 G012 (presence of a neighbor) and T13 G019 (return time/location for equipment); Q023 compared with T15 G008 (reflections through glass) and T11 G083 (relative dimensions of a picture/mount). No matched answer mechanism. All vocabulary attested and passage offsets exact.
+
+Updated G059 and Q060 in Traditional Chinese only: distinguish the incoming queue for payment-related messages from a list of unpaid items; no change to the English script, evidence, options, difficulty or keys. Q021 (alternate), Q024/Q025/Q026/Q028/Q029/Q030 (not accepted), G062, Q135–138, and Q168–170 are not counted. Stage total 48/200: listening 25 (8 advanced, 17 intermediate); reading 23 (7 advanced, 16 intermediate). Not question-locked.
