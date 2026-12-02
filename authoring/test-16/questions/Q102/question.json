@@ -1,0 +1,47 @@
+{
+  "id": "t16-q102",
+  "testId": "test-16",
+  "number": 102,
+  "part": 5,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "The newsletter says most applicants who first submitted by Friday had passed screening by Monday. On Monday the desk sent invitations to the next workshop even to people whose forms still needed corrections. The desk sent each applicant a separate confirmation as soon as their form first passed screening. For the number of early applicants reported as having passed by Monday, the editor should count ____.",
+  "promptZh": "通訊寫道，週五前首次送件的申請人，多數到週一已通過審查。櫃檯週一寄出下一堂工作坊邀請，即使申請表還要補正也會收到。每位申請人的表單第一次通過審查時，櫃檯就會另外寄一份確認。若要知道多少位早期申請人到週一已通過，編輯應統計____。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Monday invitations sent to people who first filed by Friday",
+      "zh": "週一寄給週五前首次送件者的邀請",
+      "whyZh": "範圍對，但還需補正的人也可能收到邀請，不能當成通過證明。"
+    },
+    {
+      "id": "B",
+      "text": "all screening confirmations sent by Monday, regardless of first submission date",
+      "zh": "到週一收到的所有通過確認，不管第一次送件日",
+      "whyZh": "事件和截止日對了，卻混入週五之後才第一次送件的人。"
+    },
+    {
+      "id": "C",
+      "text": "screening confirmations issued by Monday for people who first filed by Friday",
+      "zh": "到週一已寄給週五前首次送件者的審查通過確認",
+      "whyZh": "同時限定首次送件截止、確實通過審查，以及到週一為止。"
+    },
+    {
+      "id": "D",
+      "text": "all applications first submitted by Friday, counting corrected copies as new applications",
+      "zh": "週五前的所有首次申請，把補正表也當成新申請一起算",
+      "whyZh": "統計的是送件而非通過，還會把同一人的補件重複計算。"
+    }
+  ],
+  "answer": "C",
+  "evidence": "The newsletter says most applicants who first submitted by Friday had passed screening by Monday.\nOn Monday the desk sent invitations to the next workshop even to people whose forms still needed corrections.\nThe desk sent each applicant a separate confirmation as soon as their form first passed screening.",
+  "explanationZh": "先圈出週五前首次送件的申請人，再看有多少人截至週一取得通過確認。邀請與批准不是同一件事，不能以邀請計數，也不能把之後才送件的人列入。這是通過人數；要驗證「多數」還要與該批總人數相比。",
+  "vocabulary": [
+    {
+      "term": "passed screening",
+      "zh": "通過審查",
+      "note": "指初步資料審核已通過，不等於收到活動邀請。"
+    }
+  ],
+  "revision": 2
+}
