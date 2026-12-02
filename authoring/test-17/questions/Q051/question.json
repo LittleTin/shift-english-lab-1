@@ -5,58 +5,69 @@
   "number": 51,
   "part": 3,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "What should the repair sign ask shoppers to do?",
-  "promptZh": "維修告示應請顧客怎麼做？",
+  "difficulty": "advanced",
+  "prompt": "What should the staff offer a shopper who needs to return a worn handle now but still use the new small bag today?",
+  "promptZh": "一位顧客現在就要交回磨損的提把，但今天還要用新款小袋。店員該提供什麼？",
   "options": [
     {
       "id": "A",
-      "text": "Leave the worn handle and collect a new one immediately.",
-      "zh": "留下磨損提把，立刻領取新提把。",
-      "whyZh": "只收提把是對的，但供應商收到舊提把後才會寄替換品，不能當場拿。"
+      "text": "Loan one of the handles from the loan box and keep the worn handle for the supplier.",
+      "zh": "借一個借用箱裡的提把給顧客，把磨損的提把留下給供應商。",
+      "whyZh": "寄回磨損提把這部分對，但箱裡提把的夾扣太寬，不適用新款小袋。"
     },
     {
       "id": "B",
-      "text": "Leave the worn handle and come back for its replacement after it arrives.",
-      "zh": "留下磨損提把，等替換品到貨後再回來領。",
-      "whyZh": "提把可拆，店家可直接收下寄回去；替換品來了才可領，不必留下整袋。"
+      "text": "Loan one of last year’s folding handles and keep the worn one for the supplier.",
+      "zh": "借去年的其中一個可折平提把，把磨損的提把留下給供應商。",
+      "whyZh": "新舊小袋的袋身相同，去年的提把夾扣完好，可裝到新小袋；同時能留下磨損提把辦理正式更換。"
     },
     {
       "id": "C",
-      "text": "Leave the whole bag for the supplier to send the replacement back.",
-      "zh": "留下整個袋子，請供應商寄回替換品。",
-      "whyZh": "供應商要的是磨損提把，店裡也沒有地方保管整袋。"
+      "text": "Loan one of the spare new handles and postpone the trolley test until it comes back.",
+      "zh": "借一個備用的新提把，等它歸還後再做推車測試。",
+      "whyZh": "這對新款提把必須留作推車測試，不能拿來外借。"
     },
     {
       "id": "D",
-      "text": "Keep the handle, but return later to collect a replacement.",
-      "zh": "保留舊提把，日後再回來拿替換品。",
-      "whyZh": "供應商在收到磨損提把之前不會寄替換品。"
+      "text": "Keep the worn handle and let the shopper take the sample bag for use today.",
+      "zh": "留下磨損的提把，讓顧客今天把樣品袋帶回去用。",
+      "whyZh": "顧客求的是繼續用自己的新小袋，不是帶走店裡要留下使用的樣品。"
     }
   ],
   "answer": "B",
-  "explanationZh": "告示要分清要交回的零件和取件時點：顧客只交回磨損的提把，等供應商寄出替換品且店家收到後再領。",
-  "revision": 1,
-  "evidence": "Our repair sign says “Swap it here”. But the supplier sends us a replacement only after we send in the worn handle.\nThe handles come off. We can take one without taking the bag, and we’ve no room to hold whole bags here.",
+  "explanationZh": "要同時解決兩件事：把磨損提把交供應商，顧客今天仍需用自己的新小袋。新舊小袋袋身相同，抽屜裡的舊款提把夾扣完好，能暫借；借用箱的提把太寬，備用的新款則得留給推車測試。",
+  "revision": 2,
+  "evidence": "Last year’s small bag has the same body. Its handles fold flat, but this year’s stay up. I’ve got a loose pair of the new ones. They clip to the old body in exactly the same place. The grey sample is the wide bag. The supplier keeps the same body number when only colour or handles change.\nOur repair sign says “Swap it here”. The supplier only sends a permanent replacement after we return the worn handle. Some customers still need a handle while they wait. The spare new pair must stay here for the trolley test.\nThe handles in our loan box came from a different model; their clips are too wide. Last year’s sample handles are in the drawer, though. I’ve checked those clips and they’re undamaged.",
   "evidenceSpans": [
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 289,
+      "exactQuote": "Last year’s small bag has the same body. Its handles fold flat, but this year’s stay up. I’ve got a loose pair of the new ones. They clip to the old body in exactly the same place. The grey sample is the wide bag. The supplier keeps the same body number when only colour or handles change."
+    },
     {
       "turnOrdinal": 3,
       "startChar": 0,
-      "endChar": 115,
-      "exactQuote": "Our repair sign says “Swap it here”. But the supplier sends us a replacement only after we send in the worn handle."
+      "endChar": 225,
+      "exactQuote": "Our repair sign says “Swap it here”. The supplier only sends a permanent replacement after we return the worn handle. Some customers still need a handle while they wait. The spare new pair must stay here for the trolley test."
     },
     {
       "turnOrdinal": 4,
       "startChar": 0,
-      "endChar": 104,
-      "exactQuote": "The handles come off. We can take one without taking the bag, and we’ve no room to hold whole bags here."
+      "endChar": 184,
+      "exactQuote": "The handles in our loan box came from a different model; their clips are too wide. Last year’s sample handles are in the drawer, though. I’ve checked those clips and they’re undamaged."
     }
   ],
   "vocabulary": [
     {
       "term": "worn handle",
       "zh": "磨損的提把",
-      "note": "worn 說明因使用而損耗，不一定完全折斷。"
+      "note": "worn 說明因使用而耗損，不一定斷裂。"
+    },
+    {
+      "term": "undamaged",
+      "zh": "未損壞的",
+      "note": "對話說的是舊款提把的夾扣仍完好，因此能暫借。"
     }
   ]
 }
