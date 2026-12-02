@@ -5,52 +5,76 @@
   "part": 7,
   "topic": "business",
   "groupId": "t17-r-q162-164",
-  "revision": 1,
-  "difficulty": "intermediate",
+  "revision": 2,
+  "difficulty": "advanced",
   "answer": "A",
-  "prompt": "Which account best fits the report about the second display?",
-  "promptZh": "哪項說法最符合第二台顯示畫面的通報？",
+  "prompt": "Which procedure would show whether the counter goes up while the displayed number stays put?",
+  "promptZh": "哪個步驟能驗證畫面數字不變時，計數器是否仍在增加？",
   "options": [
     {
       "id": "A",
-      "text": "The display was held while counting continued; the new reading includes work from before the short batch.",
-      "zh": "顯示畫面暫停，但計數持續；更新的讀數還包括這小批紙之前的作業。",
-      "whyZh": "開關只停畫面；訓練員未按清除鍵，切回後的數字大於短批次本身。"
+      "text": "Take a baseline snapshot through the app and note the held display number before the new batch. After folding several sheets with the screen still held, take another app snapshot and verify that the displayed number has not changed.",
+      "zh": "開始新一批前，用 App 擷取基準讀數並記下畫面固定的數值。畫面仍在 Hold 時摺幾張紙，接著再次用 App 擷取讀數，並確認畫面沒有變。",
+      "whyZh": "開始前和進行中都量同一個即時計數器，並確認固定的畫面沒變，才能判別不是解除 Hold 後才補算。"
     },
     {
       "id": "B",
-      "text": "The short batch was not counted because the display did not move while the trainer ran it.",
-      "zh": "訓練員操作時畫面沒變，所以這小批紙沒有被計數。",
-      "whyZh": "畫面停住不等於計數停止，兩種狀態要分開。"
+      "text": "Keep the display held from the previous run, take a single app snapshot midway through the new batch, and compare it with the number on the held display.",
+      "zh": "維持上一批開始的 Hold，新一批摺到一半時只擷取一次 App 數值，再與畫面固定的數字相比。",
+      "whyZh": "畫面可能在新批開始前就已是舊值；與即時總數的差異不能歸因於新一批。"
     },
     {
       "id": "C",
-      "text": "The clear key reset the counter during the short batch, so the new reading counts only sheets in that batch.",
-      "zh": "摺那小批紙時，清除鍵把計數器歸零，因此新讀數只算那一批。",
-      "whyZh": "訓練員只動顯示開關，而且新數字大於該批紙張數。"
+      "text": "Run two equally long batches, one with and one without Hold, then compare only final totals for each after releasing Hold.",
+      "zh": "各摺一批一樣長的工作，一次用 Hold、一次不用；解除 Hold 後，只比較兩次最終總值。",
+      "whyZh": "即使最後的總數一樣，仍無法知道是途中增加，還是解除固定時才補算。"
     },
     {
       "id": "D",
-      "text": "The display showed a stale total after the switch returned to normal, but the app showed the live count.",
-      "zh": "開關切回正常後，螢幕仍顯示舊數字，只有服務程式顯示即時數量。",
-      "whyZh": "開關切回後，現場畫面與服務程式顯示的是同一個總數。"
+      "text": "Take one app snapshot midway through each of two equal batches, one with Hold and one without, without recording the two starting totals.",
+      "zh": "摺兩批相同的紙，一次用 Hold、一次不用；各在一半時用 App 擷一次數值，不記兩次開始時的總數。",
+      "whyZh": "兩次的累積總值可能從不同基準開始；沒記起始值就不能比較這一批摺紙造成的增量。"
     }
   ],
-  "explanationZh": "操作的是暫停畫面的開關，不是清除鍵。畫面切回後跳到比這批本身更大的總數，且與程式相符，表示讀數保留前面的作業。",
-  "evidence": "The report also says the second display stayed at the same number while the trainer ran a short batch. Put a sticky note beside the display switch for our call. That switch holds only the number shown; the clear key instead zeros the counter. On a call last week an operator used the clear key by mistake, so the next reading started from zero. Today the trainer says he touched only the switch. When he moved it back, the number jumped to a figure higher than the count of sheets in the short batch. The app showed the same total as the live display after that jump.",
+  "explanationZh": "要比較同一計數器在新批開始前和 Hold 仍開啟時的即時值，並確認畫面確實不動。不能以可能更早就固定的畫面為基準，也不能只看解除後的數值。",
+  "evidence": "When he let go of Hold at the end, the display and the app showed the same higher number.\nThis does not tell us by itself whether the counter went up during the batch or caught up only at the end.\nWe can now take a manual time-stamped snapshot directly from the counter through the app, including while the display is held.\nAn app snapshot reports the live total, even if the display is already showing an older held reading.\nA snapshot does not reset the counter.",
   "evidenceSpans": [
     {
       "documentId": "doc1",
-      "charStart": 565,
-      "charEnd": 1132,
-      "quote": "The report also says the second display stayed at the same number while the trainer ran a short batch. Put a sticky note beside the display switch for our call. That switch holds only the number shown; the clear key instead zeros the counter. On a call last week an operator used the clear key by mistake, so the next reading started from zero. Today the trainer says he touched only the switch. When he moved it back, the number jumped to a figure higher than the count of sheets in the short batch. The app showed the same total as the live display after that jump."
+      "quote": "When he let go of Hold at the end, the display and the app showed the same higher number.",
+      "charStart": 689,
+      "charEnd": 778
+    },
+    {
+      "documentId": "doc1",
+      "quote": "This does not tell us by itself whether the counter went up during the batch or caught up only at the end.",
+      "charStart": 779,
+      "charEnd": 885
+    },
+    {
+      "documentId": "doc1",
+      "quote": "We can now take a manual time-stamped snapshot directly from the counter through the app, including while the display is held.",
+      "charStart": 886,
+      "charEnd": 1012
+    },
+    {
+      "documentId": "doc1",
+      "quote": "An app snapshot reports the live total, even if the display is already showing an older held reading.",
+      "charStart": 1013,
+      "charEnd": 1114
+    },
+    {
+      "documentId": "doc1",
+      "quote": "A snapshot does not reset the counter.",
+      "charStart": 1115,
+      "charEnd": 1153
     }
   ],
   "vocabulary": [
     {
-      "term": "clear key",
-      "zh": "清除鍵",
-      "note": "這台設備上的按鍵會把計數器設回零，不等於暫停顯示。"
+      "term": "baseline snapshot",
+      "zh": "基準讀數快照",
+      "note": "在測試動作開始前擷取，供後續與同一計數器的值比較。"
     }
   ]
 }
