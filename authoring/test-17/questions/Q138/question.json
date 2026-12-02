@@ -1,0 +1,60 @@
+{
+  "id": "t17-q138",
+  "testId": "test-17",
+  "groupId": "t17-r-q135-138",
+  "number": 138,
+  "part": 6,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "Choose the best completion for blank 138.",
+  "promptZh": "選出最適合填入第 138 格的答案。",
+  "answer": "D",
+  "revision": 1,
+  "options": [
+    {
+      "id": "A",
+      "text": "all messages dated Monday in the showroom inbox that the export still marks as open",
+      "zh": "展示間收件匣所有標為星期一且仍未關閉的留言",
+      "whyZh": "移交後會按到達新收件匣的時間標日期，不能把星期一的匯出日期當作原始來電日期；未關閉也不代表沒收到電郵。"
+    },
+    {
+      "id": "B",
+      "text": "all Friday trial requests that still have no call marked as returned",
+      "zh": "所有沒有標成已回電的星期五試用請求",
+      "whyZh": "星期五來源還要限定總機，電話未回也可能已經以電郵回覆。"
+    },
+    {
+      "id": "C",
+      "text": "each request from a branch’s own number that shows no reply by phone or email",
+      "zh": "打到分店號碼，而且沒有電話或電郵回覆的每件請求",
+      "whyZh": "只打分店自己號碼的請求不在移交範圍。"
+    },
+    {
+      "id": "D",
+      "text": "Friday main-line requests that the branches haven’t answered by either phone or email",
+      "zh": "各分店尚未以電話或電郵回覆的星期五總機請求",
+      "whyZh": "用總機當天的原始紀錄核對來源與日期，再排除回過電話或回過電郵的請求。"
+    }
+  ],
+  "evidence": "Our main line starts sending new trial requests to the showroom on Monday. Friday’s calls on that number went to the branches. The showroom will follow up on those Friday requests if the branches haven’t replied by Monday. Calls to a branch’s own number stay with that branch.\nCould you send the showroom a follow-up list on Monday? The export dates each message by when it reached its current inbox. Some branches replied to Friday’s calls by email; the export marks a request closed only when someone returns the call by phone. You can check the Friday main-line log and the replies sent by each branch. Please use ____ [138] ____ for the list.",
+  "evidenceSpans": [
+    {
+      "charStart": 73,
+      "charEnd": 349,
+      "quote": "Our main line starts sending new trial requests to the showroom on Monday. Friday’s calls on that number went to the branches. The showroom will follow up on those Friday requests if the branches haven’t replied by Monday. Calls to a branch’s own number stay with that branch."
+    },
+    {
+      "charStart": 1086,
+      "charEnd": 1455,
+      "quote": "Could you send the showroom a follow-up list on Monday? The export dates each message by when it reached its current inbox. Some branches replied to Friday’s calls by email; the export marks a request closed only when someone returns the call by phone. You can check the Friday main-line log and the replies sent by each branch. Please use ____ [138] ____ for the list."
+    }
+  ],
+  "explanationZh": "找出星期五打到總機的原始請求，不靠轉入展示間的日期。分店如果已用電話或電郵回覆，都不應重複跟進；匯出標記沒涵蓋電郵。",
+  "vocabulary": [
+    {
+      "term": "follow-up list",
+      "zh": "跟進名單",
+      "note": "列仍需回覆的請求，不是單純匯出尚未標結案的留言。"
+    }
+  ]
+}
