@@ -1,0 +1,151 @@
+{
+  "testId": "test-16",
+  "lockVersion": "t16-q-lock-v2",
+  "lockCommit": "2285f2feba655c9c6826cfca87e960291df471ac",
+  "deliveryCommit": "31651b659cf544d62f3074f2c33990f522127813",
+  "status": "structural-and-native-decode-pass-lexical-and-runtime-hold",
+  "validation": {
+    "deliveryExactChangedFiles": 51,
+    "replaceAudioCount": 34,
+    "byteIdenticalReusedAudioCount": 74,
+    "receipts": 54,
+    "codec": "Ogg Opus mono 48000 Hz",
+    "allFormalOnlyCuesPreservedPcm": true,
+    "formalFrames": 227831684,
+    "formalSeconds": 4746.493416666666,
+    "practiceFrames": 151824789,
+    "practiceSeconds": 3163.0164375,
+    "formalAnswerWindows": {
+      "q001To099FramesEach": 384000,
+      "q100Frames": 480000,
+      "closingAfterQ100": true
+    },
+    "g001": "Exact previously noted original hash, one -78.3 dBFS codec residual in nominal gap, classified separately; not a timing/layout change.",
+    "structuralSha256": "e685ac242a4a1c01df727900f7a435a1ea862837cf3d05310760da4f107302bb"
+  },
+  "browser": {
+    "version": "Chrome 156",
+    "type": "isolated preview, not production",
+    "exactNativeDecodes": 108,
+    "viewportWidth": 1363,
+    "format": "audio/ogg",
+    "formal": {
+      "initialReading": "0:00 / 1:37, before Start Formal Listening",
+      "pause": "0:06, Resume Listening control",
+      "resume": "10.484806 seconds, same G001 file, 1x",
+      "visibilityTransition": "unverified: ctrl+Tab left document visibly foregrounded"
+    },
+    "timedWholeSequenceVerifiedBySampleLedger": true
+  },
+  "asr": {
+    "baseEnWholeReplacements": 34,
+    "baseEnBlindReplacementPhases": 58,
+    "matchedNormalizedPhases": 29,
+    "differingPhases": 29,
+    "noEmptyPhases": true,
+    "promptedWithScript": false,
+    "artifactSha256": {
+      "whole": "6e27c1186dd7c90029c4b9ee60b7c19aadbedd0912edb5eabdb5ddeb58da2256",
+      "phase": "0cbb0ccd088fb972366474a3decc3eed23cf96d40b5a1c8b5f46aae014f4bfc7",
+      "tightWhisper": "99925d9b05a21f250ec955f7a105eb89ab8558f96c91ce2727a0806f5ce224ce",
+      "tightIndependentPocketSphinx": "a8bff6cb54a1acc4e50e4d1e92c1174beb9c6956252249336a6bc8638066c6bd"
+    }
+  },
+  "reviewHold": [
+    {
+      "group": "t16-g038",
+      "question": 39,
+      "source": "unchanged ace08af1",
+      "expected": "feel the peaches; later peaches",
+      "formalSeconds": [
+        [
+          37.43,
+          37.65
+        ],
+        [
+          37.83,
+          38.11
+        ],
+        [
+          41.57,
+          42.09
+        ]
+      ],
+      "practiceSeconds": [
+        [
+          32.58,
+          32.8
+        ],
+        [
+          32.98,
+          33.26
+        ],
+        [
+          36.72,
+          37.24
+        ]
+      ],
+      "evidence": "Whisper fill the pictures, pitches in tighter second crop; independent PocketSphinx feel/beaches for first. No direct pronunciation-error proof."
+    },
+    {
+      "group": "t16-g017",
+      "question": 17,
+      "expected": "dough (option A)",
+      "formalSeconds": [
+        [
+          14.697,
+          14.957
+        ]
+      ],
+      "practiceSeconds": [
+        [
+          12.24,
+          12.52
+        ]
+      ],
+      "evidence": "Whole/short Whisper outputs dove; same-voice option C narrow outputs dough. Independent PocketSphinx inconclusive. Small 25-ms FFT/LPC reference shows no unmistakable terminal v; phoneme timing approximate. No direct pronunciation-error proof."
+    },
+    {
+      "group": "t16-g065",
+      "question": 65,
+      "expected": "sill; side port; front port",
+      "formalSeconds": [
+        [
+          8.575,
+          9.015
+        ],
+        [
+          34.335,
+          34.555
+        ],
+        [
+          36.015,
+          36.295
+        ]
+      ],
+      "practiceSeconds": [
+        [
+          2.5,
+          2.94
+        ],
+        [
+          28.26,
+          28.48
+        ],
+        [
+          29.94,
+          30.22
+        ]
+      ],
+      "evidence": "Whole/phase seal and pot; short Whisper side port in both, front variant less consistent. PocketSphinx inconclusive. Relevant distinction is covered side versus unblocked front. No direct pronunciation-error proof."
+    }
+  ],
+  "otherTriage": {
+    "G018": "arrival-order recognized in formal Whisper crop and independent practice crop; cooler empties at lunch before Rosa gets off, exact contrast intact.",
+    "G021": "Both focused Whisper clips ended at hat, isolated whole/phase extra 'Go ahead' only in practice (zero-length final timing); no affirmative word verified.",
+    "G068": "Fresh ASR clearly gives vote card and pile of returns; Q068–Q070 clue phrases retained. Names/homophones and numeric-prefix ASR variation do not change original formal cue PCM."
+  },
+  "mainChanged": false,
+  "main": "5b6aa4a8d476295daba48e76c354ed592b0f328c",
+  "examLockCreated": false
+}
