@@ -1,0 +1,5 @@
+# Test 16 Q005 photograph QA
+
+Generated photorealistic wash bay using built-in ChatGPT ImageGen. Final JPG authoring/test-16/questions/Q005/media/photo.jpg, 1200×800, 105382 bytes, SHA-256 e23a5334ac206e8c50a34e57b429fb56e1e9e3a8c5595d8a19d5e87ff39cde7d. Two easier drafts explicitly withheld as foundation or uncertain middle. Final blind D (genuine low Intermediate) at full and 280 pixels: A and D distinguish handle position on same inverted bucket, B distinguishes recessed entrance threshold from rim, C distinguishes directly below the slope end from beside the slope. Reviewer proposed “down near the floor” to avoid claiming precise handle-to-floor contact at narrow size. Neutral alt, all three false alternatives have true leading details, no tiny unreadable markings. No generated PNG committed.
+
+Novelty: compared 90 locked Part 1 subjects, including T10 G003 inclined board outdoors at a gate and T04 G003 pier walkway; these don't involve basin entry versus top rim or bucket orientation/handle, no reuse of test mechanism. Count this stage only, no lock or media handoff. Totals 99 L47 (21 advanced, 26 intermediate), R52 (28 advanced, 24 intermediate).
