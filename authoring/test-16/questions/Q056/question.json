@@ -1,0 +1,86 @@
+{
+  "id": "t16-q056",
+  "testId": "test-16",
+  "groupId": "t16-g056",
+  "part": 3,
+  "topic": "daily",
+  "number": 56,
+  "answer": "B",
+  "difficulty": "intermediate",
+  "prompt": "Which preparation preserves the fold positions and produces a complete trimming guide?",
+  "promptZh": "哪種準備方式能保留正確折線位置，並提供完整的裁切指南？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Print the email attachment at actual size and draw in any missing line.",
+      "zh": "把電郵附件按實際大小列印，補畫缺線。",
+      "whyZh": "附件在印檔之前就已縮小；用實際大小印附件也不能還原標記距離。"
+    },
+    {
+      "id": "B",
+      "text": "Print the master at actual size and reconstruct its missing trimming edge.",
+      "zh": "把原稿按實際大小列印，再補畫缺少的裁切邊線。",
+      "whyZh": "原稿能維持兩個折線標記的距離；另有尺寸可補畫超出紙面的邊線。"
+    },
+    {
+      "id": "C",
+      "text": "Print the master using fit to page and retain the printed fold marks.",
+      "zh": "用「符合頁面大小」印原稿，保留印出的摺疊標記。",
+      "whyZh": "原稿是對的，但用這個設定印會縮小，把兩個標記的距離也縮短。"
+    },
+    {
+      "id": "D",
+      "text": "Print the master at actual size and move the fold marks to make room for the trimming outline.",
+      "zh": "按實際大小印原稿，挪動摺疊標記以騰空間給外框線。",
+      "whyZh": "列印比例對了，卻又手動改變需要保留的標記；應補畫裁切線，而不是挪折線。"
+    }
+  ],
+  "explanationZh": "先分辨檔案原本的比例：附件已被縮小，原稿才對。按原稿的實際大小列印，兩個摺疊標記都能印在紙上。外框缺一條可用現有尺寸補畫，無須動折線。",
+  "vocabulary": [
+    {
+      "term": "at actual size",
+      "zh": "按實際大小；不縮放",
+      "note": "指以檔案現在的比例列印；如果檔案本身曾縮小，此設定不會自動放大回原尺寸。"
+    }
+  ],
+  "evidence": "The guide in the email attachment was made smaller so you could see all its edges on one screen.\nThe master is still at the right scale.\nThe marks tell people where to fold, so they have to stay the right distance apart.\nAt actual size the master’s two fold marks fit, but one trimming line falls off the bottom.\nThe other three lines are still there, and I have the measurements for the missing edge.\nThe printer’s ‘fit to page’ setting would put the whole outline back on the page by shrinking it.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 0,
+      "endChar": 96,
+      "exactQuote": "The guide in the email attachment was made smaller so you could see all its edges on one screen."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 97,
+      "endChar": 136,
+      "exactQuote": "The master is still at the right scale."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 137,
+      "endChar": 220,
+      "exactQuote": "The marks tell people where to fold, so they have to stay the right distance apart."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 0,
+      "endChar": 91,
+      "exactQuote": "At actual size the master’s two fold marks fit, but one trimming line falls off the bottom."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 92,
+      "endChar": 180,
+      "exactQuote": "The other three lines are still there, and I have the measurements for the missing edge."
+    },
+    {
+      "turnOrdinal": 2,
+      "startChar": 181,
+      "endChar": 278,
+      "exactQuote": "The printer’s ‘fit to page’ setting would put the whole outline back on the page by shrinking it."
+    }
+  ],
+  "revision": 3
+}
