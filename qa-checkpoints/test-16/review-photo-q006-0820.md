@@ -1,0 +1,5 @@
+# Test 16 Q006 independent photo QA
+
+Original ChatGPT built-in ImageGen photo, JPG authoring/test-16/questions/Q006/media/photo.jpg, 1200×800, 125732 bytes, SHA256 08b75fbefff56e5649ddb04894db244d72fd7b544d1c12c1a6093d1ba82edbcc. Independently blind C unique at full size and 280 pixels. A/C/D require mapping the housing versus hook ends and the pencil on the same side as the housing; B distinguishes a flat from an upright panel. Explicit examiner language “holding a tape measure” naturalizes phrasing without changing evidence. No dependence on tape numerals, tiny marks, hand pose or actual hook seating. Moderate truthful alternatives, Intermediate per reviewer. Neutral alt. No PNG committed.
+
+Searched past 90 Part 1 groups for measuring tape and panel-stand decisions. T14 Q196–200 is a reading scenario comparing tile samples and stains, not a visual tape/pencil relation. No matching photo answer logic. Stage totals 100: L48 (22A/26I), R52 (28A/24I). Q001 and other items pending, no question lock or synth.
