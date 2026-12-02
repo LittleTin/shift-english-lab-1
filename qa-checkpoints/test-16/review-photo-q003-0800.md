@@ -1,0 +1,5 @@
+# Test 16 Q003 photograph independent QA
+
+Original photorealistic candidate generated with ChatGPT built-in ImageGen. Final JPG authoring/test-16/questions/Q003/media/photo.jpg, 1200×800, 135655 bytes, SHA-256 4a9cd4c033abf241a272f597fb465e69192f4e87928139303474e3a0e205ebb7. Neutral English/Traditional Chinese alt text avoids disclosing the answer. Independent blind B (unique, intermediate) using the actual original and 280px derivative. Each alternative has a visible true first detail and an unsupported second relation/action. Clear cover window and drawcord at full size; its separate position remains obvious at 280 px. Possible garment-like first glance at narrow size does not make another option plausible. Browser rendering/audio are pending.
+
+Novelty: checked the 90 live Part 1 groups; T15 G004 upright suitcase with seated passenger and T12 G005 bench bag placement differ. PNG not committed. “Stroller” vocabulary literally appears; all bilingual explanations and standardized speech role present. Stage only; totals 92: L45 (21A/24I), R47 (24A/23I). No question lock or recording.
