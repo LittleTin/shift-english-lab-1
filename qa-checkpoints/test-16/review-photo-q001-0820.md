@@ -1,0 +1,5 @@
+# Test 16 Q001 photo QA
+
+Kept the original photorealistic ChatGPT ImageGen JPG without regeneration; mapped identical previously pushed QA blob to authoring/test-16/questions/Q001/media/photo.jpg, 1200×800, 168128 bytes, SHA-256 6bc38bb2fd31d4abb19bdd36f2871f83938ae4b7480e8d8fea465c023cc7f3ba. No sole dependence on the small caster or object identification in the man's hand. Final independent blind B, unique and genuine lower Intermediate at 280 px and full: compare inside/beyond window-side leg, actual floor versus rear brace mistaken as shelf, window end versus stool end. Earlier simple version was withheld, as were reference-only drafts. Existing QA intake image remains for history, using same immutable blob.
+
+Novelty cross-check: comparing the actual photo and all 90 published Part 1 groups. The T10 garden ramp, T10 pottery table and T12 crate/bench scenes do not test window/stool end plus floor/overturned surface. Neutral ALT; bilingual explanations and real spatial anchors. All six Part 1 photo prompts now have final draft JPG and blind proof, not a question lock or permission to record. Stage total 105 (L49 22A/27I, R56 31A/25I).
