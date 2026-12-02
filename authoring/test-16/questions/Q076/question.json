@@ -1,0 +1,80 @@
+{
+  "id": "t16-q076",
+  "testId": "test-16",
+  "number": 76,
+  "part": 4,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "Which posting would be both useful and respect Ben’s request?",
+  "promptZh": "哪種發布方式既有用，也符合 Ben 的要求？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Post both questions and the two-bill average, without putting Ben’s name next to the average.",
+      "zh": "公布兩個問題和兩張帳單的平均值，但不要在平均值旁寫 Ben 的名字。",
+      "whyZh": "拿掉名字也沒用：已知 Leyla 的金額和兩人的精確平均，就可以推回 Ben 的金額。"
+    },
+    {
+      "id": "B",
+      "text": "Post only Leyla’s question with the average because she already made her own bill public.",
+      "zh": "只公布 Leyla 的問題和平均值，因為她已公開自己的帳單。",
+      "whyZh": "題目只剩一人的，平均值還是包含兩人的費用，Ben 的金額仍然能推回。"
+    },
+    {
+      "id": "C",
+      "text": "Post both questions with the average, after exchanging the order of the names in the table.",
+      "zh": "對調表中名字的順序，再公布兩個問題和平均值。",
+      "whyZh": "名單順序不會改變平均值；同樣可從公開的 Leyla 金額推回另一筆。"
+    },
+    {
+      "id": "D",
+      "text": "Post both questions with the separate training example identified as fictional and leave out the real average.",
+      "zh": "公布兩個問題，附明確標成虛構的獨立教學範例，不公布真實平均值。",
+      "whyZh": "兩人都准許公開問題；事先編好的教學數字不取自實際帳單，能示範而不洩漏。"
+    }
+  ],
+  "answer": "D",
+  "evidence": "Two residents gave us their real costs; both said we may post their questions.\nLeyla put her cost in the public notes herself, but Ben wants his amount kept private.\nLast year we posted the exact average of the bills from the people who took part.\nThese are the only two bills in this year’s set.\nA tutor supplied a training example with numbers that were made up before we received any bills.",
+  "explanationZh": "今年只有兩筆實際金額。若有人知道 Leyla 公開的數字，就能用「兩倍平均值減去 Leyla 的金額」推回 Ben 的金額。可以公開已取得同意的兩個問題，並以獨立、明確標示為虛構的數字示範。",
+  "vocabulary": [
+    {
+      "term": "kept private",
+      "zh": "不公開；保密",
+      "note": "此處也包括不公布能用來推回私密資料的數字。"
+    }
+  ],
+  "revision": 2,
+  "groupId": "t16-g074",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 1205,
+      "endChar": 1283,
+      "exactQuote": "Two residents gave us their real costs; both said we may post their questions."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1284,
+      "endChar": 1370,
+      "exactQuote": "Leyla put her cost in the public notes herself, but Ben wants his amount kept private."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1371,
+      "endChar": 1452,
+      "exactQuote": "Last year we posted the exact average of the bills from the people who took part."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1453,
+      "endChar": 1501,
+      "exactQuote": "These are the only two bills in this year’s set."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 1502,
+      "endChar": 1598,
+      "exactQuote": "A tutor supplied a training example with numbers that were made up before we received any bills."
+    }
+  ]
+}
