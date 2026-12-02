@@ -1,0 +1,80 @@
+{
+  "id": "t16-q190",
+  "testId": "test-16",
+  "groupId": "t16-r-q186-190",
+  "number": 190,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "intermediate",
+  "prompt": "Which inquiry in the review qualifies as a first-contact resolution?",
+  "promptZh": "紀錄中哪件詢問符合「第一次回覆就解決」？",
+  "answer": "A",
+  "options": [
+    {
+      "id": "A",
+      "text": "Only the inquiry about the building-access code",
+      "zh": "只有詢問大樓門禁密碼的那件",
+      "whyZh": "第一則回覆已給足密碼與輸入位置。"
+    },
+    {
+      "id": "B",
+      "text": "Only the inquiry about the locked form",
+      "zh": "只有詢問鎖住表單的那件",
+      "whyZh": "首次收到的表單仍不能操作，需等保全隔天解鎖。"
+    },
+    {
+      "id": "C",
+      "text": "Both inquiries, because both employees thanked the help desk",
+      "zh": "兩件都算，因為兩位員工後來都道謝",
+      "whyZh": "道謝不改變第一封回覆有沒有足夠資訊。"
+    },
+    {
+      "id": "D",
+      "text": "Neither inquiry, because Security was involved in both cases",
+      "zh": "兩件都不算，因為保全兩件都牽涉在內",
+      "whyZh": "門禁那件的保全只是收副本，不需要先做任何事，員工就能使用密碼。"
+    }
+  ],
+  "evidence": "Count an inquiry as resolved at first contact only if our initial reply gives the employee everything needed to act.\nAn employee’s later thank-you does not change the result.\nIn one case our first reply gave the building-access code and said where to enter it.\nWe copied Security for its records.\nIn another case we sent the employee a form only Security could unlock.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 457,
+      "charEnd": 573,
+      "quote": "Count an inquiry as resolved at first contact only if our initial reply gives the employee everything needed to act."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 634,
+      "charEnd": 691,
+      "quote": "An employee’s later thank-you does not change the result."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 1638,
+      "charEnd": 1723,
+      "quote": "In one case our first reply gave the building-access code and said where to enter it."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 1724,
+      "charEnd": 1759,
+      "quote": "We copied Security for its records."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 1760,
+      "charEnd": 1831,
+      "quote": "In another case we sent the employee a form only Security could unlock."
+    }
+  ],
+  "explanationZh": "詢問門禁密碼的員工，首次回覆已拿到密碼和使用位置，保全只是收到備查副本。收到鎖住表單的員工仍須等保全解鎖，首次回覆不能讓他採取行動。",
+  "vocabulary": [
+    {
+      "term": "first contact",
+      "zh": "初次聯絡",
+      "note": "本案採員工的首次回覆是否讓他立即可採取行動判定。"
+    }
+  ],
+  "revision": 1
+}

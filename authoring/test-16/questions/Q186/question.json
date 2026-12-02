@@ -1,0 +1,92 @@
+{
+  "id": "t16-q186",
+  "testId": "test-16",
+  "groupId": "t16-r-q186-190",
+  "number": 186,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "Which two intervals should be excluded from the decision clock for the Annex request?",
+  "promptZh": "附樓這件申請的決策計時，應扣除哪兩段時間？",
+  "answer": "C",
+  "options": [
+    {
+      "id": "A",
+      "text": "June 8 to 11 and June 12 to 13",
+      "zh": "六月 8 至 11 日、12 至 13 日",
+      "whyZh": "第一段起點太早：八日仍有分派可做。第二段正確。"
+    },
+    {
+      "id": "B",
+      "text": "June 9 to 11 and June 11 to 13",
+      "zh": "六月 9 至 11 日、11 至 13 日",
+      "whyZh": "第一段正確，但十一日只有內部聊天，十二日才向員工提出確認。"
+    },
+    {
+      "id": "C",
+      "text": "June 9 to 11 and June 12 to 13",
+      "zh": "六月 9 至 11 日、12 至 13 日",
+      "whyZh": "這兩段都同時滿足已向員工索取資料、而當下沒有其他可做的工作。"
+    },
+    {
+      "id": "D",
+      "text": "June 9 to 11 and June 13 to 14",
+      "zh": "六月 9 至 11 日、13 至 14 日",
+      "whyZh": "第一段正確；十三日已收到員工資料，之後的配置檢查是內部工作，不能扣除。"
+    }
+  ],
+  "evidence": "Pause the decision clock only once all work we can do without the explicitly requested employee information has finished.\nA note in staff chat is not an employee request.\nOn June 8 we used the employee portal to ask for a floor sketch, but Facilities had not assigned the case.\nThe assignment was completed June 9; the Case Desk had no more work it could do without the sketch.\nThe sketch arrived June 11.\nA request to confirm the room number went to the employee through the portal on June 12, with no other work pending.\nThe employee confirmed the room number June 13; staff started the layout check and gave their decision June 14.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 259,
+      "charEnd": 380,
+      "quote": "Pause the decision clock only once all work we can do without the explicitly requested employee information has finished."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 381,
+      "charEnd": 429,
+      "quote": "A note in staff chat is not an employee request."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 20,
+      "charEnd": 126,
+      "quote": "On June 8 we used the employee portal to ask for a floor sketch, but Facilities had not assigned the case."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 127,
+      "charEnd": 226,
+      "quote": "The assignment was completed June 9; the Case Desk had no more work it could do without the sketch."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 227,
+      "charEnd": 254,
+      "quote": "The sketch arrived June 11."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 315,
+      "charEnd": 431,
+      "quote": "A request to confirm the room number went to the employee through the portal on June 12, with no other work pending."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 432,
+      "charEnd": 543,
+      "quote": "The employee confirmed the room number June 13; staff started the layout check and gave their decision June 14."
+    }
+  ],
+  "explanationZh": "六月八日雖已索取草圖，但分派工作仍可做，直到九日完成才開始純等草圖；十一日收到草圖後，內部聊天不算向員工索取房號。十二日正式發出確認請求又沒有其他工作可做，才再暫停到十三日。",
+  "vocabulary": [
+    {
+      "term": "pending",
+      "zh": "尚待處理",
+      "note": "no other work pending 表示沒有其他可先處理的工作；與已索取員工資料是不同條件。"
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,74 @@
+{
+  "id": "t16-q189",
+  "testId": "test-16",
+  "groupId": "t16-r-q186-190",
+  "number": 189,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "intermediate",
+  "prompt": "Which May and June events should be used to compare when employees first received a useful update?",
+  "promptZh": "要比較員工首次收到「有用的更新」的時間，應採計五月和六月哪兩則？",
+  "answer": "C",
+  "options": [
+    {
+      "id": "A",
+      "text": "9:03 in May and 9:29 in June",
+      "zh": "五月 9:03、六月 9:29",
+      "whyZh": "六月的時間正確，但五月 9:03 只確認收件。"
+    },
+    {
+      "id": "B",
+      "text": "9:05 in May and 9:22 in June",
+      "zh": "五月 9:05、六月 9:22",
+      "whyZh": "這兩則都是內部轉介，不是發給員工的有用更新。"
+    },
+    {
+      "id": "C",
+      "text": "9:40 in May and 9:29 in June",
+      "zh": "五月 9:40、六月 9:29",
+      "whyZh": "兩則都向員工說明負責團隊和還要不要行動。"
+    },
+    {
+      "id": "D",
+      "text": "9:40 in May and 9:22 in June",
+      "zh": "五月 9:40、六月 9:22",
+      "whyZh": "五月的時間正確；六月 9:22 只是內部轉介。"
+    }
+  ],
+  "evidence": "use the first employee-facing reply that tells the employee what to do next, or names the accountable team and says whether the employee must act.\nInternal referrals and receipt notes do not qualify.\nMay example: 9:03, receipt sent to employee; 9:05, internal referral; 9:40, responsible team and required next step sent to employee.\nJune example: 9:22, internal referral; 9:29, responsible team named in a reply to the employee, and no employee action required.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 1062,
+      "charEnd": 1208,
+      "quote": "use the first employee-facing reply that tells the employee what to do next, or names the accountable team and says whether the employee must act."
+    },
+    {
+      "documentId": "doc1",
+      "charStart": 1209,
+      "charEnd": 1261,
+      "quote": "Internal referrals and receipt notes do not qualify."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 1363,
+      "charEnd": 1496,
+      "quote": "May example: 9:03, receipt sent to employee; 9:05, internal referral; 9:40, responsible team and required next step sent to employee."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 1497,
+      "charEnd": 1625,
+      "quote": "June example: 9:22, internal referral; 9:29, responsible team named in a reply to the employee, and no employee action required."
+    }
+  ],
+  "explanationZh": "五月 9:40 才通知員工誰負責和需要做的事。六月 9:29 回覆員工負責團隊，並明說員工不用動作。兩則都比收件通知或內部轉介更符合員工實際知道後續狀態的定義。",
+  "vocabulary": [
+    {
+      "term": "employee-facing",
+      "zh": "面向員工的、直接給員工看的",
+      "note": "此處與內部轉寄不同；服務台自己送出訊息不表示員工看得到。"
+    }
+  ],
+  "revision": 1
+}
