@@ -4,59 +4,95 @@
   "number": 78,
   "part": 4,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "Collections returns comments on the proposed title but has not approved it. Which response fits both systems?",
-  "promptZh": "館藏管理組退回了對擬議標題的意見，但還沒核准。哪個做法符合這兩套紀錄的處理規則？",
+  "difficulty": "advanced",
+  "prompt": "What should Priya do now?",
+  "promptZh": "Priya 現在該怎麼做？",
   "options": [
     {
       "id": "A",
-      "text": "Put the comments under yesterday’s review and keep the public title as it is.",
-      "zh": "在昨天的複核紀錄登記意見，維持現行公開標題。",
-      "whyZh": "退回的意見附在原複核紀錄，沒核准就不能改公開標題。"
+      "text": "Publish ‘Listening by the River’ and add ‘Listening at the River’ to Collections’ live review.",
+      "zh": "發布「Listening by the River」，把「Listening at the River」加進館藏組的既有審查。",
+      "whyZh": "把已批准用語和未見過的提案對調。"
     },
     {
       "id": "B",
-      "text": "Put the comments under yesterday’s review and change the public title to the proposed version.",
-      "zh": "在昨天的複核紀錄登記意見，並把公開標題改成擬議版本。",
-      "whyZh": "複核紀錄處理正確，但沒有正式核准就不能改公開標題。"
+      "text": "Publish ‘Listening at the River’ and put the proposed ‘by’ wording in the front desk’s review only.",
+      "zh": "發布「Listening at the River」，把用 by 的提案只留在服務台的那筆紀錄。",
+      "whyZh": "發布的標題對，但服務台的紀錄不是館藏組核准措辭的地方。"
     },
     {
       "id": "C",
-      "text": "Start a new review with the comments and keep the public title as it is.",
-      "zh": "為這些意見另開複核紀錄，維持現行公開標題。",
-      "whyZh": "公開標題不動是對的，但意見應寫回昨天的紀錄。"
+      "text": "Publish ‘Listening at the River’ and put the proposed ‘by’ wording in Collections’ existing review.",
+      "zh": "發布「Listening at the River」，把用 by 的提案加入館藏組的既有審查。",
+      "whyZh": "核准針對特定的文字，不是單看哪份草稿更新。新版要進既有審查，但不必擋下已核准的標題。"
     },
     {
       "id": "D",
-      "text": "Start a new review and replace the public title with the latest wording.",
-      "zh": "另開複核紀錄，並把公開標題換成最新措辭。",
-      "whyZh": "不該另開紀錄，也不能在未核准時更改公開標題。"
+      "text": "Keep the old public title until Collections decides on ‘Listening by the River’ in its existing review.",
+      "zh": "先保留舊的公開標題，等館藏組在既有審查中決定是否用「Listening by the River」。",
+      "whyZh": "新提案的存放位置對，但沒有必要延後發布已核准的 at 標題。"
     }
   ],
-  "answer": "A",
-  "evidence": "Collections still has to sign off before you change the public title.\nput their comments under yesterday’s review",
-  "explanationZh": "退回的意見附在原複核紀錄，沒核准就不能改公開標題。",
+  "answer": "C",
+  "evidence": "Two title reviews for the same exhibit are in our system.\nThe review opened yesterday is the one Collections is using.\nThe other was opened by the front desk when it pasted the suggested title into a visitor reply.\nCollections signs off on an exact wording in its own review, not on the latest draft in the system.\nThey just signed yesterday’s wording, ‘Listening at the River’.\nThe front desk entry was updated later to say ‘Listening by the River’; someone has asked us to use that title instead, but Collections hasn’t seen the change.\nIf a new wording is suggested, add it to the live review as a proposal.\nIt can be approved later without pulling down a version that has already been signed off.",
+  "explanationZh": "批准的是館藏組紀錄裡的確切措辭，不是最後改過的草稿。先發布已核准的 at 版本，再把 by 版本當提案放進館藏組原來的審查，之後可另行核准。",
   "vocabulary": [
     {
-      "term": "sign off",
+      "term": "sign off on",
       "zh": "正式核准",
-      "note": "指館藏管理組批核後，才可更改公開標題。"
+      "note": "此處核准的是審查紀錄裡的精確措辭，不會自動涵蓋之後修改的用語。"
     }
   ],
-  "revision": 1,
+  "revision": 2,
   "groupId": "t16-g077",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
-      "startChar": 122,
-      "endChar": 191,
-      "exactQuote": "Collections still has to sign off before you change the public title."
+      "startChar": 51,
+      "endChar": 108,
+      "exactQuote": "Two title reviews for the same exhibit are in our system."
     },
     {
       "turnOrdinal": 1,
-      "startChar": 235,
-      "endChar": 278,
-      "exactQuote": "put their comments under yesterday’s review"
+      "startChar": 109,
+      "endChar": 169,
+      "exactQuote": "The review opened yesterday is the one Collections is using."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 170,
+      "endChar": 265,
+      "exactQuote": "The other was opened by the front desk when it pasted the suggested title into a visitor reply."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 266,
+      "endChar": 365,
+      "exactQuote": "Collections signs off on an exact wording in its own review, not on the latest draft in the system."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 366,
+      "endChar": 429,
+      "exactQuote": "They just signed yesterday’s wording, ‘Listening at the River’."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 430,
+      "endChar": 589,
+      "exactQuote": "The front desk entry was updated later to say ‘Listening by the River’; someone has asked us to use that title instead, but Collections hasn’t seen the change."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 590,
+      "endChar": 661,
+      "exactQuote": "If a new wording is suggested, add it to the live review as a proposal."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 662,
+      "endChar": 751,
+      "exactQuote": "It can be approved later without pulling down a version that has already been signed off."
     }
   ]
 }
