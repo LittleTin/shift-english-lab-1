@@ -1,0 +1,55 @@
+{
+  "id": "t17-q139",
+  "testId": "test-17",
+  "groupId": "t17-r-q139-142",
+  "number": 139,
+  "part": 6,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "Choose the best completion for blank 139.",
+  "promptZh": "選出最適合填入第 139 格的答案。",
+  "answer": "B",
+  "revision": 1,
+  "options": [
+    {
+      "id": "A",
+      "text": "match east-lobby visits before and after the switch, even if the visitor codes differ",
+      "zh": "配對東大廳切換前後的來訪，即使訪客代碼不同",
+      "whyZh": "代碼不同代表不同的人；不能用來比較同一位訪客的看法變化。"
+    },
+    {
+      "id": "B",
+      "text": "match the same visitor’s east-lobby visits before and after the new lights first came on",
+      "zh": "配對同一位訪客在新燈第一次打開前、後的東大廳來訪",
+      "whyZh": "同一個人、同一個大廳，要有新燈第一次開啟前後各一次實際來訪。"
+    },
+    {
+      "id": "C",
+      "text": "match the same visitor’s west-lobby visit under the old lights with their east-lobby visit under the new lights",
+      "zh": "配對同一位訪客在舊燈下到西大廳，以及在新燈下到東大廳的來訪",
+      "whyZh": "雖是同一個人，但兩個大廳不同，無法判斷東大廳前後發生什麼改變。"
+    },
+    {
+      "id": "D",
+      "text": "were sent by the same person on different days after Monday, even if they describe the same visit",
+      "zh": "由同一位訪客在星期一後的不同天送出，即使兩則說的是同一次來訪",
+      "whyZh": "回覆送出時間不是來訪時間；兩則回覆也可能都描述同一次來訪。"
+    }
+  ],
+  "evidence": "The east lobby’s new lights were fitted on Monday but first used on Tuesday evening. The west lobby kept its old lights. The survey code identifies the visitor; the time stamp shows when they replied, not when they visited. We’re checking whether the same visitor’s view of the east lobby changed. Please use pairs of replies that ____ [139] ____.",
+  "evidenceSpans": [
+    {
+      "charStart": 79,
+      "charEnd": 426,
+      "quote": "The east lobby’s new lights were fitted on Monday but first used on Tuesday evening. The west lobby kept its old lights. The survey code identifies the visitor; the time stamp shows when they replied, not when they visited. We’re checking whether the same visitor’s view of the east lobby changed. Please use pairs of replies that ____ [139] ____."
+    }
+  ],
+  "explanationZh": "配對用來訪事實而非送出時間。用相同訪客代碼辨認同一人，僅用東大廳新燈第一次開啟前後各一次的實際來訪，不能用另一個大廳替代。",
+  "vocabulary": [
+    {
+      "term": "time stamp",
+      "zh": "時間戳記",
+      "note": "本題顯示的是回答送出的時間，不等於訪客實際到場時間。"
+    }
+  ]
+}
