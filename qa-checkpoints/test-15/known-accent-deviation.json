@@ -1,0 +1,64 @@
+{
+  "testId": "test-15",
+  "lockVersion": "t15-q-lock-v1",
+  "examLock": "t15-final-409a395d",
+  "designation": "known-deviation-do-not-modify",
+  "decisionSourceMessageId": "Sentinel_67fd2213ceb881919f785d1818b7d4b2",
+  "publishedAndPreserved": true,
+  "originalDelivery": "409a395d",
+  "requirement": "Formal Part 1/2 standard en-US; combined Parts 3/4 exact 14 locales.",
+  "finding": {
+    "part2": {
+      "groupId": "t15-g023",
+      "questionNumber": 23,
+      "rows": [
+        2,
+        3,
+        4
+      ],
+      "receivedVoice": "en-HK-SamNeural"
+    },
+    "part3And4": {
+      "localeCount": 13,
+      "missing": [
+        "en-HK"
+      ]
+    }
+  },
+  "proof": {
+    "main": "5b6aa4a8d476295daba48e76c354ed592b0f328c",
+    "manifests": [
+      [
+        "authoring/test-15/recording/manuscript-001-031.json",
+        true
+      ],
+      [
+        "authoring/test-15/recording/manuscript-032-070.json",
+        true
+      ],
+      [
+        "authoring/test-15/recording/manuscript-071-100.json",
+        true
+      ]
+    ],
+    "media": {
+      "formal": {
+        "path": "authoring/test-15/questions/Q023/media/audio/formal-groups/test-15/t15-g023.ogg",
+        "mainBlob": "4ce2230802e5d7283d31945acb22abe65cdfab23",
+        "deliveredBlob": "4ce2230802e5d7283d31945acb22abe65cdfab23",
+        "deliveredBytes": 180786,
+        "receiptSha256": "91e11be0f0a5d5021a707c47479a1a0797696d218a87144854b968b54d08c49a",
+        "byteIdentityByGitObject": true
+      },
+      "practice": {
+        "path": "authoring/test-15/questions/Q023/media/audio/practice-groups/test-15/t15-g023.ogg",
+        "mainBlob": "13bad2fd237abc985b80f818fea6243d41d63cd5",
+        "deliveredBlob": "13bad2fd237abc985b80f818fea6243d41d63cd5",
+        "deliveredBytes": 166994,
+        "receiptSha256": "524392c72941a3c35e3655fa6a6763facaa675677344ff308dea66fc51b75639",
+        "byteIdentityByGitObject": true
+      }
+    }
+  },
+  "prospectiveGate": "Preflight hard-fails non-US Part 1/2 shared speech or missing/extra Parts 3/4 locales for upcoming locks. This record is not authorization to edit Test 15 or an exception for future rounds."
+}
