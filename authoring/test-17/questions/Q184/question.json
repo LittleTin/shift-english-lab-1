@@ -5,58 +5,58 @@
   "part": 7,
   "topic": "business",
   "groupId": "t17-r-q181-185",
-  "revision": 1,
-  "difficulty": "intermediate",
+  "revision": 2,
+  "difficulty": "advanced",
   "answer": "A",
-  "prompt": "Before telling members that the two public links are fixed, what should Lin test?",
-  "promptZh": "告訴會員兩個公開連結都已修好前，Lin 應該做哪項測試？",
+  "prompt": "Before telling members that both public links are fixed, what should Lin still test?",
+  "promptZh": "告訴會員兩個公開連結都修好之前，Lin 還該測什麼？",
   "options": [
     {
       "id": "A",
-      "text": "Click both links from the public Stone card, checking that each actually reaches its new page.",
-      "zh": "從 Stone 公開資訊卡點選兩個連結，確認各自真的開啟對應的新頁面。",
-      "whyZh": "逐一走過會員實際使用的兩條公開連結，才能同時確認起點和目的地。"
+      "text": "In a separate browser session while signed out, open the public Stone card and follow both links, checking where each one lands.",
+      "zh": "用另一個未登入的瀏覽工作階段打開公開 Stone 卡片，點兩個連結，確認各自到哪一頁。",
+      "whyZh": "隔離員工登入，並從公開卡片實際點兩個連結，才能證明發布後的連結都正確。"
     },
     {
       "id": "B",
-      "text": "Click only ‘Meeting rooms’ from the editor; the guest-desks link has already been checked there.",
-      "zh": "只在編輯器點「會議室」；「訪客座位」在那裡已經測過。",
-      "whyZh": "編輯器顯示的可能是尚未發布的版本，不等於會員用公開卡會看到的內容。"
+      "text": "Open a new tab in the same staff browser and follow both links from the Stone card shown there.",
+      "zh": "在同一個員工瀏覽器開一個分頁，點出現的 Stone 卡片上的兩個連結。",
+      "whyZh": "點擊兩個連結是對的，但新分頁仍共用員工登入狀態，可能讀到未發布編輯。"
     },
     {
       "id": "C",
-      "text": "Click only ‘Guest desks’ from the public card; the meeting-room destination already worked in the visitor preview.",
-      "zh": "只從公開卡點「訪客座位」；會議室頁面先前在訪客預覽已經能開。",
-      "whyZh": "直接開啟會議室新頁面，不等於確認公開卡片確實連過去。"
+      "text": "Use a signed-out session to follow only the meeting-room link from the card, since the guest-desks link already opened the new page.",
+      "zh": "在未登入的工作階段只測卡片的會議室連結，因為訪客座位的連結已能開新頁。",
+      "whyZh": "訪客座位開到新頁時仍是員工登入狀態，不能當成公開連結已修好的證據。"
     },
     {
       "id": "D",
-      "text": "Open both new destination pages directly in the visitor preview and compare their headings with the labels on Stone’s card.",
-      "zh": "在訪客預覽直接開啟兩個新頁面，比對標題與 Stone 卡片上的連結名稱。",
-      "whyZh": "頁面能開、名稱一致，都沒證明公開卡上的實際連結指向新頁面。"
+      "text": "Open both new destination pages directly while signed out and check that their headings match the labels on the card.",
+      "zh": "未登入時直接開兩個新的目的頁，檢查標題與卡片上的標籤一致。",
+      "whyZh": "目的頁可直接開不代表公開卡片連到它；看標籤也沒有驗證實際跳轉。"
     }
   ],
-  "explanationZh": "九點在公開卡點到舊頁；十點測了編輯器版本的一條連結以及另一個新頁面的直接網址。兩條路徑各缺少同一個關鍵驗證：由更新後的公開卡點進正確的新頁面。",
-  "evidence": "The editor preview runs unpublished edits. The visitor preview uses the public card, but individual destination pages can be opened separately. Neither the label on a card nor a working destination page establishes that the public card links there.\nAt nine I clicked ‘Guest desks’ on the public Stone card and got the old page. At ten the team fixed both addresses in the editor. I clicked ‘Guest desks’ there and got the new page. I then opened the new meeting-room page directly in the visitor preview and it worked. Both labels are unchanged; I haven’t clicked either from the public Stone card since nine.",
+  "explanationZh": "員工的新分頁可能使用尚未發布的編輯，不能證明公開連結。未登入時直接開新頁也只是測目的頁。要從未登入的公開卡片實際點兩個連結，並讀回各自目的地。",
+  "evidence": "The editor preview runs unpublished edits. The card in visitor preview looks like the public card, but a staff session can send its links through the unpublished editor. Opening a new tab in the same browser shares that session. A separate signed-out visitor session uses published links. A destination page can work directly even if the public card does not link to it.\nAt nine I clicked “Guest desks” on the public Stone card in a signed-out session and got the old page. At ten the team fixed both addresses in the editor. I then opened another tab in my staff browser, clicked “Guest desks” on the card there and reached the new page. In a signed-out view I opened the new meeting-room page directly, and it worked. Both link labels are unchanged.",
   "evidenceSpans": [
     {
       "documentId": "doc1",
+      "quote": "The editor preview runs unpublished edits. The card in visitor preview looks like the public card, but a staff session can send its links through the unpublished editor. Opening a new tab in the same browser shares that session. A separate signed-out visitor session uses published links. A destination page can work directly even if the public card does not link to it.",
       "charStart": 882,
-      "charEnd": 1130,
-      "quote": "The editor preview runs unpublished edits. The visitor preview uses the public card, but individual destination pages can be opened separately. Neither the label on a card nor a working destination page establishes that the public card links there."
+      "charEnd": 1252
     },
     {
       "documentId": "doc2",
+      "quote": "At nine I clicked “Guest desks” on the public Stone card in a signed-out session and got the old page. At ten the team fixed both addresses in the editor. I then opened another tab in my staff browser, clicked “Guest desks” on the card there and reached the new page. In a signed-out view I opened the new meeting-room page directly, and it worked. Both link labels are unchanged.",
       "charStart": 989,
-      "charEnd": 1349,
-      "quote": "At nine I clicked ‘Guest desks’ on the public Stone card and got the old page. At ten the team fixed both addresses in the editor. I clicked ‘Guest desks’ there and got the new page. I then opened the new meeting-room page directly in the visitor preview and it worked. Both labels are unchanged; I haven’t clicked either from the public Stone card since nine."
+      "charEnd": 1369
     }
   ],
   "vocabulary": [
     {
-      "term": "destination page",
-      "zh": "連結的目的頁面",
-      "note": "按下連結後實際開啟的頁面，和連結顯示的名稱不同。"
+      "term": "signed-out session",
+      "zh": "未登入的工作階段",
+      "note": "不沿用員工登入，藉此看到一般訪客可見的已發布連結。"
     }
   ]
 }
