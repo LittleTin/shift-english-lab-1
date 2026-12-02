@@ -4,44 +4,44 @@
   "number": 118,
   "part": 5,
   "topic": "daily",
-  "revision": 1,
-  "difficulty": "intermediate",
-  "answer": "A",
-  "prompt": "Every guest who booked after Sunday received the new breakfast price. Anyone whose confirmation still shows the former price _____ before the change.",
-  "promptZh": "星期日之後訂房的每位房客都適用新的早餐價格。訂房確認上仍顯示舊價格的人，_____ 於變更之前。",
+  "revision": 2,
+  "difficulty": "advanced",
+  "answer": "B",
+  "prompt": "Every booking made after Sunday shows the new breakfast price and a revised checkout time. An earlier booking shows the new breakfast price only if breakfast was added after Sunday, so a confirmation with the new price and the old checkout time _____.",
+  "promptZh": "星期日之後的每筆訂房都會顯示新早餐價格和更新的退房時間。較早的訂房只有在星期日後才加購早餐時，才會顯示新早餐價格。因此，一份列出新早餐價格和舊退房時間的確認單 _____。",
   "options": [
     {
       "id": "A",
-      "text": "must have booked",
-      "zh": "必定已訂房",
-      "whyZh": "must have 加過去分詞在此推斷已發生的訂房；舊價指向價格變更前。"
+      "text": "may describe either a new booking or an earlier one made with breakfast",
+      "zh": "可能是新的訂房，或是一開始就含早餐的較早訂房",
+      "whyZh": "新訂房的確認會有新的退房時間；舊退房時間排除了新訂房。"
     },
     {
       "id": "B",
-      "text": "must be booking",
-      "zh": "一定正在訂房",
-      "whyZh": "指正在進行的動作，無法描述已完成並收到確認的先前訂房。"
+      "text": "must describe an earlier booking to which breakfast was added after Sunday",
+      "zh": "必定是較早的訂房，且在星期日後才加購早餐",
+      "whyZh": "舊退房時間表示不是星期日後訂的；較早訂房只有在週日後加購早餐，才會顯示新早餐價格。"
     },
     {
       "id": "C",
-      "text": "must have checked in",
-      "zh": "必定已辦理入住",
-      "whyZh": "規則看的是何時訂房，不是何時入住；有確認信的人也可能還沒入住。"
+      "text": "must describe a new booking because the price is no longer the old one",
+      "zh": "必定是新訂房，因為已經不是舊價格",
+      "whyZh": "早期的訂房也可以顯示新早餐價格；舊退房時間才是排除新訂房的線索。"
     },
     {
       "id": "D",
-      "text": "must book",
-      "zh": "必須訂房",
-      "whyZh": "表示要求或義務；此處是在判斷既有訂房的時間。"
+      "text": "shows that the checkout time changed when the original room was booked",
+      "zh": "表示原本訂房時就改過退房時間",
+      "whyZh": "確認仍列舊退房時間，沒有顯示退房時間曾變更。"
     }
   ],
-  "explanationZh": "星期日之後的訂房都用新早餐價格。確認信仍是舊價格，表示那次訂房必定發生於變更之前。must have booked 表示對已發生事件的推斷，不是要求房客去訂房。",
+  "explanationZh": "兩個欄位要分開推。舊退房時間先排除星期日後的訂房，再用新早餐價格推得這筆較早的訂房是在星期日後加購早餐。單看價格，無法知道房間何時訂的。",
   "vocabulary": [
     {
-      "term": "former price",
-      "zh": "舊價格、先前的價格",
-      "note": "former 指已被新價格取代的舊價格。"
+      "term": "revised checkout time",
+      "zh": "更新後的退房時間",
+      "note": "星期日之後的訂房會用新時間，所以保留舊時間的確認不是那批新訂房。"
     }
   ],
-  "evidence": "Every guest who booked after Sunday received the new breakfast price. Anyone whose confirmation still shows the former price must have booked before the change."
+  "evidence": "Every booking made after Sunday shows the new breakfast price and a revised checkout time. An earlier booking shows the new breakfast price only if breakfast was added after Sunday, so a confirmation with the new price and the old checkout time must describe an earlier booking to which breakfast was added after Sunday."
 }
