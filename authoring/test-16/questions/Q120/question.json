@@ -1,0 +1,47 @@
+{
+  "id": "t16-q120",
+  "testId": "test-16",
+  "number": 120,
+  "part": 5,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "A freight company ranks delayed shipments by the date each delay began, not by the original booking date. Shipments with a confirmed onward connection that would be missed without immediate loading take precedence; among all others, the longest delay goes first. Norte booked first but its delay began Wednesday; Vale has been delayed since Monday and has no onward connection; both Sol and Mar have been delayed since Tuesday, but only Mar's onward connection is confirmed and would be missed without immediate loading. The dispatcher should load _____.",
+  "promptZh": "貨運公司以貨物延誤的起始日排序，而非原訂艙日。若後續轉運已確認，而且不立刻裝貨就會趕不上，該批貨優先；其他則依延誤最久優先。Norte 最早訂艙，但週三才開始延誤；Vale 從週一延誤且無後續轉運；Sol 和 Mar 都從週二開始延誤，只有 Mar 的轉運已確認且必須立即裝貨才趕得上。因此應先裝 Mar，再裝 Vale。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Vale first and Mar second",
+      "zh": "先裝 Vale，再裝 Mar",
+      "whyZh": "選對兩批貨卻顛倒順序；例外優先於一般隊列。"
+    },
+    {
+      "id": "B",
+      "text": "Mar first and Vale second",
+      "zh": "先裝 Mar，再裝 Vale",
+      "whyZh": "只有 Mar 符合緊急轉運的優先條件；之後照延誤起始日，Vale 延誤最久。"
+    },
+    {
+      "id": "C",
+      "text": "Mar first and Norte second",
+      "zh": "先裝 Mar，再裝 Norte",
+      "whyZh": "Mar 優先正確，但 Norte 是最先訂艙，不是延誤最久。"
+    },
+    {
+      "id": "D",
+      "text": "Sol first and Vale second",
+      "zh": "先裝 Sol，再裝 Vale",
+      "whyZh": "Sol 與 Mar 的延誤起日相同，但不符合已確認且迫切的轉運條件。"
+    }
+  ],
+  "answer": "B",
+  "evidence": "A freight company ranks delayed shipments by the date each delay began, not by the original booking date. Shipments with a confirmed onward connection that would be missed without immediate loading take precedence; among all others, the longest delay goes first. Norte booked first but its delay began Wednesday; Vale has been delayed since Monday and has no onward connection; both Sol and Mar have been delayed since Tuesday, but only Mar's onward connection is confirmed and would be missed without immediate loading. The dispatcher should load Mar first and Vale second.",
+  "explanationZh": "只有 Mar 符合緊急轉運的優先條件；之後照延誤起始日，Vale 延誤最久。",
+  "vocabulary": [
+    {
+      "term": "take precedence",
+      "zh": "具有較高優先權",
+      "note": "是先適用的排序例外，不代表其他貨批不用再排序。"
+    }
+  ],
+  "revision": 1
+}
