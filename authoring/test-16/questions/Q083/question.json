@@ -1,62 +1,74 @@
 {
   "id": "t16-q083",
   "testId": "test-16",
-  "groupId": "t16-g083",
   "number": 83,
   "part": 4,
+  "groupId": "t16-g083",
   "topic": "daily",
   "difficulty": "intermediate",
-  "prompt": "A volunteer removes the old picture and finds a tag. The designer asks where to collect it for a layout check. How should the volunteer respond?",
-  "promptZh": "志工取下舊照片，發現背面有標籤。設計師為核對版面來問去哪裡拿，志工該怎麼處理？",
-  "answer": "B",
+  "prompt": "The coordinator wants to know whether more items were actually moved after a second check. Which comparison would answer that?",
+  "promptZh": "協調員想知道複檢後實際換箱的物品是否增加。哪項比較能回答這個問題？",
   "options": [
     {
       "id": "A",
-      "text": "Leave it on the flat shelf because it is a copy.",
-      "zh": "因為是副本，把它放到平層架。",
-      "whyZh": "是否為副本不改變借用標籤的優先規則，有標籤要先歸還。"
+      "text": "Compare the number of square-marked entries in the conveyor log on the two days.",
+      "zh": "比較兩天輸送帶旁紀錄中有小方格的筆數。",
+      "whyZh": "紀錄已限定為真的換過箱的物品；從中對照小方格，剛好只計因複檢而換箱的。"
     },
     {
       "id": "B",
-      "text": "Put it in the return tray instead of setting it aside for the designer.",
-      "zh": "放進歸還托盤，不先留給設計師。",
-      "whyZh": "有標籤表示學校組還需要用，只有無標籤才能留下給設計師。"
+      "text": "Compare the count of all entries in the conveyor log on those two days.",
+      "zh": "比較那兩天輸送帶旁紀錄的總筆數。",
+      "whyZh": "會把初次分類就換箱、沒複檢的物品也算進去。"
     },
     {
       "id": "C",
-      "text": "Put it back on display until the school team can collect it.",
-      "zh": "先放回展示牌上，直到學校組來拿。",
-      "whyZh": "有標籤須放歸還托盤，展示牌也需要換新照片。"
+      "text": "Compare the tallies of everything flagged for a second look because the inspection workloads matched.",
+      "zh": "因檢查的工作量相同，就比較兩天登記為須複檢的全部件數。",
+      "whyZh": "登記複檢不等於實際換箱；同樣工作量也不會消除兩個指標的差異。"
     },
     {
       "id": "D",
-      "text": "Leave it with the designer and place the replacement in the return tray.",
-      "zh": "舊照片給設計師，新照片放進歸還托盤。",
-      "whyZh": "標籤屬於舊照片，不能把歸還要求套到要展示的新照片。"
+      "text": "Compare the number of unmarked entries in the log on the two days.",
+      "zh": "比較紀錄中兩天沒有小方格的筆數。",
+      "whyZh": "沒方格的是初次分類就換箱的物品，與所要測的複檢結果相反。"
     }
   ],
-  "evidence": "A tag means the school team still needs the picture for its lesson; put it in the return tray by my desk.\nIf it has no tag, leave it on the flat shelf in case the designer needs the old layout.",
+  "answer": "A",
+  "evidence": "The tally includes both items that turn out to have been put in the right bin and items we move to a different bin.\nThe log next to the conveyor shows every item that left the second check in a different bin from the one it was found in.\nIt also lists items staff moved during the initial sort without sending them for a second check.\nEntries from the second check have a small square; those from the initial sort don’t.",
   "evidenceSpans": [
     {
-      "turnOrdinal": 3,
-      "startChar": 67,
-      "endChar": 172,
-      "exactQuote": "A tag means the school team still needs the picture for its lesson; put it in the return tray by my desk."
+      "turnOrdinal": 1,
+      "startChar": 175,
+      "endChar": 290,
+      "exactQuote": "The tally includes both items that turn out to have been put in the right bin and items we move to a different bin."
     },
     {
-      "turnOrdinal": 3,
-      "startChar": 208,
-      "endChar": 295,
-      "exactQuote": "If it has no tag, leave it on the flat shelf in case the designer needs the old layout."
+      "turnOrdinal": 1,
+      "startChar": 358,
+      "endChar": 479,
+      "exactQuote": "The log next to the conveyor shows every item that left the second check in a different bin from the one it was found in."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 480,
+      "endChar": 576,
+      "exactQuote": "It also lists items staff moved during the initial sort without sending them for a second check."
+    },
+    {
+      "turnOrdinal": 1,
+      "startChar": 577,
+      "endChar": 662,
+      "exactQuote": "Entries from the second check have a small square; those from the initial sort don’t."
     }
   ],
-  "explanationZh": "有標籤表示學校組還需要用，只有無標籤才能留下給設計師。",
+  "explanationZh": "件數表衡量的是要再看多少件，不是換了多少件。輸送帶旁的紀錄列出所有實際換箱的物品，其中只有經複檢的項目有小方格；比較兩天有方格的筆數才是所問的變化。",
   "vocabulary": [
     {
-      "term": "loan tag",
-      "zh": "借用標籤",
-      "note": "此處標明舊照片還有教學用途、需依流程歸還。"
+      "term": "tally",
+      "zh": "件數統計",
+      "note": "在這裡是登記要複檢的件數，與實際換箱的紀錄不同。"
     }
   ],
-  "revision": 1
+  "revision": 2
 }
