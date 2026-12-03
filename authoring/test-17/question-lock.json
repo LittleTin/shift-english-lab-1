@@ -2,13 +2,13 @@
   "format": 1,
   "test": "test-17",
   "edition": "t17",
-  "lockVersion": "t17-q-lock-v1",
+  "lockVersion": "t17-q-lock-v2",
   "status": "questions-locked",
   "stage": "question-lock",
-  "mediaStage": "awaiting-owner-audio",
+  "mediaStage": "review-hold-audio-bound-to-v1",
   "release": "not-authorized",
   "date": "2026-12-03",
-  "sourceCommit": "e2dd4d35c3803577e4b73aeec8787861bb0f53f1",
+  "sourceCommit": "a5123569b3e52b4a8a6c644b63ab8d2b8c707aad",
   "editorialEvidenceCommit": "e2dd4d35c3803577e4b73aeec8787861bb0f53f1",
   "contentLineage": {
     "type": "original-new-edition",
@@ -2811,41 +2811,41 @@
     },
     {
       "path": "authoring/test-17/groups/t17-r-q176-180/group.json",
-      "bytes": 16783,
-      "sha256": "b924d754d9db2a853fd2d790a7afb37950fb8ca092b201070a992487933efcb3",
-      "gitBlob": "90f8ca3d440d4f52e464ee94b384271c327fc800",
+      "bytes": 17008,
+      "sha256": "8d7367de3e8e6b227ed9e580e7b729f004b01cf61a644061a9914ed994c85980",
+      "gitBlob": "ecd75a7aee8194435a395c388619f24b1eaec03a",
       "groupId": "t17-r-q176-180",
       "part": 7
     },
     {
       "path": "authoring/test-17/groups/t17-r-q181-185/group.json",
-      "bytes": 15469,
-      "sha256": "77bfad753afe8d55034f2b97bad91bb74d49a2d2dd1e87c637bc03c15d142e50",
-      "gitBlob": "752e248d5a4ce705c09caa94d53b685b41d17cf4",
+      "bytes": 15675,
+      "sha256": "5e041f05ff49e938e5c42805b5ea0d0b8c0b54ba0fb78fb71635818d0c3bb4a3",
+      "gitBlob": "958828b40a5288c89e1280bd67d1cb38bd427427",
       "groupId": "t17-r-q181-185",
       "part": 7
     },
     {
       "path": "authoring/test-17/groups/t17-r-q186-190/group.json",
-      "bytes": 13431,
-      "sha256": "d9d045abe766d4ac824259951afaa1824761ea9cdcc8934049c3ec091b1f566c",
-      "gitBlob": "2fefecbfc6d59a7bfd7d653bea16001020b0c397",
+      "bytes": 13704,
+      "sha256": "035a594a682a87bd5301f6ed3984f1f0028a062f59f1d80e933787948f64c615",
+      "gitBlob": "b8a43fee06d7c63ccf0100801842fb1ad1e26b8c",
       "groupId": "t17-r-q186-190",
       "part": 7
     },
     {
       "path": "authoring/test-17/groups/t17-r-q191-195/group.json",
-      "bytes": 18116,
-      "sha256": "0429be5c420ee6cbd2b72179123d6391a15f9ec5aba15da8c975dfe3d7f3f286",
-      "gitBlob": "e09c0887d2aa8cda6607185873726857c6704ea8",
+      "bytes": 18424,
+      "sha256": "2feaa4903b28c6928b515145be84c2fc4296660a3fa19d6e40c334ff8b5106c1",
+      "gitBlob": "343e9fc4d986c85a262f1b6e328677bb6ce5fe62",
       "groupId": "t17-r-q191-195",
       "part": 7
     },
     {
       "path": "authoring/test-17/groups/t17-r-q196-200/group.json",
-      "bytes": 16670,
-      "sha256": "889010abd3e68deef31581803ab3d3c34ed5385ede71be3b3ff5a2614c4190d8",
-      "gitBlob": "baef28d49f97aeb1f7eb884fe957ed6d23d05a3e",
+      "bytes": 16963,
+      "sha256": "04d87cc0bf2bb1032ab870fbb4ee647f2ca0f51b03fff535a78b2bb7ea7a99b1",
+      "gitBlob": "4b6e52ca936b831cc699d2fdf4935f56a63cfb5e",
       "groupId": "t17-r-q196-200",
       "part": 7
     }
@@ -3008,7 +3008,7 @@
   },
   "ownerAudioDelivery": {
     "expectedFiles": 108,
-    "receivedFiles": 0,
+    "receivedFiles": 108,
     "format": "Ogg Opus",
     "sampleRateHz": 48000,
     "practiceFormalIndependentFiles": true,
@@ -3024,6 +3024,45 @@
       "sha256": "6bee1069db83d417c3514960172d4e1632ce6fb70ef945b82f3c7d869fab0282",
       "gitBlob": "91e57e6a07ed72dd352142a53b92ddaaae6c391c"
     },
-    "preSynthesisCheck": "authoring/test-17/recording/recording-source-preflight.md"
+    "preSynthesisCheck": "authoring/test-17/recording/recording-source-preflight.md",
+    "receivedFromCommit": "c2a6e3070f4a454968888cb5aaee15810347193d",
+    "originalRecordingLock": {
+      "version": "t17-q-lock-v1",
+      "commit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52"
+    },
+    "mediaCompatibility": "Question-lock v2 changes only five reading display fields pairs. The existing technically verified audio and receipts remain bound to the original v1 lock, and historical audio-source pins and intake index are unchanged. No re-recording. Publication still requires full media and site acceptance.",
+    "technicalReceipt": "qa-checkpoints/test-17/media-stage2-d5c1a54d/accepted-intake-c2a6e307-preflight.json"
+  },
+  "supersedes": {
+    "lockVersion": "t17-q-lock-v1",
+    "commit": "dc0a32a2e050b89b1a9daac6b268f4ebbaf85d52",
+    "archive": {
+      "path": "authoring/test-17/locks/t17-q-lock-v1.json",
+      "bytes": 109005,
+      "sha256": "d26ab4229d0cf326a8697c0d358b4acc639c8d634ae4c846acb5161ab58a797f",
+      "gitBlob": "e22adffbba13bdbe45b600858afd056a66979b53"
+    }
+  },
+  "readingRevision": {
+    "approvedScope": "Q176–200: reproduce only existing document title/titleZh in passage/passageZh, preserving original bodies and order",
+    "sourceCommit": "a5123569b3e52b4a8a6c644b63ab8d2b8c707aad",
+    "fields": [
+      "passage",
+      "passageZh"
+    ],
+    "changedGroups": [
+      "authoring/test-17/groups/t17-r-q176-180/group.json",
+      "authoring/test-17/groups/t17-r-q181-185/group.json",
+      "authoring/test-17/groups/t17-r-q186-190/group.json",
+      "authoring/test-17/groups/t17-r-q191-195/group.json",
+      "authoring/test-17/groups/t17-r-q196-200/group.json"
+    ],
+    "evidence": {
+      "path": "qa-checkpoints/test-17/part7-title-only-v2-audit.json",
+      "bytes": 7324,
+      "sha256": "96f5583b2de7dca6ada32dc6dd5f545f44ed6ffa85ab11bef66187da39ac1c1b",
+      "gitBlob": "d45af64f7f5de14e854d907db43666706ae2b9a6"
+    },
+    "allQuestionsAndDocumentEvidenceUnchanged": true
   }
 }
