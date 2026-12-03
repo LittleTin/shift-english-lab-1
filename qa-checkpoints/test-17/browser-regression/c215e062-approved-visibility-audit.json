@@ -1,0 +1,98 @@
+{
+  "format": "shift-visibility-method-evidence-v1",
+  "testId": "test-17",
+  "scope": "visibility acceptance only; not a whole-exam lock or deployment",
+  "checkedAtUtc": "2026-12-03",
+  "status": "passed-under-owner-approved-alternative",
+  "ownerDecision": {
+    "messageId": "Sentinel_4401b8a2cd9c81918ad80e2133c3ded6",
+    "exactWords": "核准，包含第18–20回",
+    "appliesToTests": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "allowed": [
+      "Claude performing the test on the owner's computer in a separate temporary Chrome profile",
+      "Browser-level DevTools tab activation in place of operating-system tab-strip mouse input"
+    ],
+    "describedBy": "Relayed by the established owner-delegated Claude in the project conversation."
+  },
+  "method": {
+    "kind": "Claude local Chrome automation; neither owner manual nor Dot native pointer",
+    "chrome": "158.0.8127.89",
+    "mode": "separate headful Chromium profiles, offscreen, muted, native Windows occlusion calculation disabled",
+    "activation": "DevTools HTTP /json/activate",
+    "visibleControls": "CDP Input on the foreground tab, detached afterward; no tested-tab DevTools connection while hidden per runner and operator method",
+    "exactBuildBase": "c215e062de555ed57ee26454339f58bd9389ba0e",
+    "fixtureCommit": "6abc6dd32d7a5331e26047975dbc79ba408dfe92",
+    "sourceCommit": "27652098500273002c9d8dfc8f578497c230d2f8",
+    "bundle": "qa-checkpoints/test-17/browser-regression/claude-local-c215e062/",
+    "filesCheckedWholeBundle": 23,
+    "buildSnapshot": {
+      "assets/app.js": "9ff99cfb282563d63a63cf3c429f88de5bfa8cbb1fca78e62f0544319760271e",
+      "data/catalog.js": "645582f18bf74d3ac3ed3f4a9f44d7d8b1e47311385ca4d55eb3b031a4da38ec",
+      "data/test-17.js": "8be5dcccb69b31bcfd3085b2925794f21cc0d5bf81de924fae5e1eb7226d6bee",
+      "data/test-17.json": "c48ea397e66a16e929aa071317adf00064e304d2d6b46c2b8d8d3518cfa3ed65",
+      "index.html": "459643e406dc3dfc9ad7994713dee0a222e5af352c3c628390ec228ab7778731",
+      "question-debug.html": "3ac4a3bd520e462e860ebb1c7f222ffecfd2f6fb6a5a18b294a805b512ef3f00"
+    },
+    "lastGroupBuild": {
+      "productionAppSha256": "9ff99cfb282563d63a63cf3c429f88de5bfa8cbb1fca78e62f0544319760271e",
+      "qaAppSha256": "7481faa70ddc2cf66f8ba9bbf1a7e80ad8c902edde6fc300c31fe6263543da68",
+      "fixtureSha256": "e4c08b2c8767301dc6f0b91092427de2eafc57c01565e5882eac4b23e2da18d6"
+    }
+  },
+  "mediaBinding": "Candidate manifests match the pinned Dot build and recorded runner origins. Raw rows show media URLs and actual audio timeline, but do not embed cryptographic hashes of HTTP responses per run.",
+  "evidence": [
+    {
+      "name": "t17-g001.raw.json",
+      "sha256": "c9c165096ff3c01b598baefe8cc153541e09cf716ba4170f4bcb4ff016c6cad9",
+      "rows": 70,
+      "droppedSamples": 0
+    },
+    {
+      "name": "t17-g098-background-end.raw.json",
+      "sha256": "e30aa7d51206b9deb9fdcc6e8e739d0087ddcbdfb3637404fde52006da56d2fd",
+      "rows": 231,
+      "droppedSamples": 0
+    }
+  ],
+  "results": {
+    "g001": {
+      "playingHiddenMs": 12016,
+      "cursorStartSeconds": 11.884266,
+      "cursorOnReturnSeconds": 23.900462,
+      "hideEdgeClock": "78:11",
+      "stableHiddenAndReturnClock": "78:10",
+      "pausedHiddenMs": 12017.6,
+      "pausedCursorSeconds": 26.415524,
+      "pausedClock": "78:08"
+    },
+    "g001Ruling": "The one-second difference matches the ceil of the last visible effective duration at the hide-edge; after the fresh hidden sample the clock is stable until return. Same source plays at 1× while hidden; the paused cursor stays exact and only intentional Resume restarts playback. No recorded play/pause/seek/restart during the relevant intervals.",
+    "g098": [
+      {
+        "case": "background end",
+        "endedSeconds": 139.958646,
+        "endedPlanDeltaMs": 6.5,
+        "actualVisibleMs": 5051.6,
+        "visibleFrameSpanMs": 5041.7,
+        "readingAfterCloseMs": 5.8,
+        "firstReading": "Q101 / 75:00"
+      }
+    ],
+    "g098Ruling": "Trusted native media ended occurred while hidden with stable source and no seek. No notice before return; transition occurred at or above five seconds of visible time. Witness records first Q101 by design; it does not by itself prove a hidden duplicate internal route change or exactly one stored result. Exactly-once behavior is covered separately in the deterministic code paths, not represented as end-user browser storage evidence."
+  },
+  "notCovered": [
+    "actual native tab-strip mouse click",
+    "owner manual or Dot native VM run",
+    "iPhone Safari",
+    "slow or disconnected network",
+    "copied or duplicate tabs",
+    "browser-measured geometry and audibility on a real displayed window (offscreen/mute)",
+    "full website regression beyond the tested five cases"
+  ],
+  "releaseCondition": "Do not rely on this for altered timer/notice/visibility source; rebuild against current main and retest if these code paths differ. Still require other Stage 2 gates, exact whole-exam lock, and sequential production readback."
+}
