@@ -1,0 +1,6 @@
+# Test 19 · final single-document pair Q174–175
+Development only. English cold keys A/C, both lower Advanced. Independent Traditional Chinese review confirmed device-only vs shared scope and whole-series operation order; exact passages, two evidence ranges and vocabulary real source terms.
+- Q174: Preserve displayed events and other user's reminders, while disabling only Mum's local sound. Wrong alternatives treat hiding a calendar or removing shared reminders as local muting. 'Without any sound alerts' removes possible partial-notification reading.
+- Q175: A series-wide edit overwrites individual exceptions in the stated fictional app. Restore the series before setting this week's Sunday exception; reversed order implements both edits but erases the exception.
+Comparison across 3,600 T1–18 prompts: T8 puzzle club updates an upcoming meeting without changing the series; this scenario repairs an already mistaken series edit and explicitly tests overwrite order, no hardware/platform knowledge required. Common calendar topic, different operations and reasoning.
+New total reviewed 117/200: L45 (21 A, 24 I), R72 (44 A, 28 I). All planned Part 7 question positions Q147–200 now authored, before whole-round acceptance.
