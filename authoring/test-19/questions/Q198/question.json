@@ -1,0 +1,62 @@
+{
+  "id": "t19-q198",
+  "groupId": "t19-r-q196-200",
+  "testId": "test-19",
+  "number": 198,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "What can Martin report about today’s planned live test?",
+  "promptZh": "關於今天原本安排的真實帳號測試，Martin 能怎麼報告？",
+  "answer": "D",
+  "options": [
+    {
+      "id": "A",
+      "text": "The client’s technician sent the planned test message, because an entry appeared under Sent on his account.",
+      "zh": "客戶的技術人員已送出預定的測試訊息，因為他的帳號有一筆已寄出紀錄。",
+      "whyZh": "已寄出紀錄是不同標題，不能用來證明今天約好的測試訊息已送出。"
+    },
+    {
+      "id": "B",
+      "text": "Rosa sent the planned test message in the training account, but it might not have arrived.",
+      "zh": "Rosa 在訓練帳號送出了預定的測試訊息，但可能沒送達。",
+      "whyZh": "Rosa 用訓練帳號展示操作，該帳號不能對真實客戶送出訊息。"
+    },
+    {
+      "id": "C",
+      "text": "The client’s technician tried only the training account, so there is no evidence that a real account was opened.",
+      "zh": "客戶的技術人員只用訓練帳號試過，沒有證據顯示他開啟真實帳號。",
+      "whyZh": "技術人員有開啟自己的帳號；訓練帳號是 Rosa 示範時用的。"
+    },
+    {
+      "id": "D",
+      "text": "A real account was used to preview a message, but the Sent entry does not show that today’s planned test message went out.",
+      "zh": "有人用真實帳號預覽訊息，但已寄出的紀錄不能證明今天約好的測試訊息已送出。",
+      "whyZh": "真實帳號確實用過，卻只能確認預覽；看到的寄件標題不是雙方約定的測試標題。"
+    }
+  ],
+  "explanationZh": "雙方約定的真實測試標題是「Courtyard update」。會議中確定技術人員開了自己的帳號並展示預覽，但當時在「已寄出」中只看到一筆，標題是「Workshop note」，不能證明本次測試已送出或送達。",
+  "evidenceSpans": [
+    {
+      "documentId": "doc2",
+      "charStart": 430,
+      "charEnd": 756,
+      "quote": "I can show the process in the training account. If the client wants to see a message reach a real customer, their own service team would need to do that separately. Please don’t put a successful customer delivery on the list of things I’ll demonstrate. The title we agreed to use for any live test today is “Courtyard update.”"
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 259,
+      "charEnd": 509,
+      "quote": "After discussion: Rosa showed the steps. The client’s technician opened his own account and showed us the new message in preview. As he was closing the window, the only Sent entry we saw was for “Workshop note.” We didn’t see a delivery confirmation."
+    }
+  ],
+  "evidence": "I can show the process in the training account. If the client wants to see a message reach a real customer, their own service team would need to do that separately. Please don’t put a successful customer delivery on the list of things I’ll demonstrate. The title we agreed to use for any live test today is “Courtyard update.”\nAfter discussion: Rosa showed the steps. The client’s technician opened his own account and showed us the new message in preview. As he was closing the window, the only Sent entry we saw was for “Workshop note.” We didn’t see a delivery confirmation.",
+  "vocabulary": [
+    {
+      "term": "preview",
+      "zh": "預覽",
+      "note": "正式送出前查看內容的畫面，不代表已送出。"
+    }
+  ],
+  "revision": 1
+}
