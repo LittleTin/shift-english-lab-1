@@ -317,16 +317,29 @@ def check_lock(src,site,test,policy,check_codec=True):
  return base
 
 def check_site_scope(site,expected):
- # Catalog is generated JS. Check only its known data literals; never execute it here.
+ # Current catalog is a single data-only JSON assignment. Never execute JS.
  data=bytes_at(site,'data/catalog.js').decode('utf-8')
- extras=set()
  for ext in ('json','js'):
   got={x.name.removesuffix('.'+ext) for x in (site/'data').glob(f'test-*.{ext}')}
   need(got==expected,f'whole-site {ext} exam inventory differs from trusted policy')
- # A registered ID is adjacent to the primary built-in JS path within the same row.
- reg={t:path for t,path in re.findall(r"""\bid\s*:\s*['"](test-[0-9]{2,3})['"][^{}\n]*?\bpath\s*:\s*['"]([^'"]+)['"]""",data)}
+ assignment=re.fullmatch(r"\s*window\.SHIFT_CATALOG\s*=\s*(\{.*\})\s*;\s*(?:window\.SHIFT_PACKS\s*=\s*window\.SHIFT_PACKS\s*\|\|\s*\[\s*\]\s*;\s*)?",data,re.S)
+ need(assignment,'invalid catalog data assignment')
+ payload=assignment.group(1)
+ if re.match(r'\{\s*"',payload):
+  catalog=read_json(payload.encode('utf-8'))
+  tests=catalog.get('tests')
+  need(isinstance(tests,list),'catalog has no test rows')
+  need(all(isinstance(row,dict) and isinstance(row.get('id'),str) and
+           isinstance(row.get('path'),str) for row in tests),'invalid catalog test row')
+  pairs=[(row['id'],row['path']) for row in tests]
+ else:
+  # Legacy generated fixture used unquoted id/path keys. Keep that path,
+  # but do not fall back to it for malformed strict JSON.
+  pairs=re.findall(r"""\bid\s*:\s*['"](test-[0-9]{2,3})['"][^{}\n]*?\bpath\s*:\s*['"]([^'"]+)['"]""",payload)
+ reg=dict(pairs)
+ need(len(reg)==len(pairs),'catalog contains a duplicate test ID')
  need(set(reg)==expected and all(reg[t]==f'data/{t}.js' for t in expected),'catalog redirects or excludes an expected formal pack')
- found=re.findall(r"""['"](data/test-[0-9]{2,3}\.js)['"]""",data)
+ found=re.findall(r"""['"](data/test-[0-9]{2,3}\.js)['"]""",payload)
  need(Counter(found)==Counter(f'data/{t}.js' for t in expected),'catalog contains a duplicate/extra built-in path')
 
 def main():

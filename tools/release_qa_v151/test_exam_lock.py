@@ -64,6 +64,22 @@ class Synthetic(unittest.TestCase):
   (self.p/'data/test-02.js').unlink()
   w(self.p,'data/catalog.js',b"window.SHIFT_CATALOG={tests:[{id:'test-01',path:'data/swap.js'}]};")
   with self.assertRaisesRegex(e.LockError,'redirects'):e.check_site_scope(self.p,{TEST})
+ def test_catalog_accepts_strict_json_wrapper_without_exec(self):
+  w(self.p,'data/catalog.js',b'window.SHIFT_CATALOG={"tests":[{"path":"data/test-01.js","id":"test-01","title":"A test"}]};\nwindow.SHIFT_PACKS=window.SHIFT_PACKS||[];\n')
+  e.check_site_scope(self.p,{TEST})
+ def test_catalog_json_rejects_wrong_duplicate_missing_and_unsafe_rows(self):
+  vals=(
+   b'window.SHIFT_CATALOG={"tests":[{"id":"test-01","path":"data/swap.js"}]};',
+   b'window.SHIFT_CATALOG={"tests":[{"id":"test-01","path":"data/test-01.js"},{"id":"test-01","path":"data/test-01.js"}]};',
+   b'window.SHIFT_CATALOG={"tests":[{"id":"test-01","id":"test-01","path":"data/test-01.js"}]};',
+   b'window.SHIFT_CATALOG={"tests":[{"id":"test-01"}]};',
+   b'window.SHIFT_CATALOG={"tests":[{"id":"test-01","path":"data/test-01.js"}],"alias":"data/test-02.js"};',
+   b'window.SHIFT_CATALOG={"tests":[{"id":"test-01","path":"data/test-01.js"}]};console.log("side effect");',
+  )
+  for data in vals:
+   with self.subTest(data=data):
+    w(self.p,'data/catalog.js',data)
+    with self.assertRaises(e.LockError):e.check_site_scope(self.p,{TEST})
  def test_profile_rejects_ogg_wrong_codec(self):
   f=w(self.p,'audio/bogus.ogg',b'OggS fake OpusHead bytes')
   with self.assertRaisesRegex(e.LockError,'ffprobe'):e.opus(f)
