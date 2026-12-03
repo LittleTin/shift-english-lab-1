@@ -1,0 +1,62 @@
+{
+  "id": "t20-q179",
+  "testId": "test-20",
+  "groupId": "t20-r-q176-180",
+  "number": 179,
+  "part": 7,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "Which loaf was closer to being done at the moment it was photographed?",
+  "promptZh": "各自拍照當下，哪一條麵包比較接近烤好？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Dad’s loaf was closer because it would be done as soon as the delay ended.",
+      "zh": "爸爸的比較接近完成，因為延遲倒數結束就會烤好。",
+      "whyZh": "延遲歸零表示程式開始，不是麵包完成。"
+    },
+    {
+      "id": "B",
+      "text": "The two states can’t be compared because the photos were taken at different times.",
+      "zh": "照片在不同時間拍，因此無法比較這兩個進度。",
+      "whyZh": "題目比較各自拍下時的剩餘狀態，不要求兩台機器同時拍。"
+    },
+    {
+      "id": "C",
+      "text": "Nora’s loaf was closer: it had one hour left, while Dad’s program still had two hours before it could even start.",
+      "zh": "諾拉的比較接近完成：還有一小時，爸爸的光等程式開始就還要兩小時。",
+      "whyZh": "一小時到結束，比另一邊不計執行時間就要等兩小時更近。"
+    },
+    {
+      "id": "D",
+      "text": "They were equally close to done because the two displays measure different things.",
+      "zh": "完成進度相同，因為兩個畫面顯示的是不同的時間。",
+      "whyZh": "時間意義不同不等於完成進度相同，反而可用兩小時的開跑下界來比較。"
+    }
+  ],
+  "answer": "C",
+  "evidence": "The crust setting controls browning, not how much dough goes into the loaf. The display marked Delay counts down to the start of a program. Remaining counts down to the end of a program that has already started.\n\nDad saved two photos at different times. In one photo, his machine showed two hours with Delay lit. In the other, my machine showed one hour with Remaining lit. He wants to know which loaf was closer to being done at the moment it was photographed. Neither machine was stopped or paused, but we don’t know how long his program runs.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 236,
+      "charEnd": 447,
+      "quote": "The crust setting controls browning, not how much dough goes into the loaf. The display marked Delay counts down to the start of a program. Remaining counts down to the end of a program that has already started."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 661,
+      "charEnd": 993,
+      "quote": "Dad saved two photos at different times. In one photo, his machine showed two hours with Delay lit. In the other, my machine showed one hour with Remaining lit. He wants to know which loaf was closer to being done at the moment it was photographed. Neither machine was stopped or paused, but we don’t know how long his program runs."
+    }
+  ],
+  "explanationZh": "諾拉的「剩餘」一小時是距離完成的時間。爸爸的「延遲」兩小時只是距離開跑，之後還得花時間執行程式。因此不必知道爸爸程式的總長，也能比較兩張照片各自顯示的進度。",
+  "vocabulary": [
+    {
+      "term": "counts down to",
+      "zh": "倒數到……",
+      "note": "此處比的是兩種倒數各指哪一個時間點。"
+    }
+  ],
+  "revision": 1
+}
