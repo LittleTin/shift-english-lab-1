@@ -22,6 +22,8 @@ def pins(root,expected):
   if git((root/p).read_bytes())!=x:raise SystemExit('Blob pin mismatch: '+p)
 def extract(repo,ref,paths,out):
  out.mkdir(parents=True,exist_ok=True)
+ # Windows TEMP can use a short alias; compare canonical paths on both sides.
+ out=out.resolve(strict=True)
  with tempfile.TemporaryFile() as raw:
   run('git','-C',repo,'archive','--format=tar',ref,'--',*paths,stdout=raw)
   raw.seek(0)
@@ -87,5 +89,5 @@ def main():
  elif a.prepared_main or a.prepared_intake:raise SystemExit('Both prepared inputs are required.')
  else:
   with tempfile.TemporaryDirectory(prefix='shift-t17-native-') as td:
-   p=Path(td);extract(a.repo,MAIN,MAIN_PATHS,p/'main');extract(a.repo,V2,['authoring/test-17'],p/'intake');extract(a.repo,TOOLS,list(TOOL_PINS),p/'intake');build(p/'main',p/'intake',out)
+   p=Path(td).resolve(strict=True);extract(a.repo,MAIN,MAIN_PATHS,p/'main');extract(a.repo,V2,['authoring/test-17'],p/'intake');extract(a.repo,TOOLS,list(TOOL_PINS),p/'intake');build(p/'main',p/'intake',out)
 if __name__=='__main__':main()

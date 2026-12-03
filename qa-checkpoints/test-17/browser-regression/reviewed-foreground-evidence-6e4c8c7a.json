@@ -1,0 +1,51 @@
+{
+  "status": "Accepted exact Windows Chrome foreground evidence and corrected Windows temporary-path canonicalization; unverified native background gate",
+  "test": "test-17",
+  "questionLock": "t17-q-lock-v2",
+  "evidenceCommit": "6e4c8c7ad922d87ba3d137850bf2db70d33c5e5e",
+  "baseMain": "49664a73c36c3b9229ab1d03eaa728d39c747a71",
+  "buildPins": "All six core SHA-256 match expected, last group fixture build evidence byte-for-byte matches. Browser report binds its raw files to the matching builds; raw events do not separately contain SHA.",
+  "browser": "Chrome 158.0.8127.89, Windows; real audio front of tab, extension-controlled; no true visibility evidence",
+  "rawVerified": [
+    {
+      "path": "claude-formal-g001-after-reload.raw.json",
+      "sha256": "342330608be5ee281657d2093a9f2528d358d5cb6fc286f280398abe827ef646",
+      "rows": 82,
+      "scope": "post-reload only",
+      "pausedSeconds": 62.07471,
+      "manualResumeSeconds": 62.079469,
+      "observedEndSeconds": 90.243958,
+      "nextGroup": "G002",
+      "nextStartSeconds": 0,
+      "endedToNextMs": 8.7
+    },
+    {
+      "path": "claude-last-group-foreground.raw.json",
+      "sha256": "d89efaf2ce25d98a3ddc0f5692482a021ee8735cd129ade754edcab477cf7598",
+      "rows": 214,
+      "scope": "foreground G098 natural end",
+      "endedSeconds": 139.958646,
+      "endedToNoticeMs": 4.1,
+      "foregroundNoticeMs": 5052.9,
+      "foregroundFrameSpanMs": 5034.8,
+      "noticeCloseToReadingMs": 9.5,
+      "readingTimer": "75:00"
+    }
+  ],
+  "operatorReport": [
+    "49 reading groups navigation, English before answers, bilingual after submission",
+    "320 px widths and scoped charts",
+    "G050 practice position handling and independent G047 and G053 media",
+    "G001 unscored example and pre-reload approximate cursor (pre-reload events not retained)"
+  ],
+  "tempPathFix": {
+    "test": "Local POSIX directory alias resolves; forbidden symlink still rejected; all candidate build core and last-group evidence bytes identical. Actual Windows re-run not tested by dot."
+  },
+  "remaining": [
+    "Run on final updated main",
+    "Trusted playing and paused tab switching and trusted hidden G098 end with foreground timing",
+    "Native expiry and prompt reload coverage per owner checklist",
+    "No actual iPhone evidence; useful optional check, not substituted by 320 px result"
+  ],
+  "release": false
+}
