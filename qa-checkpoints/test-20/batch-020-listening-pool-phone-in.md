@@ -1,0 +1,7 @@
+# Test 20 draft · Q071–Q073 · Community radio phone-in
+
+- **Q071 B · upper Intermediate**. English cold review viewed the disambiguated revised item as lower Advanced; independent bilingual review graded upper I, so use the stricter band. The reporter must distinguish shared interest from a shared preferred change and from authorization to be a representative. Final B reports different suggestions without implying Pat opposes all other changes.
+- **Q072 A · Intermediate**. More public sessions are not a longer swim at an existing session. No length change to lessons or current public sessions. Don't put words about an evening slot in the manager's answer.
+- **Q073 C · Advanced**. Confirm timetable topics with the manager before he leaves and use the teacher for lesson content later, with the timing answer available for context. The first caller asks two independent questions (no “if so”), and the second asks which day (not necessarily a weekday). The independent cold reviewer confirmed the corrected scope and tier.
+- Corpus screen through T19: T14 Q173–175 is a pool teaching signal/cue log audit; T17 Q031 draws a distinction between a family pass and sign-up for lessons. The new talk tests guest authority, a proposed addition versus extension, and role/time boundaries for radio questions. The tentative preceding lamp draft was dropped due to T17 Q068–070 overlap.
+- One monologue voice, no audio or recording-ready status. Outcome after readback: 51/200, Listening 30 (12 A, 18 I) and Reading 21 (9 A, 12 I).
