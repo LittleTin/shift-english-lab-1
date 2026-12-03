@@ -1,0 +1,63 @@
+{
+  "schema": "shift-vm-native-example-boundary-v1",
+  "testId": "test-18",
+  "baseline": "692d2f1d4c44d165d6e4044a82c9bdef539e4460",
+  "appSha256": "e597b8c41677969689216d4c122513bbcf48362736abaf482820a8690fbda4d9",
+  "packSha256": "5b1d91f7532b445f2e239ed60e0ac078794798504de282e6574c11342eaa38b8",
+  "browser": "Dot cloud VM managed Linux Chromium 156.0.8078.114; foreground, native Opus through normal guest Full Test route.",
+  "hook": "In a private copy of index.html, only add DOM MutationObserver and read-only audio/image state script before unchanged app.js. No fixture seek, clock changes, playback speed controls or answer inputs. Not the owner-side reading deadline test.",
+  "plan": {
+    "showAtSeconds": 29.475,
+    "hideAtSeconds": 52.9876,
+    "media": "audio/formal-groups/test-18/t18-g001.ogg"
+  },
+  "image": "assets/scenes/test-18/formal-example.jpg",
+  "decodedImagePixels": [
+    1200,
+    900
+  ],
+  "observations": [
+    {
+      "event": "preload hidden",
+      "media": 0,
+      "exampleVisible": false,
+      "questionVisible": false
+    },
+    {
+      "event": "directions",
+      "media": 14.741761,
+      "heading": "Part Directions",
+      "exampleVisible": false,
+      "questionVisible": false
+    },
+    {
+      "event": "phase opens",
+      "media": 29.491626,
+      "mono": 50699.700000000186,
+      "heading": "Part 1 · Unscored Example",
+      "exampleVisible": true,
+      "questionVisible": false,
+      "imageLoaded": true
+    },
+    {
+      "event": "browser check",
+      "media": 29.533589,
+      "paused": false,
+      "exampleVisible": true,
+      "questionVisible": false,
+      "imageLoaded": true
+    },
+    {
+      "event": "phase closes",
+      "media": 52.991591,
+      "mono": 74199.70000000019,
+      "exampleVisible": false,
+      "questionVisible": true,
+      "firstScoredQuestion": "t18-q001",
+      "firstScoredImageLoaded": true
+    }
+  ],
+  "result": "pass: example held through feedback, removed at the first scored cue; exact G001 played from URL with no seek. Until hidden, scored question stayed visually hidden.",
+  "limits": "Foreground-only; no real hidden tab, iPhone, later Reading expiry, or specific T18 images beyond example and Q001 tested in this trace.",
+  "hookSha256": "6e62a2533b0cf62d7d369ea08d74576813e6b5ac274fedcc26dee1212b796275"
+}
