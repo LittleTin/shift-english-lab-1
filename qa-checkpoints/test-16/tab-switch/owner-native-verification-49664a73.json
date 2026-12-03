@@ -1,0 +1,43 @@
+{
+  "base": "49664a73c36c3b9229ab1d03eaa728d39c747a71",
+  "witnessCommit": "0bdee69d2deb059206970e57b66068e87655dd9c",
+  "sourceTool": "17e1082ddf429888814914c8521c47fceb6846a8",
+  "sha256": {
+    "owner-last-group-49664a73.raw.json": "7c3c8d4a574d7c16b30370842e3d590319bb2a18079e5ba435041eb95755b34b",
+    "owner-cases-49664a73.raw.json": "800d1b7e7e3dfbe85d32df1fb41e635fd7e2cef7c0e3088b64402d9ca64f26fd"
+  },
+  "buildEvidenceExact": true,
+  "browser": "Windows Chrome 158.0.8127.89",
+  "allThreeRecordedNativeCasesPass": true,
+  "finalGroup": {
+    "hiddenMs": 16213.4,
+    "actualEndSec": 160.6935,
+    "endedToReturnMs": 5966.4,
+    "returnToNoticeMs": 779.3,
+    "noticeMonotonicShownMs": 5052.7,
+    "foregroundFrameSpanMs": 5034.9,
+    "frameCount": 727,
+    "readingTransitionMs": 7.1,
+    "readingCountdown": "75:00"
+  },
+  "playingTab": {
+    "hiddenMs": 11939.6,
+    "advanceSeconds": 11.939778,
+    "retainedCountdown": "78:58"
+  },
+  "pausedTab": {
+    "hiddenMs": 14251.9,
+    "retainedMediaSec": 22.653857,
+    "retainedCountdown": "78:56",
+    "afterManualPlaySec": 22.721346
+  },
+  "notTested": [
+    "physical iPhone Safari",
+    "native second hide after dialog started"
+  ],
+  "separateReleaseHold": {
+    "reason": "The SHIFT-SPEC foreground minimum cannot be certified across a second hide.",
+    "codeEvidence": "In this exact app, advanceExpiredFormalPhase does not check document.hidden once pending.until exists, nor account for later hidden intervals. The exact-function virtual-clock check in expiry-regression-49664a73.cjs reaches enterReading while hidden after 1s of foreground, with no natural browser claim. Reading clock itself defers until return; the notice has already closed.",
+    "next": "Fix foreground-time accounting and test uninterrupted return and a second hide before 5s have elapsed."
+  }
+}
