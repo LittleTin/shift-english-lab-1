@@ -1,0 +1,61 @@
+{
+  "id": "t20-q074",
+  "testId": "test-20",
+  "groupId": "t20-g074",
+  "number": 74,
+  "part": 4,
+  "topic": "technology",
+  "difficulty": "advanced",
+  "prompt": "Which method lets Jo position the roof, keep the chimney, and leave the house outline out of the finished picture?",
+  "promptZh": "Jo 應該怎麼做，才能定位屋頂、保留煙囪，又不讓原來的房屋輪廓出現在成品中？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Hide the guide, then move only the chimney to the upper layer and draw the roof there.",
+      "zh": "先隱藏指引，再只把煙囪移到上方圖層，並在那一層畫屋頂。",
+      "whyZh": "指引一隱藏，就無法選取或移動煙囪，也失去了用來定位屋頂的輪廓。"
+    },
+    {
+      "id": "B",
+      "text": "Move both the chimney and the house outline to the upper layer, draw the roof there, and then hide the guide.",
+      "zh": "把煙囪和原房屋輪廓都移到上方圖層，在那裡畫屋頂，再隱藏指引。",
+      "whyZh": "煙囪能留下，但原輪廓也被移到上層，隱藏下層後仍會顯示。"
+    },
+    {
+      "id": "C",
+      "text": "While the guide is visible, move only the chimney to the upper layer and draw the roof there. Then hide the guide.",
+      "zh": "指引還可見時，只把煙囪移到上方圖層，並在那一層畫屋頂，最後再隱藏指引。",
+      "whyZh": "可看著輪廓定位屋頂，並在還能選線時移走煙囪；隱藏下方指引後，屋頂和煙囪都留在上層。"
+    },
+    {
+      "id": "D",
+      "text": "Draw the roof on the upper layer using the guide, then hide the guide without moving the chimney from it.",
+      "zh": "依照指引在上方圖層畫屋頂，再隱藏參考圖層，煙囪留在原處。",
+      "whyZh": "屋頂留下了，但煙囪仍在原指引圖層，隱藏時會一起消失。"
+    }
+  ],
+  "answer": "C",
+  "evidence": "You’ll draw a roof over a sketch of a house. The house outline is a guide; it shouldn’t appear in the finished picture. If you hide the guide, the whole outline disappears, including any lines you drew on it. There’s an empty transparent drawing layer above the guide; you can still see the house below. Jo drew a chimney directly on the guide by mistake and wants to keep it without redrawing it. While the guide is visible, you can select just the lines Jo drew and move them to the empty layer. You can’t select lines on a hidden layer.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 0,
+      "startChar": 84,
+      "endChar": 623,
+      "exactQuote": "You’ll draw a roof over a sketch of a house. The house outline is a guide; it shouldn’t appear in the finished picture. If you hide the guide, the whole outline disappears, including any lines you drew on it. There’s an empty transparent drawing layer above the guide; you can still see the house below. Jo drew a chimney directly on the guide by mistake and wants to keep it without redrawing it. While the guide is visible, you can select just the lines Jo drew and move them to the empty layer. You can’t select lines on a hidden layer."
+    }
+  ],
+  "explanationZh": "還看得到指引時，只把煙囪移到透明上層，並用下層輪廓定位上層的屋頂。完成後才隱藏下層，煙囪和屋頂都會留下，原輪廓則不會出現。",
+  "vocabulary": [
+    {
+      "term": "outline",
+      "zh": "輪廓",
+      "note": "此處指用來定位屋頂的房屋外形。"
+    },
+    {
+      "term": "drawing layer",
+      "zh": "繪圖圖層",
+      "note": "可以個別顯示或隱藏的一層繪圖內容。"
+    }
+  ],
+  "revision": 1
+}

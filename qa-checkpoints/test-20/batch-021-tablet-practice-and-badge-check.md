@@ -1,0 +1,8 @@
+# Test 20 draft · Q074–Q076 and Q112
+
+- **Q074 C · Advanced** after changing the source and the task, not merely the grade. Independent EN and zh cold review verified that the chimney must be moved while the source is visible, the outline must remain visible to place the roof, and the guide must then be hidden without moving the outline into the output. The earlier two-step wording and grade disagreement were not retained.
+- **Q075 B · Advanced**. Distinguish directly observed tool/pressure relation from a broad line produced by an unknown tool. A/B/C/D use relevant but distinct causal/evidentiary claims. Do not assert Rosa used greater pressure than Eli.
+- **Q076 D · Intermediate**. Simplify the tool search temporarily, not the drawing task, and restore the shared UI before the next exercise. The shared-state rule is directly stated.
+- **Q112 C · Intermediate** (bilingual strict grade; EN borderline). Valid official badges do not restore a broken west scanner; the staffed south entrance can check the valid temporary employee badge. No outside technical inference.
+- Novelty: T13 Q168–170 includes a tablet but tests left-handed profiles, a demonstration shortcut and a serial-number label. T20 G074 tests layered artwork, evidentiary bounds for a pressure-dependent mark, and reversible lesson simplification, not those functions. T13 Q150–152 uses the west entrance for viewing mats and access paths, not per-entrance distinction between credential validity and failed reader/manual check; Q112 is unrelated to the tablet. Scope all 1–19 plus current drafts.
+- After readback: 55/200, Listening 33 (14 Advanced / 19 Intermediate) and Reading 22 (9 Advanced / 13 Intermediate). No Foundation. Not ready for audio, no lock.
