@@ -1,0 +1,56 @@
+{
+  "id": "t20-q093",
+  "testId": "test-20",
+  "groupId": "t20-g092",
+  "number": 93,
+  "part": 4,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "What should the scorers do about June’s and Cal’s throws?",
+  "promptZh": "計分員應如何處理 June 和 Cal 的這兩次投擲？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Keep June’s score as called and count Cal’s throw as in.",
+      "zh": "保留已報的 June 分數，Cal 也記為投進。",
+      "whyZh": "June 的分數已確定；Cal 的袋子停下時完全在格內。"
+    },
+    {
+      "id": "B",
+      "text": "Take away June’s score and count Cal’s throw as in.",
+      "zh": "取消 June 的得分，Cal 記為投進。",
+      "whyZh": "Cal 最後停的位置符合，但後來撞出 June 的袋子不能撤回已報分數。"
+    },
+    {
+      "id": "C",
+      "text": "Keep June’s score but count Cal’s throw as out because his bag touched the line.",
+      "zh": "保留 June 的得分，但 Cal 的豆袋碰過線，所以算沒投進。",
+      "whyZh": "June 保留正確；Cal 只是在移動中碰線，最後整個停在格內。"
+    },
+    {
+      "id": "D",
+      "text": "Take away June’s score and count Cal’s throw as out.",
+      "zh": "取消 June 的得分，Cal 也算沒投進。",
+      "whyZh": "把後來撞出的結果算回已報分數，也把途中碰線誤當成最後停的位置。"
+    }
+  ],
+  "answer": "A",
+  "evidence": "Once you’ve called a score, don’t change it because a later throw moves a bag. For a throw you haven’t called yet, count it as in only if its own bag is completely inside the square when it comes to rest. It can touch a line while it’s moving. In the last round, we called June’s bag in. Cal’s throw then knocked her bag out. His own bag touched the boundary on the way in but came to rest entirely inside. We hadn’t called Cal’s score yet.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 0,
+      "startChar": 363,
+      "endChar": 803,
+      "exactQuote": "Once you’ve called a score, don’t change it because a later throw moves a bag. For a throw you haven’t called yet, count it as in only if its own bag is completely inside the square when it comes to rest. It can touch a line while it’s moving. In the last round, we called June’s bag in. Cal’s throw then knocked her bag out. His own bag touched the boundary on the way in but came to rest entirely inside. We hadn’t called Cal’s score yet."
+    }
+  ],
+  "explanationZh": "兩袋適用的時間點不同：June 已報投進，不因後來撞擊改分；Cal 尚未報分，要看他自己那袋停住時的位置，途中碰線不影響。",
+  "vocabulary": [
+    {
+      "term": "come to rest",
+      "zh": "停住；靜止下來",
+      "note": "本場以豆袋停止移動的位置判斷尚未報分的投擲。"
+    }
+  ],
+  "revision": 1
+}
