@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g047",
+  "questionNumbers": [
+    47,
+    48,
+    49
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-032-070.json",
+    "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g047/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "da8d782452bf0dec03151375ecd46ba08d798d4d26e596696516030c2e920208",
+      "wavSha256": "b287dba56cc82a76f391a1be426cfe08f6eaf92d2302dec09a4ecbfabdcd21ab",
+      "pcmSha256": "6c78708f80bb7c7121045d79e16a863b09cec19fcc41126cac65dc5b26e53bfb",
+      "samples": 3505800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d0dacce5f1dc83cc0f6e6dc0e43c858fbc7180bb13d1dd14214d2217b219c417",
+      "wavSha256": "5c51bf570254ede1e4ebb6faa182631d2c5ec18c3b94d0948b5bc53c97b75090",
+      "pcmSha256": "2d5ea163c2687020276c5bdd2588fe28ee085b53088293140832472fc7b1fe1c",
+      "samples": 1185480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d56b4de4e3658db573c87410c19afbef0b4c06253e0fb4dc0db0cef92a4d86e4",
+      "wavSha256": "c4fc3dab79c247ce028131c62c7395ad7ce3d0b033e81edd1a22f267fb0e40aa",
+      "pcmSha256": "2c589142f89cb4affbb30d0a35ae34cf992556da94f2a41ed8f989901dd23ba8",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      316057
+    ],
+    [
+      432851,
+      719039
+    ],
+    [
+      834686,
+      1185480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3601800,
+      "pcmSha256": "6c78708f80bb7c7121045d79e16a863b09cec19fcc41126cac65dc5b26e53bfb",
+      "speechLeadFrames": 7428,
+      "speechTrailFrames": 38694
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3601800,
+      "endFrame48k": 3697800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "2c589142f89cb4affbb30d0a35ae34cf992556da94f2a41ed8f989901dd23ba8",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38852,
+      "text": "Questions 47 through 49 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 3857400,
+      "pcmSha256": "6c78708f80bb7c7121045d79e16a863b09cec19fcc41126cac65dc5b26e53bfb",
+      "speechLeadFrames": 7428,
+      "speechTrailFrames": 38694
+    },
+    {
+      "phase": "question-stem",
+      "question": 47,
+      "startFrame48k": 3857400,
+      "endFrame48k": 4173457,
+      "pcmSha256": "690b281f8397b72cb094f2e661e483eae5f8d535af2ab08bd41a6391d8ccb455",
+      "speechLeadFrames": 7003,
+      "speechTrailFrames": 17044,
+      "text": "Number 47. Which arrangement would let daylight in and give the speakers privacy after dark?"
+    },
+    {
+      "phase": "response",
+      "question": 47,
+      "startFrame48k": 4173457,
+      "endFrame48k": 4557457,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 48,
+      "startFrame48k": 4557457,
+      "endFrame48k": 4843645,
+      "pcmSha256": "e2e00de44eda5eb598b6523ff79fdd136f955e7433c95c3ba3316f75f72d3ad9",
+      "speechLeadFrames": 16809,
+      "speechTrailFrames": 17104,
+      "text": "Number 48. How should the speaker check whether the cream fabric suits the room?"
+    },
+    {
+      "phase": "response",
+      "question": 48,
+      "startFrame48k": 4843645,
+      "endFrame48k": 5227645,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 49,
+      "startFrame48k": 5227645,
+      "endFrame48k": 5578439,
+      "pcmSha256": "cbbb0ab114d3b6c4dd770590e3b22ecc2c85a3f4b0e773a129e630feba79a2f8",
+      "speechLeadFrames": 16900,
+      "speechTrailFrames": 39329,
+      "text": "Number 49. Which plan would have the curtains ready when the guests arrive without replacing the rail?"
+    },
+    {
+      "phase": "response",
+      "question": 49,
+      "startFrame48k": 5578439,
+      "endFrame48k": 5962439,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5962439,
+      "endFrame48k": 6058439,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g047/media/audio/formal-groups/test-18/t18-g047.ogg",
+      "pcmSamples": 6058439,
+      "pcmSha256": "19d28efb488450296e7274279e2f33b888de1c7206a2b262ad56187020d5f318",
+      "decodedSamples": 6058439,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518569,
+      "bytes": 663483,
+      "sha256": "ef70da4ee8af0d85ab05a3b963517448d5f23e194a991c7244ca43fa0102ca46",
+      "averageKbps": 42.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g047/media/audio/practice-groups/test-18/t18-g047.ogg",
+      "pcmSamples": 3697800,
+      "pcmSha256": "e95607dd5ab69de97831371a057d32a0c8218df8624c63f23523e1ab6a1a0d2e",
+      "decodedSamples": 3697800,
+      "leadingQuietSamples": 103237,
+      "trailingQuietSamples": 134338,
+      "bytes": 477078,
+      "sha256": "e7d117d4c8eeb4e79a9a3c5a927afdfae879e28595459bfa722660f632f428b6",
+      "averageKbps": 49.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

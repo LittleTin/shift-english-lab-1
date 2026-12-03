@@ -1,0 +1,210 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-032-070.json",
+    "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "95434c518c7e71e1bf16682f05e12f70e8635dd9ccd07e898045e72990ef7fa1",
+      "wavSha256": "7d3e76d3062e451934b089b8a06a71c3d98795fbfd57c722d79bf79dfb7e5621",
+      "pcmSha256": "4aa4eda07cdb090cfa2c7ce5f75f4fd3303b9eed22cacd80b6443fe9546621ca",
+      "samples": 2551200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3585070f9e21170bc0b77ffd21bd38aa1306f3dc36959ee88617f0af9fdec6cc",
+      "wavSha256": "82e01997cff48056314117d86daa14517063b128f3b93fc1e71e1a4fa4e64369",
+      "pcmSha256": "acedc84575305b385bbd55edd441fc37ad8850716b5b85368a0ad785e1299df7",
+      "samples": 1034280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "91e07281fe56bf946e3867bb8b40c5e6a1d97f482f659ce52051707c35e99c27",
+      "pcmSha256": "1f48137ab056da67a3e8d477f382d257adf818e77c76036c5087dc5a9c83f6f5",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      263946
+    ],
+    [
+      380151,
+      609684
+    ],
+    [
+      725901,
+      1034280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2647200,
+      "pcmSha256": "4aa4eda07cdb090cfa2c7ce5f75f4fd3303b9eed22cacd80b6443fe9546621ca",
+      "speechLeadFrames": 6812,
+      "speechTrailFrames": 44761
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2647200,
+      "endFrame48k": 2743200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "1f48137ab056da67a3e8d477f382d257adf818e77c76036c5087dc5a9c83f6f5",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 2898600,
+      "pcmSha256": "4aa4eda07cdb090cfa2c7ce5f75f4fd3303b9eed22cacd80b6443fe9546621ca",
+      "speechLeadFrames": 6812,
+      "speechTrailFrames": 44761
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 2898600,
+      "endFrame48k": 3162546,
+      "pcmSha256": "dd93b2c957ee3b73f0b9c574b21969e9204cb322915b018409881a972233565b",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 18208,
+      "text": "Number 44. Which test would best check whether the bench caused the thump?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 3162546,
+      "endFrame48k": 3546546,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 3546546,
+      "endFrame48k": 3776079,
+      "pcmSha256": "87e7589c4cde1dfa656f850c64a61d6d68ba8f3e7e63e2ef6e7f8257c5b1fdc4",
+      "speechLeadFrames": 16964,
+      "speechTrailFrames": 17100,
+      "text": "Number 45. Where would a useful entrance mark go?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 3776079,
+      "endFrame48k": 4160079,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 4160079,
+      "endFrame48k": 4468458,
+      "pcmSha256": "7e8186b7f86929ffa99536c42f911938e2ada2a3570ab1aa4da8860b63f8ef2f",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 38606,
+      "text": "Number 46. How should the performers decide when to release the final pedal?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 4468458,
+      "endFrame48k": 4852458,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4852458,
+      "endFrame48k": 4948458,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g044/media/audio/formal-groups/test-18/t18-g044.ogg",
+      "pcmSamples": 4948458,
+      "pcmSha256": "e4e9744f3952e848df72401840603cd31b506f97c58304431e8bd2a5f22484d8",
+      "decodedSamples": 4948458,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518551,
+      "bytes": 522203,
+      "sha256": "9682d1513ec4b8c40ab88f2b63df16bd4d04dfe4cefc5af169af8604881a3c2b",
+      "averageKbps": 40.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g044/media/audio/practice-groups/test-18/t18-g044.ogg",
+      "pcmSamples": 2743200,
+      "pcmSha256": "41ced4b8ca5bd404b2c4a1feeed161af84a99ba110484a77bbd51a6e44ed8853",
+      "decodedSamples": 2743200,
+      "leadingQuietSamples": 102742,
+      "trailingQuietSamples": 139962,
+      "bytes": 362472,
+      "sha256": "26ef74e8845428a90fb03d1565ddb64e85a10547defa9c668cc16c3cfeb63801",
+      "averageKbps": 50.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "\\bbass\\b(?= notes)",
+        "<phoneme alphabet=\"ipa\" ph=\"beɪs\">bass</phoneme>"
+      ]
+    ]
+  }
+}

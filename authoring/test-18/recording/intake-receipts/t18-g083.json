@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g083",
+  "questionNumbers": [
+    83,
+    84,
+    85
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-071-100.json",
+    "sha256": "93bf410d6f4d5993416b0f6eb1570090d3616a1091e9e055a58a8fc05728d364"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g083/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "80925048aff9f8305311bbe400f1a193839ad8e60ccf3231489e4954c660e699",
+      "wavSha256": "fbd56219685bc42123b256e2e8307a0b02a98e1edf3c4e5576daf31e0b97ac40",
+      "pcmSha256": "a9b1a757dba3eab5a8cc910e24bce259d5554e3b05f7c04356d21b5e460218c1",
+      "samples": 3754200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "62c34f50e35bfd839c2f76cea61187650f9087f7f1cfa577ce610502526f4d26",
+      "wavSha256": "a1fcaf272bd00bb3c7403308f67464acc8f046787934c29cf3d76cb0a28d964e",
+      "pcmSha256": "6e0622de040d0e898035c1135eb47d3081555e645e95daa7b5e9bd5624b97d49",
+      "samples": 1024680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "22454bde11abb36e3d11291c7e27063d75bad73e85b1af8bae66d2b318aa54f1",
+      "wavSha256": "68d71e704ac9d616946aaec68ac85112091022f22211afd74d67b6c1478fc72a",
+      "pcmSha256": "852d52c7716f9401ec6a63b696160dedb7aaad6072dd28b220580575d32cb24c",
+      "samples": 213000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      255976
+    ],
+    [
+      372423,
+      611269
+    ],
+    [
+      727800,
+      1024680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3850200,
+      "pcmSha256": "a9b1a757dba3eab5a8cc910e24bce259d5554e3b05f7c04356d21b5e460218c1",
+      "speechLeadFrames": 7056,
+      "speechTrailFrames": 38580
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3850200,
+      "endFrame48k": 3946200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 309000,
+      "pcmSha256": "852d52c7716f9401ec6a63b696160dedb7aaad6072dd28b220580575d32cb24c",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39686,
+      "text": "Questions 83 through 85 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 309000,
+      "endFrame48k": 325800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 325800,
+      "endFrame48k": 4080000,
+      "pcmSha256": "a9b1a757dba3eab5a8cc910e24bce259d5554e3b05f7c04356d21b5e460218c1",
+      "speechLeadFrames": 7056,
+      "speechTrailFrames": 38580
+    },
+    {
+      "phase": "question-stem",
+      "question": 83,
+      "startFrame48k": 4080000,
+      "endFrame48k": 4335976,
+      "pcmSha256": "0101c7cbcfba6cceec525f0d5f4c01d0c5621c85c3bde883fb163b53dddb5213",
+      "speechLeadFrames": 7033,
+      "speechTrailFrames": 18001,
+      "text": "Number 83. Why doesn’t the training clip answer the question on the card?"
+    },
+    {
+      "phase": "response",
+      "question": 83,
+      "startFrame48k": 4335976,
+      "endFrame48k": 4719976,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 84,
+      "startFrame48k": 4719976,
+      "endFrame48k": 4958822,
+      "pcmSha256": "442e6f1e150478302048590257a64fc5239c68493312769d4580c6e0da2b18f8",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 17987,
+      "text": "Number 84. How should the guide help the visitor take part?"
+    },
+    {
+      "phase": "response",
+      "question": 84,
+      "startFrame48k": 4958822,
+      "endFrame48k": 5342822,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 85,
+      "startFrame48k": 5342822,
+      "endFrame48k": 5639702,
+      "pcmSha256": "57ccd4edfdcb7a7473fe46463a99726e17393c9812551eac8160caf02c11dc06",
+      "speechLeadFrames": 17147,
+      "speechTrailFrames": 39235,
+      "text": "Number 85. Where and how should the guide welcome families who arrive late?"
+    },
+    {
+      "phase": "response",
+      "question": 85,
+      "startFrame48k": 5639702,
+      "endFrame48k": 6023702,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6023702,
+      "endFrame48k": 6119702,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g083/media/audio/formal-groups/test-18/t18-g083.ogg",
+      "pcmSamples": 6119702,
+      "pcmSha256": "bd33b062960c8982bf923113a2eb170f2f20552a9f2ceea03504e193e050a67e",
+      "decodedSamples": 6119702,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518567,
+      "bytes": 702230,
+      "sha256": "590e59a99926e83d5193ff4302198faf994f32e7962742271e310df877e98487",
+      "averageKbps": 44.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g083/media/audio/practice-groups/test-18/t18-g083.ogg",
+      "pcmSamples": 3946200,
+      "pcmSha256": "b30b2955a7ac7d7f6b6bab44f67d2753ee52b732410c9cf3abb74a2384ed92f8",
+      "decodedSamples": 3946200,
+      "leadingQuietSamples": 102481,
+      "trailingQuietSamples": 134229,
+      "bytes": 546247,
+      "sha256": "b8462c5f1f480744c11f1b50879658b52c1f7a0d0339be9065a30078306a937c",
+      "averageKbps": 53.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

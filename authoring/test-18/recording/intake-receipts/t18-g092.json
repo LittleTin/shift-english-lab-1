@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g092",
+  "questionNumbers": [
+    92,
+    93,
+    94
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-071-100.json",
+    "sha256": "93bf410d6f4d5993416b0f6eb1570090d3616a1091e9e055a58a8fc05728d364"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g092/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "b3ed14e5f19338132cbfa5ca2c11fd43f18725c20b67a06222c457dbdc734919",
+      "wavSha256": "1c605fdfd86c1ed398c9c21cb73af97cf7d6695e32adc8ab16feb08644c3d672",
+      "pcmSha256": "2b58d76d7af27edf855e1ed6478c8b317a7b6503bef176f641348d3c823dbf00",
+      "samples": 5313600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d581e45fb2388baf0e3296e7d809b2cbc52be608551f6c8d3b6396e70a9af55b",
+      "wavSha256": "4ee61d4673c5eec5a732bdee6f1a165b7c55b78d67f44498afabf5442fad112d",
+      "pcmSha256": "7708714b95901460703628bff394b817850fb1b7e46eb80a28a032ccea23d72d",
+      "samples": 1123080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "a0c29d1312d97d8852b1b0e28e7074b43578f7586bf320598db5224201d4e49e",
+      "wavSha256": "2a74e07cfcecd81a2f91618933f2547071b48c1400e5e18adfda47a7456eb968",
+      "pcmSha256": "25d278c0c01d4afdcce09024292df5e5b8202428ffaa691e39a86d75e27acae3",
+      "samples": 217200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      272789
+    ],
+    [
+      389052,
+      609786
+    ],
+    [
+      726008,
+      1123080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5409600,
+      "pcmSha256": "2b58d76d7af27edf855e1ed6478c8b317a7b6503bef176f641348d3c823dbf00",
+      "speechLeadFrames": 10089,
+      "speechTrailFrames": 38697
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5409600,
+      "endFrame48k": 5505600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 313200,
+      "pcmSha256": "25d278c0c01d4afdcce09024292df5e5b8202428ffaa691e39a86d75e27acae3",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 92 through 94 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 313200,
+      "endFrame48k": 330000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 330000,
+      "endFrame48k": 5643600,
+      "pcmSha256": "2b58d76d7af27edf855e1ed6478c8b317a7b6503bef176f641348d3c823dbf00",
+      "speechLeadFrames": 10089,
+      "speechTrailFrames": 38697
+    },
+    {
+      "phase": "question-stem",
+      "question": 92,
+      "startFrame48k": 5643600,
+      "endFrame48k": 5916389,
+      "pcmSha256": "a46e20a54dc94bf6156a02a33f3f15c956bd7494c36137821b31f57a2c6b5b79",
+      "speechLeadFrames": 6622,
+      "speechTrailFrames": 17224,
+      "text": "Number 92. Which action fits both Kai’s and his daughter’s situations?"
+    },
+    {
+      "phase": "response",
+      "question": 92,
+      "startFrame48k": 5916389,
+      "endFrame48k": 6300389,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 93,
+      "startFrame48k": 6300389,
+      "endFrame48k": 6521123,
+      "pcmSha256": "87bbf2df8ec8d3272f0333ba2d8bc6cdca0cb392c1b08feb2b7f18247ab69e8d",
+      "speechLeadFrames": 17016,
+      "speechTrailFrames": 16962,
+      "text": "Number 93. Which update should the desk give Jo?"
+    },
+    {
+      "phase": "response",
+      "question": 93,
+      "startFrame48k": 6521123,
+      "endFrame48k": 6905123,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 94,
+      "startFrame48k": 6905123,
+      "endFrame48k": 7302195,
+      "pcmSha256": "d4b3215427938175ee341937e2cfc8ffa7d18cbd43cd1b23c1e8e4307d76a748",
+      "speechLeadFrames": 16952,
+      "speechTrailFrames": 39747,
+      "text": "Number 94. Which procedure counts the individual children who received a rental and also went onto the ice?"
+    },
+    {
+      "phase": "response",
+      "question": 94,
+      "startFrame48k": 7302195,
+      "endFrame48k": 7686195,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7686195,
+      "endFrame48k": 7782195,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g092/media/audio/formal-groups/test-18/t18-g092.ogg",
+      "pcmSamples": 7782195,
+      "pcmSha256": "57cd615797daa2205e0d03d2c5498e0cbe27d22e36939818cc3c9b9ed95a120d",
+      "decodedSamples": 7782195,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518664,
+      "bytes": 975192,
+      "sha256": "2950de90ea2eaaf1b550fc1b9fac5b6f0b31c10273724c7f728c6bb3e9b9a952",
+      "averageKbps": 48.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g092/media/audio/practice-groups/test-18/t18-g092.ogg",
+      "pcmSamples": 5505600,
+      "pcmSha256": "b9f1de308d2a3f0ee2ef220966c63ed30d9a3d3afbc71a16dbe7fc6a2da731ed",
+      "decodedSamples": 5505600,
+      "leadingQuietSamples": 105982,
+      "trailingQuietSamples": 133500,
+      "bytes": 799714,
+      "sha256": "2f01b1d395d69179e61a2b9426d001ade1d704d6faa8646ab26944a045d80575",
+      "averageKbps": 55.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

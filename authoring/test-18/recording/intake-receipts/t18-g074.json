@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g074",
+  "questionNumbers": [
+    74,
+    75,
+    76
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-071-100.json",
+    "sha256": "93bf410d6f4d5993416b0f6eb1570090d3616a1091e9e055a58a8fc05728d364"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g074/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "0b5801b6310ab5746447f4378ca9c537687ee2bdc48de81eea757fa7815e1fb7",
+      "wavSha256": "f9b4655b8b2f5b49a4f44c8381821a54cd7e8b3a46ad78f3746791eb26186070",
+      "pcmSha256": "678bc3e7521db3a49b7aba52fb4ba0aef2cd6795a828344d8f79d82b06e446db",
+      "samples": 3634583,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "edff0561a9d62bed19aa410591ecb6340510f1edcb04f3d526fa1a52de11cc54",
+      "wavSha256": "2371515969edf0ca8ddac8297b3c64fda0e2cbc9f0dbb23bf2bb75603dd36500",
+      "pcmSha256": "683ac5f72345d5d8ef9e681a363db91692afd383361759157ea6ef2377b91aef",
+      "samples": 1198080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0fe47d6b8e2bdff5557ee9c6bc4d1b04e6fbf3b0a223a1715f08c3088f86d4c0",
+      "wavSha256": "8c6ab10d6040570defeac3d882b45459526c0908c16b7e6559122a8b794a72a7",
+      "pcmSha256": "476061a082081bfc9404ac34b0bcb8061fc1a9bef07537c467341c2361e3767d",
+      "samples": 225600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      328416
+    ],
+    [
+      444924,
+      784216
+    ],
+    [
+      900500,
+      1198080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3730583,
+      "pcmSha256": "678bc3e7521db3a49b7aba52fb4ba0aef2cd6795a828344d8f79d82b06e446db",
+      "speechLeadFrames": 7889,
+      "speechTrailFrames": 42151
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3730583,
+      "endFrame48k": 3826583,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 321600,
+      "pcmSha256": "476061a082081bfc9404ac34b0bcb8061fc1a9bef07537c467341c2361e3767d",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 74 through 76 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 321600,
+      "endFrame48k": 338400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 338400,
+      "endFrame48k": 3972983,
+      "pcmSha256": "678bc3e7521db3a49b7aba52fb4ba0aef2cd6795a828344d8f79d82b06e446db",
+      "speechLeadFrames": 7889,
+      "speechTrailFrames": 42151
+    },
+    {
+      "phase": "question-stem",
+      "question": 74,
+      "startFrame48k": 3972983,
+      "endFrame48k": 4301399,
+      "pcmSha256": "bd467c1851efbc274c33e00084c1aeb41378b08951faa27558dd361b37764659",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17855,
+      "text": "Number 74. Which board update uses the existing photos to represent the standard drink?"
+    },
+    {
+      "phase": "response",
+      "question": 74,
+      "startFrame48k": 4301399,
+      "endFrame48k": 4685399,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 75,
+      "startFrame48k": 4685399,
+      "endFrame48k": 5024691,
+      "pcmSha256": "2bd1d9aebd6b2c46c1b3766ee2e05aa3346e4d9a1632cbb68878bf3276e803e0",
+      "speechLeadFrames": 17173,
+      "speechTrailFrames": 17414,
+      "text": "Number 75. Which cards should they use to judge the sweetness of the less sweet recipe as served?"
+    },
+    {
+      "phase": "response",
+      "question": 75,
+      "startFrame48k": 5024691,
+      "endFrame48k": 5408691,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 76,
+      "startFrame48k": 5408691,
+      "endFrame48k": 5706271,
+      "pcmSha256": "5481ce6ab05463064d7d374b58ecaf0d89af5feea403fa06b24b8d3518e55e48",
+      "speechLeadFrames": 17168,
+      "speechTrailFrames": 40250,
+      "text": "Number 76. How should staff prepare and mark the drinks for handoff?"
+    },
+    {
+      "phase": "response",
+      "question": 76,
+      "startFrame48k": 5706271,
+      "endFrame48k": 6090271,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6090271,
+      "endFrame48k": 6186271,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g074/media/audio/formal-groups/test-18/t18-g074.ogg",
+      "pcmSamples": 6186271,
+      "pcmSha256": "1040f16c00f2072d2edc1b074cfc75685f230732e878e754f2d80575489e6e63",
+      "decodedSamples": 6186271,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518532,
+      "bytes": 738744,
+      "sha256": "7a88fdd6ca46a0585b0e9cc1364d107ffc3c427bf2e449a3a5893ff2448fb783",
+      "averageKbps": 45.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g074/media/audio/practice-groups/test-18/t18-g074.ogg",
+      "pcmSamples": 3826583,
+      "pcmSha256": "d2d8b58ace9eaeb38902b7c49b47c743f8b5aaee6dc6d2f35436a039858cb1f7",
+      "decodedSamples": 3826583,
+      "leadingQuietSamples": 103777,
+      "trailingQuietSamples": 137828,
+      "bytes": 551364,
+      "sha256": "7b144e469ed2c27fd34261c370409f1c3e76aa0cd1445aae968dfd49295e7aa8",
+      "averageKbps": 55.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

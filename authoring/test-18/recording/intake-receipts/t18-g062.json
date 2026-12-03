@@ -1,0 +1,210 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-032-070.json",
+    "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "19bd0377be95c83118801b01dbb49edf8a90ee1c993291fb1a0baeb149fdda87",
+      "wavSha256": "843ec4e208a2f96f414020cb733fef26a8994fc36f4da7fec983c495ce7db13d",
+      "pcmSha256": "f3b7f5c013cd190d09430a8eefc5a7764a1f0f29e9d2239f5d0e9ce6b74ed159",
+      "samples": 4516800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "41ee3f7abbee04f8334deb633a0f1b450e7c4cb10e60518c8400226860f11d40",
+      "wavSha256": "a62340cb2cb1c6e79002d264432c265b2de389c8c9c15180ef07c9ee2d686e86",
+      "pcmSha256": "14e8ff5bd06f53f6b12600f79846bffd0a2c385508163cfdb3bab572542400ce",
+      "samples": 1085280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "7660ce572d6fb7fa2f95d758fbbcc8b6150823d68e9482e0db6c98b4e26020cf",
+      "pcmSha256": "972cbc10ef22858f6f6b2bb111a1aca94e1a27b3d7355510e40d3e4089a781fc",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      223037
+    ],
+    [
+      339402,
+      651428
+    ],
+    [
+      768001,
+      1085280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4612800,
+      "pcmSha256": "f3b7f5c013cd190d09430a8eefc5a7764a1f0f29e9d2239f5d0e9ce6b74ed159",
+      "speechLeadFrames": 8992,
+      "speechTrailFrames": 16690
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4612800,
+      "endFrame48k": 4708800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "972cbc10ef22858f6f6b2bb111a1aca94e1a27b3d7355510e40d3e4089a781fc",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 4869600,
+      "pcmSha256": "f3b7f5c013cd190d09430a8eefc5a7764a1f0f29e9d2239f5d0e9ce6b74ed159",
+      "speechLeadFrames": 8992,
+      "speechTrailFrames": 16690
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 4869600,
+      "endFrame48k": 5092637,
+      "pcmSha256": "294718dec8a35276649e1e8fbf5b1316e1d965188494512bcef052efaf2de0aa",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 16853,
+      "text": "Number 62. What should the team do about the desk fan?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 5092637,
+      "endFrame48k": 5476637,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 5476637,
+      "endFrame48k": 5788663,
+      "pcmSha256": "f4de594e397dd48fe6c032416c0e1d6389855362a9c47e5aaa304d92532d6312",
+      "speechLeadFrames": 16897,
+      "speechTrailFrames": 17151,
+      "text": "Number 63. Which plan meets both the radio owner’s and the editor’s requirements?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 5788663,
+      "endFrame48k": 6172663,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 6172663,
+      "endFrame48k": 6489942,
+      "pcmSha256": "e591e90b1aafa17f049bddcd2829d7c78ceb741e7e1d297f28168721e86ec365",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 39145,
+      "text": "Number 64. What can the team do while the resident’s radio is still being tested?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 6489942,
+      "endFrame48k": 6873942,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6873942,
+      "endFrame48k": 6969942,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g062/media/audio/formal-groups/test-18/t18-g062.ogg",
+      "pcmSamples": 6969942,
+      "pcmSha256": "804afe5404353c3fc1260e668458a25e0808face144ed13d37cb41ba80462425",
+      "decodedSamples": 6969942,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518693,
+      "bytes": 907188,
+      "sha256": "33bee5a6db43c597f1f5a4df07157a67554f35b9d337f25dfc491f6961358ced",
+      "averageKbps": 50.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g062/media/audio/practice-groups/test-18/t18-g062.ogg",
+      "pcmSamples": 4708800,
+      "pcmSha256": "e8fa7e6f1550a10bee9e0c62f9bcc21e024fd79097443be7b23f04811262cbf1",
+      "decodedSamples": 4708800,
+      "leadingQuietSamples": 104975,
+      "trailingQuietSamples": 112434,
+      "bytes": 730711,
+      "sha256": "0a3a6493a4ff300869a529f87cf4e406b1fc3141ee0aefa492f9ee0558f46ea4",
+      "averageKbps": 59.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "\\blead\\b(?=, (?:give|which))",
+        "<phoneme alphabet=\"ipa\" ph=\"liːd\">lead</phoneme>"
+      ]
+    ]
+  }
+}

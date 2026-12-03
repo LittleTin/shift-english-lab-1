@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-071-100.json",
+    "sha256": "93bf410d6f4d5993416b0f6eb1570090d3616a1091e9e055a58a8fc05728d364"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "02ea20103d80bbbe47d0ac80293562a14087e396536bb0bf5e010b912340937a",
+      "wavSha256": "6f70c176bb7fc0cc52846e508d0bf89570fb13d600886c69c18446d7e5c54017",
+      "pcmSha256": "88f68a8ea3f76b2bb24b0ee3bef9e967b747fda0309d99cadc4907ab01bcce9c",
+      "samples": 3121800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "b75cc9ad2dd298e532aaafe80b1ac9596a07e2168b630c1c81e6bc809ebc6d38",
+      "wavSha256": "0d37101e5b31d4cffe678b7f2483ec5ae04641e0ed0cf51fe007923fb3d1d644",
+      "pcmSha256": "a3b5b37c356fe3769076f220de372aa691919955ce95d72ef0bb7b91edc3ac8d",
+      "samples": 1261080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "833dadca650e99a44d7ce9161b2f949308554915489eea16b1dbe85225a712ec",
+      "wavSha256": "319eb86e333a4ec8251a08d221883115b9d728e09ee64c2106a5c090dc444163",
+      "pcmSha256": "adbd3b3ade092c66a3a8b90227ddb7eff8f3627f651521f4426ba0204693470b",
+      "samples": 195600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      327460
+    ],
+    [
+      443659,
+      886980
+    ],
+    [
+      1002484,
+      1261080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3217800,
+      "pcmSha256": "88f68a8ea3f76b2bb24b0ee3bef9e967b747fda0309d99cadc4907ab01bcce9c",
+      "speechLeadFrames": 7254,
+      "speechTrailFrames": 40005
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3217800,
+      "endFrame48k": 3313800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 291600,
+      "pcmSha256": "adbd3b3ade092c66a3a8b90227ddb7eff8f3627f651521f4426ba0204693470b",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 80 through 82 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 291600,
+      "endFrame48k": 308400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 308400,
+      "endFrame48k": 3430200,
+      "pcmSha256": "88f68a8ea3f76b2bb24b0ee3bef9e967b747fda0309d99cadc4907ab01bcce9c",
+      "speechLeadFrames": 7254,
+      "speechTrailFrames": 40005
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 3430200,
+      "endFrame48k": 3757660,
+      "pcmSha256": "ecf3f755210bc0766f031e689a29a5127c423e86c32d426a966b786517185962",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 17091,
+      "text": "Number 80. How should staff show visitors the donor’s initials while still offering a live demonstration?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 3757660,
+      "endFrame48k": 4141660,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 4141660,
+      "endFrame48k": 4584981,
+      "pcmSha256": "f71089b28d5c0e974d1672f6552408c476f2a808612b47228ac1c9601b2c49ad",
+      "speechLeadFrames": 17138,
+      "speechTrailFrames": 17211,
+      "text": "Number 81. What should staff do if the online guide needs to show both how to remove the old bit and how to find the size mark on the new one?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 4584981,
+      "endFrame48k": 4968981,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 4968981,
+      "endFrame48k": 5227577,
+      "pcmSha256": "47c92640180777813d3c3b842efe6f2033d9704f6b05590615d970b99bbdd30a",
+      "speechLeadFrames": 16900,
+      "speechTrailFrames": 39540,
+      "text": "Number 82. How should staff revise the event page?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 5227577,
+      "endFrame48k": 5611577,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5611577,
+      "endFrame48k": 5707577,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g080/media/audio/formal-groups/test-18/t18-g080.ogg",
+      "pcmSamples": 5707577,
+      "pcmSha256": "d96d4665f366c4285edb01f4237878cddf7bc27828e57b505794821fd8ce4a5a",
+      "decodedSamples": 5707577,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518457,
+      "bytes": 674178,
+      "sha256": "221e41f39fe10105d3e6c8c0afb3a5cf2344ad1659b491847c14ba5b2adf7644",
+      "averageKbps": 45.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g080/media/audio/practice-groups/test-18/t18-g080.ogg",
+      "pcmSamples": 3313800,
+      "pcmSha256": "7ec087973e3107dcd8e93f1223c2a99b59bb5ada47390a6cad67abc43126a545",
+      "decodedSamples": 3313800,
+      "leadingQuietSamples": 103214,
+      "trailingQuietSamples": 135504,
+      "bytes": 477505,
+      "sha256": "6be7e8a536892cc2d1ac2438700a5636a037e4ca96e6777fc2242082d8706d79",
+      "averageKbps": 55.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

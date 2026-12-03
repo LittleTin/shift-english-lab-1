@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-071-100.json",
+    "sha256": "93bf410d6f4d5993416b0f6eb1570090d3616a1091e9e055a58a8fc05728d364"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "523f43a40acaa878b4f2f264af1d0f984d016f1dbf4611aab17791af6afa76ed",
+      "wavSha256": "cc507c59fcdf55fbee483e9a061c71c504281f4fc900524a8f20a88b0b94cd6a",
+      "pcmSha256": "c1e988ee41a958c893fe467d8d5b65a79bff93e83b14bd84744a28bc9e226885",
+      "samples": 3697200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "a2f0b85fc2ef34859a70858de03ac456bbe9b3a02b7ff9da25c21cb05391effe",
+      "wavSha256": "bd8bcddf842361d63634a530f5884d66a129e4f529a89bbc9de378c0e4a520ce",
+      "pcmSha256": "def79e6f0342f744b32032ec7756ea72c0fe6947d53d9fd7de619cf6f56905c2",
+      "samples": 1316280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "30420cc6360a13922fc17edb01c5fa6e368796dffad7a675664c65ce54f4399e",
+      "wavSha256": "ed7c82a8a56ff1f7813084becaa83ef3c71dc8d1c969674efb691a88405f80e8",
+      "pcmSha256": "d92837fc46fc5a1d3e12937fa3f6fca8b15fd196378654e666ea3e1ffa14c090",
+      "samples": 247800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      309710
+    ],
+    [
+      425866,
+      793393
+    ],
+    [
+      909613,
+      1316280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3793200,
+      "pcmSha256": "c1e988ee41a958c893fe467d8d5b65a79bff93e83b14bd84744a28bc9e226885",
+      "speechLeadFrames": 7063,
+      "speechTrailFrames": 39281
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3793200,
+      "endFrame48k": 3889200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 343800,
+      "pcmSha256": "d92837fc46fc5a1d3e12937fa3f6fca8b15fd196378654e666ea3e1ffa14c090",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 38784,
+      "text": "Questions 95 through 97 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 343800,
+      "endFrame48k": 360600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 360600,
+      "endFrame48k": 4057800,
+      "pcmSha256": "c1e988ee41a958c893fe467d8d5b65a79bff93e83b14bd84744a28bc9e226885",
+      "speechLeadFrames": 7063,
+      "speechTrailFrames": 39281
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 4057800,
+      "endFrame48k": 4367510,
+      "pcmSha256": "b82fe544ddcd967a690a0613136389bd4cf9b4d6af0d5b92145fda331bd143f9",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17054,
+      "text": "Number 95. Look at the graphic. Which station should Jo work at?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 4367510,
+      "endFrame48k": 4751510,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 4751510,
+      "endFrame48k": 5119037,
+      "pcmSha256": "889cf178931ca34e8e79b5a70cc3e52b4a26754d47c5ce713129fec62c9447c3",
+      "speechLeadFrames": 16906,
+      "speechTrailFrames": 17541,
+      "text": "Number 96. What can staff conclude about the claim that the arrow board changed which entrance people chose?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 5119037,
+      "endFrame48k": 5503037,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 5503037,
+      "endFrame48k": 5909704,
+      "pcmSha256": "f5abfb2fc91042e7b844134a82a654d2529bcf37edd4989fd0ddf5c4b56a967c",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 39386,
+      "text": "Number 97. How should staff clear the doorway and use the recycler’s visit without discarding unsorted fabric?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 5909704,
+      "endFrame48k": 6293704,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6293704,
+      "endFrame48k": 6389704,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g095/media/audio/formal-groups/test-18/t18-g095.ogg",
+      "pcmSamples": 6389704,
+      "pcmSha256": "fba3ec2022e70e16385d96ca2b6e0a10c212c2a238afb697d47de5b877a206ed",
+      "decodedSamples": 6389704,
+      "leadingQuietSamples": 103323,
+      "trailingQuietSamples": 518615,
+      "bytes": 756105,
+      "sha256": "71c13d85c9a97c883a7811afd5f7577292a72af5d42be8570814ca4d3f356f53",
+      "averageKbps": 45.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g095/media/audio/practice-groups/test-18/t18-g095.ogg",
+      "pcmSamples": 3889200,
+      "pcmSha256": "f942b3fa3c57fce7ce3d2e496f5cd781a054e74ca92708f56d27ab3571fc83ca",
+      "decodedSamples": 3889200,
+      "leadingQuietSamples": 101737,
+      "trailingQuietSamples": 134193,
+      "bytes": 549138,
+      "sha256": "3a1d0d6a8523da1e904eddca4cce43285d34b771924834754bcf976f15a7f06b",
+      "averageKbps": 54.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

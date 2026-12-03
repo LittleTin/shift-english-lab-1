@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g086",
+  "questionNumbers": [
+    86,
+    87,
+    88
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-071-100.json",
+    "sha256": "93bf410d6f4d5993416b0f6eb1570090d3616a1091e9e055a58a8fc05728d364"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g086/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "e6daf4117eea70d33848cb1299303274b1b9257b3602c0df7f9019154e7ad7ce",
+      "wavSha256": "39e1ca710d6eb4663d276eb350115e84b347abf5298300535b9c84b42c537f47",
+      "pcmSha256": "31557230bb3a2b9846a858a70e5d21b1c31a6ab44b0646e315b1d10141494fce",
+      "samples": 4620000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "5f5930865d072835e91f0ace7734eee2e74247cf4c84ce8e8edf3960c0726a08",
+      "wavSha256": "74844eb44c2115d40f017113b8db74724e0a3999bdd7c56ccf644c1a97c66d2b",
+      "pcmSha256": "0f29e068303929774e1c267d109c32491cf2088c8cc6c1b2da8222b5f24fa500",
+      "samples": 963480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "81ab37dbd21b6802714b44506e955aa44be2503ec0ea567aa11789d16ce955a3",
+      "wavSha256": "bed3ab6313daefddde9edd2a642c9038ba92a510c094fbe4a67a9219f480b99b",
+      "pcmSha256": "da61e843d9840d98cd1ece55548304014f80f55f6cbb37aa1627c3f990702154",
+      "samples": 207600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      229329
+    ],
+    [
+      346023,
+      611540
+    ],
+    [
+      727698,
+      963480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4716000,
+      "pcmSha256": "31557230bb3a2b9846a858a70e5d21b1c31a6ab44b0646e315b1d10141494fce",
+      "speechLeadFrames": 6772,
+      "speechTrailFrames": 39450
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4716000,
+      "endFrame48k": 4812000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 303600,
+      "pcmSha256": "da61e843d9840d98cd1ece55548304014f80f55f6cbb37aa1627c3f990702154",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 86 through 88 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 303600,
+      "endFrame48k": 320400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 320400,
+      "endFrame48k": 4940400,
+      "pcmSha256": "31557230bb3a2b9846a858a70e5d21b1c31a6ab44b0646e315b1d10141494fce",
+      "speechLeadFrames": 6772,
+      "speechTrailFrames": 39450
+    },
+    {
+      "phase": "question-stem",
+      "question": 86,
+      "startFrame48k": 4940400,
+      "endFrame48k": 5169729,
+      "pcmSha256": "5ba0c1b8e0e123cb4ae50192e3d0a0d50922a69ed0006aa42a93dfaeda30e66e",
+      "speechLeadFrames": 6859,
+      "speechTrailFrames": 17790,
+      "text": "Number 86. What should staff do with the client letters?"
+    },
+    {
+      "phase": "response",
+      "question": 86,
+      "startFrame48k": 5169729,
+      "endFrame48k": 5553729,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 87,
+      "startFrame48k": 5553729,
+      "endFrame48k": 5819246,
+      "pcmSha256": "d5289e011a36b1f9b6c0285adedf565b3c5eb8fff7bd586fae29c963a7f8546b",
+      "speechLeadFrames": 17080,
+      "speechTrailFrames": 17350,
+      "text": "Number 87. How should staff package the signed letters for scanning?"
+    },
+    {
+      "phase": "response",
+      "question": 87,
+      "startFrame48k": 5819246,
+      "endFrame48k": 6203246,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 88,
+      "startFrame48k": 6203246,
+      "endFrame48k": 6439028,
+      "pcmSha256": "23a10eca65d724e44b8fab8127359409cbd9a5a851b5642f46ab9b38b9ff4ccc",
+      "speechLeadFrames": 17231,
+      "speechTrailFrames": 39462,
+      "text": "Number 88. Which items should go with the courier?"
+    },
+    {
+      "phase": "response",
+      "question": 88,
+      "startFrame48k": 6439028,
+      "endFrame48k": 6823028,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6823028,
+      "endFrame48k": 6919028,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g086/media/audio/formal-groups/test-18/t18-g086.ogg",
+      "pcmSamples": 6919028,
+      "pcmSha256": "212c12f9562d9b67168e6ba10b6133bbaf60c8849cb0180dcb0a556bc468fbea",
+      "decodedSamples": 6919028,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518455,
+      "bytes": 836204,
+      "sha256": "1d5fe005d0c03f3a12f7f5bef1a6e61314f01d03a2503c83bc36ef81a33102e9",
+      "averageKbps": 46.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g086/media/audio/practice-groups/test-18/t18-g086.ogg",
+      "pcmSamples": 4812000,
+      "pcmSha256": "41932e1eb1f0b63a23377d15a6a71e776d2cb5b9f7bd5fb0df135ae3ab449cc5",
+      "decodedSamples": 4812000,
+      "leadingQuietSamples": 102130,
+      "trailingQuietSamples": 134777,
+      "bytes": 689171,
+      "sha256": "f69147d159c35b7cc75529bd7be1a1ed5cc9cefeae9c07df029aecb603015c75",
+      "averageKbps": 55.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

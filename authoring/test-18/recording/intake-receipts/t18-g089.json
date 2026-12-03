@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-071-100.json",
+    "sha256": "93bf410d6f4d5993416b0f6eb1570090d3616a1091e9e055a58a8fc05728d364"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "001ac65ca72f815f8411a944e18e20af1c02f8d5ba37f23e8a646f04070a40de",
+      "wavSha256": "85e180816679c041d9b21a19c9d7abb1b745c283778e9d8c6a48fdf0ae592355",
+      "pcmSha256": "f36230ea72fe98e0733492096259bee6393bffe27f2c58af15265c33a3e7562e",
+      "samples": 3218400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "c2ef5d8402e9f756582fa568a21f634dec5fcdcb76f53cb768b00b6ff24cd0d6",
+      "wavSha256": "eebcf58bb934d49b35f9817f1afa6e61b2f8ac4cb25767fa6391a4d7e60a4b60",
+      "pcmSha256": "4b04057c47c009348aebc071ed60d05759ffd21f88d91546226451cc81de39d5",
+      "samples": 1606680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d0a70bff7b9e493963d27a274cad64dc02d77b871ed29c4ec6b01a6008ca9e8f",
+      "wavSha256": "0278ccb18f45f4c3e377c890b222a077557e36dfcdc728bb20798e6fb0b2adac",
+      "pcmSha256": "58f98a3b1332043efe1fd6a447e411b81f09136da34708af3cd00ef322d35f6f",
+      "samples": 214800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      247673
+    ],
+    [
+      363848,
+      706444
+    ],
+    [
+      822726,
+      1606680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3314400,
+      "pcmSha256": "f36230ea72fe98e0733492096259bee6393bffe27f2c58af15265c33a3e7562e",
+      "speechLeadFrames": 7315,
+      "speechTrailFrames": 40383
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3314400,
+      "endFrame48k": 3410400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 310800,
+      "pcmSha256": "58f98a3b1332043efe1fd6a447e411b81f09136da34708af3cd00ef322d35f6f",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 89 through 91 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 310800,
+      "endFrame48k": 327600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 327600,
+      "endFrame48k": 3546000,
+      "pcmSha256": "f36230ea72fe98e0733492096259bee6393bffe27f2c58af15265c33a3e7562e",
+      "speechLeadFrames": 7315,
+      "speechTrailFrames": 40383
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 3546000,
+      "endFrame48k": 3793673,
+      "pcmSha256": "57d957da089213ad89c58d90c8e3056de61a51f0759de07d2f24614a20eeb60e",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17098,
+      "text": "Number 89. How should the coach organize the receiving practice?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 3793673,
+      "endFrame48k": 4177673,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 4177673,
+      "endFrame48k": 4520269,
+      "pcmSha256": "13c13158f278abed6db71af9f5df3e7b32b15ee3f442905ff5c37f660893a694",
+      "speechLeadFrames": 16812,
+      "speechTrailFrames": 17184,
+      "text": "Number 90. Which records should the coach use to compare how accurately players placed the two serves?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 4520269,
+      "endFrame48k": 4904269,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 4904269,
+      "endFrame48k": 5688223,
+      "pcmSha256": "6f558bb5eafe80ca376e76e5cfc9a44dc01ef0a02b3d21d598a946522e1cd4de",
+      "speechLeadFrames": 15724,
+      "speechTrailFrames": 38579,
+      "text": "Number 91. A ball stops in the aisle shared by tables two and three. The players at both tables have stopped, a player at two has confirmed, and a volunteer beside three has relayed ‘three.’ What should the assistant do?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 5688223,
+      "endFrame48k": 6072223,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6072223,
+      "endFrame48k": 6168223,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g089/media/audio/formal-groups/test-18/t18-g089.ogg",
+      "pcmSamples": 6168223,
+      "pcmSha256": "78a056f79be0ef6bd8ac5dc3d02a4e307b95e3045704bafe4d057fc1af9a526d",
+      "decodedSamples": 6168223,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518542,
+      "bytes": 739255,
+      "sha256": "34d684d2a20fbd3eaabca8570dfdb40a29ebe8f8e73960c4bb2190bfbae8dd8a",
+      "averageKbps": 46.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g089/media/audio/practice-groups/test-18/t18-g089.ogg",
+      "pcmSamples": 3410400,
+      "pcmSha256": "f4a9359e43fb82966dd2aadf0928754bee7ded873fa3b88b6600c8b0f7423145",
+      "decodedSamples": 3410400,
+      "leadingQuietSamples": 103210,
+      "trailingQuietSamples": 135825,
+      "bytes": 493627,
+      "sha256": "07d58f460315d6ad4394381a6165c658c07aefaafa4c297a853ee7a505bd356b",
+      "averageKbps": 55.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

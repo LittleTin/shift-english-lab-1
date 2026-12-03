@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g056",
+  "questionNumbers": [
+    56,
+    57,
+    58
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-032-070.json",
+    "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g056/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "9067f5d538f633691f6e1882695a57d4c10ef2ee10e5dfb0b9d77b8ea3e326e1",
+      "wavSha256": "cf175893e326fa421456afe9cffd96c2215325c02c0fbb529559eb74f21f730f",
+      "pcmSha256": "dc78606d540d0b699342891adfceb42d921195543c437916f93663eafa7ac5f6",
+      "samples": 3262200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "e0d99e2a2e0d9f1ecd6781785eb9b990b5e7f6443bc1e91cabc36247f2740603",
+      "wavSha256": "05d36e4afb8b347e523cc73c47585cfac0b0e9fd7d64d3a026ea3396fa286b05",
+      "pcmSha256": "a083812859e2f3dc1f1bc647a8425cfad41cbc7daf5f11624fe23cdca750a5de",
+      "samples": 1016280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "e96730ce48a9b14f5aabbb99348af51dd01c4da2c3b6b2df63f37b1771283cbb",
+      "wavSha256": "c985aeedf25d4b3b5d68788902dd7a12f19166e9b2050fe549f6ff733a872184",
+      "pcmSha256": "8711c3a0d6f3b9e399588fe28ca58897f87059518b8db46c9cc46acfd9b23939",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      239332
+    ],
+    [
+      356202,
+      617473
+    ],
+    [
+      733854,
+      1016280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3358200,
+      "pcmSha256": "dc78606d540d0b699342891adfceb42d921195543c437916f93663eafa7ac5f6",
+      "speechLeadFrames": 6367,
+      "speechTrailFrames": 16484
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3358200,
+      "endFrame48k": 3454200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330000,
+      "pcmSha256": "8711c3a0d6f3b9e399588fe28ca58897f87059518b8db46c9cc46acfd9b23939",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38864,
+      "text": "Questions 56 through 58 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330000,
+      "endFrame48k": 346800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 346800,
+      "endFrame48k": 3609000,
+      "pcmSha256": "dc78606d540d0b699342891adfceb42d921195543c437916f93663eafa7ac5f6",
+      "speechLeadFrames": 6367,
+      "speechTrailFrames": 16484
+    },
+    {
+      "phase": "question-stem",
+      "question": 56,
+      "startFrame48k": 3609000,
+      "endFrame48k": 3848332,
+      "pcmSha256": "bd1a34effd84b97813b02ba9865f8fa08defe1b7b45f84f30e017a4fd4e172de",
+      "speechLeadFrames": 6994,
+      "speechTrailFrames": 17118,
+      "text": "Number 56. What should the first speaker do about the seats?"
+    },
+    {
+      "phase": "response",
+      "question": 56,
+      "startFrame48k": 3848332,
+      "endFrame48k": 4232332,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 57,
+      "startFrame48k": 4232332,
+      "endFrame48k": 4493603,
+      "pcmSha256": "5a38b2a82fc895b88918f5b89538b05513b7452ca03cd6dc62a29072726afa9d",
+      "speechLeadFrames": 17040,
+      "speechTrailFrames": 17081,
+      "text": "Number 57. What should the speakers do before they leave the station?"
+    },
+    {
+      "phase": "response",
+      "question": 57,
+      "startFrame48k": 4493603,
+      "endFrame48k": 4877603,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 58,
+      "startFrame48k": 4877603,
+      "endFrame48k": 5160029,
+      "pcmSha256": "d042effc355389c88520da7cf0a9ee6d7d338e697b1db08b71bde9140002cee0",
+      "speechLeadFrames": 17083,
+      "speechTrailFrames": 38831,
+      "text": "Number 58. How should the group play the guessing game in the quiet car?"
+    },
+    {
+      "phase": "response",
+      "question": 58,
+      "startFrame48k": 5160029,
+      "endFrame48k": 5544029,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5544029,
+      "endFrame48k": 5640029,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g056/media/audio/formal-groups/test-18/t18-g056.ogg",
+      "pcmSamples": 5640029,
+      "pcmSha256": "18207c4d820915386e7c4a741a59169bd43007af561cfac027b8fff3e1361637",
+      "decodedSamples": 5640029,
+      "leadingQuietSamples": 103369,
+      "trailingQuietSamples": 518543,
+      "bytes": 658470,
+      "sha256": "2da9876511b9ddf7ac3aee524fac4e218df8d634b8b919117a57321936bfcdd2",
+      "averageKbps": 44.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g056/media/audio/practice-groups/test-18/t18-g056.ogg",
+      "pcmSamples": 3454200,
+      "pcmSha256": "5a8abe7a1a3c5f8b1f9b8c10ecc9d430da341fbaee2890720d433e4e78bf8957",
+      "decodedSamples": 3454200,
+      "leadingQuietSamples": 102347,
+      "trailingQuietSamples": 111572,
+      "bytes": 497218,
+      "sha256": "143ef9904b057624c041d21490c1e8d5fd64247ca4a78f3dad0553b444a4b5e8",
+      "averageKbps": 55.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

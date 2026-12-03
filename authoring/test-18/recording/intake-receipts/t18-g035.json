@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g035",
+  "questionNumbers": [
+    35,
+    36,
+    37
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-032-070.json",
+    "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g035/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "96560fe5ec8c7d6a65883d3204887940022f0a0c36633a7c7b31118d8763ebb4",
+      "wavSha256": "fb252ff3de333a9029f9bc2fcb807e847d4d9daad88a21ed88356b40ced44d92",
+      "pcmSha256": "7a5abce1b5d936ad7cdf2bbdfb22503a3c218a36c8919eace9628478e84017b6",
+      "samples": 2474400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "519da0e20dd655011cd0497125963a870b65655fb918a4cad8bca03dec2069c5",
+      "wavSha256": "2b6ffab171fea7ff6a547850dab661c10d3da98b142020b0150afa46a87a2a0c",
+      "pcmSha256": "457fe7c9997fe305cd10e68a30362b8e1f794fd7a7fd02bb9a2b9c85d2f1c715",
+      "samples": 1037280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "df98e014ce5d47df3c5e5455ec5f014b066eaaa25867177ecf8e3e91e261f127",
+      "wavSha256": "0386d5c2f6619f3691bf0aa99286c7c84d33affb1abdf41f78d81e5b7428af42",
+      "pcmSha256": "2c9788514d8884cfe18293418494c10c7afc2f3cb2b2a53208d239eae8079607",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      227369
+    ],
+    [
+      344061,
+      606188
+    ],
+    [
+      722429,
+      1037280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2570400,
+      "pcmSha256": "7a5abce1b5d936ad7cdf2bbdfb22503a3c218a36c8919eace9628478e84017b6",
+      "speechLeadFrames": 6819,
+      "speechTrailFrames": 41179
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2570400,
+      "endFrame48k": 2666400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "2c9788514d8884cfe18293418494c10c7afc2f3cb2b2a53208d239eae8079607",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 35 through 37 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 2826000,
+      "pcmSha256": "7a5abce1b5d936ad7cdf2bbdfb22503a3c218a36c8919eace9628478e84017b6",
+      "speechLeadFrames": 6819,
+      "speechTrailFrames": 41179
+    },
+    {
+      "phase": "question-stem",
+      "question": 35,
+      "startFrame48k": 2826000,
+      "endFrame48k": 3053369,
+      "pcmSha256": "92ff26fb03d798ee8a206af0b8b687a6e079bda1f782857eb95432c52dac2f79",
+      "speechLeadFrames": 7052,
+      "speechTrailFrames": 17157,
+      "text": "Number 35. Which plan fits the pickup arrangements?"
+    },
+    {
+      "phase": "response",
+      "question": 35,
+      "startFrame48k": 3053369,
+      "endFrame48k": 3437369,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 36,
+      "startFrame48k": 3437369,
+      "endFrame48k": 3699496,
+      "pcmSha256": "8451b32f23de18868ac43975d50512f8d6e0d82f71f570b70ee96c05bce66a86",
+      "speechLeadFrames": 17136,
+      "speechTrailFrames": 17559,
+      "text": "Number 36. What is the purpose of hanging the jacket by the window?"
+    },
+    {
+      "phase": "response",
+      "question": 36,
+      "startFrame48k": 3699496,
+      "endFrame48k": 4083496,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 37,
+      "startFrame48k": 4083496,
+      "endFrame48k": 4398347,
+      "pcmSha256": "f649fb5bed833599ba0c3b23817c4403c089463b059ee8ce5d19abda51d5b76f",
+      "speechLeadFrames": 17053,
+      "speechTrailFrames": 40110,
+      "text": "Number 37. What change does the conversation support for the next dryer load?"
+    },
+    {
+      "phase": "response",
+      "question": 37,
+      "startFrame48k": 4398347,
+      "endFrame48k": 4782347,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4782347,
+      "endFrame48k": 4878347,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g035/media/audio/formal-groups/test-18/t18-g035.ogg",
+      "pcmSamples": 4878347,
+      "pcmSha256": "797df5aebfb5fee46f13c983b0286078d45142c452f3bc2721a19445e9a7438b",
+      "decodedSamples": 4878347,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518621,
+      "bytes": 498509,
+      "sha256": "4b8b50b57b6ef4f7d19854dbb89e87d6d5960d821a9fa457a6ccd3aeeb433a76",
+      "averageKbps": 39.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g035/media/audio/practice-groups/test-18/t18-g035.ogg",
+      "pcmSamples": 2666400,
+      "pcmSha256": "d42ac588028cd83bbc229aa870d04dac41b004d1ddb0e4bcc945504ee7613d42",
+      "decodedSamples": 2666400,
+      "leadingQuietSamples": 101171,
+      "trailingQuietSamples": 136803,
+      "bytes": 335061,
+      "sha256": "806dd7d580e8fcc2bf678aeeb19a8364ab2f2c684f375d111a3e38658050e493",
+      "averageKbps": 48.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

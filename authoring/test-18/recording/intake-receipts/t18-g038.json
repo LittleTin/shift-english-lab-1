@@ -1,0 +1,201 @@
+{
+  "testId": "test-18",
+  "edition": "t18",
+  "lockVersion": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "groupId": "t18-g038",
+  "questionNumbers": [
+    38,
+    39,
+    40
+  ],
+  "manuscript": {
+    "file": "authoring/test-18/recording/manuscript-032-070.json",
+    "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d"
+  },
+  "lockedGroupSource": "authoring/test-18/groups/t18-g038/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G062 has two phoneme elements on 'lead' and G044 one on 'bass' so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "ac64c101858799417f2687318c693f27d9108c8c14ea2a02dc9acfef30f6258b",
+      "wavSha256": "ee6545d83eb645ca81ad9685d4791a574e1bb539bd5c79ac7af9afb36d13b1e4",
+      "pcmSha256": "088825f8771fd9a00895f30a817b04ef81771458b86e3cc992b411902cbb264d",
+      "samples": 4596000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "8aab4fce939565909507697d9351db87034c2b8e6563db40d0034c60ed638c32",
+      "wavSha256": "8f59e4390bcb3a780d9488cc2816bc5aa278b693f53a1ac4e62494ce75614234",
+      "pcmSha256": "9ec56301025fd8e0ef43ed0a1fcea31f942249fb356c2f9d1b9e997790fba60c",
+      "samples": 1113480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "73ee7d37a70966869133df85a78d799b33c0eaafe7a9f9c88e15dcbb50ac2290",
+      "wavSha256": "afdfcb258cff575e1db16435d58b71a461f2184fe75beb4e1278a1e26995abed",
+      "pcmSha256": "4a221ffab515b9f195a82beabb23814c08db3b0e01126a3b2baa1be4d835d46e",
+      "samples": 216000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      234679
+    ],
+    [
+      351432,
+      744169
+    ],
+    [
+      860902,
+      1113480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4692000,
+      "pcmSha256": "088825f8771fd9a00895f30a817b04ef81771458b86e3cc992b411902cbb264d",
+      "speechLeadFrames": 8917,
+      "speechTrailFrames": 38547
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4692000,
+      "endFrame48k": 4788000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 312000,
+      "pcmSha256": "4a221ffab515b9f195a82beabb23814c08db3b0e01126a3b2baa1be4d835d46e",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 38 through 40 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 312000,
+      "endFrame48k": 328800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 328800,
+      "endFrame48k": 4924800,
+      "pcmSha256": "088825f8771fd9a00895f30a817b04ef81771458b86e3cc992b411902cbb264d",
+      "speechLeadFrames": 8917,
+      "speechTrailFrames": 38547
+    },
+    {
+      "phase": "question-stem",
+      "question": 38,
+      "startFrame48k": 4924800,
+      "endFrame48k": 5159479,
+      "pcmSha256": "4e7a2fd836d26726b0b67572197ae53fad14ab2dd1181ad01fcbd290978039d0",
+      "speechLeadFrames": 7040,
+      "speechTrailFrames": 17347,
+      "text": "Number 38. Which match identifies where Gran left off?"
+    },
+    {
+      "phase": "response",
+      "question": 38,
+      "startFrame48k": 5159479,
+      "endFrame48k": 5543479,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 39,
+      "startFrame48k": 5543479,
+      "endFrame48k": 5936216,
+      "pcmSha256": "e818a3d866a64fa0a84ec9df86c24aac314a10a792a3172d3d1a2b22deff2d80",
+      "speechLeadFrames": 17075,
+      "speechTrailFrames": 17527,
+      "text": "Number 39. How can Gran listen tonight and resume in the right place tomorrow without changing her phone’s bookmark tonight?"
+    },
+    {
+      "phase": "response",
+      "question": 39,
+      "startFrame48k": 5936216,
+      "endFrame48k": 6320216,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 40,
+      "startFrame48k": 6320216,
+      "endFrame48k": 6572794,
+      "pcmSha256": "8f73c4597ca8ac9c79482e19a3d3d0a7dac67035500487a36fe5f5858583b089",
+      "speechLeadFrames": 17219,
+      "speechTrailFrames": 39232,
+      "text": "Number 40. Which sound setup would work for Gran tonight?"
+    },
+    {
+      "phase": "response",
+      "question": 40,
+      "startFrame48k": 6572794,
+      "endFrame48k": 6956794,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6956794,
+      "endFrame48k": 7052794,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-18/groups/t18-g038/media/audio/formal-groups/test-18/t18-g038.ogg",
+      "pcmSamples": 7052794,
+      "pcmSha256": "2a4ae1d4fe9d340ffa40fe9c0e9a9d93cf40f01a7bcd3931cbd38dbe91fe0c6e",
+      "decodedSamples": 7052794,
+      "leadingQuietSamples": 103353,
+      "trailingQuietSamples": 518579,
+      "bytes": 892121,
+      "sha256": "75e29a0f4e20bb11a3c6849e80e528d3dd76af54ff53ff73fbb68ec81c415766",
+      "averageKbps": 48.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-18/groups/t18-g038/media/audio/practice-groups/test-18/t18-g038.ogg",
+      "pcmSamples": 4788000,
+      "pcmSha256": "217e45341a810f70bdbb52d940965cb5b89428ef1dcb42c5dc0ecf360b8ebd5f",
+      "decodedSamples": 4788000,
+      "leadingQuietSamples": 104830,
+      "trailingQuietSamples": 134275,
+      "bytes": 720907,
+      "sha256": "7e9717c1fb2cfa1db6eba61441e739f4d27cbcd01351ff5230a3cba6d83ee2e3",
+      "averageKbps": 57.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
