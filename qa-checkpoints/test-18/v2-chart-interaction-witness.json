@@ -1,0 +1,121 @@
+{
+  "status": "mixed private candidate verification; hold final chart acceptance until the intermittent Q095 offset loss is explained or fixed and verified",
+  "baseline": "74b353a514aa5ef90516af6a9d05d7ecfabb0378",
+  "candidateAppSha256": "434dddbdcd8bcc3272f5f3250235b591321c9092576ef50460c33f2b4fa0ec08",
+  "questionLockCommit": "faab19a9544d25fa84f33a67d00b1d72a6941cbe",
+  "prerequisiteViewportWitness": "qa-checkpoints/test-18/v2-chart-viewport-browser-witness.json",
+  "verifiedAtUtc": "2026-12-03T09:15:17Z",
+  "browser": "Dot VM Chrome, actual private app in practice playback diagnostic (no saved records), inside same-origin QA iframe",
+  "observed": [
+    {
+      "question": 65,
+      "viewportPx": 320,
+      "before": {
+        "open": true,
+        "scrollLeft": 40
+      },
+      "afterFirstAnswerA": {
+        "open": true,
+        "scrollLeft": 40
+      },
+      "afterChangedToB": {
+        "open": true,
+        "scrollLeft": 40
+      },
+      "manuallyClosedThenAnswerC": {
+        "open": false,
+        "scrollLeft": 0
+      }
+    },
+    {
+      "question": 65,
+      "viewportPx": 1050,
+      "before": {
+        "open": true,
+        "scrollLeft": 40
+      },
+      "afterFirstAnswerA": {
+        "open": true,
+        "scrollLeft": 40
+      },
+      "afterChangedToB": {
+        "open": true,
+        "scrollLeft": 40
+      },
+      "manuallyClosedThenAnswerC": {
+        "open": false,
+        "scrollLeft": 0
+      }
+    },
+    {
+      "question": 95,
+      "viewportPx": 320,
+      "trial": 1,
+      "before": {
+        "open": true,
+        "scrollLeft": 40
+      },
+      "afterFirstAnswerA": {
+        "open": true,
+        "scrollLeft": 0
+      },
+      "afterChangedToB": {
+        "open": true,
+        "scrollLeft": 0
+      },
+      "manuallyClosedThenAnswerC": {
+        "open": false,
+        "scrollLeft": 0
+      },
+      "result": "Offset loss observed once; app remained open, cause not established"
+    },
+    {
+      "question": 95,
+      "viewportPx": 320,
+      "trial": 2,
+      "before": {
+        "open": true,
+        "scrollLeft": 120
+      },
+      "afterFirstAnswerB": {
+        "open": true,
+        "scrollLeft": 120,
+        "checked": true
+      },
+      "afterChangedToA": {
+        "open": true,
+        "scrollLeft": 120,
+        "checked": true
+      },
+      "manuallyClosedThenAnswerC": {
+        "open": false,
+        "scrollLeft": 0,
+        "checked": true
+      },
+      "result": "Offset loss was not reproduced on this targeted repeat"
+    },
+    {
+      "viewportPx": 320,
+      "sameSessionGroupSwitch": {
+        "Q065BeforeSwitch": {
+          "open": true,
+          "scrollLeft": 40
+        },
+        "Q095AfterSwitch": {
+          "open": false,
+          "scrollLeft": 0
+        },
+        "Q065Returned": {
+          "open": false,
+          "scrollLeft": 0
+        }
+      }
+    }
+  ],
+  "outstanding": [
+    "Instrument the one Q095 offset loss without assuming an app or harness cause; confirm account/session diagnostic parity and rebuild from actual approved frontend.",
+    "Q095 at 1050 px dynamic run did not start because the newly navigated iframe was still initializing; no product gate conclusions from that load.",
+    "Q098 answer-change/scroll dynamic cases and cross-session reset not yet assessed; separate earlier static two-width expansion observations still valid for the private candidate.",
+    "No phone Safari, formal playback, lock, or deployment."
+  ]
+}
