@@ -1,0 +1,7 @@
+# Test 19 · Reading Part 5 · Q117 / Q121 / Q122
+Independent drafting acceptance; not a question lock.
+
+- Cold English and independent bilingual: B/C/B, unique. Final difficulties Advanced/Intermediate/Advanced using the stricter review for Q121. The instructions and greeting expose the same number for different visible purposes (117); one cannot claim a failed primary call from the alternative number alone. Q121 fixes both reader-facing editions; the document explicitly states the tour costs extra, and the Spanish copy can replace/shorten text, not add space. Q122 ties the sign to the passenger lift and distinguishes permission to use the service lift from evidence that its dimensions accommodate the piano.
+- Option-specific Chinese explanations, literal vocabulary and exact filled-sentence evidence checked. Q117 Chinese uses “備用聯絡號碼” so it does not mean a number the desk will call back. 
+- Duplicate screen covers 3,600 earlier items and current T19. T17 Q138 reconciles branch follow-up across routing and replies, not choosing an alternative number without being told how to use it. T10 Q159 preserves printed-short-link semantics; Q121 corrects separately distributed language copies without assuming one audience sees the other's correction. T10 Q119 is a price and implicit delivery day, not passenger/service lift permission versus capacity.
+- Inventory: 173/200; Listening 86 (57 Advanced, 29 Intermediate), Reading 87 (58 Advanced, 29 Intermediate).
