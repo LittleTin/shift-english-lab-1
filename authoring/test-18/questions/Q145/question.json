@@ -5,51 +5,51 @@
   "number": 145,
   "part": 6,
   "topic": "business",
-  "difficulty": "intermediate",
+  "difficulty": "advanced",
   "prompt": "Choose the best completion for blank 145.",
   "promptZh": "選出最適合填入第 145 格的答案。",
   "answer": "C",
-  "revision": 1,
+  "revision": 2,
   "options": [
     {
       "id": "A",
-      "text": "intervene in",
-      "zh": "干預",
-      "whyZh": "模型不是介入或干預現場觀賞活動。"
+      "text": "mark Blue complete because it saw a turn; send Red back to the model",
+      "zh": "將藍班標為完成，因為他們已看到轉向；請紅班回去看模型",
+      "whyZh": "藍班沒有先預測，不能直接標完成。紅班已預測，不需再回模型。"
     },
     {
       "id": "B",
-      "text": "take over",
-      "zh": "接管",
-      "whyZh": "通常指接手職責或控制權，模型不是接管觀賞活動。"
+      "text": "send Blue to the window for another look now and have it make a prediction afterward",
+      "zh": "現在讓藍班再去窗邊觀察，之後再請他們做預測",
+      "whyZh": "再次觀察也不能補上本次第一次看到轉向前沒做的預測，順序仍顛倒。"
     },
     {
       "id": "C",
-      "text": "stand in for",
-      "zh": "代替",
-      "whyZh": "表示暫代。模型可協助解說，但真正觀賞仍要到觀景窗。"
+      "text": "give Red the remaining window visit and leave Blue’s session incomplete",
+      "zh": "把最後一次到觀景窗觀察的機會給紅班，藍班這次不標完成。",
+      "whyZh": "紅班已有預測，還沒看過轉向；能用最後一次現場觀察完成正確順序。"
     },
     {
       "id": "D",
-      "text": "look out on",
-      "zh": "面向",
-      "whyZh": "指面向或可眺望某處，不表示在解說中用模型暫代。"
+      "text": "use the recording for Red so both classes can be marked complete",
+      "zh": "讓紅班看錄影，這樣兩班都可標為完成",
+      "whyZh": "錄影不能代替紅班實際觀察，藍班也沒有在觀察前預測。"
     }
   ],
-  "evidence": "For the school visit, the large river model will stay in the entrance hall. It can ____ [145] ____ the live view for the explanation, but the teacher still wants the children to watch the fish. Please don't count a class as having had its viewing session until it reaches a window.",
+  "evidence": "For the school visit, teachers want each class to make its own prediction on the river model before seeing its first live turn, then compare the prediction with what it actually sees. Red Class already made its predictions in the entrance hall but has not been to a window. Blue Class saw a fish turn while it waited, without having made predictions. There’s only one remaining visit to the window, and the recorded demonstration can’t count as a class’s own observation. To complete a viewing session in the right order today, ____ [145] ____.",
   "evidenceSpans": [
     {
-      "quote": "For the school visit, the large river model will stay in the entrance hall. It can ____ [145] ____ the live view for the explanation, but the teacher still wants the children to watch the fish. Please don't count a class as having had its viewing session until it reaches a window.",
       "charStart": 691,
-      "charEnd": 972
+      "charEnd": 1235,
+      "quote": "For the school visit, teachers want each class to make its own prediction on the river model before seeing its first live turn, then compare the prediction with what it actually sees. Red Class already made its predictions in the entrance hall but has not been to a window. Blue Class saw a fish turn while it waited, without having made predictions. There’s only one remaining visit to the window, and the recorded demonstration can’t count as a class’s own observation. To complete a viewing session in the right order today, ____ [145] ____."
     }
   ],
-  "explanationZh": "解說可用模型暫代現場畫面，但實際看魚仍不能省略，因此用 stand in for。",
+  "explanationZh": "預測和實際觀察都要做，而且第一次觀察前就要有預測。紅班完成第一步、缺現場觀察，適合用剩下的觀景窗時段。藍班先看到了魚，不能把這次觀察標成已依要求完成；錄影也不能補成現場經驗。",
   "vocabulary": [
     {
-      "term": "viewing session",
-      "zh": "觀賞時段",
-      "note": "這裡指孩子親眼在觀景窗看魚的活動。"
+      "term": "a class’s own observation",
+      "zh": "班級親自觀察的結果",
+      "note": "指學生當場看到的，不是觀看預先錄好的示範。"
     }
   ]
 }
