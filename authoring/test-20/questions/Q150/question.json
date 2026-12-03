@@ -1,0 +1,61 @@
+{
+  "id": "t20-q150",
+  "testId": "test-20",
+  "groupId": "t20-r-q150-152",
+  "number": 150,
+  "part": 7,
+  "topic": "technology",
+  "difficulty": "advanced",
+  "prompt": "A volunteer has plugged in the headset, but the microphone test is already running on the laptop microphone. What should the volunteer do?",
+  "promptZh": "志工已插上耳麥，但已開始的測試還在用筆電的麥克風。志工該怎麼做？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Keep the current test running because the caller’s voice is coming through the headset.",
+      "zh": "繼續目前的測試，因為已經能從耳機聽到對方。",
+      "whyZh": "從耳機聽得到對方，只代表聲音由耳機播放，不代表耳麥的麥克風在收音。"
+    },
+    {
+      "id": "B",
+      "text": "Select the headset microphone and use the result from the test already in progress.",
+      "zh": "選取耳麥的麥克風，沿用正在進行的測試結果。",
+      "whyZh": "收音設定改對了，但原測試仍用筆電的麥克風，不能反映耳麥的收音。"
+    },
+    {
+      "id": "C",
+      "text": "Select the headset microphone, then start a new microphone test.",
+      "zh": "選取耳麥的麥克風，再重新開始麥克風測試。",
+      "whyZh": "新的測試會用開始時選定的麥克風，因此能驗證耳麥送出的聲音。"
+    },
+    {
+      "id": "D",
+      "text": "Restart the microphone test without changing the selected microphone.",
+      "zh": "重新開始麥克風測試，但不更改選用的麥克風。",
+      "whyZh": "即使重新測試，沒換收音來源仍是在測筆電。"
+    }
+  ],
+  "answer": "C",
+  "evidence": "Last week, I plugged in the headset after opening the meeting app. I could hear the caller through it, but the app was still using the laptop microphone. That microphone picks up conversations at the next desk. The headset microphone doesn’t. The app remembers the microphone selected when a test starts, so a test already in progress keeps using that microphone even if you change the setting. We need to keep the next desk out of the call and verify the sound the caller will actually receive.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 101,
+      "charEnd": 596,
+      "quote": "Last week, I plugged in the headset after opening the meeting app. I could hear the caller through it, but the app was still using the laptop microphone. That microphone picks up conversations at the next desk. The headset microphone doesn’t. The app remembers the microphone selected when a test starts, so a test already in progress keeps using that microphone even if you change the setting. We need to keep the next desk out of the call and verify the sound the caller will actually receive."
+    }
+  ],
+  "explanationZh": "耳機的播放與麥克風的收音是兩回事；收音設定與已開始的測試也是兩回事。先選耳麥的麥克風，再啟動新測試，才能驗證對方會聽到的聲音。",
+  "vocabulary": [
+    {
+      "term": "picks up",
+      "zh": "收到",
+      "note": "此處指麥克風收到隔壁桌的談話。"
+    },
+    {
+      "term": "in progress",
+      "zh": "正在進行",
+      "note": "指測試已開始但還沒結束。"
+    }
+  ],
+  "revision": 1
+}
