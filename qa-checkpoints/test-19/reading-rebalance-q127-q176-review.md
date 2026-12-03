@@ -1,0 +1,12 @@
+# Test 19 · Reading rebalance · Q127 and Q176
+
+- Q127 C / upper Intermediate, English and bilingual cold agreement. The actual combination is watered planter plus plaster limit. The two most credible wrong answers each successfully preserve only the planter or the wall. This is a fictional language item, not guidance about hanging an actual load.
+- Q176 C / Advanced by independent cold reviewers and separate bilingual review. The final item requires distinguishing two reporting categories from Doc 1 and observing different assisted steps in Doc 2. Cash given to a staff member is not directly paying the machine without a phone. Her second visit verifies the payment route but the staff Start action blocks the independent-visit label; parts of two visits cannot be pooled to mark either visit complete. Earlier drafts were rejected because prompt or label wording alone gave away the answer.
+- Source revision before question lock: only append one new paragraph at the end of each of the two existing documents, in English and Traditional Chinese, and regenerate combined passage fields. All previous document text, title order and types, count (2) and four sibling questions Q177–180 stay unchanged, with old evidence spans still exact. Their decisions on actual fault, interface layout, what a dryer indicator proves, and requested reading accommodations are not answered by the new follow-up.
+- Novelty review compared 3,600 questions from Tests 1–18 and the active Test 19 corpus. T11's balcony passage had a hanging planter and tray, not testing rated load thresholds on two materials. T18 Q067 also declines to combine two incomplete observations, but asks to design a physical access trial with a usual walker. This item evaluates two separately defined labels from written reports of an assisted transaction and machine operation; it does not repeat the cases, question or decision structure of the follow-up trial.
+- Reading 100/100: 70 Advanced, 30 Intermediate, zero Foundation. Listening remains 99/100: 69 Advanced, 30 Intermediate; Test 19 199/200. Draft-source result only, no exam lock or release.
+
+## File SHA-256
+- `authoring/test-19/questions/Q127/question.json`: `888513bcb101722f91c05d777b580c4627b1edd281ec9920d2aeaf87fd50e310`
+- `authoring/test-19/questions/Q176/question.json`: `5079d9f0718a713e70fb2a9ea53f3c409fe6d4d255624a9be9d904b6c9df0dba`
+- `authoring/test-19/groups/t19-r-q176-180/group.json`: `aa408eee97f6737629c93479ae9c8835ac50cba2638fefd5a7eb7fc74eea9cce`
