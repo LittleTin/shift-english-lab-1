@@ -1475,9 +1475,12 @@ function closeFormalExpiryNotice(){
  if(title){if(d.open)d.close();d.removeAttribute('closedby');d.removeAttribute('aria-labelledby');d.removeAttribute('aria-describedby');title.removeAttribute('id')}
 }
 function showFormalExpiryNotice(s,pending){
- if(route!=='quiz'||pending.listening&&document.hidden)return;
+ // Listening waits for the test page in a visible tab. Reading shows on any page; once it has been
+ // shown in full, a failed submission is retried without covering the other pages again.
+ if(pending.listening?route!=='quiz'||document.hidden:pending.noticeDone&&route!=='quiz')return;
  const d=document.getElementById('modal');
  let title=document.getElementById('formal-expiry-title');
+ const opening=!title||!d.open;
  if(!title){
   if(d.open)closeModal();
   d.setAttribute('closedby','none');
@@ -1493,12 +1496,17 @@ function showFormalExpiryNotice(s,pending){
   if(pending.until===null)pending.until=now();
   syncListeningNotice(pending);
  }
+ // Reading answers are already locked at the deadline; the five seconds start once the notice is open.
+ if(!pending.listening&&opening&&d.open){
+  pending.openedAt=performance.now();pending.until=now()+READING_NOTICE_MS;
+  setTimeout(advanceExpiredFormalPhase,READING_NOTICE_MS);
+ }
 }
 function beginFormalExpiry(s){
  if(diagnostic||!formal(s)||s!==state.active)return;
  const old=formalExpiryNotices.get(s);
  if(old){if(!old.transitioning)showFormalExpiryNotice(s,old);return;}
- const pending={listening:listening(s),until:listening(s)?null:now()+5000,transitioning:false,visibleMs:0,visibleSince:null};
+ const pending={listening:listening(s),until:null,transitioning:false,visibleMs:0,visibleSince:null};
  formalExpiryNotices.set(s,pending);
  if(pending.listening){
   stopAudio();const c=countdownFor(s);
@@ -1507,11 +1515,6 @@ function beginFormalExpiry(s){
   if(!diagnostic)void persist();
  }
  updateExamClock(0);showFormalExpiryNotice(s,pending);
- // Reading answers are already locked at the deadline; only this notice starts once it is open.
- if(!pending.listening){
-  pending.openedAt=performance.now();pending.until=now()+READING_NOTICE_MS;
-  setTimeout(advanceExpiredFormalPhase,READING_NOTICE_MS);
- }
 }
 function advanceExpiredFormalPhase(){
  const s=state.active,pending=s&&formalExpiryNotices.get(s);
@@ -1522,7 +1525,7 @@ function advanceExpiredFormalPhase(){
  void withBusy(async()=>{
   try{
    if(state.active!==s)return;
-   closeFormalExpiryNotice();
+   closeFormalExpiryNotice();pending.noticeDone=true;
    if(pending.listening&&s.questionIds.some(id=>sessionQuestion(id,s)?.part>=5)){
     await enterReading();formalExpiryNotices.delete(s);
    }else{
