@@ -1,0 +1,62 @@
+{
+  "id": "t20-q197",
+  "testId": "test-20",
+  "groupId": "t20-r-q196-200",
+  "number": 197,
+  "part": 7,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "How should the team prizes be awarded?",
+  "promptZh": "兩項團體獎應如何頒發？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Cedar and Rowan should share both prizes because their official finish times were equal.",
+      "zh": "Cedar 和 Rowan 的完賽時間一樣，所以兩項獎都並列。",
+      "whyZh": "正式成績並列只決定完賽獎，配速獎還要比各隊與預測時間的差。"
+    },
+    {
+      "id": "B",
+      "text": "Pine should win both prizes because it was the only team to match its prediction.",
+      "zh": "Pine 是唯一符合自己預測的隊伍，所以兩項獎都由它取得。",
+      "whyZh": "它最符合配速預測，但不屬於實際完賽最快的隊伍。"
+    },
+    {
+      "id": "C",
+      "text": "Cedar and Rowan should share the finish prize; Pine should win the pace prize.",
+      "zh": "Cedar 和 Rowan 並列獲得完賽獎，Pine 獲得配速獎。",
+      "whyZh": "最快正式時間並列，兩隊都得完賽獎；最接近自己預測的時間的是 Pine。"
+    },
+    {
+      "id": "D",
+      "text": "Pine should win the pace prize, but there should be no finish prize because Cedar and Rowan tied.",
+      "zh": "Pine 得配速獎；Cedar 和 Rowan 打平，所以不發完賽獎。",
+      "whyZh": "配速獎對了；完賽最快並列時是共同得獎，不是取消該獎。"
+    }
+  ],
+  "answer": "C",
+  "evidence": "The fastest teams share the finish prize if their official finish times are equal. The pace prize is separate: it goes to the team that finishes closest to the time it predicted. Winning one prize does not prevent a team from winning the other.\n\nCedar and Rowan recorded the same fastest official finish time. Pine finished later, but it matched its own predicted time exactly. Cedar and Rowan both finished earlier than they had predicted.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 214,
+      "charEnd": 458,
+      "quote": "The fastest teams share the finish prize if their official finish times are equal. The pace prize is separate: it goes to the team that finishes closest to the time it predicted. Winning one prize does not prevent a team from winning the other."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 174,
+      "charEnd": 368,
+      "quote": "Cedar and Rowan recorded the same fastest official finish time. Pine finished later, but it matched its own predicted time exactly. Cedar and Rowan both finished earlier than they had predicted."
+    }
+  ],
+  "explanationZh": "完賽獎比正式完賽時間；配速獎比各隊實際時間和自身預測的差。Cedar 和 Rowan 同為最快、但都比預測早；Pine 的預測誤差是零。",
+  "vocabulary": [
+    {
+      "term": "pace prize",
+      "zh": "配速獎",
+      "note": "獎勵最接近自己預測時間的隊伍，不一定是最快的隊伍。"
+    }
+  ],
+  "revision": 1
+}
