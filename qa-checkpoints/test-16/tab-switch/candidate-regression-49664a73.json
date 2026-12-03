@@ -1,0 +1,32 @@
+{
+  "status": "candidate rebuilt and deterministic checks complete; native witness pending; hold release",
+  "baseMain": "49664a73c36c3b9229ab1d03eaa728d39c747a71",
+  "witnessToolCommit": "17e1082ddf429888814914c8521c47fceb6846a8",
+  "build": {
+    "baseMain": "49664a73c36c3b9229ab1d03eaa728d39c747a71",
+    "sourceTools": "3cb5f944f54e42a095a72e3efa6bfab4ff62c6d2",
+    "media": "31651b659cf544d62f3074f2c33990f522127813",
+    "sha256": {
+      "index.html": "44ec494d994e35fa71e78588e9b077737a68fdc32569876d4f0e80840ebefcb8",
+      "question-debug.html": "6f492cc7b59d67e1323fdb9de02f5e3c6f3258d5c19d59366071de29e054de01",
+      "assets/app.js": "65f7b132e7718a460cb39331e87bc9d18aba10d3da024005e83d2c640a0219d4",
+      "data/catalog.js": "dac6572443c675f0e484e834e43ce3cec82ccab28870a52531f1b1625e3998cc",
+      "data/test-16.js": "e7362549158ff134296276e02461c6a88ea9f7291a8d0d12fd183f367babe207",
+      "data/test-16.json": "4e0c3074a448bd4a5d7556121e7e482ecfaa52b1a88331d61f5425e4224b77f3"
+    }
+  },
+  "reproducibility": "Two complete prepared builds matched byte-for-byte; Test 16 JS/JSON, all 108 audio files and scenes matched prior 2140e09f candidate. Candidate derived from exact pinned source and only the existing scoped chart adapter; QA launcher separate.",
+  "staticAndSimulated": {
+    "test": "deterministic extracted app functions in Node, simulated visibility and clocks, not native browser witness",
+    "sha256": "65f7b132e7718a460cb39331e87bc9d18aba10d3da024005e83d2c640a0219d4",
+    "passed": [
+      "Listening remains open at 4999 monotonic ms even with a wall-clock jump",
+      "Listening goes to reading on the visible 5050 ms callback",
+      "Hidden completion waits for return before opening or arming countdown",
+      "Reading expiry keeps 5000 ms behavior"
+    ],
+    "edgeCase": "The code can advance while hidden if switched away again after opening; not observed in a browser here."
+  },
+  "nativeBrowser": "Not rerun by dot: managed VM denied the Chrome process socket. No manual witness yet for this version.",
+  "next": "Fresh owner raw evidence: true hidden G098 natural ended; visible return and no pre-return modal; continuous foreground notice >= 5000 ms followed by Q101 at 75:00. Repeat the two short mid-group cases on this exact candidate to update early-case coverage. Do not apply any waiver or create exam lock/release until all requirements are checked."
+}
