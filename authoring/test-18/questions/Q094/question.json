@@ -1,0 +1,56 @@
+{
+  "id": "t18-q094",
+  "testId": "test-18",
+  "groupId": "t18-g092",
+  "number": 94,
+  "part": 4,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "Which procedure counts the individual children who received a rental and also went onto the ice?",
+  "promptZh": "哪個作法能數出曾領到租用冰鞋且有上過冰面的不同孩童？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Count all rental entries with a matching gate scan, including exchanges.",
+      "zh": "計算有相符入口掃描紀錄的所有租借筆數，包含換鞋。",
+      "whyZh": "換鞋會新增一筆租借，同一名孩童可能被重複計入。"
+    },
+    {
+      "id": "B",
+      "text": "Count distinct child numbers that appear in both records.",
+      "zh": "只計算兩份紀錄都有的不同孩童編號。",
+      "whyZh": "兩份紀錄的交集同時滿足領鞋和上冰，再把每名孩童只算一次。"
+    },
+    {
+      "id": "C",
+      "text": "Count every distinct child number in the rental log, even with no gate scan.",
+      "zh": "計算租借紀錄上不同的孩童編號，即使沒有入口掃描。",
+      "whyZh": "領了租用鞋不等於曾上冰。"
+    },
+    {
+      "id": "D",
+      "text": "Count distinct child numbers at the rink gate, regardless of rental.",
+      "zh": "計算入口紀錄上的不同孩童編號，不區分是否租過鞋。",
+      "whyZh": "入口也會記穿自備鞋上冰的人，不能證明曾領過租用鞋。"
+    }
+  ],
+  "answer": "B",
+  "explanationZh": "以孩童編號比對兩份紀錄，保留同時出現在租借紀錄和冰場入口紀錄的孩童，且每人只算一次。紀錄並不能證明上冰當下穿的是哪一雙冰鞋，題目也沒有要求這項證明。",
+  "vocabulary": [
+    {
+      "term": "loan log",
+      "zh": "租借紀錄",
+      "note": "這裡每次發鞋都會記一筆，包含更換。"
+    }
+  ],
+  "evidence": "Finally, for the report, use the child number, not the family number. The loan log lists a child number every time we issue a pair, including an exchange. The scanner at the rink gate records the same child number for anyone who goes onto the ice, even children with their own skates. A child can go out and come back more than once.",
+  "evidenceSpans": [
+    {
+      "turnOrdinal": 1,
+      "startChar": 1159,
+      "endChar": 1492,
+      "exactQuote": "Finally, for the report, use the child number, not the family number. The loan log lists a child number every time we issue a pair, including an exchange. The scanner at the rink gate records the same child number for anyone who goes onto the ice, even children with their own skates. A child can go out and come back more than once."
+    }
+  ],
+  "revision": 1
+}
