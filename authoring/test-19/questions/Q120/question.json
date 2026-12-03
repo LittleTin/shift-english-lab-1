@@ -1,0 +1,52 @@
+{
+  "id": "t19-q120",
+  "testId": "test-19",
+  "number": 120,
+  "part": 5,
+  "topic": "business",
+  "revision": 1,
+  "difficulty": "advanced",
+  "answer": "C",
+  "prompt": "The translation tool starts fresh with each paste, but keeps any paragraph breaks. The second paragraph refers to ‘her,’ but only the first introduces the client by name and job title. I may give the tool her job title, but not her name. Only the translated second paragraph is to be delivered. I should _____.",
+  "promptZh": "翻譯工具會把每次貼上的內容獨立處理，不沿用上一次的上下文，但會保留段落分隔。第二段用「her」指稱一名客戶，而她的姓名和職稱只有第一段才交代。我可以把她的職稱提供給工具，卻不能把姓名給它。最後只交付第二段的譯文。我應該 _____。",
+  "options": [
+    {
+      "id": "A",
+      "text": "paste a name-free first paragraph and the second paragraph separately, then deliver only the translated second paragraph",
+      "zh": "把去掉姓名的第一段和第二段分開貼上，最後只交付第二段的譯文",
+      "whyZh": "這樣沒送出姓名，也只交第二段，但工具不會沿用上次貼上的內容，翻第二段時看不到第一段指出的指涉對象。"
+    },
+    {
+      "id": "B",
+      "text": "paste both paragraphs unchanged, then deliver only the translated second paragraph with any name removed",
+      "zh": "把兩段照原文一併貼上，最後只交付去掉姓名的第二段譯文",
+      "whyZh": "一併貼上可提供上下文，但到交付時才刪姓名已經太晚：原本不能送進工具的姓名已經隨第一段送出。"
+    },
+    {
+      "id": "C",
+      "text": "remove her name but keep her title in the first paragraph, paste both together, and deliver only the translated second paragraph",
+      "zh": "在第一段刪去她的姓名、保留職稱，再把兩段一併貼上，最後只交付第二段譯文",
+      "whyZh": "先去名而保留職稱，再讓工具一次取得兩段內容能提供所需上下文；最後只取第二段譯文，符合交付範圍。"
+    },
+    {
+      "id": "D",
+      "text": "remove her name but keep her title, paste both paragraphs together, and deliver both translated paragraphs",
+      "zh": "刪去她的姓名、保留職稱，把兩段一併貼上，最後交付兩段譯文",
+      "whyZh": "去名和一起貼上都正確，但第一段只供工具參考，不應一併交付。"
+    }
+  ],
+  "explanationZh": "姓名的限制發生在送進工具之前，上下文則必須在同一次貼上時提供。先在第一段刪姓名、留職稱，再連同第二段一起貼上，就能提供代名詞的指涉線索。交付則只保留第二段的譯文；提供上下文不代表工具一定會譯對。",
+  "vocabulary": [
+    {
+      "term": "paragraph breaks",
+      "zh": "段落分隔",
+      "note": "工具在同一次貼上的內容裡會保留不同段落。"
+    },
+    {
+      "term": "job title",
+      "zh": "職稱",
+      "note": "文中可以提供客戶的職稱來保留線索，但不能提供姓名。"
+    }
+  ],
+  "evidence": "The translation tool starts fresh with each paste, but keeps any paragraph breaks. The second paragraph refers to ‘her,’ but only the first introduces the client by name and job title. I may give the tool her job title, but not her name. Only the translated second paragraph is to be delivered. I should remove her name but keep her title in the first paragraph, paste both together, and deliver only the translated second paragraph."
+}
