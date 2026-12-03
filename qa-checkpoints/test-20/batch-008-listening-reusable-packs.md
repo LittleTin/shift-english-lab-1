@@ -1,0 +1,9 @@
+# Test 20 · authoring batch 008
+
+- Q041–043 independently cold-solved in English and checked bilingually: A / Advanced, C / Advanced, A / Intermediate. Q041 and Q042 require the same neutral table but different intersections; each has distractors that meet only one constraint. Q043 works from speech alone.
+- Q041: rigid shell plus see-in access without opening. Q042: opaque top plus lift-out tray. Table footnotes ensure no capacity or transparent-side ambiguity; no answer row receives special emphasis.
+- Q043: clear tops work in the orientation used by the counter. On the warehouse cart, top faces are blocked by the next pack and narrow ends face the aisle. The label solves the changed line of sight, not a failure of the transparent top.
+- Novelty use: T16 G035/Q037 distinguishes empty/lid-off stacking from filled/lid-on stacks. This group does not test stacking at all (discarded earlier draft). T18 G074/Q076 uses a sticker to identify an ice drink under an opaque lid; Q043 instead infers what to put on the aisle-facing end when a clear surface remains functional elsewhere but is obstructed by an adjacent pack. No shared answer transformation between Q041/Q042 and these matches.
+- Retested actual JPG at original 840×485 and inspected 280/320 equivalent raster views; all four rows and headers are readable, no answer highlighted; body OCR recovered every data cell at 320. Neutral alt/altZh reproduce cells, not answers. This is artwork acceptance, not a claim that the full app layout was retested on iPhone.
+- JPEG SHA-256 `98b3ba1f577ef63c965a0743be823cd4c1e82d23c5934b204023a3734c72451a`; Git object `39e721b8b841a98ef30b0df8e408b442c46b28f7`; 105,313 bytes. Same SHA pinned by group source. QA-only authoring path; no public asset registration.
+- Verified after readback: Listening 12 (6A, 6I), Reading 11 (4A, 7I); 23/200. No lock, TTS, or deployment.
