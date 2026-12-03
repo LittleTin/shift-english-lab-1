@@ -1654,8 +1654,19 @@ function t15ScopedChart(g,q){
   !!officialEntry('test-15')&&typeof g.imageAlt==='string'&&!!g.imageAlt.trim()&&
   (!q||(q.id===c[1]&&q.groupId===g.id&&q.testId===g.testId&&q.part===g.part&&q.graphicRequired===true));
 }
+// Reviewed Test 16 group chart dimensions.
+const T16_REVIEWED_CHARTS=new Map([
+ ['t16-g065',[3,'assets/scenes/test-16/q065-graphic.jpg',1200]],
+ ['t16-g068',[3,'assets/scenes/test-16/q068-graphic.jpg',1200]],
+ ['t16-g095',[4,'assets/scenes/test-16/q095-graphic.jpg',1200]],
+]);
+function t16ReviewedChart(g){
+ const review=T16_REVIEWED_CHARTS.get(g?.id);
+ return !!review&&g.testId==='test-16'&&g.part===review[0]&&g.image===review[1]&&g.chartWidthPx===review[2]&&
+  !!officialEntry(g.testId)&&typeof g.imageAlt==='string'&&!!g.imageAlt.trim();
+}
 function officialReviewedChart(g){
- return t11ScopedChart(g)||t12ScopedChart(g)||t13ScopedChart(g)||t14ScopedChart(g)||t15ScopedChart(g)||g?.testId==='test-04'&&['t04-g041','t04-g053'].includes(g.id)||
+ return t16ReviewedChart(g)||t11ScopedChart(g)||t12ScopedChart(g)||t13ScopedChart(g)||t14ScopedChart(g)||t15ScopedChart(g)||g?.testId==='test-04'&&['t04-g041','t04-g053'].includes(g.id)||
   g?.testId==='test-05'&&g.id==='t05-g092'&&!!officialEntry('test-05')&&
   g.image==='assets/scenes/test-05/dispatch-map.jpg'&&g.chartWidthPx===1020||
   g?.testId==='test-06'&&g.id==='t06-g056'&&!!officialEntry('test-06')&&
