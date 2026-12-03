@@ -1,0 +1,110 @@
+{
+  "schema": "shift-c215e062-native-listening-reload-audit-v1",
+  "testId": "test-16",
+  "verdict": "PASS listening reload and resume on private candidate only; not an exam lock or Reading-expiry pass",
+  "frontendBaseline": "c215e062de555ed57ee26454339f58bd9389ba0e",
+  "producerEvidenceCommit": "85011875d8305b0d30f3d241091175c389b2f724",
+  "browser": "Chrome/158.0.8127.89 on Windows; producer's isolated headful, offscreen, muted temporary profile; CDP input and Page.reload; native Opus playback at 1x, real time; not owner-manual or Dot-VM browser evidence",
+  "inputFiles": [
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reload/README.md",
+      "gitBlob": "d232ce8fecc2c6e00f7412c60a669d83841f5e4b",
+      "bytes": 1496,
+      "sha256": "3f766724187f1a991fa3ac06df333dadebd0ccba6b56c8285bfc848fa3cf2f2f"
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reload/extra.cjs",
+      "gitBlob": "5a7230e9ee794b045002d5bcac43fa7e849d48c9",
+      "bytes": 7479,
+      "sha256": "e761a08b046f7522e0c8cf159074e27edfdfa4d1a6c977981b0bfa6c93e21fe8"
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reload/lib.cjs",
+      "gitBlob": "17bf8e08215ffd3880fe5989e047644f80d3867c",
+      "bytes": 2825,
+      "sha256": "faf90e9f9e48f5272b21e6355dae527d759f49d314836644ef13ae2c8df2624b"
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reload/t16-reload-after.raw.json",
+      "gitBlob": "e958fb4ea394cf51b5d5a306357a928e1bb200e8",
+      "bytes": 21794,
+      "sha256": "6adeb0d0d46d8558bd8268da81b52c58b5c09eb46363950a92e137ba70870235"
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reload/t16-reload-before.raw.json",
+      "gitBlob": "911d3f3b7cbc8ff908f2b4cf31b16652ffca1ba0",
+      "bytes": 19835,
+      "sha256": "44bc9e8a8bd94478a2598ed9290c635a59003cf08fa44899d4b2eed9da0e7636"
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reload/t16-reload-browser.json",
+      "gitBlob": "73887b2fdc5ecfe8afe17116f21113ca0c04a622",
+      "bytes": 893,
+      "sha256": "040e40237d15ebf728f8ebb1d2d7d8ab246fb3be0f189927f896b7d3174b8b30"
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reload/t16-reload-runner.log",
+      "gitBlob": "8e09d5a8cf076ffcc915ebab9fff74ad1513cbf1",
+      "bytes": 2443,
+      "sha256": "46a415d943a8a5c9060236ff02021710db075929c361b84537e899ec9d6b9c4f"
+    }
+  ],
+  "buildCorrelation": {
+    "sameCandidateBasis": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/build-evidence.json",
+    "expected": "qa-checkpoints/test-16/tab-switch/smoke-build-c215e062.json",
+    "expectedGitBlob": "b821b855813c45e86ce0a13b3ce445ee759aeb7f",
+    "producerGitBlob": "b821b855813c45e86ce0a13b3ce445ee759aeb7f",
+    "verifiedCore": {
+      "index.html": "960eb472d00145419621aacb088bce61f4baea8a374846354e6bac5ef05fc841",
+      "question-debug.html": "6f492cc7b59d67e1323fdb9de02f5e3c6f3258d5c19d59366071de29e054de01",
+      "assets/app.js": "637312e76be2fb30e683254892968e89144dbd1ced47747e10cdf42d23571560",
+      "data/catalog.js": "dac6572443c675f0e484e834e43ce3cec82ccab28870a52531f1b1625e3998cc",
+      "data/test-16.js": "e7362549158ff134296276e02461c6a88ea9f7291a8d0d12fd183f367babe207",
+      "data/test-16.json": "4e0c3074a448bd4a5d7556121e7e482ecfaa52b1a88331d61f5425e4224b77f3"
+    },
+    "reason": "The producer identifies the same c215e062 build; the established build manifests match the Dot baseline and the trace origin matches the prior run configuration. The new raw witness does not embed hashes of individual HTTP responses."
+  },
+  "plan": {
+    "pcmSampleRateHz": 48000,
+    "decodedGroupSamples": [
+      4693622,
+      2092560
+    ],
+    "groupDurationsSeconds": [
+      97.78379166666667,
+      43.595
+    ],
+    "source": "qa-checkpoints/test-16/release-preflight-c215e062/test-16-opus-exact-media-review.json"
+  },
+  "observations": {
+    "before": 54.886311,
+    "restore": 54.910765,
+    "restoreDeltaMs": 24.453999999998643,
+    "stableSamples": 16,
+    "preClickMaxMedia": 54.910765,
+    "resumePlay": 54.914521,
+    "end": 97.790292,
+    "endDeltaMs": 6.500333333320896,
+    "nextPlay": 0,
+    "nextLeadMs": 7,
+    "g002FirstPoll": 0.199338,
+    "droppedBefore": 0,
+    "droppedAfter": 0,
+    "samplesBefore": 82,
+    "samplesAfter": 90,
+    "sameSession": true,
+    "indexAfter": 1,
+    "hadSelections": false
+  },
+  "checks": [
+    "Raw files match Git bytes and producer SHA-256; no dropped samples.",
+    "G001 restores once with position near the last directly read pre-reload media cursor, stays paused at 1x with no intervening play, and resumes only after the runner's visible Resume click.",
+    "G001 ends naturally and actual trusted G002 play event starts at exactly zero. First subsequent polling sample is slightly above zero.",
+    "Runner snapshots retain the same listening session ID from before reload through G002, with no result written and no answers entered in this scenario."
+  ],
+  "exclusions": [
+    "No Reading expiry result in this delivery; abandoned earlier attempts stopped before answering. Real-time Reading re-run evidence is pending.",
+    "No claim of a tested ±2-second EOF tolerance: observed difference from measured group length is about 6.5 ms only.",
+    "No persistence proof for an answered listening question in this run, no iPhone Safari, no slow or offline network, and no release."
+  ]
+}
