@@ -4,7 +4,7 @@ import argparse, collections, hashlib, json, math, shutil
 from pathlib import Path
 from decimal import Decimal
 import layout
-from continuous_contract import geometry, role
+from continuous_contract import geometry, role, timeline
 
 def ck(ok, message):
     if not ok: raise ValueError(str(message))
@@ -63,7 +63,7 @@ def run(site, report, root):
             a,b=f['start'],f['end']
             add(url,owner,[byid[q]] if q in byid else uu,role=r,group=g,question=q,
                 frame=i,timelineAt=f['at'],start=a,end=b,startSample48k=samples(a),endSample48k=samples(b))
-        ck(abs(sum(f['duration'] for f in p['listeningPlan']['frames'])-2700)<1e-6,t)
+        timeline(p['listeningPlan'])
     cases=collections.Counter()
     for url,uses in sorted(logical.items()):
         owners={owner for owner,_ in uses}

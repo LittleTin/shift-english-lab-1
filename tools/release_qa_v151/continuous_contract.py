@@ -3,7 +3,8 @@ from decimal import Decimal, ROUND_HALF_UP
 import math
 
 RATE = 48000
-MAX_SAMPLES = 80 * 60 * RATE
+MIN_SAMPLES = 45 * 60 * RATE
+MAX_SAMPLES = 100 * 60 * RATE
 SILENCE_ROLES = frozenset({'answer', 'gap', 'intro'})
 
 
@@ -28,10 +29,10 @@ def check_sample_count(obj, key, expected, message):
 def timeline(plan):
     """Validate logical length and frame coverage in absolute 48 kHz coordinates."""
     seconds = plan.get('duration')
-    require(finite(seconds) and 0 < seconds <= MAX_SAMPLES / RATE,
-            'formal duration must be positive and at most 80 minutes')
+    require(finite(seconds) and MIN_SAMPLES / RATE <= seconds <= MAX_SAMPLES / RATE,
+            'formal duration must be between 45 and 100 minutes (inclusive)')
     total = at48(seconds)
-    require(0 < total <= MAX_SAMPLES and abs(seconds - total / RATE) < 1e-9,
+    require(abs(seconds - total / RATE) < 1e-9,
             'formal duration is not an exact 48 kHz sample length')
     check_sample_count(plan, 'sampleRate', RATE, 'formal sample rate must be 48000')
     check_sample_count(plan, 'totalSamples', total, 'formal totalSamples disagrees with duration')

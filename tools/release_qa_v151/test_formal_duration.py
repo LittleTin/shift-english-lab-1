@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import patch
 
 import exam_lock as lock
-from continuous_contract import MAX_SAMPLES, RATE, geometry, timeline
+from continuous_contract import MAX_SAMPLES, MIN_SAMPLES, RATE, geometry, timeline
 import test_group_layout as fixtures
 
 TEST = 'test-10'
@@ -36,21 +36,23 @@ def make_plan(total, sample_fields=True):
 
 class Contract(unittest.TestCase):
     def test_legacy_without_sample_fields_and_shorter_complete_plans(self):
-        for seconds in (2700, 3000, 3600, 4800):
+        for seconds in (2700, 3000, 3600, 4800, 6000):
             for fields in (False, True):
                 with self.subTest(seconds=seconds, fields=fields):
                     p = make_plan(seconds * RATE, fields)
                     self.assertEqual(sum(g['size'] for g in geometry(p, TEST).values()), seconds * RATE)
 
-    def test_sample_inexact_or_over_cap(self):
-        for duration in (0, -1, float('nan'), float('inf'), True, 12.000001):
+    def test_invalid_duration_or_outside_sample_bounds(self):
+        for duration in (0, -1, float('nan'), float('inf'), True, 3000.000001):
             with self.subTest(duration=duration):
-                p = make_plan(12 * RATE)
+                p = make_plan(3000 * RATE)
                 p['duration'] = duration
-                with self.assertRaisesRegex(ValueError, '80 minutes|exact 48 kHz'):
+                with self.assertRaisesRegex(ValueError, '45 and 100 minutes|exact 48 kHz'):
                     timeline(p)
-        with self.assertRaisesRegex(ValueError, 'at most 80 minutes'):
-            geometry(make_plan(MAX_SAMPLES + 1), TEST)
+        for samples in (MIN_SAMPLES - 1, MAX_SAMPLES + 1):
+            with self.subTest(samples=samples):
+                with self.assertRaisesRegex(ValueError, '45 and 100 minutes'):
+                    geometry(make_plan(samples), TEST)
 
     def test_present_metadata_must_match_including_type(self):
         for field, value in (('sampleRate', 44100), ('sampleRate', 48000.0),
@@ -187,13 +189,21 @@ class ReleaseEntrypoints(unittest.TestCase):
                 else:
                     self.assertEqual(proc.returncode, 0, proc.stderr)
 
-    def test_complete_non_2700_plan_at_exact_80m(self):
+    def test_complete_plan_at_exact_45m(self):
+        self.assemble(MIN_SAMPLES)
+        self.run_release()
+
+    def test_complete_plan_at_exact_100m(self):
         self.assemble(MAX_SAMPLES)
         self.run_release()
 
-    def test_one_sample_over_80m_blocked(self):
+    def test_one_sample_below_45m_blocked(self):
+        self.assemble(MIN_SAMPLES - 1)
+        self.run_release('45 and 100 minutes')
+
+    def test_one_sample_over_100m_blocked(self):
         self.assemble(MAX_SAMPLES + 1)
-        self.run_release('at most 80 minutes')
+        self.run_release('45 and 100 minutes')
 
     def test_non_answer_guards_cannot_claim_extra_answers(self):
         self.assemble(3000 * RATE)
