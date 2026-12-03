@@ -5,37 +5,37 @@
   "number": 159,
   "part": 7,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "How should Jules print the inside pages of the proposal packs?",
-  "promptZh": "Jules 應如何印提案內頁？",
+  "difficulty": "advanced",
+  "prompt": "The sales team adds exactly one page to the end of a section, immediately before the blank page in the original file. No other content changes, and other sections still have their original blank pages. How should Jules print the inside pages so the next section still starts on the right, all other section openings stay unchanged, and there is no new blank sheet?",
+  "promptZh": "業務團隊在某一節末尾新增一頁，位置就在原始檔的空白頁之前。其他內容都沒改，其他各節仍保留原有的空白頁。朱爾斯該怎麼印內頁，才能讓下一節仍從右頁開始、其他各節的起始頁不變，又不多出一張正反面都空白的紙？",
   "answer": "B",
   "options": [
     {
       "id": "A",
-      "text": "Print on one side and remove every blank page from the file.",
-      "zh": "單面列印，並從檔案移除所有空白頁。",
-      "whyZh": "能避免整張空白紙，但刪掉空白頁會破壞原先安排的章節起始位置。"
+      "text": "Print on both sides and keep every existing blank page.",
+      "zh": "雙面列印，保留所有原有空白頁。",
+      "whyZh": "新增的一頁補上了原來空白頁的位置。若再保留該空白頁，下一節就會往後移一頁，改從左頁開始。"
     },
     {
       "id": "B",
-      "text": "Print on both sides, keeping the deliberate blanks in the file.",
-      "zh": "雙面列印，並保留檔案裡刻意留下的空白頁。",
-      "whyZh": "空白留為雙面印刷時的其中一面，不是單獨夾進的整張紙，也保留下一章從右頁開始的安排。"
+      "text": "Print on both sides and remove only the blank immediately after the new page.",
+      "zh": "雙面列印，只刪除緊接在新增頁後的那一頁空白。",
+      "whyZh": "新的內容頁取代原本用來調整版位的那一頁空白；下一節的起始頁不變，其餘刻意保留的空白頁也不受影響。"
     },
     {
       "id": "C",
-      "text": "Print on both sides and remove the deliberate blanks before printing.",
-      "zh": "雙面列印，但印前刪掉刻意留下的空白頁。",
-      "whyZh": "雙面設定對，但移除空白頁會移動下一章在成品中的起始位置。"
+      "text": "Print on both sides and insert another blank beside the existing blank after the new page.",
+      "zh": "雙面列印，在新增頁後原有空白頁的旁邊再插入一頁空白。",
+      "whyZh": "新增內容頁後再連放兩頁空白，雖能讓下一節回到右頁，卻會多出一張正反面都空白的紙。"
     },
     {
       "id": "D",
-      "text": "Print on one side and keep the deliberate blanks as separate sheets.",
-      "zh": "單面列印，並把刻意留下的空白頁印成一張張個別的空白紙。",
-      "whyZh": "會再次產生團隊不想要的整張空白紙。"
+      "text": "Print on both sides and remove every blank page in the file.",
+      "zh": "雙面列印，刪除檔案裡的所有空白頁。",
+      "whyZh": "不能一併刪除其他節的空白頁；那幾頁仍用來讓各節從原本指定的右頁開始。"
     }
   ],
-  "explanationZh": "留白是為了讓裝訂後的新章從右頁開始。用原檔雙面印刷，空白會留在紙的一面，不會變成另外夾進的一整張紙。",
+  "explanationZh": "空白頁原本用來調整雙面列印的起始面。新增的內容頁正好取代那個位置，因此雙面印時只需移除緊接在它後面的那一頁空白。其他原有空白頁仍各有用途。",
   "evidenceSpans": [
     {
       "documentId": "doc1",
@@ -52,5 +52,5 @@
       "note": "在一張紙的正反兩面依序列印。"
     }
   ],
-  "revision": 1
+  "revision": 2
 }

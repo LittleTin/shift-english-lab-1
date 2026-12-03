@@ -1,0 +1,10 @@
+# Test 19 · Reading rebalance · Q101 and Q159
+
+- Q101 is new. Independent English and bilingual cold reviews chose A / Intermediate. An explicit through ticket covers both sections but the travel instructions require a change at Harrow, so having one ticket does not mean staying in the same seat. The final English wording unambiguously refers to Ruth and a confirming English review passed. The explanations, vocabulary and translations preserve this distinction.
+- Q159 changes revision 1 → 2, from simply applying the instruction to print both sides to reasoning about physical page parity after adding one content page. Independent English and bilingual cold reviews chose B / Advanced. Keeping the formerly useful adjacent blank would now flip the starting side; adding another gives one whole blank sheet; removing all blanks affects other section openings, which the revised question explicitly preserves. The unchanged passage says the other deliberately blank pages are single pages that ensure following openings start on the right. Evidence span matches the exact unchanged group text. Neighboring Q160 tests heavy cover paper/orientation and Q161 tests office copy price approval, not pagination.
+- Novelty screen covers 3,600 prior projected items (Tests 1–18) and the active Test 19 corpus plus recent dev deltas. Closest railway T14 G098 tests bag handoff independent of passenger itinerary; T02 Q181 chooses which train to reserve. Neither asks about one through ticket vs sitting in the same seat while changing trains. “Blank page” overlaps none of the older finish-size/sequence tasks at this counterfactual layout boundary. Q159 reuses its own pre-lock source by design, not an earlier round.
+- Reading 99: 69 Advanced / 30 Intermediate. Listening unchanged 98: 68 Advanced / 30 Intermediate. Total 197 verified questions, no lock or audio request.
+
+## File SHA-256
+- `authoring/test-19/questions/Q101/question.json`: `45fa9f7a1274fe940d5133a57dd0cf56237ca4eb1843f2b04a1c6b29ce98f4f9`
+- `authoring/test-19/questions/Q159/question.json`: `4017c971ab61cd0e9058d45324653e7368bb6a21e918a7cd2417c43be4534cfd`
