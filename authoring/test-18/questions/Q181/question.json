@@ -5,38 +5,38 @@
   "number": 181,
   "part": 7,
   "topic": "business",
-  "difficulty": "intermediate",
-  "answer": "A",
-  "prompt": "If Nora and Owen decide to keep their own desks after the exchange has been recorded, and the warehouse still sends Nora’s original desk on the second truck instead of the first, what changes are needed?",
-  "promptZh": "如果互換已登記，Nora 和 Owen 改成各自保留原桌，而倉庫仍把 Nora 原本的桌子從第一車改派第二車，需要做哪些更新？",
+  "difficulty": "advanced",
+  "answer": "B",
+  "prompt": "If the crew uses the alternative, what should it change?",
+  "promptZh": "如果搬運小組採用替代方案，應該更改哪些資料？",
   "options": [
     {
       "id": "A",
-      "text": "Update both desk labels and the truck assignment for Nora’s original desk.",
-      "zh": "更新兩張書桌的標籤，以及 Nora 原桌的卡車安排。",
-      "whyZh": "兩人取消互換，所以兩張標籤都要更新；改派與使用人無關，另登在裝車清單。"
+      "text": "Both room numbers on the desk labels and the truck assignment.",
+      "zh": "更改兩張辦公桌標籤的房號，以及貨車分配。",
+      "whyZh": "兩張標籤的房號剛好都和替代方案相符；要改的是人名而非房號。"
     },
     {
       "id": "B",
-      "text": "Change both desk labels but keep the original truck assignment on the sheet.",
-      "zh": "改兩張書桌的標籤，裝車清單仍保留原卡車。",
-      "whyZh": "標籤對，但 Nora 的原桌已改車，清單必須隨之調整。"
+      "text": "Both names on the desk labels and the truck assignment, but not the room numbers.",
+      "zh": "更改兩張辦公桌標籤的人名及貨車分配，保留房號。",
+      "whyZh": "兩張桌現在都要交還原使用者；房號已與新安排一致。Nora 原桌換到第二輛，裝載表要獨立更新。"
     },
     {
       "id": "C",
-      "text": "Leave both desk labels unchanged and update the truck assignment for Nora’s original desk.",
-      "zh": "兩張桌子的標籤不動，只更新 Nora 原桌的卡車。",
-      "whyZh": "雖有換車，但取消互換也更改兩張標籤上的使用人和新房間。"
+      "text": "Keep both labels; change only the truck assignment.",
+      "zh": "兩張標籤都不改，只更改貨車分配。",
+      "whyZh": "兩個房號雖正確，兩個標籤上的使用者卻都是交換方案的人名。"
     },
     {
       "id": "D",
-      "text": "Update only the desk label for Nora’s original desk and its truck assignment.",
-      "zh": "只更新 Nora 原桌的標籤及卡車安排。",
-      "whyZh": "忽略 Owen 也改回使用自己的原桌，因此兩張標籤都要調整。"
+      "text": "Both names on the desk labels, but leave the room numbers and the load sheet as they are.",
+      "zh": "更改兩張辦公桌標籤的人名，保留房號和原裝載表。",
+      "whyZh": "人名與房號的處理正確，但原裝載表仍是第一輛，必須改成第二輛。"
     }
   ],
-  "revision": 1,
-  "evidence": "Desk labels show the user and new room. Truck numbers go on the load sheet. If a truck assignment changes, update the sheet before the truck leaves. Return trial chairs to the showroom unless the customer has asked to keep that particular chair.\nNora and Owen are exchanging desks, not rooms. Nora’s cleared desk has an empty fixed drawer. Owen’s corner desk still has papers inside; he can’t clear it until after the movers leave. The first truck can unload before noon. Room 4’s filing unit might take a desk’s place on it. Nora is trying a showroom chair in Owen’s office. She ordered a new one like it for the new building and will use her usual chair until it arrives.",
+  "revision": 2,
+  "evidence": "Desk labels show the user and new room. Truck numbers go on the load sheet. If a truck assignment changes, update the sheet before the truck leaves. Return trial chairs to the showroom unless the customer has asked to keep that particular chair.\nIf they call off the desk exchange, everyone will keep their original desk. The building manager will instead move Nora to Room 8 and Owen to Room 4. We have already put the exchange labels on: Nora’s original desk reads ‘Owen — Room 8’, and Owen’s original reads ‘Nora — Room 4’. In this alternative, Nora’s original desk will go on the second truck, not the first one listed on the load sheet.",
   "evidenceSpans": [
     {
       "documentId": "doc1",
@@ -46,17 +46,17 @@
     },
     {
       "documentId": "doc2",
-      "charStart": 0,
-      "charEnd": 427,
-      "quote": "Nora and Owen are exchanging desks, not rooms. Nora’s cleared desk has an empty fixed drawer. Owen’s corner desk still has papers inside; he can’t clear it until after the movers leave. The first truck can unload before noon. Room 4’s filing unit might take a desk’s place on it. Nora is trying a showroom chair in Owen’s office. She ordered a new one like it for the new building and will use her usual chair until it arrives."
+      "charStart": 1285,
+      "charEnd": 1680,
+      "quote": "If they call off the desk exchange, everyone will keep their original desk. The building manager will instead move Nora to Room 8 and Owen to Room 4. We have already put the exchange labels on: Nora’s original desk reads ‘Owen — Room 8’, and Owen’s original reads ‘Nora — Room 4’. In this alternative, Nora’s original desk will go on the second truck, not the first one listed on the load sheet."
     }
   ],
-  "explanationZh": "取消互換，兩張桌子的使用人和新房間都要按各自的安排更正。另外 Nora 的桌子改派第二車，應另外更新裝車清單；不能把卡車資訊寫進桌子標籤。",
+  "explanationZh": "先看哪張實體桌歸誰，再看使用者搬到哪裡。Nora 原桌換回 Nora 的名字，但仍往標籤上的 8 號室；Owen 原桌換回 Owen，仍往 4 號室。貨車資料不寫在桌標籤上，須另改裝載表。",
   "vocabulary": [
     {
-      "term": "load sheet",
-      "zh": "裝車清單",
-      "note": "記錄各件家具派到哪輛卡車。"
+      "term": "call off",
+      "zh": "取消",
+      "note": "指取消原定的辦公桌交換，而不是取消整個搬遷。"
     }
   ]
 }
