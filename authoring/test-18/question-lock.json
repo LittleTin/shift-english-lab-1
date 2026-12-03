@@ -2,10 +2,10 @@
   "format": 1,
   "test": "test-18",
   "edition": "t18",
-  "lockVersion": "t18-q-lock-v1",
+  "lockVersion": "t18-q-lock-v2",
   "status": "questions-locked",
   "stage": "question-lock",
-  "mediaStage": "awaiting-owner-audio",
+  "mediaStage": "owner-audio-received / formal acceptance pending",
   "release": "not-authorized",
   "date": "2026-12-03",
   "sourceCommit": "fe78de97b59f9515d6a9c52093fce3cd9c718f49",
@@ -2595,9 +2595,9 @@
     },
     {
       "path": "authoring/test-18/groups/t18-g062/group.json",
-      "bytes": 10301,
-      "sha256": "ebe6704e329c4f0a3385fb41389d292e1a8a01a4be620d0800131390e8062519",
-      "gitBlob": "c05551652dfd44c0e24caf86a611577eb0f05260",
+      "bytes": 10307,
+      "sha256": "4625c0154816ffc77b1c3bf240c11feca60d1fbc227e23ad02602b9fa5ab3fd3",
+      "gitBlob": "202a34aba3abcb4c1b664a6f9319f84881e32d88",
       "groupId": "t18-g062",
       "part": 3
     },
@@ -2961,9 +2961,9 @@
     },
     {
       "path": "authoring/test-18/recording/manuscript-032-070.json",
-      "bytes": 86070,
-      "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d",
-      "gitBlob": "63c93d4c39f616333db50bfb9483b87b2a6aa717"
+      "bytes": 86073,
+      "sha256": "ce188e2160ca5864af91daf399fd70de427dea1771efbf19e4ffe8b6f82d35ff",
+      "gitBlob": "a393a0e750948b9e227f4d6b81288f732d95eefd"
     },
     {
       "path": "authoring/test-18/recording/manuscript-071-100.json",
@@ -3000,7 +3000,7 @@
   },
   "ownerAudioDelivery": {
     "expectedFiles": 108,
-    "receivedFiles": 0,
+    "receivedFiles": 108,
     "format": "Ogg Opus",
     "sampleRateHz": 48000,
     "practiceFormalIndependentFiles": true,
@@ -3016,10 +3016,86 @@
       "sha256": "43830006b8c6da3be3c6193370fa8a1c404569bdc61dd71d0d34ee074ceb2013",
       "gitBlob": "abe48764e9b9555e1bf8d7347ccad6afa31e0024"
     },
-    "preSynthesisCheck": "authoring/test-18/recording/recording-source-preflight.md"
+    "preSynthesisCheck": "authoring/test-18/recording/recording-source-preflight.md",
+    "receivedFromCommit": "be5caa0544ce2c9f2e173c70ab33a1dd5d82338a",
+    "originalRecordingLock": {
+      "version": "t18-q-lock-v1",
+      "commit": "41b0d7b24b085c18f4796ba221bbfe1718f01843"
+    },
+    "technicalReceipt": "qa-checkpoints/test-18/media-stage2-28016f31/g050-be5caa05-retest.json",
+    "mediaCompatibility": "v2 changes only three Traditional Chinese display projections of one G062 sentence. The producer receipts and historical intake are byte-identical and remain valid against the archived v1 manuscript. v2 manuscript includes the corrected translation and preserves the complete spoken/timing projection. No re-recording and no receipt amendments.",
+    "archivedOriginalManuscript": {
+      "path": "authoring/test-18/locks/t18-q-lock-v1-sources/manuscript-032-070.json",
+      "bytes": 86070,
+      "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d",
+      "gitBlob": "63c93d4c39f616333db50bfb9483b87b2a6aa717"
+    }
   },
   "catalogDraft": {
     "title": "Check the Clue, Keep the Plan",
     "subtitle": "Everyday arrangements · Community events · Workplace handoffs"
+  },
+  "supersedes": {
+    "lockVersion": "t18-q-lock-v1",
+    "commit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+    "archive": {
+      "path": "authoring/test-18/locks/t18-q-lock-v1.json",
+      "bytes": 108574,
+      "sha256": "83bec332e12d3d38803e7392870550e453aacb0d0fed603ec33a1bf57126d9a0",
+      "gitBlob": "d1ad44e4ff14e2645b7faf863bb09fea32e7ebb8"
+    }
+  },
+  "translationRevision": {
+    "approvedScope": "Replace only 燈 with 電扇 inside 她的鄰居把燈拿下來; all other characters and files outside source and revision metadata unchanged.",
+    "targetGroup": "t18-g062",
+    "originalGroupArchive": {
+      "path": "authoring/test-18/locks/t18-q-lock-v1-sources/t18-g062.group.json",
+      "bytes": 10301,
+      "sha256": "ebe6704e329c4f0a3385fb41389d292e1a8a01a4be620d0800131390e8062519",
+      "gitBlob": "c05551652dfd44c0e24caf86a611577eb0f05260"
+    },
+    "originalManuscriptArchive": {
+      "path": "authoring/test-18/locks/t18-q-lock-v1-sources/manuscript-032-070.json",
+      "bytes": 86070,
+      "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d",
+      "gitBlob": "63c93d4c39f616333db50bfb9483b87b2a6aa717"
+    },
+    "changedSources": [
+      {
+        "before": {
+          "path": "authoring/test-18/groups/t18-g062/group.json",
+          "bytes": 10301,
+          "sha256": "ebe6704e329c4f0a3385fb41389d292e1a8a01a4be620d0800131390e8062519",
+          "gitBlob": "c05551652dfd44c0e24caf86a611577eb0f05260"
+        },
+        "after": {
+          "path": "authoring/test-18/groups/t18-g062/group.json",
+          "bytes": 10307,
+          "sha256": "4625c0154816ffc77b1c3bf240c11feca60d1fbc227e23ad02602b9fa5ab3fd3",
+          "gitBlob": "202a34aba3abcb4c1b664a6f9319f84881e32d88"
+        }
+      },
+      {
+        "before": {
+          "path": "authoring/test-18/recording/manuscript-032-070.json",
+          "bytes": 86070,
+          "sha256": "b0bd9e39b85925987a979fece6f4f9e4d28e95f0b49fff05e05ba5124e2dcf6d",
+          "gitBlob": "63c93d4c39f616333db50bfb9483b87b2a6aa717"
+        },
+        "after": {
+          "path": "authoring/test-18/recording/manuscript-032-070.json",
+          "bytes": 86073,
+          "sha256": "ce188e2160ca5864af91daf399fd70de427dea1771efbf19e4ffe8b6f82d35ff",
+          "gitBlob": "a393a0e750948b9e227f4d6b81288f732d95eefd"
+        }
+      }
+    ],
+    "v1SpokenProjectionPreserved": true,
+    "evidence": {
+      "path": "qa-checkpoints/test-18/g062-zh-only-v2-audit.json",
+      "bytes": 45312,
+      "sha256": "fff9b7c0b97c3d396aaf50fb51f9c1d321cbda5d1bee8288392a643b620905aa",
+      "gitBlob": "5baa21513415ed81f7d62ab0ca32e2eeb510634c"
+    }
   }
 }
