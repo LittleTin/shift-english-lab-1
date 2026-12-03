@@ -1,0 +1,76 @@
+{
+  "schema": "shift-real-time-reading-home-expiry-review-v1",
+  "testId": "test-16",
+  "producerCommit": "fcb348f8ec88038d908e7d325f5be4c0d79e456b",
+  "frontend": "c215e062de555ed57ee26454339f58bd9389ba0e",
+  "verdict": "HOLD for minimum notice duration after in-notice reload; score durability and answer retention passed",
+  "platform": "Claude local automation in isolated headful Windows Chrome 158.0.8127.89 with real clock and native Opus; no owner manual or iPhone claim",
+  "candidateBinding": "Same reported 6abc6dd3 candidate and matching origin as prior native tests; this individual run has no HTTP response byte hashes.",
+  "files": [
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reading-expiry/README.md",
+      "gitBlob": "558a7bef7992b78a4c3d91a9f1f3a9678b24d80f",
+      "sha256": "b4720f63f85ded8413c72a68f8c3fc6c957c6035eb3e093d28b08a130ecd3d83",
+      "bytes": 1866
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reading-expiry/extra.cjs",
+      "gitBlob": "1c241afa06a4f77b11a562c1ca3f1b00fd9ed852",
+      "sha256": "e0964221d0b4375cd40413c64db79095efb6d58a0527c6134b3e1ef02e066927",
+      "bytes": 8111
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reading-expiry/lib.cjs",
+      "gitBlob": "17bf8e08215ffd3880fe5989e047644f80d3867c",
+      "sha256": "faf90e9f9e48f5272b21e6355dae527d759f49d314836644ef13ae2c8df2624b",
+      "bytes": 2825
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reading-expiry/t16-homeexpiry-browser.json",
+      "gitBlob": "b2f248b29acbca0b0bc4f834041a1508ecc35543",
+      "sha256": "fa249a4da827755c2da9fcf240b6f22a377d667d4b51a0e605ae9151c674d348",
+      "bytes": 905
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reading-expiry/t16-homeexpiry-listening.raw.json",
+      "gitBlob": "82657ee632886fc05247c8f6d8f2690875713b75",
+      "sha256": "c5888814f5edb0706274eecb18fce0062c0a2ab731bd3225a35dfe53f9d4ea58",
+      "bytes": 60566
+    },
+    {
+      "path": "qa-checkpoints/test-16/tab-switch/claude-local-c215e062/reading-expiry/t16-homeexpiry.console.log",
+      "gitBlob": "c54e2544e1f7b8d8d64cb2ef0beb8af707b3f9b5",
+      "sha256": "b4cda08c432f2cbe110abd529040d0824ad649f9c984cec62245ab0876e2bfed",
+      "bytes": 4075
+    }
+  ],
+  "runtimePackSHA256": "4e0c3074a448bd4a5d7556121e7e482ecfaa52b1a88331d61f5425e4224b77f3",
+  "readingStartWallMs": 1796305124090,
+  "readingDeadlineWallMs": 1796309624085,
+  "observedDurationMs": 4602.2,
+  "noticeFullyObserved": false,
+  "noticeDelayMs": null,
+  "result": {
+    "total": 200,
+    "answered": 2,
+    "correct": 1,
+    "persistedSessions": 1,
+    "attemptCount": 200,
+    "sessionIdUnchanged": true,
+    "answers": {
+      "t16-q101": "A",
+      "t16-q102": "A"
+    },
+    "lockedAnswerKeys": {
+      "t16-q101": "A",
+      "t16-q102": "C"
+    },
+    "scoreUnchangedAfterReloadAnd15Seconds": true
+  },
+  "limits": [
+    "200 attempts counted, only first four entries logged, not per-attempt IDs",
+    "Native run does not explicitly try to change an answer after the deadline; deadline lock covered independently by deterministic regression",
+    "No iPhone, offline/slow, copied-tab, or physical tab-strip claim",
+    "Post-reload observer attached while notice was already open; 4,602.2 ms is a lower bound, not a duration failure or full five-second proof."
+  ]
+}
