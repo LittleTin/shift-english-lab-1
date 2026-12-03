@@ -1,0 +1,6 @@
+# Test 19 · Listening Part 2 · Q018
+Independent drafting acceptance; no question lock or audio delivery.
+
+- Final unique B, Intermediate under the stricter bilingual determination. Initial wording only asked whether the microphone captured the sound at all, leaving gain-adjusted A plausible. Revised stem asks how well the same line was captured before any sound adjustment, and asks what to send. A supplies the right excerpt with wrong gain; C supplies unchanged gain but does not excerpt the line. B alone meets both. Final bilingual reviewer verified meaning, literal vocab, exact turn and passage evidence, and English script. Two en-US audio roles.
+- Duplicate screen across 3,600 prior items and this T19. T18 Q061 asks how to infer a singer's pronunciation from two takes and a received-file mark, not preserving exact level while extracting a segment. T13 Q040 checks a newly sampled effect against spoken words before recording, not correct release/export scope after public video processing. T19 Q010 tests a washer under controlled conditions; distinct channel/output action in Q018.
+- Inventory: 169/200; Listening 86 (57 Advanced, 29 Intermediate); Reading 83 (55 Advanced, 28 Intermediate).
