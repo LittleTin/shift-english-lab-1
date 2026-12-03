@@ -1,0 +1,11 @@
+# Test 19 · Q006 and Q056–058 · development QA
+
+Only question authoring; no question lock, media recording, or deployment. After this batch: 95/200 reviewed, Listening 41 = 17 advanced + 24 intermediate, Reading 54 = 29 advanced + 25 intermediate.
+
+## Q006 photo
+Two cold reviewers independently selected A at both 280 and 320 px, low Intermediate. Focal support cues are large enough: strap held clear of the workbench; other helmet supported by saddle, not handlebars. B/C preserve different true observations. Independent bilingual review; Traditional Chinese describes the static helmet location rather than who put it there. English and the en-US script are exact; the final JPEG SHA-256 is 09bd219d099be0cc8e80cc121ffc2f8161643fa0da5b3658b776db9e4da63d0b. This completes the six scored photo questions, not their audio.
+
+## Q056–058 dialogue
+Draft r5 was blind-solved D/B/A but Q056's one-hand versus two-hand handling at a bench/wall was retired after the T10 block-party similarity surfaced (Q050–051). The new version instead tests intended recipient/early readers, a reused externally labeled envelope, and a visible out-of-the-way location. A leaves text viewable, B can hide the envelope, and C leaves the clue assigned to Ivy; the separate note only welcomes Kit. D passes all. Q057 distinguishes recognizing a mane with the animal present from solving the clue independently, because Ivy already knew where it was. Q058 distinguishes a visible handless clock above from a reachable treasure below. Fresh cold review and independent bilingual/evidence review confirmed D/B/A, all low Advanced, exact projections, and that new opening doesn't change Q057/058. Tiny wording changes preserve exact same source logic. Transcript 293 words, not a measured audio duration; 6 turns, formal en-US question cues separate. Candidate voices en-NZ/en-CA, to recheck whole-round coverage at lock.
+
+Novelty: text shortlist against 3,600 T1–18 questions plus semantic checks; T10 two-cup wrap/tactile eligibility, T14 Q054 theatre coat reserved/repair tag, T18 Q081 drill demonstration and T19 Q053–055 supplier/sample envelopes use different source constraints and answer mechanisms. No close duplicate accepted.
