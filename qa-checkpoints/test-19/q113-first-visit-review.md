@@ -1,0 +1,7 @@
+# Test 19 · Reading Part 5 · Q113
+Independent drafting acceptance; not a question lock.
+
+- Initial single-learner draft was graded upper Intermediate on strict independent check and not accepted. The expanded variant received an Advanced determination but was condensed to preserve short Part 5 form. Final compact English/Traditional Chinese candidate independently verified D, lower Advanced, exact evidence reconstruction, source vocabulary and per-choice explanations.
+- Pat actually helped both people but in different qualified contexts. Noel's original first-visit assignment lacks actual help; later unaffiliated help cannot be moved to the first visit. Mina actually received first-visit help from a duly assigned substitute, so an original roster or original helper alone is the wrong test. A conflates same helper with same qualifying visit, B takes assignment alone as sufficient, C wrongly requires original not substitute.
+- Duplicate screen across 3,600 prior items and current T19. T16 Q102 identifies the controlling event type for deadline screening, not recombining mismatched individual-visit attributes. T13 Q125 identifies which helpdesk event starts/stops a deadline. T19 Q089–091 uses scoreboard semantics/outage to identify any participation, not the intersection of actual aid, first visit and authorized helper role.
+- Inventory: 170/200; Listening 86 (57 Advanced, 29 Intermediate); Reading 84 (56 Advanced, 28 Intermediate).
