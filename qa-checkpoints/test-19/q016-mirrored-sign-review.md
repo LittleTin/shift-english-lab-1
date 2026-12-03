@@ -1,0 +1,7 @@
+# Test 19 · Listening Part 2 · Q016
+Independently reviewed working draft, no lock and no audio delivery.
+
+- Final B, Intermediate. On the back of a transparent sign the street view reverses horizontal orientation, so mirror the entire street-facing pattern before tracing. A satisfies the marking surface but would give a backward image. C would mark the prohibited surface. No image is required: the source shows twenty-four as desired from the street; the correct option specifies flipping the whole pattern left to right, not swapping digit order.
+- Cold review of preceding wording returned B and flagged symmetric digits and a possible surface attachment ambiguity. Final independent bilingual review confirmed unique B, the exact English and Traditional Chinese turns, role assignment (US English), vocabulary in the stem, and matching evidence positions in both turn and passage. Chinese uses “24” to make numeric glyphs explicit; exact spans revalidated.
+- Duplicate screen across 3,600 earlier items and related T19 sources. T16 Q032 forbids altering a photograph with an already readable badge and asks about layout/cropping; this item asks how to mirror a back-side template to obtain a readable front. T15 Q008 asks how to reduce lamp reflection while retaining framing, not mirroring an inscription.
+- Inventory after this batch: 144/200; Listening 63 (35 Advanced, 28 Intermediate); Reading 81 (53 Advanced, 28 Intermediate).
