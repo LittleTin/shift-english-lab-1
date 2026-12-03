@@ -1,0 +1,6 @@
+# Test 20 · Part 6 Q143–146 draft acceptance
+
+- Independent exact cold solve on accepted wording or reviewer-recommended narrowing: 143 A, 144 A, 145 B, 146 B, all lower Advanced. Earlier direct Q143 and Q146 versions were Intermediate and were not carried forward. Q143 resolves both what stays warm and which syrup is for soaking given the two attempts. Q144 corrects both whose memory and what prompted it. Q145 bounds “first” to the intersection of Wednesday and the hall. Q146 distinguishes the changed topping from the untested omission of the shared soak.
+- Confirmed Q143 does not assert a sole cause of the observed difference; Q144 does not infer anyone else's private reaction; Q145 does not imply a new series; Q146 neither requires nor rules out the soak. Independent precise bilingual check on those four constraints. Verified exact paragraph/blank evidence spans, titles, options, explanations, vocabulary, and allowed topic key.
+- Within-round novelty: Q009 is a spoken management decision between crispness and serving window; these items concern written qualifying evidence, chronology and scope. Both use recipe contexts but do not reuse passages or ask the same decisions.
+- Draft only: Listening 88/100 (58 Advanced,30 Intermediate); Reading 87/100 (57 Advanced,30 Intermediate); total 175/200. No recording, question lock or release.
