@@ -1,0 +1,5 @@
+# Test 20 · Part 2 Q029–031 draft acceptance
+
+- Independent strict cold keys A, B, A, all lower Advanced. Q029 earlier generic slow-feed item was Intermediate; accepted only the exact version comparing fast-to-Tess and slow-to-partner outcomes and inferring both changes. Q030 isolates the message without replacing the speaker's voice with a transcript. Q031 keeps the rain-only start contingency separate from the unconditional outdoor late meetup. Applied reviewer’s exact dry-weather clarification to Q031.
+- Verified Traditional Chinese, each response explanation, source-derived vocabulary, source anchors, group and number, en-US voices. Distinct from Q017 (removing a guide voice while retaining an instrumental cue), Q023 (joining a discussion without presenting), and Q126 (pedestrian/rider map restrictions).
+- Draft content now 200/200: Listening 100 (70 Advanced/30 Intermediate), Reading 100 (70 Advanced/30 Intermediate). This is not a question lock, recording-ready handoff, media approval or release. Round-level checks are next.
