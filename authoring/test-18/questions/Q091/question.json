@@ -5,52 +5,52 @@
   "number": 91,
   "part": 4,
   "topic": "daily",
-  "difficulty": "intermediate",
-  "prompt": "What system would stop both players at the affected table without stopping play at the other tables?",
-  "promptZh": "哪種做法能讓受影響球桌的兩人都停下、不打斷其他球桌？",
+  "difficulty": "advanced",
+  "prompt": "A ball stops in the aisle shared by tables two and three. The players at both tables have stopped, a player at two has confirmed, and a volunteer beside three has relayed ‘three.’ What should the assistant do?",
+  "promptZh": "球停在第二、第三桌共用的走道。兩桌球員都停止了，第二桌有一名球員已確認，第三桌旁有一名志工已轉達「第三桌」。助理該怎麼做？",
   "options": [
     {
       "id": "A",
-      "text": "Have players raise a hand and wait for the coach to tell them whether to stop.",
-      "zh": "請球員舉手，等教練告訴他們要不要停。",
-      "whyZh": "另一位球員在看球，前例顯示舉手可能沒被注意。"
+      "text": "Wait for a player at three to confirm, then radio both table numbers.",
+      "zh": "等第三桌一名球員確認，再用無線電報上兩張桌的號碼。",
+      "whyZh": "志工只有轉達，不算第三桌的確認。第三桌確認後，報兩張桌才指出正確走道。"
     },
     {
       "id": "B",
-      "text": "Have players call “Stop” as before, and have every table pause until the coach identifies the problem.",
-      "zh": "請球員照樣喊「停」，四張桌都先暫停，等教練找出問題。",
-      "whyZh": "能讓那兩人停下，但也打斷了其他三桌。"
+      "text": "Radio both table numbers now, since the volunteer has confirmed three.",
+      "zh": "第三桌已由志工確認，現在就用無線電報上兩張桌的號碼。",
+      "whyZh": "桌號正確，但志工轉達不是球員確認，還沒到可以通知教練的時點。"
     },
     {
       "id": "C",
-      "text": "Have players call “Stop” with their table number, so both players there pause and the coach knows where to go.",
-      "zh": "請球員喊「停」時加上桌號，讓該桌兩人停止，也讓教練知道要去哪裡。",
-      "whyZh": "球員不用分心去看手勢就能聽到，桌號又能指定是哪一桌。"
+      "text": "Wait for a player at three to confirm, then radio only table three’s number.",
+      "zh": "等第三桌一名球員確認，再用無線電只報第三桌。",
+      "whyZh": "等待的步驟正確，但那條走道由兩桌共用，通話要報兩張受影響的桌號。"
     },
     {
       "id": "D",
-      "text": "Have the player who sees the stray ball move away from the table while their partner carries on.",
-      "zh": "讓看到來球的球員離開球桌，另一位則繼續打。",
-      "whyZh": "來球那桌兩人都要停，不能只有發現來球的人停。"
+      "text": "Wait for another player at two to confirm, then radio both numbers.",
+      "zh": "等第二桌另一名球員確認，再用無線電報上兩張桌的號碼。",
+      "whyZh": "第二桌已確認，再從那桌取得一次確認不能補上第三桌缺的確認。"
     }
   ],
-  "answer": "C",
-  "explanationZh": "單喊「停」可能被理解為全場指令，舉手又不容易被注意。喊出桌號，可讓那桌兩名球員都收到自己的指令，也讓教練知道位置。",
+  "answer": "A",
+  "explanationZh": "兩桌球員都停了，但還沒有兩桌都確認。志工可以轉達第三桌的通知，只有第三桌球員可以確認。確認後，通話仍要報第二、第三桌兩個號碼，教練才知道是哪一條共用走道。",
   "vocabulary": [
     {
-      "term": "stray ball",
-      "zh": "滾離原桌的球",
-      "note": "這裡指滾到另一張球桌下的球，須讓受影響的兩人先停下。"
+      "term": "relay a call",
+      "zh": "轉達通知",
+      "note": "可將通知傳給別人，不等同代表收到通知的一方確認。"
     }
   ],
-  "evidence": "One last thing: when a stray ball rolls under a table, both players at that table need to stop. Last week someone called “Stop,” and players at all four tables thought the session was over. A raised hand didn’t work either; the other player was watching the ball. Each table has a large number on its side. The coach is staying at the far end and can hear calls from all four tables.",
+  "evidence": "If a stray ball stops under one table, pause only that table. In an aisle shared by two tables, pause both. A volunteer can relay a call, but only a player from that table can confirm its pause. Radio only the coach, and only after all affected tables confirm. Give the coach the numbers of all the tables involved so she knows which aisle to go to.",
   "evidenceSpans": [
     {
       "turnOrdinal": 1,
       "startChar": 726,
-      "endChar": 1109,
-      "exactQuote": "One last thing: when a stray ball rolls under a table, both players at that table need to stop. Last week someone called “Stop,” and players at all four tables thought the session was over. A raised hand didn’t work either; the other player was watching the ball. Each table has a large number on its side. The coach is staying at the far end and can hear calls from all four tables."
+      "endChar": 1075,
+      "exactQuote": "If a stray ball stops under one table, pause only that table. In an aisle shared by two tables, pause both. A volunteer can relay a call, but only a player from that table can confirm its pause. Radio only the coach, and only after all affected tables confirm. Give the coach the numbers of all the tables involved so she knows which aisle to go to."
     }
   ],
-  "revision": 1
+  "revision": 2
 }
