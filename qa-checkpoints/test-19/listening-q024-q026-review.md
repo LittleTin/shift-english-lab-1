@@ -1,0 +1,7 @@
+# Test 19 · Listening Part 2 · Q024 and Q026
+Independent drafting acceptance; no question lock or audio delivery.
+
+- Q024 C, upper Intermediate after strict review. Wording explicitly confirms two cups fit below the wider thermos' fill line, closing original capacity uncertainty. Either narrow-thermos foil meets only capacity or sealing. Q026 A, lower Advanced (near upper-I boundary) by combined reviews. For an appropriate projector test the listener must retain both the complete actual single slide and a realistic rear-hall viewing condition; right location alone with one enlarged line cannot certify the full slide. A proposes the appropriate check, not a promised test result.
+- Both unique keys, four exact turn/passage offsets, literal source words, full bilingual turns/options/explanations checked. Both question/response voices assigned en-US.
+- Duplicate screen across 3,600 earlier items plus T19. Q024 has distinct known volume versus sealing rather than the loading/diagonal-fit issues of T06 Q062–064 and T15 Q123; T19 Q068–070 is a food sample comparison, not a closed-volume thermos. Q026 tests viewing distance together with actual complete slide content; T19 Q092–094 considers context in a written brief and reader comprehension separately, not the optical usability of a complete projection. 
+- Inventory: 175/200; Listening 88 (58 Advanced, 30 Intermediate), Reading 87 (58 Advanced, 29 Intermediate).
