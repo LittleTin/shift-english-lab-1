@@ -1,0 +1,62 @@
+{
+  "id": "t19-q177",
+  "testId": "test-19",
+  "groupId": "t19-r-q176-180",
+  "number": 177,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "advanced",
+  "prompt": "How should the office record and route Bilal’s experience?",
+  "promptZh": "管理處應如何記錄並轉介 Bilal 遇到的事？",
+  "answer": "C",
+  "revision": 1,
+  "options": [
+    {
+      "id": "A",
+      "text": "Send only the door fault to Building Services as the reason Bilal couldn’t wash.",
+      "zh": "只把門的故障交給大樓管理服務組，記為 Bilal 沒能洗衣的原因。",
+      "whyZh": "按鈕的確故障，但他用另一台讀卡機進去了，最後是付款沒成功。"
+    },
+    {
+      "id": "B",
+      "text": "Tell the contractor the washer failed during a cycle, and leave out the door problem.",
+      "zh": "告訴承包商洗衣機洗到一半故障，不用記門的問題。",
+      "whyZh": "付款尚未成功，並未啟動洗程；門按鈕也應另作紀錄。"
+    },
+    {
+      "id": "C",
+      "text": "Log the door fault separately with Building Services and tell the contractor that rejected payment stopped the wash before it began.",
+      "zh": "把門的故障另記給大樓管理服務組，並告訴承包商付款遭拒，使洗程沒能開始。",
+      "whyZh": "進門障礙後來排除，主要阻斷是付款；兩項實際故障交給不同單位，不錯報機器運轉。"
+    },
+    {
+      "id": "D",
+      "text": "Report no issue since Bilal got in and found an empty washer.",
+      "zh": "Bilal 進得去，也找到空的洗衣機，不用通報。",
+      "whyZh": "能進門不代表過程沒有故障，也不代表付款成功或洗了衣服。"
+    }
+  ],
+  "explanationZh": "先確定他卡在哪一步，再把實際發生的兩種問題分開。門按鈕異常但他從另一讀卡機進入；真正沒能洗衣是刷卡失敗，且洗程還沒開始。",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 120,
+      "charEnd": 409,
+      "quote": "When a resident says they ‘couldn’t use the laundry’, note separate problems even if they got past one. Send door faults to Building Services and payment problems to the laundry contractor. State which problem actually stopped the wash. Don’t report a machine fault if no wash cycle began."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 161,
+      "charEnd": 409,
+      "quote": "Bilal’s entry button stuck, but an alternate reader let him into the room. After he loaded an empty washer, the payment screen rejected his card. Without a payment, the Start button stayed disabled. He took his clothes out without starting a cycle."
+    }
+  ],
+  "evidence": "When a resident says they ‘couldn’t use the laundry’, note separate problems even if they got past one. Send door faults to Building Services and payment problems to the laundry contractor. State which problem actually stopped the wash. Don’t report a machine fault if no wash cycle began.\nBilal’s entry button stuck, but an alternate reader let him into the room. After he loaded an empty washer, the payment screen rejected his card. Without a payment, the Start button stayed disabled. He took his clothes out without starting a cycle.",
+  "vocabulary": [
+    {
+      "term": "alternate reader",
+      "zh": "備用讀卡機；另一台讀卡機",
+      "note": "是用來進入洗衣間的設備，不同於付款畫面。"
+    }
+  ]
+}
