@@ -1,0 +1,68 @@
+{
+  "id": "t20-q191",
+  "testId": "test-20",
+  "groupId": "t20-r-q191-195",
+  "number": 191,
+  "part": 7,
+  "topic": "daily",
+  "difficulty": "advanced",
+  "prompt": "How should the crew arrange the work while the café team still needs the hatch?",
+  "promptZh": "咖啡館人員還需要使用出餐窗口時，工作小組應怎麼安排？",
+  "options": [
+    {
+      "id": "A",
+      "text": "Scrub the crossing first and keep both approach paths open.",
+      "zh": "先刷洗交會處，兩條小路都維持開放。",
+      "whyZh": "就算兩條路都開放，刷洗時交會處不能通行，兩邊都到不了窗口。"
+    },
+    {
+      "id": "B",
+      "text": "Sweep one approach at a time and leave the crossing unscrubbed until the café team no longer needs it.",
+      "zh": "每次只清掃一條小路；等咖啡館不再需要通過交會處才刷洗那裡。",
+      "whyZh": "另一條路可維持通行，且共用的交會處也保持開放。"
+    },
+    {
+      "id": "C",
+      "text": "Scrub the crossing and direct the café team along the less busy approach.",
+      "zh": "刷洗交會處，把咖啡館員工導向較不壅擠的小路。",
+      "whyZh": "繁忙程度不重要；兩條都必經刷洗時關閉的交會處。"
+    },
+    {
+      "id": "D",
+      "text": "Close both approaches while sweeping, then reopen one while scrubbing the crossing.",
+      "zh": "清掃時封閉兩條小路，刷洗交會處時再開放其中一條。",
+      "whyZh": "兩個階段都無法讓咖啡館人員全程保持至少一條通路。"
+    }
+  ],
+  "answer": "B",
+  "evidence": "A route can stay open during sweeping if the crew leaves one continuous way through. When a section is being scrubbed, nobody can use it until the crew removes the barriers.\n\nThe café team needs a continuous way to reach the serving hatch throughout the work. It doesn’t need to use its usual route.\n\nTwo paths lead toward the café, but they join at the paved crossing. We can sweep either path without closing the other. Scrubbing the crossing would block the hatch from both directions. We can do that after the café team has finished using it.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 0,
+      "charEnd": 173,
+      "quote": "A route can stay open during sweeping if the crew leaves one continuous way through. When a section is being scrubbed, nobody can use it until the crew removes the barriers."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 0,
+      "charEnd": 124,
+      "quote": "The café team needs a continuous way to reach the serving hatch throughout the work. It doesn’t need to use its usual route."
+    },
+    {
+      "documentId": "doc3",
+      "charStart": 0,
+      "charEnd": 245,
+      "quote": "Two paths lead toward the café, but they join at the paved crossing. We can sweep either path without closing the other. Scrubbing the crossing would block the hatch from both directions. We can do that after the café team has finished using it."
+    }
+  ],
+  "explanationZh": "咖啡館人員不必走平常的路，但不能中斷通行。兩條路共享同一個交會處，所以清掃小路時要交替，刷洗交會處則要等出餐窗口不再需要通路。",
+  "vocabulary": [
+    {
+      "term": "serving hatch",
+      "zh": "出餐窗口",
+      "note": "餐點可從這個小窗口交付。"
+    }
+  ],
+  "revision": 1
+}
