@@ -2,7 +2,7 @@
 import argparse,hashlib,json,re,shutil,subprocess,sys,tarfile,tempfile
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
-MAIN='49664a73c36c3b9229ab1d03eaa728d39c747a71'
+MAIN='c215e062de555ed57ee26454339f58bd9389ba0e'
 V2='2bf855d81febb47409562a684928a4f2c3733f8c'
 TOOLS='3cb5f944f54e42a095a72e3efa6bfab4ff62c6d2'
 MAIN_PATHS=('index.html','question-debug.html','assets/app.js','assets/style.css','assets/favicon.svg',
@@ -11,7 +11,7 @@ TOOL_PINS={'tools/add_pack.py':'92ef6274d90594c68b71ffa4ddb94e7e1f1d4173',
  'tools/validate_exam.py':'7539004f24483a985a01bbf95baf308fe7427bef',
  'tools/release_qa_v151/continuous_contract.py':'1886413a0083b649c8f8c75b9da2466d80b1b547',
  'tools/release_qa_v151/group_layout.py':'f215ef05ca5112b125c8a9bab8b459d8a7b1a615'}
-MAIN_PINS={'assets/app.js':'5ed0182c01cd59467817c9830d35f0aadf74df4d','index.html':'7b095f13ce5ae7bdbd9f056816976ad6b39b2765',
+MAIN_PINS={'assets/app.js':'7b87177094bbabbfa801bf18b684be8e9ff11041','index.html':'d33b2cd2fa7f9641bf6ce1b273cdeedfd11eb2de',
  'question-debug.html':'9c812c1df03c02c2c37885b0608fbaceb2db9620','data/catalog.js':'a107ce83aae35487f22a437fd7950381703aac0e'}
 CORE=('assets/app.js','data/catalog.js','data/test-17.js','data/test-17.json','index.html','question-debug.html')
 def run(*args,**kwargs):return subprocess.run(tuple(map(str,args)),check=True,**kwargs)
@@ -50,7 +50,7 @@ def build(main,intake,out):
  app=out/'assets/app.js';src=app.read_bytes().decode()
  anchor='function officialReviewedChart(g){\n return t11ScopedChart(g)'
  after=CHART+'function officialReviewedChart(g){\n return t17ReviewedChart(g)||t11ScopedChart(g)'
- if src.count(anchor)!=1 or sha(src.encode())!='3c51cc3da3c8c2ea28b7721b54dd7757d9342246d38f4b13321f7c3254162687':raise SystemExit('Unexpected baseline')
+ if src.count(anchor)!=1 or sha(src.encode())!='4832e0c129c2f712ddc55e96de29441043a19f9841b24701e866f3b0177bf66b':raise SystemExit('Unexpected baseline')
  candidate=src.replace(anchor,after);assert candidate.replace(after,anchor)==src
  app.write_bytes(candidate.encode())
  def v(name):return sha((out/name).read_bytes())
@@ -59,7 +59,7 @@ def build(main,intake,out):
   for dest in ('assets/app.js','data/catalog.js'):s=re.sub(r'('+re.escape(dest)+r'\?v=)[^"]+',lambda m,dest=dest:m[1]+v(dest)[:16],s)
   f.write_text(s,encoding='utf-8',newline='\n')
  run(sys.executable,intake/'tools/validate_exam.py','--site',out,'--authoring',intake/'authoring','test-17.json')
- ev={k:v(k) for k in CORE};expected=json.loads((HERE/'expected-core.json').read_bytes())
+ ev={k:v(k) for k in CORE};expected=json.loads((HERE/'expected-core-c215e062.json').read_bytes())
  if ev!=expected:raise SystemExit('Candidate does not match previously validated core.')
  qa=out/'_qa';qa.mkdir()
  (qa/'build-evidence.json').write_text(json.dumps(dict(main=MAIN,v2=V2,tools=TOOLS,sha256=ev),indent=2)+'\n',encoding='utf-8',newline='\n')
@@ -80,7 +80,9 @@ def build(main,intake,out):
  last=page.replace('<audio id=', '<div style="position:fixed;top:8px;right:8px;z-index:10000"><button id="qa-start-last" type="button">Prepare final listening group (QA only)</button><p id="qa-last-status"></p></div>\n<audio id=',1)
  last=re.sub(r'assets/app\.js\?v=[^"]+',f'{name}?v={v(name)[:16]}',last,count=1)
  (out/'last-listening-qa.html').write_text(last,encoding='utf-8',newline='\n')
- (qa/'last-group-build-evidence.json').write_text(json.dumps(dict(productionAppSha256=ev['assets/app.js'],qaAppSha256=v(name),fixtureSha256=sha(hook.encode())),indent=2)+'\n',encoding='utf-8',newline='\n')
+ last_ev=dict(productionAppSha256=ev['assets/app.js'],qaAppSha256=v(name),fixtureSha256=sha(hook.encode()))
+ if last_ev!=json.loads((HERE/'expected-last-group-c215e062.json').read_bytes()):raise SystemExit('Last-group fixture does not match pinned hashes.')
+ (qa/'last-group-build-evidence.json').write_text(json.dumps(last_ev,indent=2)+'\n',encoding='utf-8',newline='\n')
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--repo',type=Path,default=Path.cwd());p.add_argument('--out',type=Path,required=True);p.add_argument('--prepared-main',type=Path);p.add_argument('--prepared-intake',type=Path);a=p.parse_args()
  out=a.out.resolve()

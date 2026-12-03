@@ -1,0 +1,33 @@
+{
+  "status": "Deterministic exact-candidate JS source exercise, not native Chrome, physical tab switch or real browser storage/network",
+  "sha256": "637312e76be2fb30e683254892968e89144dbd1ced47747e10cdf42d23571560",
+  "passed": [
+    "foreground listening: stale zero alone does not expire, natural ending locks, 4999/5000/5049 hold, 5050 transitions once",
+    "hidden listening natural EOF waits for return before displaying and accumulating",
+    "re-hide after 1500 visible ms: background never advances, plus resumed 3550ms completes",
+    "multiple hides and out-of-order old timeouts cannot skip foreground budget",
+    "notice cancellation (Escape/dialog cancel) is prevented by exact event hooks",
+    "reading lock uses original deadline; 4999 monotonic ms not enough, exact 5000 can release when wall buffer met",
+    "reading wall-clock guard and hidden-after-open do not extend work time; single submit",
+    "simulated storage reload: isolated saved cursor is restored exactly and playback remains prepareOnly",
+    "simulated prompt reload keeps irreversible terminal marker and reopens notice; only one reading transition",
+    "stationary media (slow/buffered/paused timeline) does not charge; no hidden travel is charged",
+    "Practice Home reading expiry opens immediately, cannot answer on attempted resume, reopening starts a fresh monotonic minimum"
+  ],
+  "known": {
+    "regression": "Practice Home now opens the notice before submission; forced close fixture re-arms notice on reopen; synthetic only.",
+    "scoringWithMockStorage": {
+      "noticeCount": 1,
+      "resultCount": 1,
+      "answers": {
+        "Q100": "B",
+        "Q101": "A"
+      },
+      "correct": 1,
+      "answered": 2,
+      "total": 3,
+      "blankCount": 1,
+      "nextRoute": "result"
+    }
+  }
+}

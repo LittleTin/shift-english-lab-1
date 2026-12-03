@@ -1,4 +1,4 @@
-const key='shift-private-t16-49664a73-native-visibility';
+const key='shift-private-t16-74b353a5-native-visibility';
 function read(){return JSON.parse(localStorage.getItem(key)||'{"schema":2,"droppedSamples":0,"reports":[]}');}
 function display(){
  const {schema,droppedSamples,reports}=read(),transitions=reports.filter(x=>x.type!=='sample');
@@ -6,7 +6,7 @@ function display(){
 }
 document.getElementById('download').addEventListener('click',()=>{
  const url=URL.createObjectURL(new Blob([JSON.stringify(read(),null,2)+'\n'],{type:'application/json'}));
- const link=document.createElement('a');link.href=url;link.download='test-16-49664a73-witness.raw.json';link.click();
+ const link=document.createElement('a');link.href=url;link.download='test-16-74b353a5-witness.raw.json';link.click();
  setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 setInterval(display,900);display();

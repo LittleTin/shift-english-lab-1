@@ -10,12 +10,12 @@ import sys
 import tarfile
 import tempfile
 
-MAIN = '49664a73c36c3b9229ab1d03eaa728d39c747a71'
+MAIN = 'c215e062de555ed57ee26454339f58bd9389ba0e'
 MEDIA = '31651b659cf544d62f3074f2c33990f522127813'
 TOOL = '3cb5f944f54e42a095a72e3efa6bfab4ff62c6d2'
 HERE = Path(__file__).resolve().parent
-MAIN_PINS = {'assets/app.js':'5ed0182c01cd59467817c9830d35f0aadf74df4d',
-             'index.html':'7b095f13ce5ae7bdbd9f056816976ad6b39b2765',
+MAIN_PINS = {'assets/app.js':'7b87177094bbabbfa801bf18b684be8e9ff11041',
+             'index.html':'d33b2cd2fa7f9641bf6ce1b273cdeedfd11eb2de',
              'question-debug.html':'9c812c1df03c02c2c37885b0608fbaceb2db9620',
              'data/catalog.js':'a107ce83aae35487f22a437fd7950381703aac0e'}
 TOOL_PINS = {'tools/add_pack.py':'92ef6274d90594c68b71ffa4ddb94e7e1f1d4173',
@@ -44,6 +44,7 @@ def run(*args, **kwargs):
 
 def extract(repo, ref, paths, out):
     out.mkdir(parents=True,exist_ok=True)
+    out=out.resolve(strict=True)
     with tempfile.TemporaryFile() as archive:
         run('git','-C',repo,'archive','--format=tar',ref,'--',*paths,stdout=archive)
         archive.seek(0)
@@ -77,7 +78,7 @@ def build(snapshot, output):
     src=original['assets/app.js'].decode('utf-8')
     if src.count(ANCHOR)!=1 or 'const FORMAL_END_SLACK=2, FORMAL_END_IDLE=1500;' not in src:
         raise SystemExit('Unrecognized chart hook or missing base formal-end correction')
-    if 'LISTENING_NOTICE_MIN=5000, LISTENING_NOTICE_MS=5050' not in src or 'performance.now()-pending.openedAt<LISTENING_NOTICE_MIN' not in src:
+    if 'LISTENING_NOTICE_MS=5050, READING_NOTICE_MS=5050, NOTICE_MIN=5000' not in src or 'noticeVisibleMs(pending)<LISTENING_NOTICE_MS' not in src:
         raise SystemExit('Base is missing the foreground notice minimum')
     if f"assets/app.js?v={sha(original['assets/app.js'])[:16]}" not in original['index.html'].decode('utf-8'):
         raise SystemExit('Base index does not authenticate the pinned app.js via its cache key')
@@ -132,6 +133,12 @@ def main():
             extract(a.repo.resolve(),MEDIA,['authoring/test-16'],snapshot/'intake')
             extract(a.repo.resolve(),TOOL,list(TOOL_PINS),snapshot/'intake')
             build(snapshot,out)
+    for baseline, evidence in (
+        ('smoke-build-c215e062.json','_runtime-qa/build-evidence.json'),
+        ('last-group-build-c215e062.json','_runtime-qa/last-group-evidence.json'),
+    ):
+        if json.loads((HERE/baseline).read_text(encoding='utf-8')) != json.loads((out/evidence).read_text(encoding='utf-8')):
+            raise SystemExit('Candidate baseline mismatch: '+baseline)
     print('Private site ready:',out)
 
 if __name__=='__main__':main()

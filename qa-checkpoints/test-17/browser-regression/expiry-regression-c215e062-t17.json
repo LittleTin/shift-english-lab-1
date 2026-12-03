@@ -1,0 +1,40 @@
+{
+  "status": "Deterministic exact-candidate JS source exercise, not native Chrome, physical tab switch or real browser storage/network",
+  "sha256": "4832e0c129c2f712ddc55e96de29441043a19f9841b24701e866f3b0177bf66b",
+  "passed": [
+    "foreground listening: stale zero alone does not expire, natural ending locks, 4999/5000/5049 hold, 5050 transitions once",
+    "hidden listening natural EOF waits for return before displaying and accumulating",
+    "re-hide after 1500 visible ms: background never advances, plus resumed 3550ms completes",
+    "multiple hides and out-of-order old timeouts cannot skip foreground budget",
+    "notice cancellation (Escape/dialog cancel) is prevented by exact event hooks",
+    "reading lock uses original deadline; 4999 monotonic ms not enough, exact 5000 can release when wall buffer met",
+    "reading wall-clock guard and hidden-after-open do not extend work time; single submit",
+    "simulated storage reload: isolated saved cursor is restored exactly and playback remains prepareOnly",
+    "simulated prompt reload keeps irreversible terminal marker and reopens notice; only one reading transition",
+    "stationary media (slow/buffered/paused timeline) does not charge; no hidden travel is charged",
+    "Reading expiry from Practice Home, Data and Settings, and saved-question routes displays once before one score",
+    "Reading refresh with saved expired deadline opens notice afresh and does not accept edited answer"
+  ],
+  "known": {
+    "routes": [
+      "home",
+      "data",
+      "favorites"
+    ],
+    "outsideQuizReadingNoticeOpens": true,
+    "note": "Synthetic exact app.js handlers and DOM/clock/storage stand-ins; not browser evidence.",
+    "scoringWithMockStorage": {
+      "noticeCount": 1,
+      "resultCount": 1,
+      "answers": {
+        "Q100": "B",
+        "Q101": "A"
+      },
+      "correct": 1,
+      "answered": 2,
+      "total": 3,
+      "blankCount": 1,
+      "nextRoute": "result"
+    }
+  }
+}
