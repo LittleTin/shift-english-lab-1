@@ -1,0 +1,5 @@
+# Test 20 · Part 6 Q135–138 draft acceptance
+
+- Independent cold keys B/C/B/C, all lower Advanced on the final versions. Early Q135/136/138 intermediate versions were superseded. Q135 corrects the preview before entry without breaking signs named in the emailed map. Q136 selects different instruments for reach versus independent pressure. Q137 distinguishes the promised or displayed instrument from the only instrument available when the tune was played. Q138 keeps the valid submission and offers a recording without treating a tuning pause as an answer cue or guaranteeing this question is answered.
+- Applied independent bilingual refinements to the physical sign, fret reach, witness source limits, and recording scope. Verified four blanks, exact evidence, Traditional Chinese options and analyses, source vocabulary, and allowed daily topic key.
+- Draft only: Listening 88/100 (58 Advanced,30 Intermediate); Reading 93/100 (63 Advanced,30 Intermediate); total 181/200. No recording, question lock or release.
