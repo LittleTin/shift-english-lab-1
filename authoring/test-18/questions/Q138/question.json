@@ -5,51 +5,51 @@
   "number": 138,
   "part": 6,
   "topic": "daily",
-  "difficulty": "intermediate",
+  "difficulty": "advanced",
   "prompt": "Choose the best completion for blank 138.",
   "promptZh": "選出最適合填入第 138 格的答案。",
-  "answer": "D",
-  "revision": 1,
+  "answer": "B",
+  "revision": 2,
   "options": [
     {
       "id": "A",
-      "text": "a reason to crop both pictures again",
-      "zh": "會變成要把兩張照片再裁一次的理由",
-      "whyZh": "留白邊不需要裁照片。"
+      "text": "print the existing PDF on the folder’s paper using ‘Actual size’",
+      "zh": "把現有 PDF 以「實際大小」印在能放進資料夾的紙上",
+      "whyZh": "紙張尺寸對，但「實際大小」照 PDF 已被放大的影像印，不會還原成約定大小。"
     },
     {
       "id": "B",
-      "text": "a problem for the folder even if the paper fits",
-      "zh": "即使紙張放得進，仍會造成資料夾使用問題",
-      "whyZh": "規定只是紙張尺寸，沒有提到留白邊會影響收納。"
+      "text": "print the original photo at ‘Actual size’ on the paper that fits the folder, leaving a white border",
+      "zh": "用能放進資料夾的紙，以「實際大小」印照片原檔，保留白邊",
+      "whyZh": "原檔會依約定大小印出；紙張仍正確，剩餘空間留白。"
     },
     {
       "id": "C",
-      "text": "a way to make the images themselves the same size",
-      "zh": "是一種讓影像本身變成同樣大小的方法",
-      "whyZh": "留白邊不會改變影像本身的尺寸。"
+      "text": "print the original photo on smaller paper so it fills the whole sheet without changing the photo",
+      "zh": "把原檔印在較小的紙上，讓照片填滿紙面而不改照片大小",
+      "whyZh": "有可能保留影像大小，但較小的紙不符資料夾的固定尺寸。"
     },
     {
       "id": "D",
-      "text": "enough to use the same paper without resizing the smaller image",
-      "zh": "就能用同樣大小的紙，不必調整較小的影像尺寸",
-      "whyZh": "讓紙張同尺寸，同時保留原影像大小。"
+      "text": "resave the enlarged PDF at the same paper size, then print it at ‘Actual size’",
+      "zh": "以相同紙張尺寸重存已放大的 PDF，再用「實際大小」列印",
+      "whyZh": "重存時紙張沒變，不能把 PDF 裡已放大的照片變回約定大小。"
     }
   ],
-  "evidence": "Please print one image per sheet. The club’s folder takes just one paper size, but that doesn’t mean the images themselves have to match in size. A white border on the smaller one would be ____ [138] ____.",
+  "evidence": "Please print one image per sheet. The editor wants the smaller one to stay at its agreed size, and the club’s folder takes only one paper size. The PDF I sent has the right paper dimensions, but its export enlarged the smaller photo to fill the sheet. The original photo file is set to print at the agreed size. The printer’s ‘Actual size’ setting doesn’t scale the file you send it. For the smaller one, ____ [138] ____.",
   "evidenceSpans": [
     {
       "charStart": 1467,
-      "charEnd": 1672,
-      "quote": "Please print one image per sheet. The club’s folder takes just one paper size, but that doesn’t mean the images themselves have to match in size. A white border on the smaller one would be ____ [138] ____."
+      "charEnd": 1888,
+      "quote": "Please print one image per sheet. The editor wants the smaller one to stay at its agreed size, and the club’s folder takes only one paper size. The PDF I sent has the right paper dimensions, but its export enlarged the smaller photo to fill the sheet. The original photo file is set to print at the agreed size. The printer’s ‘Actual size’ setting doesn’t scale the file you send it. For the smaller one, ____ [138] ____."
     }
   ],
-  "explanationZh": "資料夾限制的是紙張尺寸而不是影像尺寸。較小影像可以留白邊，使用同樣的紙張，不必再放大或裁切。",
+  "explanationZh": "這裡有三個不同的大小：原照片設定的印刷大小、PDF 匯出後的圖片大小，以及資料夾用的紙張大小。「實際大小」不會還原匯出時放大的照片，應用未放大的原檔，以實際大小印在規定的紙上，剩下留白。",
   "vocabulary": [
     {
-      "term": "white border",
-      "zh": "白色邊框；留白邊",
-      "note": "用來在相同紙張上保持較小影像原本的大小。"
+      "term": "actual size",
+      "zh": "實際大小；原尺寸",
+      "note": "印表機照它收到的檔案尺寸輸出，不會復原檔案先前的尺寸變更。"
     }
   ]
 }
