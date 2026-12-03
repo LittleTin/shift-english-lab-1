@@ -1,0 +1,56 @@
+{
+  "id": "t19-q149",
+  "testId": "test-19",
+  "groupId": "t19-r-q147-149",
+  "number": 149,
+  "part": 7,
+  "topic": "business",
+  "difficulty": "intermediate",
+  "prompt": "What should the help desk send the piano instructor before Leo’s lesson?",
+  "promptZh": "Leo 上課前，服務櫃檯該寄什麼給鋼琴老師？",
+  "options": [
+    {
+      "id": "A",
+      "text": "The full conversation, including both notes.",
+      "zh": "整串對話，包括兩份課前資料。",
+      "whyZh": "老師只收所教學員的資料；整串對話還會包含 Mia 的資料。"
+    },
+    {
+      "id": "B",
+      "text": "Both intake notes, without the conversation.",
+      "zh": "兩份課前資料，不附對話。",
+      "whyZh": "不附對話仍把另一名學員的資料寄給了鋼琴老師。"
+    },
+    {
+      "id": "C",
+      "text": "Only the reply accepting Tuesday.",
+      "zh": "只寄確認星期二的那則回覆。",
+      "whyZh": "確認時段的回覆不包含鋼琴老師需要的課前資料。"
+    },
+    {
+      "id": "D",
+      "text": "Leo’s intake note only.",
+      "zh": "只寄 Leo 的課前紀錄。",
+      "whyZh": "星期二的試上課是鋼琴老師唯一被分派到的 Harris 家預約，因此只需交付 Leo 的資料。"
+    }
+  ],
+  "answer": "D",
+  "evidence": "Both Harris intake notes are attached to the merged conversation. Leo’s note says he wants to try piano; Mia’s says she’s worried about singing alone. Instructors receive the intake notes for the pupils they are teaching. The Tuesday trial is the only Harris booking assigned to the piano instructor.",
+  "evidenceSpans": [
+    {
+      "documentId": "doc1",
+      "charStart": 1057,
+      "charEnd": 1357,
+      "quote": "Both Harris intake notes are attached to the merged conversation. Leo’s note says he wants to try piano; Mia’s says she’s worried about singing alone. Instructors receive the intake notes for the pupils they are teaching. The Tuesday trial is the only Harris booking assigned to the piano instructor."
+    }
+  ],
+  "explanationZh": "合併後的對話包含兩名孩子的資料，但老師的分派只對應 Leo 的星期二試上課。按實際授課對象寄資料，不能按家庭或整串訊息寄出。",
+  "vocabulary": [
+    {
+      "term": "intake notes",
+      "zh": "課前登記資料",
+      "note": "初次接洽時記錄的學員需求或背景資訊，供授課準備用。"
+    }
+  ],
+  "revision": 1
+}
