@@ -10,12 +10,12 @@ import sys
 import tarfile
 import tempfile
 
-MAIN = '2140e09f263cf2831f4837270e3998ca5a027260'
+MAIN = '49664a73c36c3b9229ab1d03eaa728d39c747a71'
 MEDIA = '31651b659cf544d62f3074f2c33990f522127813'
 TOOL = '3cb5f944f54e42a095a72e3efa6bfab4ff62c6d2'
 HERE = Path(__file__).resolve().parent
-MAIN_PINS = {'assets/app.js':'e4d3e6aafd73af98f51d26ce5bb80a68421decb2',
-             'index.html':'13f75b38f14230f52bd71523a210a26091d78d02',
+MAIN_PINS = {'assets/app.js':'5ed0182c01cd59467817c9830d35f0aadf74df4d',
+             'index.html':'7b095f13ce5ae7bdbd9f056816976ad6b39b2765',
              'question-debug.html':'9c812c1df03c02c2c37885b0608fbaceb2db9620',
              'data/catalog.js':'a107ce83aae35487f22a437fd7950381703aac0e'}
 TOOL_PINS = {'tools/add_pack.py':'92ef6274d90594c68b71ffa4ddb94e7e1f1d4173',
@@ -77,6 +77,10 @@ def build(snapshot, output):
     src=original['assets/app.js'].decode('utf-8')
     if src.count(ANCHOR)!=1 or 'const FORMAL_END_SLACK=2, FORMAL_END_IDLE=1500;' not in src:
         raise SystemExit('Unrecognized chart hook or missing base formal-end correction')
+    if 'LISTENING_NOTICE_MIN=5000, LISTENING_NOTICE_MS=5050' not in src or 'performance.now()-pending.openedAt<LISTENING_NOTICE_MIN' not in src:
+        raise SystemExit('Base is missing the foreground notice minimum')
+    if f"assets/app.js?v={sha(original['assets/app.js'])[:16]}" not in original['index.html'].decode('utf-8'):
+        raise SystemExit('Base index does not authenticate the pinned app.js via its cache key')
     candidate=src.replace(ANCHOR,CHARTS+PREFIX)
     if candidate.replace(CHARTS+PREFIX,ANCHOR)!=src:
         raise SystemExit('Unexpected app.js scope')
@@ -94,7 +98,7 @@ def build(snapshot, output):
     page=page.replace('<audio id=','<div><a href="_runtime-qa/witness.html" target="_blank" rel="noopener">Open native witness in a new tab</a></div>\n<audio id=',1)
     page=page.replace('<script src="assets/app.js','<script src="_runtime-qa/witness.js"></script>\n<script src="assets/app.js',1)
     (output/'visibility-qa.html').write_text(page,encoding='utf-8', newline='\n')
-    last=page.replace('<audio id=', '<div><button id="qa-start-last" type="button">Prepare final listening group (QA only)</button><p id="qa-last-status"></p></div>\n<audio id=',1)
+    last=page.replace('<audio id=', '<div style="position:fixed;top:8px;right:8px;z-index:10000"><button id="qa-start-last" type="button">Prepare final listening group (QA only)</button><p id="qa-last-status"></p></div>\n<audio id=',1)
     # The shipped runtime is closed over an IIFE. Inject only the launcher in a
     # separate QA copy so it uses the production startSession implementation.
     hook=(HERE/'last-group-fixture.js').read_text(encoding='utf-8')
