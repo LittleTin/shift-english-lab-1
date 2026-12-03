@@ -5,63 +5,58 @@
   "number": 52,
   "part": 3,
   "topic": "business",
-  "difficulty": "intermediate",
-  "prompt": "What would best meet the client’s need when the speakers next have a question for her?",
-  "promptZh": "下一次兩人有問題要問客戶時，怎麼做最符合她的需求？",
+  "difficulty": "advanced",
+  "prompt": "What should the speakers send when there are settled decisions and a separate choice for the client to make?",
+  "promptZh": "同時有已定案的工作和一項待客戶選擇的事項時，兩人該怎麼寄資料？",
   "options": [
     {
       "id": "A",
-      "text": "Send only the full project notes so the director can see where each decision came from.",
-      "zh": "只寄完整專案紀錄，讓她的主管看得出每項決策的來由。",
-      "whyZh": "客戶希望繼續收到的是簡短決策摘要，不是把完整專案紀錄換成對外版。"
+      "text": "Send the short summary now with the settled decisions and both possible choices, marking the choices as pending.",
+      "zh": "立刻寄出簡短摘要，放入已定案的事項和兩個可選方案，並標明方案待定。",
+      "whyZh": "看起來有標清楚，但方案標題會匯入主管團隊的待辦清單，待定備註不會。"
     },
     {
       "id": "B",
-      "text": "Put the question at the top of the short summary so the client can answer it before forwarding the email.",
-      "zh": "把問題放在簡短摘要的最上方，讓她能先回答再轉寄。",
-      "whyZh": "仍把提問和往返信件綁在摘要裡，主管還是不能只收決策內容。"
+      "text": "Send the full background to the client first, then wait for her choice before sending any summary.",
+      "zh": "先寄完整背景給客戶，等她選完才寄任何摘要。",
+      "whyZh": "還沒選的不宜先做，但已定案的工作不需要等，可以先發出。"
     },
     {
       "id": "C",
-      "text": "Send the short decision summary on its own and ask the question in a separate email.",
-      "zh": "單獨寄簡短決策摘要，把問題放到另一封信裡詢問。",
-      "whyZh": "保留客戶想繼續收到的摘要，也把她的主管不必讀的往返對話分開。"
+      "text": "Send the short summary now with only the settled decisions; ask for the client’s choice separately and include the prices and comments there.",
+      "zh": "立刻寄只包含已定案工作的短摘要；另外寄信請客戶選擇，附上價格和意見。",
+      "whyZh": "已定案的項目可立刻進待辦；沒定案的在另一封信附足夠資料請客戶決定。"
     },
     {
       "id": "D",
-      "text": "Stop sending the short summary and include the decisions in the next email that needs a reply.",
-      "zh": "停寄簡短摘要，把決策放進下一封需要客戶回覆的信。",
-      "whyZh": "客戶明確說要繼續收到摘要；把決策再綁回需要回覆的信，也沒有解決主管的需求。"
+      "text": "Send the short summary now with only the settled decisions; ask for the client’s choice separately without the prices or comments.",
+      "zh": "立刻寄只包含已定案工作的短摘要；另請客戶做選擇，但不附價格或意見。",
+      "whyZh": "有分開兩件事，也不拖延已定案的工作，但漏了客戶做選擇所需的資訊。"
     }
   ],
   "answer": "C",
-  "evidence": "One more thing. The client wrote, ‘Please keep sending the summary.’ Our full notes go to the people on the project. The client gets a short email with the decisions, and last week I put a question for her at the bottom.\nThe client answered your question, but said her director needs the decisions without having to read your email exchange. I think she wants to keep getting the short email.",
+  "evidence": "One more thing. Our client forwards the short summary to her director. His team imports each listed item into its work list. The item titles come through, but status notes under them, like ‘pending,’ don’t. Last week our client left a choice in the summary when she forwarded it, and the director’s team started one option before she chose.\nShe wants his team to start what we’ve settled without waiting for her reply. When we ask her to choose, she needs the two prices and her team’s comments.",
   "evidenceSpans": [
     {
       "turnOrdinal": 4,
       "startChar": 0,
-      "endChar": 220,
-      "exactQuote": "One more thing. The client wrote, ‘Please keep sending the summary.’ Our full notes go to the people on the project. The client gets a short email with the decisions, and last week I put a question for her at the bottom."
+      "endChar": 340,
+      "exactQuote": "One more thing. Our client forwards the short summary to her director. His team imports each listed item into its work list. The item titles come through, but status notes under them, like ‘pending,’ don’t. Last week our client left a choice in the summary when she forwarded it, and the director’s team started one option before she chose."
     },
     {
       "turnOrdinal": 5,
       "startChar": 0,
-      "endChar": 171,
-      "exactQuote": "The client answered your question, but said her director needs the decisions without having to read your email exchange. I think she wants to keep getting the short email."
+      "endChar": 154,
+      "exactQuote": "She wants his team to start what we’ve settled without waiting for her reply. When we ask her to choose, she needs the two prices and her team’s comments."
     }
   ],
-  "explanationZh": "客戶沒有要求停寄決策摘要。問題在於摘要和她的往返問答被放在同一串信裡。分開寄，就能把只有決策的摘要直接給她要轉交的主管。",
+  "explanationZh": "主管團隊會把轉寄摘要中的項目標題當成待辦，匯入時又不保留待定備註。已定案的工作要現在就開始，所以先發只含已定案事項的摘要；待選的則另寄客戶，並附她指定的價格和團隊意見。",
   "vocabulary": [
     {
-      "term": "summary",
-      "zh": "摘要",
-      "note": "這裡指包含決策的短信，不是專案的完整紀錄。"
-    },
-    {
-      "term": "email exchange",
-      "zh": "往返的電子郵件",
-      "note": "exchange 在此指兩人的來回通信，不是交換物品。"
+      "term": "pending",
+      "zh": "待定；尚未決定",
+      "note": "指仍需客戶選擇，不能當成已定案的工作開始執行。"
     }
   ],
-  "revision": 1
+  "revision": 2
 }
