@@ -1,0 +1,60 @@
+{
+  "id": "t19-q007",
+  "groupId": "t19-g007",
+  "testId": "test-19",
+  "number": 7,
+  "part": 2,
+  "topic": "business",
+  "prompt": "I told the warehouse the new mugs would be listed under the old item number. The number on the cartons has changed, but the shelf list still shows the old one. What should I tell the staff doing the stock check?",
+  "promptZh": "我跟倉庫說新馬克杯會沿用舊品項編號。紙箱上的編號已變更，但貨架清單仍列舊編號。我該怎麼跟盤點人員說？",
+  "answer": "B",
+  "revision": 1,
+  "difficulty": "intermediate",
+  "explanationZh": "貨架清單的舊編號和紙箱的新編號指的是同一批馬克杯。盤點要記下兩個編號的對應，但只把實際貨物算一次。",
+  "options": [
+    {
+      "id": "A",
+      "text": "Ignore the cartons; the old number is the only one the mugs have.",
+      "zh": "不用看紙箱，這批馬克杯只有舊編號。",
+      "whyZh": "紙箱確實印了新編號，不能說只有舊編號。"
+    },
+    {
+      "id": "B",
+      "text": "Count the mugs once, and note both numbers on the same line.",
+      "zh": "馬克杯只盤點一次，並在同一筆盤點紀錄註記兩個編號。",
+      "whyZh": "兩個編號都指同一批馬克杯；用同一筆紀錄保留兩個編號，才不會當成兩批重算。"
+    },
+    {
+      "id": "C",
+      "text": "Start a separate count for the mugs with the number on the cartons.",
+      "zh": "用紙箱上的編號，把這批馬克杯另外列一筆盤點。",
+      "whyZh": "新編號不代表紙箱裡是不同貨品，另列一筆會誤把同一批貨當成兩批。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "stock check",
+      "zh": "庫存盤點",
+      "note": "清點實際物品並與庫存清單上的紀錄核對。"
+    }
+  ],
+  "evidenceSpans": [
+    {
+      "turn": 1,
+      "charStart": 0,
+      "charEnd": 211,
+      "passageStart": 0,
+      "passageEnd": 211,
+      "quote": "I told the warehouse the new mugs would be listed under the old item number. The number on the cartons has changed, but the shelf list still shows the old one. What should I tell the staff doing the stock check?"
+    },
+    {
+      "turn": 3,
+      "charStart": 0,
+      "charEnd": 60,
+      "passageStart": 284,
+      "passageEnd": 344,
+      "quote": "Count the mugs once, and note both numbers on the same line."
+    }
+  ],
+  "evidence": "I told the warehouse the new mugs would be listed under the old item number. The number on the cartons has changed, but the shelf list still shows the old one. What should I tell the staff doing the stock check?\nCount the mugs once, and note both numbers on the same line."
+}
