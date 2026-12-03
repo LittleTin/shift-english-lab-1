@@ -1,0 +1,7 @@
+# Test 19 · Listening Part 2 · Q015 and Q021
+Independent drafting acceptance; no question lock or audio delivery.
+
+- Final cold English and separate bilingual: C/A, both uniquely lower Advanced. Q015 initial less demanding alternatives were revised: one wrong option keeps the right volunteer but removes the voting board, the other preserves the board but loses the volunteer's undertaking. “Leave those with me” answers the offer to reply, not a request to erase. Q021 uses separate audiences and two locations: the address on the front remains essential for both audiences, but the back modifies where the driver loads rather than where guests wait. No signal makes the printed front necessary for the driver too. 
+- Four exact indexed evidence spans, source vocabulary, full EN/ZH script/options and separate reasons checked. Both role voices en-US.
+- Duplicate screen across 3,600 prior items and current T19. T18 Q028 explicitly requests another discussion leader because a tour guide must leave; T18 Q159 interprets a tentative starter offer relative to the role of chair. This item separates a reply-taking idiom from keeping a physical voting board. T18 Q065 routes a family to an accessible entrance; Q021 prepares different prints so passenger waiting and coach loading are not confused.
+- Inventory: 179/200; Listening 90 (60 Advanced, 30 Intermediate), Reading 89 (59 Advanced, 30 Intermediate).
