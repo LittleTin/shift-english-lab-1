@@ -1447,8 +1447,19 @@ function updateExamClock(left){
  el.innerHTML=icon('clock')+' '+timerText(s,left);el.classList.toggle('urgent',left<300);
 }
 const formalExpiryNotices=new WeakMap();
-// The listening notice stays up for at least 5 s; the margin covers the time it takes to appear.
-const LISTENING_NOTICE_MIN=5000, LISTENING_NOTICE_MS=5050;
+// The listening notice stays up for 5 s of visible time; the margin covers the time it takes to appear.
+const LISTENING_NOTICE_MS=5050, READING_NOTICE_MS=5050, NOTICE_MIN=5000;
+function noticeVisibleMs(pending,at=performance.now()){
+ return pending.visibleMs+(pending.visibleSince===null?0:at-pending.visibleSince);
+}
+// Time counts only while the open notice is in a visible tab; leaving pauses it and returning resumes it.
+function syncListeningNotice(pending){
+ const at=performance.now();
+ pending.visibleMs=noticeVisibleMs(pending,at);pending.visibleSince=null;
+ if(document.hidden||!document.getElementById('modal').open)return;
+ pending.visibleSince=at;
+ setTimeout(advanceExpiredFormalPhase,Math.max(0,Math.ceil(LISTENING_NOTICE_MS-pending.visibleMs)));
+}
 function formalClockExpired(s){
  if(diagnostic||!formal(s))return false;
  if(formalExpiryNotices.has(s))return true;
@@ -1478,17 +1489,16 @@ function showFormalExpiryNotice(s,pending){
  }else if(!d.open){
   d.showModal();title.focus({preventScroll:true});
  }
- if(pending.until===null&&d.open){
-  pending.openedAt=performance.now();
-  pending.until=now()+LISTENING_NOTICE_MS;
-  setTimeout(advanceExpiredFormalPhase,LISTENING_NOTICE_MS);
+ if(pending.listening&&d.open&&pending.visibleSince===null){
+  if(pending.until===null)pending.until=now();
+  syncListeningNotice(pending);
  }
 }
 function beginFormalExpiry(s){
  if(diagnostic||!formal(s)||s!==state.active)return;
  const old=formalExpiryNotices.get(s);
  if(old){if(!old.transitioning)showFormalExpiryNotice(s,old);return;}
- const pending={listening:listening(s),until:listening(s)?null:now()+5000,transitioning:false};
+ const pending={listening:listening(s),until:listening(s)?null:now()+5000,transitioning:false,visibleMs:0,visibleSince:null};
  formalExpiryNotices.set(s,pending);
  if(pending.listening){
   stopAudio();const c=countdownFor(s);
@@ -1497,12 +1507,17 @@ function beginFormalExpiry(s){
   if(!diagnostic)void persist();
  }
  updateExamClock(0);showFormalExpiryNotice(s,pending);
- if(!pending.listening)setTimeout(advanceExpiredFormalPhase,5000);
+ // Reading answers are already locked at the deadline; only this notice starts once it is open.
+ if(!pending.listening){
+  pending.openedAt=performance.now();pending.until=now()+READING_NOTICE_MS;
+  setTimeout(advanceExpiredFormalPhase,READING_NOTICE_MS);
+ }
 }
 function advanceExpiredFormalPhase(){
  const s=state.active,pending=s&&formalExpiryNotices.get(s);
  if(!pending||pending.transitioning||pending.until===null||now()<pending.until||busy||guestSubmitPending)return;
- if(pending.openedAt!==undefined&&performance.now()-pending.openedAt<LISTENING_NOTICE_MIN)return;
+ if(pending.listening&&(document.hidden||noticeVisibleMs(pending)<LISTENING_NOTICE_MS))return;
+ if(pending.openedAt!==undefined&&performance.now()-pending.openedAt<NOTICE_MIN)return;
  pending.transitioning=true;
  void withBusy(async()=>{
   try{
@@ -2488,7 +2503,11 @@ for(const e of ['timeupdate','seeked','playing','pause','ended','ratechange'])pl
 document.addEventListener('visibilitychange',()=>{
  const s=state.active;
  if(formal(s)&&route==='quiz'){
-  if(listening(s)){syncListeningCountdown(s);void persist();updateExamClock();}
+  if(listening(s)){
+   const notice=formalExpiryNotices.get(s);
+   if(notice?.listening&&notice.until!==null)syncListeningNotice(notice);
+   syncListeningCountdown(s);void persist();updateExamClock();
+  }
   else if(beginReadingClock(s)){void persist();updateExamClock();}
   return;
  }
