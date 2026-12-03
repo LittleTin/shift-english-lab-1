@@ -1,0 +1,82 @@
+{
+  "status": "Targeted G050 media and ASR pass; G022 retained per owner-side disposition; stage 2 not closed",
+  "testId": "test-18",
+  "questionLock": "t18-q-lock-v1",
+  "questionLockCommit": "41b0d7b24b085c18f4796ba221bbfe1718f01843",
+  "initialDelivery": "28016f316eed0b81e9cc74f472cb5719790b246d",
+  "updatedDelivery": "be5caa0544ce2c9f2e173c70ab33a1dd5d82338a",
+  "g050": {
+    "question": 52,
+    "onlyMarkupChange": "rate in Thursday's rate, locked words unchanged",
+    "files": {
+      "formal": {
+        "sha256": "2b0b25fe5b52b08e19edaa2f73765032665f25271539dcaeeda35537c1f9e6b6",
+        "gitBlob": "960edbaea9bfeee3c006e8d30fd048db3c5816ea",
+        "samples": 6087817,
+        "approximatePhraseSeconds": [
+          60,
+          60.9
+        ]
+      },
+      "practice": {
+        "sha256": "519232fcf0c7d795eee1770cf7ff1bfe820171b014334ce35b4d00023bfd44a1",
+        "gitBlob": "26985718ee4b71aec892ea3c85e120e5309f020f",
+        "samples": 3882000,
+        "approximatePhraseSeconds": [
+          55,
+          55.9
+        ]
+      }
+    },
+    "verify": "Receipt replaces properties match exact original Git-delivered file SHA-256s and recorded pre-encode PCM hashes. Locked source/commit and all formal-only cue source descriptors unchanged; only shared source re-rendered. 53 other groups match the previous structural report exactly; two replaced files decode to mono Opus 48 kHz with zero peaks in both full 96,000-sample edges, no nominal silence anomaly in G050.",
+    "asr": {
+      "smallBeforeBoth": "could you hold Tess this read for us?",
+      "smallAfterBoth": "could you hold Thursday's rate for us?",
+      "zipBeforeBoth": "COULD YOU HOLD US THIS WRIT FOR US",
+      "zipAfterFormal": "COULD YOU HOLD THUS DAYS RATE FOR US",
+      "zipAfterPractice": "COULD YOU HOLD THUS DAY'S RATE FOR US",
+      "remainingDifference": "Zipformer independently recovered rate and keeps the qualifier, but its spelling of Thursday's remains approximate; no human audition claimed.",
+      "phasesPerModel": 6,
+      "formalNumberCuesAndStems": "Both models recovered range 50–52 and 50/51/52 stems."
+    },
+    "reportedProducerAcoustics": "Unmodified rate/read/writ vowel F1 in short samples approximately 340–410 Hz, new phoneme roughly 530 Hz. Reported producer measurement, not independently measured here."
+  },
+  "g022": {
+    "question": 22,
+    "disposition": "Retain original files; no resynthesis. Prior blind recognition uncertainty at the negation remains recorded.",
+    "reportedProducerEvidence": "Approximately 90 ms nasal segment following /z/ in delivered clip; reported match to isn't ours control, not is ours control. Acoustic comparison supplied by producer, not human audition and not independently replicated by Dot."
+  },
+  "formalPlan": {
+    "groups": 54,
+    "media": 108,
+    "timelineFrames": 454,
+    "sampleRate": 48000,
+    "formalSamples": 211075716,
+    "formalSeconds": 4397.41075,
+    "practiceSamples": 138153471,
+    "scoredStems": 69,
+    "responseFrames": [
+      384000,
+      480000
+    ],
+    "finalQuestion100Response": [
+      210221316,
+      210701316
+    ],
+    "deltaVsInitialSamples": 3000,
+    "knownUnchangedSilenceObservations": "G001 unscored cue gaps at peaks 3, 4, 4 and G059 response at peak 2, all int16 units. Unchanged versus prior report; not a verified audible artifact."
+  },
+  "evidenceSha256": {
+    "whisperSmall": "f4ba56c8f442d2bfa69c31789211f5ebba4164c7777738bbbd377b0c126ca178",
+    "zipformer": "4ed84ff73ebdf940cc3c57264e8f9d268e57dda4239b513dc24ba30cd6eb87c7",
+    "structural": "273163f3d00d7bbd4a5c46119637ea7ba31b8fbeff2706488529e372feb960a1",
+    "decodedTimeline": "9e0fa4d4b966f50b55dea08008f7a47a86b7d2a7cf7634fef82d045d3d4a2310",
+    "blindInput": "f9aa7820371e75373800c2213342a88f25c74d1694ff316cb33dacb10c171b2a",
+    "candidateProof": "7f8ada72d897ffbed37160d4b2e1d7ba2c16db3e96bc30db73c2df4f529e7fb0"
+  },
+  "pending": [
+    "G062 Traditional Chinese display correction ('燈' to '電扇') remains unchanged pending owner authorization.",
+    "Rebuilt private candidate anchored to 74b353a5; native application playback on revised candidate not yet validated.",
+    "No exam-lock, no publication; preserve ordering and the shared player hold."
+  ]
+}
