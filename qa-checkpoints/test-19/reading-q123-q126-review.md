@@ -1,0 +1,6 @@
+# Test 19 · Reading Part 5 · Q123 and Q126
+Independent drafting acceptance; not a question lock.
+
+- Cold English and independent bilingual: B/C, unique; Intermediate/low Advanced. Q123 original anonymous-versus-traceable ambiguity was discarded entirely and replaced with a two-candidate booking list and no actual usage record; the prompt only supports narrowing identity. Q126 originally mapped silence to nonapproval too directly; revised version requires both named authorization and physical attendance, closes the substitute assumption, acknowledges no objections without claiming formal approval. Completed English sentences, Traditional Chinese and option-level reasons verified.
+- Compared across 3,600 earlier items and current T19. T18 Q098 limits whom an exhibition label should credit; Q123 directly bounds identity candidates and does not try to choose a true author based on the submitter. T13 Q118 broadens an existing approval beyond use conditions; here a formal shortcut never covers a meeting when named authorization and presence do not coincide. T19 G092 has a genuine spoken acceptance attached to the wrong request in printed notes, rather than ruling out formal assent from nonobjection and seat occupancy.
+- Inventory: 177/200; Listening 88 (58 Advanced, 30 Intermediate), Reading 89 (59 Advanced, 30 Intermediate).
