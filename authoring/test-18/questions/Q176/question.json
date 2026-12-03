@@ -5,39 +5,39 @@
   "part": 7,
   "topic": "daily",
   "groupId": "t18-r-q176-180",
-  "revision": 1,
-  "difficulty": "intermediate",
+  "revision": 2,
+  "difficulty": "advanced",
   "answer": "B",
-  "prompt": "Which details should Lucy ask Nia to send for looking up the payment?",
-  "promptZh": "為了找到原付款，Lucy 應該請 Nia 傳哪些資料？",
+  "prompt": "Which entry gives the date and amount Lucy should ask Nia to send?",
+  "promptZh": "Lucy 應該請 Nia 傳哪一筆交易的日期和金額？",
   "options": [
     {
       "id": "A",
-      "text": "Friday’s date and the amount shown as pending that day.",
-      "zh": "星期五的日期，以及那天顯示的待授權金額。",
-      "whyZh": "兩項都是待授權交易，不是最後入帳。"
+      "text": "Friday’s full pending Fern House entry.",
+      "zh": "星期五 Fern House 待入帳的全額。",
+      "whyZh": "來自正確商店，但只是待入帳的預先授權，也沒有扣掉禮品抵用額。"
     },
     {
       "id": "B",
-      "text": "Saturday’s date and the lower, completed charge.",
-      "zh": "星期六的日期，以及較低的已入帳款項。",
-      "whyZh": "符合實際刷卡日期及金額，不包含由禮品餘額支付的部分。"
+      "text": "Saturday’s smaller completed Fern House charge.",
+      "zh": "星期六 Fern House 已入帳、金額較低的扣款。",
+      "whyZh": "這筆是同一筆購買實際刷卡的款項，禮品抵用額已經扣除。"
     },
     {
       "id": "C",
-      "text": "Saturday’s date and the full amount on the confirmation.",
-      "zh": "星期六的日期，以及訂單確認信的全額。",
-      "whyZh": "日期對，但全額包括不是用卡片支付的部分。"
+      "text": "Sunday’s matching refund from Fern House.",
+      "zh": "星期日 Fern House 金額相同的退款。",
+      "whyZh": "商店和金額都一樣，但那是另一筆舊訂單的退款，不是本次的扣款。"
     },
     {
       "id": "D",
-      "text": "Friday’s date and the lower amount eventually charged.",
-      "zh": "星期五的日期，以及最後扣掉的較低金額。",
-      "whyZh": "金額對，但應提供該筆完成交易的星期六日期。"
+      "text": "Saturday’s larger completed charge at the other shop.",
+      "zh": "星期六另一家商店已入帳、金額較高的扣款。",
+      "whyZh": "入帳日期對，也和待入帳全額相同，但扣款店家錯了。"
     }
   ],
-  "explanationZh": "櫃檯要的是已扣款的卡片交易。星期五是全額待授權，星期六入帳的是扣掉禮品餘額後的較低金額，因此要提供星期六日期和較低的入帳款項。",
-  "evidence": "If your receipt is missing, give the sales desk the date and amount of the card charge once it appears in your completed transactions. A pending authorization or an order confirmation may show a different date or amount. Refunds go back to the original forms of payment.\nCan we sort out Nia’s housewarming gift tomorrow? Her Friday confirmation lists a set with one gray cover and one blue, plus a separate blue cover. On Friday her card app showed a pending amount for the whole order. On Saturday the completed charge was lower because the shop used her gift credit for the rest.",
+  "explanationZh": "先找這次購買的已入帳扣款，不靠金額是否相同來猜。星期五只是預先授權；星期六另一家店的扣款和星期日舊訂單的退款都不相符。正確的是星期六 Fern House 扣掉禮品抵用額後實際入帳的那筆。",
+  "evidence": "If your receipt is missing, give the sales desk the date and amount of the card charge once it appears in your completed transactions. A pending authorization or an order confirmation may show a different date or amount. Refunds go back to the original forms of payment.\nFor this lookup, use the outgoing payment for the purchase you want us to find. A completed account credit or a charge from another shop is not that payment.\nCan we sort out Nia’s housewarming gift tomorrow? Her Friday confirmation lists a set with one gray cover and one blue, plus a separate blue cover. On Friday her card app showed a pending amount for the whole order. On Saturday the completed charge was lower because the shop used her gift credit for the rest.\nP.S. Another shop took a larger payment on Saturday, equal to the full pending amount on Friday. On Sunday Fern House refunded an old order for the same smaller amount as Saturday’s Fern House charge.",
   "evidenceSpans": [
     {
       "documentId": "doc1",
@@ -46,17 +46,29 @@
       "quote": "If your receipt is missing, give the sales desk the date and amount of the card charge once it appears in your completed transactions. A pending authorization or an order confirmation may show a different date or amount. Refunds go back to the original forms of payment."
     },
     {
+      "documentId": "doc1",
+      "charStart": 1001,
+      "charEnd": 1158,
+      "quote": "For this lookup, use the outgoing payment for the purchase you want us to find. A completed account credit or a charge from another shop is not that payment."
+    },
+    {
       "documentId": "doc2",
       "charStart": 0,
       "charEnd": 310,
       "quote": "Can we sort out Nia’s housewarming gift tomorrow? Her Friday confirmation lists a set with one gray cover and one blue, plus a separate blue cover. On Friday her card app showed a pending amount for the whole order. On Saturday the completed charge was lower because the shop used her gift credit for the rest."
+    },
+    {
+      "documentId": "doc2",
+      "charStart": 828,
+      "charEnd": 1028,
+      "quote": "P.S. Another shop took a larger payment on Saturday, equal to the full pending amount on Friday. On Sunday Fern House refunded an old order for the same smaller amount as Saturday’s Fern House charge."
     }
   ],
   "vocabulary": [
     {
-      "term": "completed transactions",
-      "zh": "已完成交易",
-      "note": "發卡方已完成入帳的款項，不是待授權暫留或訂單總金額。"
+      "term": "completed charge",
+      "zh": "已入帳扣款",
+      "note": "是刷卡扣款已入帳，與待入帳的預先授權或退回款項不同。"
     }
   ]
 }
