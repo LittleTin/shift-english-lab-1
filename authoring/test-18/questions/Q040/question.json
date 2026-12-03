@@ -5,58 +5,58 @@
   "number": 40,
   "part": 3,
   "topic": "daily",
-  "difficulty": "intermediate",
-  "prompt": "What setup would best meet Gran’s needs tonight?",
-  "promptZh": "哪種播放方式最符合奶奶今晚的需要？",
+  "difficulty": "advanced",
+  "prompt": "Which sound setup would work for Gran tonight?",
+  "promptZh": "哪種聲音設定能符合奶奶今晚的需要？",
   "options": [
     {
       "id": "A",
-      "text": "Use headphones and keep the music on so Gran can hear the whole soundtrack.",
-      "zh": "用耳機並保留音樂，讓奶奶聽完整聲軌。",
-      "whyZh": "背景音樂仍蓋過低聲對白，耳機也讓她聽不到門鈴。"
+      "text": "Select speech only, then switch the player from headphones to its speaker.",
+      "zh": "先選純語音，再把播放器從耳機切到內建喇叭。",
+      "whyZh": "最後會用喇叭沒錯，但切換時會重新載入完整混音，音樂又會蓋過較小聲的對白。"
     },
     {
       "id": "B",
-      "text": "Play it through the speaker with the music on, but turn up the volume.",
-      "zh": "用喇叭播放並保留音樂，但把音量調大。",
-      "whyZh": "對白和音樂會一起變大，未解決背景音樂掩蓋對白的問題。"
+      "text": "Use the speaker and raise the volume with music and voices both on.",
+      "zh": "用喇叭播放並調高音量，同時保留音樂和人聲。",
+      "whyZh": "使用喇叭才聽得到門鈴，但音樂和人聲一起調大，不會解除掩蓋。"
     },
     {
       "id": "C",
-      "text": "Turn the music off, but use headphones so Gran can listen more closely.",
-      "zh": "關掉音樂，但讓奶奶用耳機聽得更清楚。",
-      "whyZh": "能改善對白，卻仍妨礙她聽門鈴。"
+      "text": "Select speech only and leave the headphones connected.",
+      "zh": "選純語音，繼續用耳機聽。",
+      "whyZh": "能避免音樂掩蓋人聲，但奶奶戴耳機時聽不見門鈴。"
     },
     {
       "id": "D",
-      "text": "Turn the music off and play the narration through the speaker.",
-      "zh": "關掉背景音樂，改用喇叭播放朗讀。",
-      "whyZh": "同時保留清楚的對白，以及聽見前門門鈴的能力。"
+      "text": "Switch the player to its built-in speaker first, then select the speech-only track.",
+      "zh": "先把播放器切到內建喇叭，再選純語音音軌。",
+      "whyZh": "先處理會重設音軌的輸出切換，最後才選純語音。奶奶也能在不戴耳機的情況下聽到門鈴。"
     }
   ],
   "answer": "D",
-  "explanationZh": "背景音樂是蓋過小聲對白的來源；關掉音樂即可改善。耳機會妨礙奶奶聽見前門門鈴，所以用喇叭播放對白。",
-  "revision": 1,
-  "evidence": "Should I give her headphones? She missed some words last night, and she’s waiting for a delivery tonight.\nShe could hear every word when we muted the background music. It covered the quiet voices when we turned it back on. Gran couldn’t hear our front-door bell with her headphones on.",
+  "explanationZh": "奶奶要聽到門鈴，所以不用耳機；音樂會蓋過低聲對白，所以要選純語音。更改輸出會重載完整混音，必須先切到內建喇叭，再選純語音。",
+  "revision": 2,
+  "evidence": "Should I give Gran headphones? She missed some quiet words last night, and tonight she needs to hear the front-door bell.\nThe background music covers the quiet voices when both tracks are on. She couldn’t hear the bell with headphones. The library player lets you select a speech-only track, but whenever you change from headphones to its speaker or the other way round, it loads the full mix again.",
   "evidenceSpans": [
     {
       "turnOrdinal": 5,
       "startChar": 0,
-      "endChar": 105,
-      "exactQuote": "Should I give her headphones? She missed some words last night, and she’s waiting for a delivery tonight."
+      "endChar": 121,
+      "exactQuote": "Should I give Gran headphones? She missed some quiet words last night, and tonight she needs to hear the front-door bell."
     },
     {
       "turnOrdinal": 6,
       "startChar": 0,
-      "endChar": 179,
-      "exactQuote": "She could hear every word when we muted the background music. It covered the quiet voices when we turned it back on. Gran couldn’t hear our front-door bell with her headphones on."
+      "endChar": 277,
+      "exactQuote": "The background music covers the quiet voices when both tracks are on. She couldn’t hear the bell with headphones. The library player lets you select a speech-only track, but whenever you change from headphones to its speaker or the other way round, it loads the full mix again."
     }
   ],
   "vocabulary": [
     {
-      "term": "muted",
-      "zh": "將……靜音",
-      "note": "這裡只關閉背景音樂，對白仍可聽到。"
+      "term": "the full mix",
+      "zh": "完整混音",
+      "note": "指把語音及背景音樂一起播放的版本，不是只有旁白。"
     }
   ]
 }
