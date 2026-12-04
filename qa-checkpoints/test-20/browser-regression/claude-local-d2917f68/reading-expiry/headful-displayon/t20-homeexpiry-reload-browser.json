@@ -1,0 +1,19 @@
+{
+ "browser": "Chrome/158.0.8127.89",
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+ "case": "t20-homeexpiry-reload",
+ "startUrl": "http://127.0.0.1:8910/last-listening-qa.html",
+ "args": [
+  "--remote-debugging-port=9390",
+  "--no-first-run",
+  "--no-default-browser-check",
+  "--mute-audio",
+  "--disable-features=CalculateNativeWinOcclusion",
+  "--window-position=-2600,100",
+  "--window-size=1300,900"
+ ],
+ "node": "v24.22.3",
+ "method": "Separate temporary-profile Chrome, headful, off-screen, muted, real audio at 1x. Real wall clock; deadlines not altered. CDP used for clicks, Page.reload and reading state (Runtime.evaluate of globals); for homeexpiry a read-only in-page observer (MutationObserver + 20 ms poll) was installed 20 s before the deadline and again after the reload.",
+ "mode": "homeexpiry-reload",
+ "test": "20"
+}
