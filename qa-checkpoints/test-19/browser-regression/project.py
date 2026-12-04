@@ -4,7 +4,7 @@ from pathlib import Path
 P='authoring/test-19/'
 LOCK='adedf52bfddb1dc8651b3dc385fc53360f666941'
 LOCKCOMMIT='1101348235484dc29a131d1dc626dcc546bad4bb'
-DELIVERY='b22d67dd1abdcbdf1000a9b5a1e2d7c28fad0da5'
+DELIVERY='ed34632b9b9bcf6009242c0f89739713d0295d9c'
 RATE=48000
 h=lambda b:hashlib.sha256(b).hexdigest()
 git=lambda b:hashlib.sha1(f'blob {len(b)}\0'.encode()+b).hexdigest()
