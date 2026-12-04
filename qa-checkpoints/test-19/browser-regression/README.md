@@ -1,6 +1,8 @@
 # Test 19 · Private browser acceptance
 
-Build against published main `43c5576acf0f0faa01a4e88e5f59bf307421d4ef` and exact owner media `b22d67dd1abdcbdf1000a9b5a1e2d7c28fad0da5` for question-lock `t19-q-lock-v1` at `1101348235484dc29a131d1dc626dcc546bad4bb`. This is a private test candidate, not an exam lock or publication. Fetch both pinned versions in your own checkout before building. Use Python 3.12+, Git and ffprobe.
+> **Current G074 retake (ed34632b):** follow [the updated pinned build and scoped retest](README-retake-ed34632b.md). Keep existing b22d67dd evidence attributed to its original build. The full checklist below documents that earlier run.
+
+Original build against published main `43c5576acf0f0faa01a4e88e5f59bf307421d4ef` and exact owner media `b22d67dd1abdcbdf1000a9b5a1e2d7c28fad0da5` for question-lock `t19-q-lock-v1` at `1101348235484dc29a131d1dc626dcc546bad4bb`. This is a private test candidate, not an exam lock or publication. Fetch both pinned versions in your own checkout before building. Use Python 3.12+, Git and ffprobe.
 
 ```sh
 python qa-checkpoints/test-19/browser-regression/build.py --repo . --out ./test-19-private
