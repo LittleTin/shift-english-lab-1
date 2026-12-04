@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-071-100.json",
+    "sha256": "48a93d2dcbff0bbc171b11ee25dd9c07570ea6e35152d8fd47851f91257af3ff"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "5644e6016016d4ade4b4d0e1935c1f0beac9a12c15697c2c35019a6542c9abae",
+      "wavSha256": "401b5b31cfd51e8d93e6764ad668c4990be51cb026967b2cc84eb36b7e2ffff2",
+      "pcmSha256": "079ad04ebe80eaa025085549d5f876ef942b6f8e06a354b8ea87bb647052f925",
+      "samples": 3931200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d2eb7c0dfd6da5c67c9c6719ed4542056c648b6fd7f58bedf76b95e66f9666d0",
+      "wavSha256": "22e9133a5db6a2e43588cafbc373d2d1404f56c71488a71bdd10c1ad53286d54",
+      "pcmSha256": "64dbf491cd6f6bbd5d8adea82d173e4e3c4b9f8c22bd1d94e59cdcffd8d30add",
+      "samples": 1180080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "30420cc6360a13922fc17edb01c5fa6e368796dffad7a675664c65ce54f4399e",
+      "wavSha256": "b2694ef8333a58a447da2133925aa77ccebfc581f70945a464c0a246bb2eef19",
+      "pcmSha256": "2857bc975923d9e126313f9bc49fdba5bd20d9f4d10acefb7a94681eb93c03a8",
+      "samples": 247800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      325325
+    ],
+    [
+      441467,
+      729681
+    ],
+    [
+      846013,
+      1180080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4027200,
+      "pcmSha256": "079ad04ebe80eaa025085549d5f876ef942b6f8e06a354b8ea87bb647052f925",
+      "speechLeadFrames": 7180,
+      "speechTrailFrames": 41779
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4027200,
+      "endFrame48k": 4123200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 343800,
+      "pcmSha256": "2857bc975923d9e126313f9bc49fdba5bd20d9f4d10acefb7a94681eb93c03a8",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 38784,
+      "text": "Questions 95 through 97 refer to the following talk and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 343800,
+      "endFrame48k": 360600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 360600,
+      "endFrame48k": 4291800,
+      "pcmSha256": "079ad04ebe80eaa025085549d5f876ef942b6f8e06a354b8ea87bb647052f925",
+      "speechLeadFrames": 7180,
+      "speechTrailFrames": 41779
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 4291800,
+      "endFrame48k": 4617125,
+      "pcmSha256": "13355af0dc13e00c289b54a3d3ed23dc0b43a16c40974a7c94bb53f4f33976b0",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 17163,
+      "text": "Number 95. Look at the graphic. Which item can carry the concert caption?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 4617125,
+      "endFrame48k": 5001125,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 5001125,
+      "endFrame48k": 5289339,
+      "pcmSha256": "8611b9a66f0b0d34b8a28ba61b10428f4e209c568ec697a91ae4e6eb26b8b8da",
+      "speechLeadFrames": 16906,
+      "speechTrailFrames": 17112,
+      "text": "Number 96. What should a volunteer tell someone who wants a garment from the rail?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 5289339,
+      "endFrame48k": 5673339,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 5673339,
+      "endFrame48k": 6007406,
+      "pcmSha256": "eaf5b4e3c4b6b8a9bbd25d9711a3a14ab6127e17017761c4ade238fa1724cd23",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 38864,
+      "text": "Number 97. What should Nina do before telling the donor that the scarf found a new owner?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 6007406,
+      "endFrame48k": 6391406,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6391406,
+      "endFrame48k": 6487406,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g095/media/audio/formal-groups/test-19/t19-g095.ogg",
+      "pcmSamples": 6487406,
+      "pcmSha256": "3af5842b97cc6bab0f61c3e1a8771f818cdfbcdcf84ec94c90f3b76722588f2a",
+      "decodedSamples": 6487406,
+      "leadingQuietSamples": 103323,
+      "trailingQuietSamples": 518543,
+      "bytes": 785738,
+      "sha256": "63d9a9ba4a3bbe3ae7c5774e234635f4a437a552d8c0ca0a9c09bd4b7cbefdaf",
+      "averageKbps": 46.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g095/media/audio/practice-groups/test-19/t19-g095.ogg",
+      "pcmSamples": 4123200,
+      "pcmSha256": "7b85f3cbb45d80f8249c6f3a68d2f9375239bde86856cecbeb6358fc0d275bae",
+      "decodedSamples": 4123200,
+      "leadingQuietSamples": 103149,
+      "trailingQuietSamples": 137026,
+      "bytes": 606444,
+      "sha256": "c0b394727c4ab92e9ddc08ec266db13604b665590cf3a4f0240385f54fb6d25e",
+      "averageKbps": 56.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

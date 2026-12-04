@@ -1,0 +1,210 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g062",
+  "questionNumbers": [
+    62,
+    63,
+    64
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g062/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "3e7aaa2681e744e21b11c724d69aece3bf6960105122134f1f724c388c6d80a4",
+      "wavSha256": "fb84152d164ab2e32ac04a1676e58deb3b52648f5c7c339a87c69e7132dcff67",
+      "pcmSha256": "dafde8b491dc572f5f42e7ea094099519537b710456d2d72b11cab92e4650774",
+      "samples": 4415400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "857e6630017686970b0e76cb33a9fc00312d0a2179e6ca1ba323351ae3615ef4",
+      "wavSha256": "cc62760b3cff05074538c9581ae28bba3d16435f8ce0cf4533f9d4feada426e9",
+      "pcmSha256": "7641476de4375cd60673e56e64d288c8d992eaa10dc51b52f7bdc3fec563525d",
+      "samples": 1209480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "40db0c710a943af5c5c0aa0fdb2847c40aab88defed487dda6316f5a003c00fc",
+      "wavSha256": "cc48a94a24ef412288ebe38c92c95de41d51143efb3372ee227b3b654433d9f4",
+      "pcmSha256": "97eb0ce52d5773e47fba81a8ae21847daa7fa006e9719a5e035142c51ec85cc5",
+      "samples": 240000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      247752
+    ],
+    [
+      364002,
+      610898
+    ],
+    [
+      727201,
+      1209480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4511400,
+      "pcmSha256": "dafde8b491dc572f5f42e7ea094099519537b710456d2d72b11cab92e4650774",
+      "speechLeadFrames": 9657,
+      "speechTrailFrames": 16229
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4511400,
+      "endFrame48k": 4607400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 336000,
+      "pcmSha256": "97eb0ce52d5773e47fba81a8ae21847daa7fa006e9719a5e035142c51ec85cc5",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38844,
+      "text": "Questions 62 through 64 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 336000,
+      "endFrame48k": 352800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 352800,
+      "endFrame48k": 4768200,
+      "pcmSha256": "dafde8b491dc572f5f42e7ea094099519537b710456d2d72b11cab92e4650774",
+      "speechLeadFrames": 9657,
+      "speechTrailFrames": 16229
+    },
+    {
+      "phase": "question-stem",
+      "question": 62,
+      "startFrame48k": 4768200,
+      "endFrame48k": 5015952,
+      "pcmSha256": "9d3aea75362bb714fee0656ad39783ef478a2b522c0744df81a5b085eda6e58b",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17576,
+      "text": "Number 62. Which page should the speakers use for the workshop?"
+    },
+    {
+      "phase": "response",
+      "question": 62,
+      "startFrame48k": 5015952,
+      "endFrame48k": 5399952,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 63,
+      "startFrame48k": 5399952,
+      "endFrame48k": 5646848,
+      "pcmSha256": "6030c7957d6e3c1cabf2e6d4eb95da03ba5ac76561f345ae0f92173b411bf77d",
+      "speechLeadFrames": 16897,
+      "speechTrailFrames": 17105,
+      "text": "Number 63. What can the speakers report about Mel’s trial?"
+    },
+    {
+      "phase": "response",
+      "question": 63,
+      "startFrame48k": 5646848,
+      "endFrame48k": 6030848,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 64,
+      "startFrame48k": 6030848,
+      "endFrame48k": 6513127,
+      "pcmSha256": "ff007bbee6948eeaab82600896a11704e8ba9a72c8f0656119bb93aa9c02a34a",
+      "speechLeadFrames": 16941,
+      "speechTrailFrames": 39237,
+      "text": "Number 64. How should a participant fill in the worksheet so they can repeat the original search and identify the exact article after the reset?"
+    },
+    {
+      "phase": "response",
+      "question": 64,
+      "startFrame48k": 6513127,
+      "endFrame48k": 6897127,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6897127,
+      "endFrame48k": 6993127,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g062/media/audio/formal-groups/test-19/t19-g062.ogg",
+      "pcmSamples": 6993127,
+      "pcmSha256": "d9c4a35b4f3e77b615640e59ae667879c24153451258389f79d0e2bc656fcdf3",
+      "decodedSamples": 6993127,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 519015,
+      "bytes": 905992,
+      "sha256": "fa22bbac443deb7f9cda4e6ab53e17bc696bbe16eea1457bdc1c8088b60fdfe2",
+      "averageKbps": 49.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g062/media/audio/practice-groups/test-19/t19-g062.ogg",
+      "pcmSamples": 4607400,
+      "pcmSha256": "45d04566327dcaef3c2cf8e31214e965abad74a3780926cbba4c18b2823d811b",
+      "decodedSamples": 4607400,
+      "leadingQuietSamples": 105595,
+      "trailingQuietSamples": 111446,
+      "bytes": 707680,
+      "sha256": "226c53d76e419ccf5e456bb457ab8b7350a7d092d158788a7cf25abacb89953f",
+      "averageKbps": 59.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "(?<=Leave the )live\\b(?= account)",
+        "<phoneme alphabet=\"ipa\" ph=\"laɪv\">live</phoneme>"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g035",
+  "questionNumbers": [
+    35,
+    36,
+    37
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g035/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2427b7f534c257f29434705732beddb17ee4874d14716db7e9c3e7ff41c46161",
+      "wavSha256": "c79bb301b7b4a26ed0b3aed85daae99fdd04ff87b9c7573e977f0715f5ee044c",
+      "pcmSha256": "f02d08fd7d58ac828730e00e8dd60fa132fb929e817d7f3636adad877bef6ba2",
+      "samples": 4247686,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "0dc2c6cfc44e79e60f4fc0594d9b246d5ee2d5a226b80ca7e256efa43b7e0108",
+      "wavSha256": "38189e9022cf18f8dd2236b221a10ba2c432f2dfbc29b4f71deed1f1d03eb321",
+      "pcmSha256": "924e1ec7452e84b3be00c792295ad65a991926a17a29390bbfba3f19cd8d22b9",
+      "samples": 1027080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "df98e014ce5d47df3c5e5455ec5f014b066eaaa25867177ecf8e3e91e261f127",
+      "wavSha256": "42edbe4c144014373e757bb01ea0df3198c7d3ba3df88472a44b516a60e5a62f",
+      "pcmSha256": "e7dafec989ab528f2fd19f84089e70d22df152f9661cc8a95c16235429898c9b",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      233431
+    ],
+    [
+      350061,
+      675060
+    ],
+    [
+      791429,
+      1027080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4343686,
+      "pcmSha256": "f02d08fd7d58ac828730e00e8dd60fa132fb929e817d7f3636adad877bef6ba2",
+      "speechLeadFrames": 6907,
+      "speechTrailFrames": 42730
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4343686,
+      "endFrame48k": 4439686,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "e7dafec989ab528f2fd19f84089e70d22df152f9661cc8a95c16235429898c9b",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 35 through 37 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 4599286,
+      "pcmSha256": "f02d08fd7d58ac828730e00e8dd60fa132fb929e817d7f3636adad877bef6ba2",
+      "speechLeadFrames": 6907,
+      "speechTrailFrames": 42730
+    },
+    {
+      "phase": "question-stem",
+      "question": 35,
+      "startFrame48k": 4599286,
+      "endFrame48k": 4832717,
+      "pcmSha256": "8e75696382dc6941702b6bc7b93e356141f9482f79c64a68b4265f20524a0440",
+      "speechLeadFrames": 7052,
+      "speechTrailFrames": 17142,
+      "text": "Number 35. How should the speakers hang the silk scarves?"
+    },
+    {
+      "phase": "response",
+      "question": 35,
+      "startFrame48k": 4832717,
+      "endFrame48k": 5216717,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 36,
+      "startFrame48k": 5216717,
+      "endFrame48k": 5541716,
+      "pcmSha256": "edd452d429221089d1655c8d26db9adf49a098ea0e71dacfaf2aea4aad9e397f",
+      "speechLeadFrames": 17136,
+      "speechTrailFrames": 17371,
+      "text": "Number 36. Which item should the staff offer the customer who wants to wrap a gift box?"
+    },
+    {
+      "phase": "response",
+      "question": 36,
+      "startFrame48k": 5541716,
+      "endFrame48k": 5925716,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 37,
+      "startFrame48k": 5925716,
+      "endFrame48k": 6161367,
+      "pcmSha256": "9747ef286eb6cd874ffb9de495aaaf21baeb73182ed4c1e5ec8363ab94570673",
+      "speechLeadFrames": 17053,
+      "speechTrailFrames": 39311,
+      "text": "Number 37. What can the speakers tell Nisha?"
+    },
+    {
+      "phase": "response",
+      "question": 37,
+      "startFrame48k": 6161367,
+      "endFrame48k": 6545367,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6545367,
+      "endFrame48k": 6641367,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g035/media/audio/formal-groups/test-19/t19-g035.ogg",
+      "pcmSamples": 6641367,
+      "pcmSha256": "d1f03ea901b61def7f634cc1287ff7e55d4cba245a006a85236b4e4a92c91ab6",
+      "decodedSamples": 6641367,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518544,
+      "bytes": 743388,
+      "sha256": "893e363a13800fb528e71aa9e13c3fbc9a1029a97382a5f1de0ea37c14492c72",
+      "averageKbps": 43.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g035/media/audio/practice-groups/test-19/t19-g035.ogg",
+      "pcmSamples": 4439686,
+      "pcmSha256": "3f8736176c217fd55f831ea76781667ec0774cba819c36ff0076ff6cec6b2ccc",
+      "decodedSamples": 4439686,
+      "leadingQuietSamples": 101296,
+      "trailingQuietSamples": 137065,
+      "bytes": 583921,
+      "sha256": "58f60b7ecc4718b8e7ee229fcefc03427122a9740f754f586c663e28bfcf2974",
+      "averageKbps": 50.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

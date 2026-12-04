@@ -1,0 +1,210 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g074",
+  "questionNumbers": [
+    74,
+    75,
+    76
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-071-100.json",
+    "sha256": "48a93d2dcbff0bbc171b11ee25dd9c07570ea6e35152d8fd47851f91257af3ff"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g074/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "c5c7ea6a6ce334d8cf1de9a0f8bdaf458bd7dbc9b61203cd32eff76d12bcd3dc",
+      "wavSha256": "924ed4f605fcff4f20935f75238cdaa3eed7b345d86364533d43d743c146bd84",
+      "pcmSha256": "933a5f943f6e292f25de9c959c8338aa0243b9466cbb197cecd5deb42b3052d6",
+      "samples": 3756000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "13de4889f4989923e85ad35a8c90a7490f05acd0484c84a5d0bf43b81ef52544",
+      "wavSha256": "e06ad804bbd194ac9f4a25d4f5664f5857302a5a1ddab8973f8015604b6c7fa8",
+      "pcmSha256": "092bcc9e6855adbc9e38c43dd0a688a8892149cdabd74d40f410f71bda3d3e85",
+      "samples": 1975080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0fe47d6b8e2bdff5557ee9c6bc4d1b04e6fbf3b0a223a1715f08c3088f86d4c0",
+      "wavSha256": "b96be53ef7716d8821e51c1252b66a268898cd63bda9798a52ac8401f326968b",
+      "pcmSha256": "c1ec651fbf40e32337e1bc2de7e3c77e348728b94512fb17119dd5890721562e",
+      "samples": 225600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      267437
+    ],
+    [
+      383762,
+      913905
+    ],
+    [
+      1029938,
+      1975080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3852000,
+      "pcmSha256": "933a5f943f6e292f25de9c959c8338aa0243b9466cbb197cecd5deb42b3052d6",
+      "speechLeadFrames": 7697,
+      "speechTrailFrames": 40317
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3852000,
+      "endFrame48k": 3948000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 321600,
+      "pcmSha256": "c1ec651fbf40e32337e1bc2de7e3c77e348728b94512fb17119dd5890721562e",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 74 through 76 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 321600,
+      "endFrame48k": 338400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 338400,
+      "endFrame48k": 4094400,
+      "pcmSha256": "933a5f943f6e292f25de9c959c8338aa0243b9466cbb197cecd5deb42b3052d6",
+      "speechLeadFrames": 7697,
+      "speechTrailFrames": 40317
+    },
+    {
+      "phase": "question-stem",
+      "question": 74,
+      "startFrame48k": 4094400,
+      "endFrame48k": 4361837,
+      "pcmSha256": "253b3096c0c01d3c4039490b1955725e319328e33464351c94e42f7c1cf338b5",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 16845,
+      "text": "Number 74. How can the desk answer the returning customer's question?"
+    },
+    {
+      "phase": "response",
+      "question": 74,
+      "startFrame48k": 4361837,
+      "endFrame48k": 4745837,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 75,
+      "startFrame48k": 4745837,
+      "endFrame48k": 5275980,
+      "pcmSha256": "23d5e65f89628b5901bce7cb6e0cdb329fabeb00da9d7f58ba9db45200295f69",
+      "speechLeadFrames": 16953,
+      "speechTrailFrames": 16835,
+      "text": "Number 75. The reporter wants to print, “The only place visitors can handle a sample is our stand.” What should she check before she prints that claim?"
+    },
+    {
+      "phase": "response",
+      "question": 75,
+      "startFrame48k": 5275980,
+      "endFrame48k": 5659980,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 76,
+      "startFrame48k": 5659980,
+      "endFrame48k": 6605122,
+      "pcmSha256": "8c4cddc08526d8b41c9916f720a8f15df820809b53428ea8c74fd454a0db49ce",
+      "speechLeadFrames": 16836,
+      "speechTrailFrames": 38622,
+      "text": "Number 76. Ellis brings back a sample stamped 19 in a sleeve marked 17. The record shows Ellis borrowed 17 and Noa borrowed 19. Noa’s slip lists a mark on the right edge, but the sample has a mark on each side. What should the desk do?"
+    },
+    {
+      "phase": "response",
+      "question": 76,
+      "startFrame48k": 6605122,
+      "endFrame48k": 6989122,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6989122,
+      "endFrame48k": 7085122,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g074/media/audio/formal-groups/test-19/t19-g074.ogg",
+      "pcmSamples": 7085122,
+      "pcmSha256": "33c1aa16ba8b1416423634b51de3741c4d2bd9c04ce57c238a64d3d032e35738",
+      "decodedSamples": 7085122,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518566,
+      "bytes": 872444,
+      "sha256": "5e57655654a6273ce025705251bf71bd79e318830fee3eaa1b78b601463b550d",
+      "averageKbps": 47.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g074/media/audio/practice-groups/test-19/t19-g074.ogg",
+      "pcmSamples": 3948000,
+      "pcmSha256": "db0f29977021606759358217ca87a824be4d48f33e305996beb222e9be973724",
+      "decodedSamples": 3948000,
+      "leadingQuietSamples": 103297,
+      "trailingQuietSamples": 135317,
+      "bytes": 571624,
+      "sha256": "096be44250f2133c4104366ed6e0eb381bdb22bbfdc76f68633bf4b1d83301f1",
+      "averageKbps": 55.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "(?<=trimmed )close\\b(?= to the design)",
+        "<phoneme alphabet=\"ipa\" ph=\"kləʊs\">close</phoneme>"
+      ]
+    ]
+  }
+}

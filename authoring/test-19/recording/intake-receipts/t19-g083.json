@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g083",
+  "questionNumbers": [
+    83,
+    84,
+    85
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-071-100.json",
+    "sha256": "48a93d2dcbff0bbc171b11ee25dd9c07570ea6e35152d8fd47851f91257af3ff"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g083/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2509a999300fc8e15e0ed4114944d60418fa1bc2a2350e64408af590291e23db",
+      "wavSha256": "cfb2749224f08feb28a1e199e07232fba923c2b33a0e3325f864fde079ef4a95",
+      "pcmSha256": "b78ac23732573d682b4e93bbae87a1976c038ed1eef8b0782dadf46de090274c",
+      "samples": 3565800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d830da68590d0b31b13ee58920d2068af7c425bad21f5f14d265811712fa59ad",
+      "wavSha256": "e8e57eb64779bfc21b80ba7383c60dd41c778ec2c94d339e2bb4557ff48931fd",
+      "pcmSha256": "2a74c4375fc0ecae6d346f5ab4d2ed85e7a17a1d2dc2eba6d0cf089c0037ac4a",
+      "samples": 1086480,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "22454bde11abb36e3d11291c7e27063d75bad73e85b1af8bae66d2b318aa54f1",
+      "wavSha256": "fa932eea13da6dd4bbe246c6bf7034db3deb5adf8cde84ffdddbdde7ef96b704",
+      "pcmSha256": "798d78552f4be4f65586024e00081438ae8445d097ec153f8a3a3172d1ea6505",
+      "samples": 213000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      270631
+    ],
+    [
+      387423,
+      654865
+    ],
+    [
+      771600,
+      1086480
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3661800,
+      "pcmSha256": "b78ac23732573d682b4e93bbae87a1976c038ed1eef8b0782dadf46de090274c",
+      "speechLeadFrames": 7343,
+      "speechTrailFrames": 39545
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3661800,
+      "endFrame48k": 3757800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 309000,
+      "pcmSha256": "798d78552f4be4f65586024e00081438ae8445d097ec153f8a3a3172d1ea6505",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39686,
+      "text": "Questions 83 through 85 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 309000,
+      "endFrame48k": 325800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 325800,
+      "endFrame48k": 3891600,
+      "pcmSha256": "b78ac23732573d682b4e93bbae87a1976c038ed1eef8b0782dadf46de090274c",
+      "speechLeadFrames": 7343,
+      "speechTrailFrames": 39545
+    },
+    {
+      "phase": "question-stem",
+      "question": 83,
+      "startFrame48k": 3891600,
+      "endFrame48k": 4162231,
+      "pcmSha256": "2997ef1e9cfb48296210f05ff731c10b61438f894caed9247d3fe95f947c2ca6",
+      "speechLeadFrames": 7033,
+      "speechTrailFrames": 16985,
+      "text": "Number 83. What should staff say about the apparently conflicting reports?"
+    },
+    {
+      "phase": "response",
+      "question": 83,
+      "startFrame48k": 4162231,
+      "endFrame48k": 4546231,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 84,
+      "startFrame48k": 4546231,
+      "endFrame48k": 4813673,
+      "pcmSha256": "87f15087b30938d1c095a2164d8063b95ddde8308f58d2eadfbc77a3bcc32dce",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 17006,
+      "text": "Number 84. What should the revised courtyard notice tell residents?"
+    },
+    {
+      "phase": "response",
+      "question": 84,
+      "startFrame48k": 4813673,
+      "endFrame48k": 5197673,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 85,
+      "startFrame48k": 5197673,
+      "endFrame48k": 5512553,
+      "pcmSha256": "a1eb02f9e03189739ccc59bd6bae95814ebaefb3c1d5e1b3ffc744a8605c95fb",
+      "speechLeadFrames": 17147,
+      "speechTrailFrames": 39314,
+      "text": "Number 85. What can the caretaker reasonably take from the resident’s report?"
+    },
+    {
+      "phase": "response",
+      "question": 85,
+      "startFrame48k": 5512553,
+      "endFrame48k": 5896553,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5896553,
+      "endFrame48k": 5992553,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g083/media/audio/formal-groups/test-19/t19-g083.ogg",
+      "pcmSamples": 5992553,
+      "pcmSha256": "ff43c49e9f69f3a61e9f56c6005b969c45ac37be77f2dbd1a42d71081914336a",
+      "decodedSamples": 5992553,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518599,
+      "bytes": 712163,
+      "sha256": "7f745cb20586de68110a4e3921aff887ccee9732a476a9d5d63eb7bb59b0286c",
+      "averageKbps": 45.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g083/media/audio/practice-groups/test-19/t19-g083.ogg",
+      "pcmSamples": 3757800,
+      "pcmSha256": "f0167e6b1d5f481e6d32a9893da43d7d747106fb933c113f64b5af32e2c66bc7",
+      "decodedSamples": 3757800,
+      "leadingQuietSamples": 103266,
+      "trailingQuietSamples": 135541,
+      "bytes": 548482,
+      "sha256": "7f5f85025f1de7193be7aaa1b7cbab9deb040f953b8204af737c38a5a260390b",
+      "averageKbps": 56.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

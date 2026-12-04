@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g065",
+  "questionNumbers": [
+    65,
+    66,
+    67
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g065/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2e9c9c5c4b6ddd552748bb923445b946c0c921a34d31dca6303c9881632e3d88",
+      "wavSha256": "067487ae4d9450b681e2b069951f27103e815b079f210db30c7dbbb757b8e9e7",
+      "pcmSha256": "b569352ef5d68ad52e840c591b4a6328363ba5fade4278d48ed15a0e3c16ad11",
+      "samples": 3935400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "041d57df6c45f1e0c261088c97016e895058b765af3480c9e7e6d891aec3b1a1",
+      "wavSha256": "3215efa185c5f71a0fd626d2bf7bc0036fc3244306bdb4dbbdf90b4905e07b5b",
+      "pcmSha256": "3f6efd388caae8a05411891772cbcc2cceff495ad4166acbc9aeab5e921dcc33",
+      "samples": 1207680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "1d9de938ba401721ae7126656485b5afce0382d047b6f477e6bee6b6cdcef9c1",
+      "wavSha256": "3659843d8ee31313f1d04c5a19483c190e811e5f138ded590d98d6946e940c7d",
+      "pcmSha256": "51b372e24d24c6b9e9e83c586eda6bf0aba39057d62e6d8b4408136643629683",
+      "samples": 274800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      385621
+    ],
+    [
+      501860,
+      821493
+    ],
+    [
+      938442,
+      1207680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4031400,
+      "pcmSha256": "b569352ef5d68ad52e840c591b4a6328363ba5fade4278d48ed15a0e3c16ad11",
+      "speechLeadFrames": 6874,
+      "speechTrailFrames": 38570
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4031400,
+      "endFrame48k": 4127400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 370800,
+      "pcmSha256": "51b372e24d24c6b9e9e83c586eda6bf0aba39057d62e6d8b4408136643629683",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39143,
+      "text": "Questions 65 through 67 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 370800,
+      "endFrame48k": 387600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 387600,
+      "endFrame48k": 4323000,
+      "pcmSha256": "b569352ef5d68ad52e840c591b4a6328363ba5fade4278d48ed15a0e3c16ad11",
+      "speechLeadFrames": 6874,
+      "speechTrailFrames": 38570
+    },
+    {
+      "phase": "question-stem",
+      "question": 65,
+      "startFrame48k": 4323000,
+      "endFrame48k": 4708621,
+      "pcmSha256": "4f1dd30cdd3f68888a6192627d1997d1a2e6d3d6a9644e11ad01d25d1cd8dbf1",
+      "speechLeadFrames": 7001,
+      "speechTrailFrames": 18226,
+      "text": "Number 65. Look at the graphic. To which entry should the note about “Min’s thermometer” be attached?"
+    },
+    {
+      "phase": "response",
+      "question": 65,
+      "startFrame48k": 4708621,
+      "endFrame48k": 5092621,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 66,
+      "startFrame48k": 5092621,
+      "endFrame48k": 5412254,
+      "pcmSha256": "ef463fb793c141be30fa95e183bb46effbcb659ce12c28c953388ef79aade5b0",
+      "speechLeadFrames": 16994,
+      "speechTrailFrames": 16985,
+      "text": "Number 66. What should the speakers put in the diary about the two air-temperature figures?"
+    },
+    {
+      "phase": "response",
+      "question": 66,
+      "startFrame48k": 5412254,
+      "endFrame48k": 5796254,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 67,
+      "startFrame48k": 5796254,
+      "endFrame48k": 6065492,
+      "pcmSha256": "5d843fb986868d7ae3e505fcb682a6b250b635e9a689f91417b3dc061934e9e7",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 39838,
+      "text": "Number 67. What should staff arrange for Len next week?"
+    },
+    {
+      "phase": "response",
+      "question": 67,
+      "startFrame48k": 6065492,
+      "endFrame48k": 6449492,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6449492,
+      "endFrame48k": 6545492,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g065/media/audio/formal-groups/test-19/t19-g065.ogg",
+      "pcmSamples": 6545492,
+      "pcmSha256": "1de4355768b1c728828afdba10c58c56a3da9ad79632266033a101c9510d549b",
+      "decodedSamples": 6545492,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518616,
+      "bytes": 739194,
+      "sha256": "cbc62bc222c949ed8a505e0887974c203953c3b95a21cbf01ea663ebf1d381f8",
+      "averageKbps": 43.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g065/media/audio/practice-groups/test-19/t19-g065.ogg",
+      "pcmSamples": 4127400,
+      "pcmSha256": "2839f733817adf60a6861e22276cd3ae444d81f25c5b6b552b2191f162e04076",
+      "decodedSamples": 4127400,
+      "leadingQuietSamples": 101939,
+      "trailingQuietSamples": 134245,
+      "bytes": 543459,
+      "sha256": "23c7c67d5fd6ebd8543382ceb8d1e15df779680858a8eb8660e636884f25a132",
+      "averageKbps": 50.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

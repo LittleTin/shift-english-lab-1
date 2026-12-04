@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g077",
+  "questionNumbers": [
+    77,
+    78,
+    79
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-071-100.json",
+    "sha256": "48a93d2dcbff0bbc171b11ee25dd9c07570ea6e35152d8fd47851f91257af3ff"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g077/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "b5465d286391398bd2aaad79ff5f638ea6b5dec6ba40a6319ea76567139e6306",
+      "wavSha256": "96a496a0bb6ef68f6dd7b69981be5e974c9750a0bec4e9b8e911c0bb32f7d1e7",
+      "pcmSha256": "5870c90c22d78638270fff35b9b2c84d06711f9439afc9a7009b96e266c529e8",
+      "samples": 3878400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "eeb3669dfa87416ec878330090a9d070218d2a5fb898d849544cd32a9b4d51de",
+      "wavSha256": "55ea090b57a71494061401b7ff9beb6bbd85444e6a7516e92a3af77c432363b8",
+      "pcmSha256": "9b5b8b74d45d9dcccec8dd4adf83f098d41aaa7700ea59c22b31326addd5f674",
+      "samples": 1753680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "fbc23794c765d74aa0d83f6b1e0ffe582d99f7930c6f60ba3c4373951c732f22",
+      "wavSha256": "6b7ae9d96a3d36095faff11493a070b4a753c8c8219b9a5c8c312feef5599dcf",
+      "pcmSha256": "e439feee7d3c3cdbd057442507c57c4e2c00fd562e6dafd3a2b40624ea6c8e02",
+      "samples": 226200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      353316
+    ],
+    [
+      470057,
+      1186780
+    ],
+    [
+      1303243,
+      1753680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3974400,
+      "pcmSha256": "5870c90c22d78638270fff35b9b2c84d06711f9439afc9a7009b96e266c529e8",
+      "speechLeadFrames": 7269,
+      "speechTrailFrames": 38730
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3974400,
+      "endFrame48k": 4070400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 322200,
+      "pcmSha256": "e439feee7d3c3cdbd057442507c57c4e2c00fd562e6dafd3a2b40624ea6c8e02",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39686,
+      "text": "Questions 77 through 79 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 322200,
+      "endFrame48k": 339000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 339000,
+      "endFrame48k": 4217400,
+      "pcmSha256": "5870c90c22d78638270fff35b9b2c84d06711f9439afc9a7009b96e266c529e8",
+      "speechLeadFrames": 7269,
+      "speechTrailFrames": 38730
+    },
+    {
+      "phase": "question-stem",
+      "question": 77,
+      "startFrame48k": 4217400,
+      "endFrame48k": 4570716,
+      "pcmSha256": "4ab5d2a895d3a32fd91336bf951a9c684ef9014e3488a3f8f1619bc0ac9e016b",
+      "speechLeadFrames": 7010,
+      "speechTrailFrames": 17040,
+      "text": "Number 77. What should a family do to copy the shape of the spare puppet without removing it from its place?"
+    },
+    {
+      "phase": "response",
+      "question": 77,
+      "startFrame48k": 4570716,
+      "endFrame48k": 4954716,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 78,
+      "startFrame48k": 4954716,
+      "endFrame48k": 5671439,
+      "pcmSha256": "a00b88116392065e056013dc7490d991ba2a3ab526b4f9167055f5b2d97bb2a1",
+      "speechLeadFrames": 17052,
+      "speechTrailFrames": 16973,
+      "text": "Number 78. Leila has finished her own puppet part, but the music cue hasn’t sounded. Sam is beside her and Noah is nearby. Who should stay at the lamp right now, and who is the contact if it fails?"
+    },
+    {
+      "phase": "response",
+      "question": 78,
+      "startFrame48k": 5671439,
+      "endFrame48k": 6055439,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 79,
+      "startFrame48k": 6055439,
+      "endFrame48k": 6505876,
+      "pcmSha256": "88bd01a573c804b990140dd1122d8cec8d10ff80dd2420b382312c962d0f2745",
+      "speechLeadFrames": 17093,
+      "speechTrailFrames": 38606,
+      "text": "Number 79. If they use the closer mark for the last check, which question can it answer whether or not the long arm’s wave is visible?"
+    },
+    {
+      "phase": "response",
+      "question": 79,
+      "startFrame48k": 6505876,
+      "endFrame48k": 6889876,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6889876,
+      "endFrame48k": 6985876,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g077/media/audio/formal-groups/test-19/t19-g077.ogg",
+      "pcmSamples": 6985876,
+      "pcmSha256": "d78c12433c3cf95eb0402f1eafdc2c037eff872855023359e6782fecb434307a",
+      "decodedSamples": 6985876,
+      "leadingQuietSamples": 103367,
+      "trailingQuietSamples": 518541,
+      "bytes": 847790,
+      "sha256": "7ba3048114b584949729495c9beaa7695b1a5b26d8ebeb89e9e9ed21a3883c27",
+      "averageKbps": 46.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g077/media/audio/practice-groups/test-19/t19-g077.ogg",
+      "pcmSamples": 4070400,
+      "pcmSha256": "aba9712817acb94f29a3a831b1460b2021ef7f5061a748b20e3d25600e970fdc",
+      "decodedSamples": 4070400,
+      "leadingQuietSamples": 103257,
+      "trailingQuietSamples": 134397,
+      "bytes": 576179,
+      "sha256": "040d02a8f3b03a9498f48d3e4f3b86ce074cb862093857b3271b65cdd2bbb3ac",
+      "averageKbps": 54.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

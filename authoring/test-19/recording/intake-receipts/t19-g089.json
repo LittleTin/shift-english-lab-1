@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g089",
+  "questionNumbers": [
+    89,
+    90,
+    91
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-071-100.json",
+    "sha256": "48a93d2dcbff0bbc171b11ee25dd9c07570ea6e35152d8fd47851f91257af3ff"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g089/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "a2b2de36e84933bf4bb3ee7f2e9b5e1bb7fd3a66c76645149590732051f1e1c3",
+      "wavSha256": "277dde21696cc227d2428389d0a01b0fb3e9f11ec42aba876ba132f7bafffa9a",
+      "pcmSha256": "eda54c4b7276da0847b6f46476af401ca24a5ffcb42487b31f45a9231b50cd1b",
+      "samples": 3051000,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "f06cd31e8cc3456b48e309fc65cfc8924c7dde98cba39c2214d43c44f62e9abf",
+      "wavSha256": "253d1ec4c9c35c34871e455672a43731e025a01fdf4526b60321c27df9c1b415",
+      "pcmSha256": "0bac9223a7ea05f4ba3ecd8b8bedf743c2e02b8a3ee178bfe1a9b08adafb4825",
+      "samples": 1048680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d0a70bff7b9e493963d27a274cad64dc02d77b871ed29c4ec6b01a6008ca9e8f",
+      "wavSha256": "4524f742a3c628465882ca697f0b4d665328a4ef1207cdad8d848158e7849f58",
+      "pcmSha256": "17bf0b61a2ea5897dddaab6dcce7d145a41dc4681c7730181c10afd6378f5ce4",
+      "samples": 214800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      232750
+    ],
+    [
+      348848,
+      639669
+    ],
+    [
+      755894,
+      1048680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3147000,
+      "pcmSha256": "eda54c4b7276da0847b6f46476af401ca24a5ffcb42487b31f45a9231b50cd1b",
+      "speechLeadFrames": 7351,
+      "speechTrailFrames": 41113
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3147000,
+      "endFrame48k": 3243000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 310800,
+      "pcmSha256": "17bf0b61a2ea5897dddaab6dcce7d145a41dc4681c7730181c10afd6378f5ce4",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39861,
+      "text": "Questions 89 through 91 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 310800,
+      "endFrame48k": 327600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 327600,
+      "endFrame48k": 3378600,
+      "pcmSha256": "eda54c4b7276da0847b6f46476af401ca24a5ffcb42487b31f45a9231b50cd1b",
+      "speechLeadFrames": 7351,
+      "speechTrailFrames": 41113
+    },
+    {
+      "phase": "question-stem",
+      "question": 89,
+      "startFrame48k": 3378600,
+      "endFrame48k": 3611350,
+      "pcmSha256": "1133df618a795658f9401152e450fcf23ad60414ef7eb189575fc5e486cc9837",
+      "speechLeadFrames": 7070,
+      "speechTrailFrames": 17120,
+      "text": "Number 89. What should the organizer do for the practice group?"
+    },
+    {
+      "phase": "response",
+      "question": 89,
+      "startFrame48k": 3611350,
+      "endFrame48k": 3995350,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 90,
+      "startFrame48k": 3995350,
+      "endFrame48k": 4286171,
+      "pcmSha256": "2e3a07a9f601df7f3be7498266f7be7021db75ce022cd3b2e836a1bc2a5b94ab",
+      "speechLeadFrames": 16812,
+      "speechTrailFrames": 17413,
+      "text": "Number 90. Which procedure would give the club the best record of who actually bowled?"
+    },
+    {
+      "phase": "response",
+      "question": 90,
+      "startFrame48k": 4286171,
+      "endFrame48k": 4670171,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 91,
+      "startFrame48k": 4670171,
+      "endFrame48k": 4962957,
+      "pcmSha256": "26226692641becee90a3b2643f106abe8efd38661ee3471bbb1e7528e523d432",
+      "speechLeadFrames": 17000,
+      "speechTrailFrames": 38848,
+      "text": "Number 91. What should a helper do when bringing a spare ball to a player?"
+    },
+    {
+      "phase": "response",
+      "question": 91,
+      "startFrame48k": 4962957,
+      "endFrame48k": 5346957,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5346957,
+      "endFrame48k": 5442957,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g089/media/audio/formal-groups/test-19/t19-g089.ogg",
+      "pcmSamples": 5442957,
+      "pcmSha256": "9134485f5a4f048defe1fb9659172028736e0f4e9eb53487a746cef76ed5a8d3",
+      "decodedSamples": 5442957,
+      "leadingQuietSamples": 103355,
+      "trailingQuietSamples": 518543,
+      "bytes": 635935,
+      "sha256": "08382f7dd13fc5c78ba4f6ae796486657a0ea4efa65d120315434e7ba077baf8",
+      "averageKbps": 44.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g089/media/audio/practice-groups/test-19/t19-g089.ogg",
+      "pcmSamples": 3243000,
+      "pcmSha256": "2b85b6e07ea2d082928ee3455fc1c85157ff5b201742bee07c886a380baba962",
+      "decodedSamples": 3243000,
+      "leadingQuietSamples": 102999,
+      "trailingQuietSamples": 136303,
+      "bytes": 471164,
+      "sha256": "d9e5959651af747dd4aad74cc1612e0cff1790636e71ce2ca57c2e52a8afcd23",
+      "averageKbps": 55.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

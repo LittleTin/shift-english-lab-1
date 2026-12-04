@@ -1,0 +1,279 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g001",
+  "questionNumbers": [
+    1
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-001-031.json",
+    "sha256": "8559a5b898abcc6a40ebc92f623dfe489b3704441cd8b8b510f7219a1b455f39"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g001/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2fd41cb9310cdb4f39ff56c4ba7e4b87c84ecdc4fcf5e5e38b612f89d1a848bf",
+      "wavSha256": "67100b4026a7e434bd23f90fcdebdb1ac06c1a0a24e5cda991894c5b44713cdb",
+      "pcmSha256": "a776031403867e36a48470c29ee1597a21c00faefaf9c99f74a9d06265dd2c8b",
+      "samples": 1442400,
+      "attempt": 1
+    },
+    "opening": {
+      "ssmlSha256": "7625e9c52af96b9475d33321e2f866ad1818ef6a91a7a19e3a07fda837299e3e",
+      "wavSha256": "fc0c14690428e3bf70fa87345d15f5b76bec00bd5b13a251f7aa8c68d54f017a",
+      "pcmSha256": "e43d3d5a8f01422a56e09088ab962475e52492859641e60b4757204b17e3258c",
+      "samples": 610800,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "6a6a67c072e0adb71d90a6f729fc2878ff06514ae8a2b3bbd40a768933f93606",
+      "wavSha256": "cabd1fb71e2095ede09f6968cddf579e4b2e013e82ea12a466d53456fd28aaf5",
+      "pcmSha256": "f5881291c9445fe953fd2789b62161021b3e0ec7ff1175f7e27cab8264a7af28",
+      "samples": 708000,
+      "attempt": 1
+    },
+    "unscored-example-feedback": {
+      "ssmlSha256": "42a1a6d429e480ba029febefc4a498fdde4b6b80a7a1883067d281fabefa523d",
+      "wavSha256": "e1e846974e4819030ca8817777065b1f5c982ef5e261667623eeab8ed4b6efbd",
+      "pcmSha256": "fe0692143a41d6f37fb6622645c98f405ca4fbb4a90e766d966670f8afd5744a",
+      "samples": 380400,
+      "attempt": 1
+    },
+    "question-number": {
+      "ssmlSha256": "886f910a3fd8dd4f637e222eb3bbfe9b1bc5450fbcc36b6c5bb3f3ec27e2e289",
+      "wavSha256": "20a926ecf0490b369ff20bcab278d51e33acc235802f87089c044abc14c9a961",
+      "pcmSha256": "fab126a2037435369fd47f3221821d5d42c273b76c7c9bbe2549c92b6bda8d7a",
+      "samples": 87360,
+      "attempt": 1
+    },
+    "example-statements": {
+      "ssmlSha256": "2a935f13ad67abcf199dd479aa3d4d8c133848c887a0d97b58aecc6bf66a39f5",
+      "wavSha256": "d9842e250e8126e5eb6eb8cc85a0f51d9462e391e599a9a9f0f93e351f566cf7",
+      "pcmSha256": "ffff82cc408c3073e892a1b37271bb436b32a158a05e3ac26e72ee35a372a340",
+      "samples": 1093200,
+      "attempt": 1
+    }
+  },
+  "exampleCutsInRender48k": [
+    [
+      4801,
+      197030
+    ],
+    [
+      259828,
+      516404
+    ],
+    [
+      580115,
+      779552
+    ],
+    [
+      841827,
+      1058519
+    ]
+  ],
+  "exampleCutMode": "trimmed to speech (50 ms before, 100 ms after) because the manuscript sets cue-gaps between statements",
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 1538400,
+      "pcmSha256": "a776031403867e36a48470c29ee1597a21c00faefaf9c99f74a9d06265dd2c8b",
+      "speechLeadFrames": 7612,
+      "speechTrailFrames": 39589
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 1538400,
+      "endFrame48k": 1634400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "opening",
+      "startFrame48k": 96000,
+      "endFrame48k": 706800,
+      "pcmSha256": "e43d3d5a8f01422a56e09088ab962475e52492859641e60b4757204b17e3258c",
+      "speechLeadFrames": 7037,
+      "speechTrailFrames": 38704,
+      "text": "This is the listening section. It has one hundred questions in four parts. You will hear each recording once. Follow the instructions and choose one answer for each question."
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 706800,
+      "endFrame48k": 1414800,
+      "pcmSha256": "f5881291c9445fe953fd2789b62161021b3e0ec7ff1175f7e27cab8264a7af28",
+      "speechLeadFrames": 7133,
+      "speechTrailFrames": 38866,
+      "text": "Part One. Look at each photograph and listen to four statements. Choose the statement that best describes what you can see. Only the answer letters are shown. First, listen to an unscored example."
+    },
+    {
+      "phase": "show-unscored-example",
+      "startFrame48k": 1414800,
+      "endFrame48k": 1414800
+    },
+    {
+      "phase": "unscored-example-statement",
+      "startFrame48k": 1414800,
+      "endFrame48k": 1607029,
+      "pcmSha256": "11beff8405b1926cd21ba8b20926d5c34e7336ceea2e774457ef2f9286d392e2",
+      "speechLeadFrames": 2400,
+      "speechTrailFrames": 4800,
+      "text": "A. The box is open, and a spool of ribbon is sitting inside it."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 1607029,
+      "endFrame48k": 1623829,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "unscored-example-statement",
+      "startFrame48k": 1623829,
+      "endFrame48k": 1880405,
+      "pcmSha256": "8008e5ce9e2c3f3e1803d48ddd89367d8ee0747d7e13863e2aa8af9ab254d318",
+      "speechLeadFrames": 2400,
+      "speechTrailFrames": 4800,
+      "text": "B. The woman is holding a wrapped bouquet, and the scissors are lying beside the open box."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 1880405,
+      "endFrame48k": 1897205,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "unscored-example-statement",
+      "startFrame48k": 1897205,
+      "endFrame48k": 2096642,
+      "pcmSha256": "12d5ece1fec5d609081ddeb4ecd9596379b2967fb92e143467232cb101137618",
+      "speechLeadFrames": 2400,
+      "speechTrailFrames": 4800,
+      "text": "C. The woman is holding scissors over the flowers while the box is open."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 2096642,
+      "endFrame48k": 2113442,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "unscored-example-statement",
+      "startFrame48k": 2113442,
+      "endFrame48k": 2330134,
+      "pcmSha256": "633bfe6e5c7a75b2504a31f0d0839f86b8fdf1a825835733c12411d96be7de2e",
+      "speechLeadFrames": 2400,
+      "speechTrailFrames": 4800,
+      "text": "D. The scissors are lying on the table while the flowers rest inside the box."
+    },
+    {
+      "phase": "unscored-example-wait",
+      "startFrame48k": 2330134,
+      "endFrame48k": 2522134,
+      "pcmSha256": "fec9afb531a8e036eba1d81651896e1b2c1f78b0234dbadc8e7549563f09407b"
+    },
+    {
+      "phase": "unscored-example-feedback",
+      "startFrame48k": 2522134,
+      "endFrame48k": 2902534,
+      "pcmSha256": "fe0692143a41d6f37fb6622645c98f405ca4fbb4a90e766d966670f8afd5744a",
+      "speechLeadFrames": 6725,
+      "speechTrailFrames": 39746,
+      "text": "B is the best answer. The woman is holding a wrapped bouquet, and the scissors are lying beside the open box."
+    },
+    {
+      "phase": "hide-unscored-example",
+      "startFrame48k": 2902534,
+      "endFrame48k": 2902534
+    },
+    {
+      "phase": "question-number",
+      "question": 1,
+      "startFrame48k": 2902534,
+      "endFrame48k": 2989894,
+      "pcmSha256": "fab126a2037435369fd47f3221821d5d42c273b76c7c9bbe2549c92b6bda8d7a",
+      "speechLeadFrames": 7037,
+      "speechTrailFrames": 41626,
+      "text": "Number 1."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 2989894,
+      "endFrame48k": 3006694,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 3006694,
+      "endFrame48k": 4449094,
+      "pcmSha256": "a776031403867e36a48470c29ee1597a21c00faefaf9c99f74a9d06265dd2c8b",
+      "speechLeadFrames": 7612,
+      "speechTrailFrames": 39589
+    },
+    {
+      "phase": "response",
+      "question": 1,
+      "startFrame48k": 4449094,
+      "endFrame48k": 4833094,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4833094,
+      "endFrame48k": 4929094,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/questions/Q001/media/audio/formal-groups/test-19/t19-g001.ogg",
+      "pcmSamples": 4929094,
+      "pcmSha256": "7e72201a31d1fb3da786cfc4a25f5bb834ad1179261f08b7b06ae181fd144830",
+      "decodedSamples": 4929094,
+      "leadingQuietSamples": 103006,
+      "trailingQuietSamples": 518698,
+      "bytes": 615682,
+      "sha256": "70beddbe815285e126ae7b023564446162671a7f09c3f09953098457c762551c",
+      "averageKbps": 48.0,
+      "maxAbsInZeroPhasesDecoded": 1
+    },
+    "practice": {
+      "path": "authoring/test-19/questions/Q001/media/audio/practice-groups/test-19/t19-g001.ogg",
+      "pcmSamples": 1634400,
+      "pcmSha256": "cc365e3e054938ce541ae7bb6d3f6b05f5bc78359058691a86f12945c42ee721",
+      "decodedSamples": 1634400,
+      "leadingQuietSamples": 103123,
+      "trailingQuietSamples": 134703,
+      "bytes": 208198,
+      "sha256": "bd387be92c33223c8d24bd36d1a94fa824d248b9a45c66ea85fd5f5ad40a8d34",
+      "averageKbps": 48.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

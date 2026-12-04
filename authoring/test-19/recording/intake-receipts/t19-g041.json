@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g041",
+  "questionNumbers": [
+    41,
+    42,
+    43
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g041/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "9c9752642a5910a0eafb7633d536d76096e8f5f7cf4db34c4032e5dc9b8061d9",
+      "wavSha256": "c87a049dcfd7aa3b91816de6eec7461e5cf44d042b2322543946164f91693cfe",
+      "pcmSha256": "a2dd19edef610d629fbb136a8288e523df6f547dcc98a5e3b82029cccb773d75",
+      "samples": 3832200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "8c009462fc4435bfd8a326172dffb0f503ab36e65907db26ff60080642641159",
+      "wavSha256": "bb2fb67c0147db1fa472468b31700ea83328c1cc10ac6f2c77d5b3d2496d92ed",
+      "pcmSha256": "4001ddff43f020c6b127c1b8d6368fdf1441c6aa54a600a90cacf753584911fb",
+      "samples": 1430280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "14f12e7942297d1a8fda8c0c1635857968cbfaa18c05d7cda3ec814323c58119",
+      "wavSha256": "301e1eb259d703d1ef56aef30db1a2281a45e4b2ad89cf8bf3ce02515156c159",
+      "pcmSha256": "54d435fb8631d91df958711922b514cf8f050f25e5c9ba9dcc928a7c5d65c843",
+      "samples": 232200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      266224
+    ],
+    [
+      382564,
+      794514
+    ],
+    [
+      910813,
+      1430280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3928200,
+      "pcmSha256": "a2dd19edef610d629fbb136a8288e523df6f547dcc98a5e3b82029cccb773d75",
+      "speechLeadFrames": 6845,
+      "speechTrailFrames": 16326
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3928200,
+      "endFrame48k": 4024200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 328200,
+      "pcmSha256": "54d435fb8631d91df958711922b514cf8f050f25e5c9ba9dcc928a7c5d65c843",
+      "speechLeadFrames": 7370,
+      "speechTrailFrames": 39158,
+      "text": "Questions 41 through 43 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 328200,
+      "endFrame48k": 345000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 345000,
+      "endFrame48k": 4177200,
+      "pcmSha256": "a2dd19edef610d629fbb136a8288e523df6f547dcc98a5e3b82029cccb773d75",
+      "speechLeadFrames": 6845,
+      "speechTrailFrames": 16326
+    },
+    {
+      "phase": "question-stem",
+      "question": 41,
+      "startFrame48k": 4177200,
+      "endFrame48k": 4443424,
+      "pcmSha256": "ddd87c0bc1294854e074ae2f60302285b0f705b98fc238b8eab7a36bbebd0d8a",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 17383,
+      "text": "Number 41. Which arrangement would best test the woman's initial idea?"
+    },
+    {
+      "phase": "response",
+      "question": 41,
+      "startFrame48k": 4443424,
+      "endFrame48k": 4827424,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 42,
+      "startFrame48k": 4827424,
+      "endFrame48k": 5239374,
+      "pcmSha256": "bd97ca7adaed20eccb63efce599fb970bccd3b61e5584fefdec970e703fbfb47",
+      "speechLeadFrames": 16958,
+      "speechTrailFrames": 16861,
+      "text": "Number 42. Where should a child and an adult sit to make a glider together without seeing the staff's example or blocking the aisle?"
+    },
+    {
+      "phase": "response",
+      "question": 42,
+      "startFrame48k": 5239374,
+      "endFrame48k": 5623374,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 43,
+      "startFrame48k": 5623374,
+      "endFrame48k": 6142841,
+      "pcmSha256": "087e7a14a5128d1433b95278313ee7e12b5095f7eb581de2fad9738cde8c72b9",
+      "speechLeadFrames": 16929,
+      "speechTrailFrames": 39332,
+      "text": "Number 43. One glider has landed, but two children in the same group have not thrown theirs. What should the child who threw the first glider do?"
+    },
+    {
+      "phase": "response",
+      "question": 43,
+      "startFrame48k": 6142841,
+      "endFrame48k": 6526841,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6526841,
+      "endFrame48k": 6622841,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g041/media/audio/formal-groups/test-19/t19-g041.ogg",
+      "pcmSamples": 6622841,
+      "pcmSha256": "a40f19df92c3e2b61a247210095b7b9a3da7f052213e2c4b6d38a0b25a8e6423",
+      "decodedSamples": 6622841,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518560,
+      "bytes": 825953,
+      "sha256": "010db751d911ee6d290d667fe0aeca9be3ca62692d7e693027591eb9a1a55691",
+      "averageKbps": 47.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g041/media/audio/practice-groups/test-19/t19-g041.ogg",
+      "pcmSamples": 4024200,
+      "pcmSha256": "9347369b0e9b85d661d10686693385b902d0bba0a9753123a68d90a6400b50bf",
+      "decodedSamples": 4024200,
+      "leadingQuietSamples": 101769,
+      "trailingQuietSamples": 110973,
+      "bytes": 602154,
+      "sha256": "05036d28491e209df13cdcbdd579318c95de4bf56799a0c489923ec988569f84",
+      "averageKbps": 57.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

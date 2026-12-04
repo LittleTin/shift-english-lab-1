@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g050",
+  "questionNumbers": [
+    50,
+    51,
+    52
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g050/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "9dfd564134d708dcfd3014bac6db7d2db8e173d72e3236d04a200e3e46d0f5a4",
+      "wavSha256": "66ef9a46cef284b46b454fdd4022f8e51ca4a73c81dfba7dc931b5e6f96088af",
+      "pcmSha256": "914871f3d0279a82e8d64a87e4d0d82ee6d2517d898b0e1d1b610b31b6042501",
+      "samples": 4972262,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "80e74da95ca676b3bdab91df21c7f730da919a30fc2b19d975987c41eb8d94b1",
+      "wavSha256": "74cc94c708947f9d5fe828c790a2a2828e199d50277257cf34aa4110888aebb9",
+      "pcmSha256": "6e524c457241181476624fe04f272996961559c4eb07d6fb10613be5a3c14599",
+      "samples": 1111680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6030a48956007a4230824787f8bede294de99e31311056d38e8adbcf10173df8",
+      "wavSha256": "919e8e2891fdb54bfcecd4da814c857cea05ed4b69463f494a440c8a2914f3cb",
+      "pcmSha256": "57abed2177b87143263920b394500d0ae32202ff8477197fee7261c9ad827903",
+      "samples": 222600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      320999
+    ],
+    [
+      436756,
+      726581
+    ],
+    [
+      844100,
+      1111680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 5068262,
+      "pcmSha256": "914871f3d0279a82e8d64a87e4d0d82ee6d2517d898b0e1d1b610b31b6042501",
+      "speechLeadFrames": 7507,
+      "speechTrailFrames": 40680
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5068262,
+      "endFrame48k": 5164262,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318600,
+      "pcmSha256": "57abed2177b87143263920b394500d0ae32202ff8477197fee7261c9ad827903",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39329,
+      "text": "Questions 50 through 52 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318600,
+      "endFrame48k": 335400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 335400,
+      "endFrame48k": 5307662,
+      "pcmSha256": "914871f3d0279a82e8d64a87e4d0d82ee6d2517d898b0e1d1b610b31b6042501",
+      "speechLeadFrames": 7507,
+      "speechTrailFrames": 40680
+    },
+    {
+      "phase": "question-stem",
+      "question": 50,
+      "startFrame48k": 5307662,
+      "endFrame48k": 5628661,
+      "pcmSha256": "d866a9f43bec96b61421422da71fbfaa66b4c993a7c2bc5c6ddded560fb9dd03",
+      "speechLeadFrames": 6814,
+      "speechTrailFrames": 17723,
+      "text": "Number 50. Which plan would keep the cleaning at Vale’s original total without delaying the floor crew?"
+    },
+    {
+      "phase": "response",
+      "question": 50,
+      "startFrame48k": 5628661,
+      "endFrame48k": 6012661,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 51,
+      "startFrame48k": 6012661,
+      "endFrame48k": 6302486,
+      "pcmSha256": "6297e93bca30b6a1496a4f9fc5527caa79586703c0fb734e5ae61699d40923f8",
+      "speechLeadFrames": 16981,
+      "speechTrailFrames": 16959,
+      "text": "Number 51. Why does Mrs. Tan want the ribbon added before the rug is rolled?"
+    },
+    {
+      "phase": "response",
+      "question": 51,
+      "startFrame48k": 6302486,
+      "endFrame48k": 6686486,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 52,
+      "startFrame48k": 6686486,
+      "endFrame48k": 6954066,
+      "pcmSha256": "ae9b3a60bbd8ac1519264e14fa4d2cce54f28dfbe8a06f61e6a576d24bfc6ce1",
+      "speechLeadFrames": 17060,
+      "speechTrailFrames": 39237,
+      "text": "Number 52. Which repair would meet Mrs. Tan’s request?"
+    },
+    {
+      "phase": "response",
+      "question": 52,
+      "startFrame48k": 6954066,
+      "endFrame48k": 7338066,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7338066,
+      "endFrame48k": 7434066,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g050/media/audio/formal-groups/test-19/t19-g050.ogg",
+      "pcmSamples": 7434066,
+      "pcmSha256": "e6eda20e553b8b2002d2b6d2dd302fdeee0ba10930bbe4df268ff8aaa6af7948",
+      "decodedSamples": 7434066,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518781,
+      "bytes": 883298,
+      "sha256": "9fe092445876649cd924ea79d48b9b92ccf95ac904b4d6d68d4630c513d8f223",
+      "averageKbps": 45.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g050/media/audio/practice-groups/test-19/t19-g050.ogg",
+      "pcmSamples": 5164262,
+      "pcmSha256": "dc60f4cb60b498029e6b3c3189da8c29dca53f5e0c1bb93918a74402020e7bce",
+      "decodedSamples": 5164262,
+      "leadingQuietSamples": 103407,
+      "trailingQuietSamples": 135706,
+      "bytes": 708673,
+      "sha256": "b76524c76372958e6c7676cfb9f532c8af0201bc0a8b361ef10c325c893b78f4",
+      "averageKbps": 52.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

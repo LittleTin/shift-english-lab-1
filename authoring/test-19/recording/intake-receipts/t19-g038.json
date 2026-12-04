@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g038",
+  "questionNumbers": [
+    38,
+    39,
+    40
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g038/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "2167da92fe1d012b1503d60e9bbb0f550315cb34af79c424decfee26b4bdbb0e",
+      "wavSha256": "dda99071f5f56d350c415bfd3700e5486d454375a7222efd5ed2e36636750ad3",
+      "pcmSha256": "a455686237988756d7df69ad3e9e7ecf11128b6be42c94e63782ba53ce34e636",
+      "samples": 3703800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "77f3ad9d74a71e156f504b3ddefc4bbc4fdeaab10be204f17852ad01a50ef4df",
+      "wavSha256": "50c593f0209bd7eb62ac4b54df3cc517e831170a20f76a57f0cfd1d845559c07",
+      "pcmSha256": "49e08b3740912df41541c45299aa094978895582dd14df7cfa4cad31d7e15bd7",
+      "samples": 1058280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "73ee7d37a70966869133df85a78d799b33c0eaafe7a9f9c88e15dcbb50ac2290",
+      "wavSha256": "42d5bfc8a0c9e556e95a7e5fcd963c5ce04d9af41820be05d355280590589981",
+      "pcmSha256": "810025fb1b2e1856bb20c3cbd3250cfcadace2086c1106756f118a238b70816b",
+      "samples": 216000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      220202
+    ],
+    [
+      336432,
+      581668
+    ],
+    [
+      698302,
+      1058280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3799800,
+      "pcmSha256": "a455686237988756d7df69ad3e9e7ecf11128b6be42c94e63782ba53ce34e636",
+      "speechLeadFrames": 8746,
+      "speechTrailFrames": 39642
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3799800,
+      "endFrame48k": 3895800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 312000,
+      "pcmSha256": "810025fb1b2e1856bb20c3cbd3250cfcadace2086c1106756f118a238b70816b",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38700,
+      "text": "Questions 38 through 40 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 312000,
+      "endFrame48k": 328800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 328800,
+      "endFrame48k": 4032600,
+      "pcmSha256": "a455686237988756d7df69ad3e9e7ecf11128b6be42c94e63782ba53ce34e636",
+      "speechLeadFrames": 8746,
+      "speechTrailFrames": 39642
+    },
+    {
+      "phase": "question-stem",
+      "question": 38,
+      "startFrame48k": 4032600,
+      "endFrame48k": 4252802,
+      "pcmSha256": "13e435ffa1897b23b3d7ebda70ef359e127b8e4cc96f056ad2a05aadd002bad8",
+      "speechLeadFrames": 7040,
+      "speechTrailFrames": 16981,
+      "text": "Number 38. Which plan fits what Dad wants to do?"
+    },
+    {
+      "phase": "response",
+      "question": 38,
+      "startFrame48k": 4252802,
+      "endFrame48k": 4636802,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 39,
+      "startFrame48k": 4636802,
+      "endFrame48k": 4882038,
+      "pcmSha256": "2307c63d9d7970b99ec5b56e6c002fae7f73e9df04f242eae64ac08fe8712d6d",
+      "speechLeadFrames": 17075,
+      "speechTrailFrames": 17573,
+      "text": "Number 39. How can the family accommodate what Ana wants?"
+    },
+    {
+      "phase": "response",
+      "question": 39,
+      "startFrame48k": 4882038,
+      "endFrame48k": 5266038,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 40,
+      "startFrame48k": 5266038,
+      "endFrame48k": 5626016,
+      "pcmSha256": "48f799e27e168bccc40092fcabbc86f5f99148f85800cde30e7f00740bdca51d",
+      "speechLeadFrames": 17219,
+      "speechTrailFrames": 38848,
+      "text": "Number 40. Which comparison can the twins make without guessing, using this year’s counting rule?"
+    },
+    {
+      "phase": "response",
+      "question": 40,
+      "startFrame48k": 5626016,
+      "endFrame48k": 6010016,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6010016,
+      "endFrame48k": 6106016,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g038/media/audio/formal-groups/test-19/t19-g038.ogg",
+      "pcmSamples": 6106016,
+      "pcmSha256": "532282815e4c11866e1825820df19ea9c3636186096317616b079691984b0c35",
+      "decodedSamples": 6106016,
+      "leadingQuietSamples": 103353,
+      "trailingQuietSamples": 518552,
+      "bytes": 772280,
+      "sha256": "0699ac88c465493fc6c6804785796cf9ccc07612b01511bd9df85c2e8ab733d8",
+      "averageKbps": 48.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g038/media/audio/practice-groups/test-19/t19-g038.ogg",
+      "pcmSamples": 3895800,
+      "pcmSha256": "4bf5454c2788b3e7f49f7418910fb1b5118c926af953a8dfbf91386423c54e64",
+      "decodedSamples": 3895800,
+      "leadingQuietSamples": 104509,
+      "trailingQuietSamples": 135447,
+      "bytes": 605718,
+      "sha256": "bf7021ee6a316d43b775bf067ade5d7098b0dd6092c4cb51f892ba488431c26e",
+      "averageKbps": 59.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g047",
+  "questionNumbers": [
+    47,
+    48,
+    49
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g047/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "0af05471248aec8b57d45902c43738b2b61aa78aa038b1dbc8fb1c003c743765",
+      "wavSha256": "e368fd70283f90071d2c52fb21907f80d2fa2d129a1e91cd9797a85ec1da89ac",
+      "pcmSha256": "442a0e21be590a7763b3db7ee1fdad834c51320815931275ee9f53541a3c8eba",
+      "samples": 3807254,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "6eaab03565469778e753599a285398402950871da463124addd95e53dc227430",
+      "wavSha256": "af57b8deccd95388fb3e33fc4c4c0ec11416a492c908dede3994248de1959548",
+      "pcmSha256": "7aabb067c8a8856fd4ef9017211e009469f69accf309e5ea3a372a87099590d0",
+      "samples": 1189680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d56b4de4e3658db573c87410c19afbef0b4c06253e0fb4dc0db0cef92a4d86e4",
+      "wavSha256": "25bbd4d038fd0ad41e74e72052e12d4e535849d44828c43976c8e5957438cf90",
+      "pcmSha256": "f7eb37597a33bb6eb2e5a158bd94014ca8c9dac437b59ad9fb9a84c1784ee8f1",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      270447
+    ],
+    [
+      386650,
+      761071
+    ],
+    [
+      877704,
+      1189680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3903254,
+      "pcmSha256": "442a0e21be590a7763b3db7ee1fdad834c51320815931275ee9f53541a3c8eba",
+      "speechLeadFrames": 7189,
+      "speechTrailFrames": 41282
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3903254,
+      "endFrame48k": 3999254,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "f7eb37597a33bb6eb2e5a158bd94014ca8c9dac437b59ad9fb9a84c1784ee8f1",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38852,
+      "text": "Questions 47 through 49 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 4158854,
+      "pcmSha256": "442a0e21be590a7763b3db7ee1fdad834c51320815931275ee9f53541a3c8eba",
+      "speechLeadFrames": 7189,
+      "speechTrailFrames": 41282
+    },
+    {
+      "phase": "question-stem",
+      "question": 47,
+      "startFrame48k": 4158854,
+      "endFrame48k": 4429301,
+      "pcmSha256": "4f44ca2a014a2b059dcec36e249e24831adeb37e6390f33c0185fe2f7f5d2c70",
+      "speechLeadFrames": 7003,
+      "speechTrailFrames": 17061,
+      "text": "Number 47. What can the instructor already record about Nell’s riding?"
+    },
+    {
+      "phase": "response",
+      "question": 47,
+      "startFrame48k": 4429301,
+      "endFrame48k": 4813301,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 48,
+      "startFrame48k": 4813301,
+      "endFrame48k": 5187722,
+      "pcmSha256": "a67120f171ea7234cad0006d28114b4e6b2e1ff68360de3df117b5cbe33032ec",
+      "speechLeadFrames": 16810,
+      "speechTrailFrames": 17848,
+      "text": "Number 48. Which note would justify closing Evie’s repair request, not just show that the bell works?"
+    },
+    {
+      "phase": "response",
+      "question": 48,
+      "startFrame48k": 5187722,
+      "endFrame48k": 5571722,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 49,
+      "startFrame48k": 5571722,
+      "endFrame48k": 5883698,
+      "pcmSha256": "73b455c75c8f103f05063cbf98019d37ec9130be95e2c21af8608e61073d5d0a",
+      "speechLeadFrames": 17232,
+      "speechTrailFrames": 39205,
+      "text": "Number 49. What adjustments would bring both of Jae’s tyres to the right pressure?"
+    },
+    {
+      "phase": "response",
+      "question": 49,
+      "startFrame48k": 5883698,
+      "endFrame48k": 6267698,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6267698,
+      "endFrame48k": 6363698,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g047/media/audio/formal-groups/test-19/t19-g047.ogg",
+      "pcmSamples": 6363698,
+      "pcmSha256": "5ba5f148fd2f001fa220ce2457b37017977660ebd0f2bc40f8b2dfeb5838dc23",
+      "decodedSamples": 6363698,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518681,
+      "bytes": 725862,
+      "sha256": "676cc24544f32abf6852fa38736573681cf22f5372d023515d8da19d7067458d",
+      "averageKbps": 43.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g047/media/audio/practice-groups/test-19/t19-g047.ogg",
+      "pcmSamples": 3999254,
+      "pcmSha256": "86449e52c8c0ff90f1c578f59449a08c65505eb0420944d1ab1c989446675b30",
+      "decodedSamples": 3999254,
+      "leadingQuietSamples": 101467,
+      "trailingQuietSamples": 136703,
+      "bytes": 542521,
+      "sha256": "39eccd9c0bd6ca7e3ef53731946fe64bd7a63796f1e3970ec646cb5f8eee1a1c",
+      "averageKbps": 52.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

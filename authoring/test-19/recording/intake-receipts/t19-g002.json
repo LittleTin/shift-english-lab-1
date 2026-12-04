@@ -1,0 +1,135 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g002",
+  "questionNumbers": [
+    2
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-001-031.json",
+    "sha256": "8559a5b898abcc6a40ebc92f623dfe489b3704441cd8b8b510f7219a1b455f39"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g002/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "dba95a8010a944fc76060b0bc41e33dd6a34937b416c92916c182c49ffe67500",
+      "wavSha256": "fcec8d707769d7746539acad3db57935d96ff8b8ede6f4154268f4947aafb701",
+      "pcmSha256": "b1c86a8b253b1e7ae8cf7e37982ddd6591b988f2169234729f37ef18de3d25b2",
+      "samples": 1424400,
+      "attempt": 1
+    },
+    "question-number": {
+      "ssmlSha256": "04e5e121e7e340c6e930813029e6eeb6e22871b1e1961bdb0a711ac93263e35b",
+      "wavSha256": "18bb6eea5993ec855ba49de4955b009947e586c9ce3ff21ae4a2896f0445c46f",
+      "pcmSha256": "17cb9e83e9a182a284c1fe050cc007c3b9c663bee0e8d1f8f87c9b799563f478",
+      "samples": 87360,
+      "attempt": 1
+    }
+  },
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 1520400,
+      "pcmSha256": "b1c86a8b253b1e7ae8cf7e37982ddd6591b988f2169234729f37ef18de3d25b2",
+      "speechLeadFrames": 7241,
+      "speechTrailFrames": 39481
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 1520400,
+      "endFrame48k": 1616400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "question-number",
+      "question": 2,
+      "startFrame48k": 96000,
+      "endFrame48k": 183360,
+      "pcmSha256": "17cb9e83e9a182a284c1fe050cc007c3b9c663bee0e8d1f8f87c9b799563f478",
+      "speechLeadFrames": 6621,
+      "speechTrailFrames": 40128,
+      "text": "Number 2."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 183360,
+      "endFrame48k": 200160,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 200160,
+      "endFrame48k": 1624560,
+      "pcmSha256": "b1c86a8b253b1e7ae8cf7e37982ddd6591b988f2169234729f37ef18de3d25b2",
+      "speechLeadFrames": 7241,
+      "speechTrailFrames": 39481
+    },
+    {
+      "phase": "response",
+      "question": 2,
+      "startFrame48k": 1624560,
+      "endFrame48k": 2008560,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2008560,
+      "endFrame48k": 2104560,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/questions/Q002/media/audio/formal-groups/test-19/t19-g002.ogg",
+      "pcmSamples": 2104560,
+      "pcmSha256": "a9cca04f6eb3fb0b6277f2982353e07c09d645d7cd88d5f04fadfb8aa7aa84a5",
+      "decodedSamples": 2104560,
+      "leadingQuietSamples": 102614,
+      "trailingQuietSamples": 519073,
+      "bytes": 219113,
+      "sha256": "8a4b89527edcdee9293a1d966e6a9e6f80dcb30449d9bc747f00998cef51a65b",
+      "averageKbps": 40.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/questions/Q002/media/audio/practice-groups/test-19/t19-g002.ogg",
+      "pcmSamples": 1616400,
+      "pcmSha256": "089cc5fe76aca246379226b4fa155d3cdb24cac087850843e72310ebb399c1ec",
+      "decodedSamples": 1616400,
+      "leadingQuietSamples": 102175,
+      "trailingQuietSamples": 134946,
+      "bytes": 206759,
+      "sha256": "baf3a169caf138019dc5a5fb12c1867701b08f94a7702426f56765d637d9f791",
+      "averageKbps": 49.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

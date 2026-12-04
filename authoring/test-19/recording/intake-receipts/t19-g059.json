@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g059",
+  "questionNumbers": [
+    59,
+    60,
+    61
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g059/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "eb39cb0ac8f54e5b4c9e88a6e05c86133569277a23d7acf9defee1af8a1028f1",
+      "wavSha256": "13bd7e401eac04fe2ab2202e780520cd443a72236cf74696caed1a5a9fba0dcb",
+      "pcmSha256": "d5e9d34428b90a73adafc84882fea24b86c33d8e41303d10f12f10b39d81b9e1",
+      "samples": 4078887,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "72a5d941fcfd054368a4cb5404407721fe0de432e3dbcd558b093cd09537d19e",
+      "wavSha256": "4455ed2dd0832a0d267dd5a16846de889c028f0e3007017b50644919b741cd67",
+      "pcmSha256": "42556bb57e98b1d47865010c969e40ef2be46cfa327823e2393fd5a1f0f3b9ec",
+      "samples": 1405080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "88c1dfe16d1217d33a85b5aedc020b66f7226a28c5806a2c3a83ae1abaef1adb",
+      "wavSha256": "d79b9d6b113be123421fa6711a771f20745055bbebdb3aa6363865338717bc27",
+      "pcmSha256": "c79720b7b62afc1601a68abf44f2552bff7610ab0ab53b0845ebb10c89188a1c",
+      "samples": 238800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      311233
+    ],
+    [
+      427175,
+      730776
+    ],
+    [
+      847202,
+      1405080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4174887,
+      "pcmSha256": "d5e9d34428b90a73adafc84882fea24b86c33d8e41303d10f12f10b39d81b9e1",
+      "speechLeadFrames": 7608,
+      "speechTrailFrames": 41880
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4174887,
+      "endFrame48k": 4270887,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334800,
+      "pcmSha256": "c79720b7b62afc1601a68abf44f2552bff7610ab0ab53b0845ebb10c89188a1c",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 38844,
+      "text": "Questions 59 through 61 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334800,
+      "endFrame48k": 351600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351600,
+      "endFrame48k": 4430487,
+      "pcmSha256": "d5e9d34428b90a73adafc84882fea24b86c33d8e41303d10f12f10b39d81b9e1",
+      "speechLeadFrames": 7608,
+      "speechTrailFrames": 41880
+    },
+    {
+      "phase": "question-stem",
+      "question": 59,
+      "startFrame48k": 4430487,
+      "endFrame48k": 4741720,
+      "pcmSha256": "b313b188a93180e991a0e77ba859f2da8ce5d6598b79df8190251d2721793699",
+      "speechLeadFrames": 7049,
+      "speechTrailFrames": 17443,
+      "text": "Number 59. What should the café put on the board to describe the tasting offer accurately?"
+    },
+    {
+      "phase": "response",
+      "question": 59,
+      "startFrame48k": 4741720,
+      "endFrame48k": 5125720,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 60,
+      "startFrame48k": 5125720,
+      "endFrame48k": 5429321,
+      "pcmSha256": "c8239b2b417acba40658d1614f35af0d70d8562d9df14e22d406d141c447e48c",
+      "speechLeadFrames": 16963,
+      "speechTrailFrames": 18270,
+      "text": "Number 60. What can the speakers reasonably report to the aunt about the two pastries?"
+    },
+    {
+      "phase": "response",
+      "question": 60,
+      "startFrame48k": 5429321,
+      "endFrame48k": 5813321,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 61,
+      "startFrame48k": 5813321,
+      "endFrame48k": 6371199,
+      "pcmSha256": "077e3e7ecbb4a8d60513936ef0d4557a72bebb8f2ae54e3380c18c76005a64db",
+      "speechLeadFrames": 17058,
+      "speechTrailFrames": 39609,
+      "text": "Number 61. A customer takes a free taste, buys an apple pastry from the café and buys napkins from the aunt. Which items earn a café stamp?"
+    },
+    {
+      "phase": "response",
+      "question": 61,
+      "startFrame48k": 6371199,
+      "endFrame48k": 6755199,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6755199,
+      "endFrame48k": 6851199,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g059/media/audio/formal-groups/test-19/t19-g059.ogg",
+      "pcmSamples": 6851199,
+      "pcmSha256": "93e0ae710fa64fe8cd2ef02a7cca741419197eb013894478315b05b3ddbe3398",
+      "decodedSamples": 6851199,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518451,
+      "bytes": 799742,
+      "sha256": "9f377e819634f3dfd13d91c974f6e13b8918ef0594674e78bdfccb9f74f636b7",
+      "averageKbps": 44.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g059/media/audio/practice-groups/test-19/t19-g059.ogg",
+      "pcmSamples": 4270887,
+      "pcmSha256": "9f22bfd3c3107c7f372520d6b1037b8359be79b8d886e55035fe1393a349f702",
+      "decodedSamples": 4270887,
+      "leadingQuietSamples": 103545,
+      "trailingQuietSamples": 137624,
+      "bytes": 576974,
+      "sha256": "661c65eaaf55ad49432894a13c574b1067a31be322e049784afaa79c6f7171ac",
+      "averageKbps": 51.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

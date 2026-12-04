@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g053",
+  "questionNumbers": [
+    53,
+    54,
+    55
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g053/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "c199b5e0f240adcd6696f44a11787aea0d682b4d2b2489679f1509db9c633ab7",
+      "wavSha256": "c96573e9ab00b95fd53aa500fd476bc24fd3fd5f8720b7f342d1b842665e04cd",
+      "pcmSha256": "77ebe2db2f4af9ae2f39a2bc91fc8c3bf7a1ee19fa3597eb3c048cc4fe7a2665",
+      "samples": 3846600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3f7f0e3b3f169ea3eccd79a21a5dd585ffca8a922cc3735d2265f6f693f8abc7",
+      "wavSha256": "731945b886c966cd859c6d62773b87fd339bef972ddcfbe80e849eb79aa4d686",
+      "pcmSha256": "e7292c35e8d086a49abf4df6be7a8a2cc8e0b33b34f3ffcd3affc0ec29d724f2",
+      "samples": 1732680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6719a5c54f95f86e7cb6b5e528decb3c4bfeb6ef0b7338d3353c7bd0fe33438d",
+      "wavSha256": "e4833dfd361fce14d8c2e48a4a5fd5bcb59a33417e5dae80750a952e38916225",
+      "pcmSha256": "b7d1dd02cd1dee3eff4171a4ee0b66fcd085f9f25cd92b97eba50c1677d8c07b",
+      "samples": 238200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      498535
+    ],
+    [
+      614336,
+      1017033
+    ],
+    [
+      1133437,
+      1732680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3942600,
+      "pcmSha256": "77ebe2db2f4af9ae2f39a2bc91fc8c3bf7a1ee19fa3597eb3c048cc4fe7a2665",
+      "speechLeadFrames": 6932,
+      "speechTrailFrames": 39671
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3942600,
+      "endFrame48k": 4038600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 334200,
+      "pcmSha256": "b7d1dd02cd1dee3eff4171a4ee0b66fcd085f9f25cd92b97eba50c1677d8c07b",
+      "speechLeadFrames": 7407,
+      "speechTrailFrames": 39022,
+      "text": "Questions 53 through 55 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 334200,
+      "endFrame48k": 351000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 351000,
+      "endFrame48k": 4197600,
+      "pcmSha256": "77ebe2db2f4af9ae2f39a2bc91fc8c3bf7a1ee19fa3597eb3c048cc4fe7a2665",
+      "speechLeadFrames": 6932,
+      "speechTrailFrames": 39671
+    },
+    {
+      "phase": "question-stem",
+      "question": 53,
+      "startFrame48k": 4197600,
+      "endFrame48k": 4696135,
+      "pcmSha256": "5bfad381fb6fef7a7927e8cdaa404d38bf673f566e4307f3dd648db8a683eb25",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17106,
+      "text": "Number 53. How should they show that the invitation can go into an envelope, be closed, and come out again without flattening the seal or tearing the envelope?"
+    },
+    {
+      "phase": "response",
+      "question": 53,
+      "startFrame48k": 4696135,
+      "endFrame48k": 5080135,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 54,
+      "startFrame48k": 5080135,
+      "endFrame48k": 5482832,
+      "pcmSha256": "188488f339cbddf62f7922880257653e337268317b822b666189a99712fe016d",
+      "speechLeadFrames": 17385,
+      "speechTrailFrames": 17339,
+      "text": "Number 54. The buyer says, “So this sample contains no cotton at all?” Which reply is supported?"
+    },
+    {
+      "phase": "response",
+      "question": 54,
+      "startFrame48k": 5482832,
+      "endFrame48k": 5866832,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 55,
+      "startFrame48k": 5866832,
+      "endFrame48k": 6466075,
+      "pcmSha256": "2752c6fce5c886a0b564b304f8652791ffb3fa354a3faf2570489217b17c093a",
+      "speechLeadFrames": 16924,
+      "speechTrailFrames": 40021,
+      "text": "Number 55. If the buyer switches to a flat seal but still wants a string closure and the same outer paper she touched, what can the speakers offer from the two ordering options described?"
+    },
+    {
+      "phase": "response",
+      "question": 55,
+      "startFrame48k": 6466075,
+      "endFrame48k": 6850075,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6850075,
+      "endFrame48k": 6946075,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g053/media/audio/formal-groups/test-19/t19-g053.ogg",
+      "pcmSamples": 6946075,
+      "pcmSha256": "6f55d3980702d4e9d4f6044d9dd630a2e7019b1a589533cfb16441abd59fcb85",
+      "decodedSamples": 6946075,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518704,
+      "bytes": 813694,
+      "sha256": "3127b9bd8e7c03799a07f8628e192c66e166ae3d2d58cbef9b5d88f5fd400130",
+      "averageKbps": 45.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g053/media/audio/practice-groups/test-19/t19-g053.ogg",
+      "pcmSamples": 4038600,
+      "pcmSha256": "ffe7a5affae0975816812cc2f69807c0480cc004f21fb8639dfa0f82b4807d86",
+      "decodedSamples": 4038600,
+      "leadingQuietSamples": 102817,
+      "trailingQuietSamples": 135598,
+      "bytes": 541008,
+      "sha256": "4477a1a4464dfe3df0bd063107b143fb479f0a4c6f35465ade02db1e0d9d5449",
+      "averageKbps": 51.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

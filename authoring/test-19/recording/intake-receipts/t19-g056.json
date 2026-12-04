@@ -1,0 +1,210 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g056",
+  "questionNumbers": [
+    56,
+    57,
+    58
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g056/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "91647fc15764eb3d8d983b2ef8102191a5f28ff3a8cc6202bd793c79fd688f71",
+      "wavSha256": "64b34eb7c814d06cbcaee0240f30bea57e936b1b344c1685d36bd9714a4508d6",
+      "pcmSha256": "40840d46c66130d4860c754cd51e58525446c7ff1b18c7eaa08dd87dfa032a7f",
+      "samples": 3627843,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "8578b90dcf6ff1505aefb13df0baf325b5a56c08e9f5a08a658c57c6344a26ed",
+      "wavSha256": "3ce29031a81b8765fc20f58a08d9b8ca88288ffe00c04839b437587c481ecd42",
+      "pcmSha256": "ad998bf9aebf1f92c7e127fa6005ab33c786c8339e449d7e893e7ad9d5645e26",
+      "samples": 1318080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "e96730ce48a9b14f5aabbb99348af51dd01c4da2c3b6b2df63f37b1771283cbb",
+      "wavSha256": "a205fda3a05114192e5607ed2a5915c5a47928ebf394467a419c44d2f44e4aee",
+      "pcmSha256": "823907a5766d57d7036ad50fd04c2d1dda9ec5554b0b9fae2ad185294c8f2117",
+      "samples": 234000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      391488
+    ],
+    [
+      508002,
+      785034
+    ],
+    [
+      901254,
+      1318080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3723843,
+      "pcmSha256": "40840d46c66130d4860c754cd51e58525446c7ff1b18c7eaa08dd87dfa032a7f",
+      "speechLeadFrames": 6667,
+      "speechTrailFrames": 38904
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3723843,
+      "endFrame48k": 3819843,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330000,
+      "pcmSha256": "823907a5766d57d7036ad50fd04c2d1dda9ec5554b0b9fae2ad185294c8f2117",
+      "speechLeadFrames": 7371,
+      "speechTrailFrames": 38864,
+      "text": "Questions 56 through 58 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330000,
+      "endFrame48k": 346800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 346800,
+      "endFrame48k": 3974643,
+      "pcmSha256": "40840d46c66130d4860c754cd51e58525446c7ff1b18c7eaa08dd87dfa032a7f",
+      "speechLeadFrames": 6667,
+      "speechTrailFrames": 38904
+    },
+    {
+      "phase": "question-stem",
+      "question": 56,
+      "startFrame48k": 3974643,
+      "endFrame48k": 4366131,
+      "pcmSha256": "5455ca5c531d28967a358bc36b9fb688614edf3d11c918b53c8284e00a386907",
+      "speechLeadFrames": 6994,
+      "speechTrailFrames": 17062,
+      "text": "Number 56. How should they prepare the first clue so Kit can find it and the other children don’t read it before he arrives?"
+    },
+    {
+      "phase": "response",
+      "question": 56,
+      "startFrame48k": 4366131,
+      "endFrame48k": 4750131,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 57,
+      "startFrame48k": 4750131,
+      "endFrame48k": 5027163,
+      "pcmSha256": "b8dfc979cb46433842d1e838bfc7af8be9558ffa1938e6beed0e975e2ee2dbb8",
+      "speechLeadFrames": 17040,
+      "speechTrailFrames": 16854,
+      "text": "Number 57. What can the speakers conclude about the clue in the trial run?"
+    },
+    {
+      "phase": "response",
+      "question": 57,
+      "startFrame48k": 5027163,
+      "endFrame48k": 5411163,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 58,
+      "startFrame48k": 5411163,
+      "endFrame48k": 5827989,
+      "pcmSha256": "ac93ea169120a60365a7536424844b105358cd5db76f089eb0e7ba667ee3f336",
+      "speechLeadFrames": 17083,
+      "speechTrailFrames": 38856,
+      "text": "Number 58. Which setup lets the children see the clock and reach the treasure without opening a cupboard or changing the clue?"
+    },
+    {
+      "phase": "response",
+      "question": 58,
+      "startFrame48k": 5827989,
+      "endFrame48k": 6211989,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6211989,
+      "endFrame48k": 6307989,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g056/media/audio/formal-groups/test-19/t19-g056.ogg",
+      "pcmSamples": 6307989,
+      "pcmSha256": "12a9e090cfd4aa6c6535223cfb1ba2efe296190b7017cfec8da52ced7c915455",
+      "decodedSamples": 6307989,
+      "leadingQuietSamples": 103369,
+      "trailingQuietSamples": 518538,
+      "bytes": 700481,
+      "sha256": "30126be0d80d77a6502d2c46b94fb8d2e464325f9df7c3aeb992c58bd488336c",
+      "averageKbps": 42.6,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g056/media/audio/practice-groups/test-19/t19-g056.ogg",
+      "pcmSamples": 3819843,
+      "pcmSha256": "abd04e1e4800f6db6a8979edc9e8383d4b62b5217311531e36badd7d9d87c386",
+      "decodedSamples": 3819843,
+      "leadingQuietSamples": 102574,
+      "trailingQuietSamples": 134333,
+      "bytes": 494434,
+      "sha256": "d39f53f29d85d3ca3c97ad963d004df378ca1b83a396d2ff0e9903633524124d",
+      "averageKbps": 49.7,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "(?<=hadn’t )read\\b",
+        "<phoneme alphabet=\"ipa\" ph=\"rɛd\">read</phoneme>"
+      ]
+    ]
+  }
+}

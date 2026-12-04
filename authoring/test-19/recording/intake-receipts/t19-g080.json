@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-071-100.json",
+    "sha256": "48a93d2dcbff0bbc171b11ee25dd9c07570ea6e35152d8fd47851f91257af3ff"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "237292f07c49f62ac6aa25d3efc640cc68c5e115114a21e761b56fc9eb9e97fb",
+      "wavSha256": "f8da53c3b8c174e71d9ab3031d48f577445db89e91004cc9cc628881cccc4827",
+      "pcmSha256": "a4a16092c2c3e0435a658ac57485ed7afff2b1cd4d2bc78973ec47058a216e14",
+      "samples": 3557400,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "ecbed2412e6d1b69aca792306ae5788f79dfdf50c177f4ca8b68163ac5b4eff4",
+      "wavSha256": "ef7247f4df037ab44a78085d2aff21508acab825b392b9fcbd9614fbc3414b32",
+      "pcmSha256": "64b1947726029a2be2e81186c285338d658f796f0854a96e74a55f2fe6647ee1",
+      "samples": 1505280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "833dadca650e99a44d7ce9161b2f949308554915489eea16b1dbe85225a712ec",
+      "wavSha256": "8dcccd320aa61b50f0c89ab6ddf71074498b16e09b9d97638e9cc744f2bb3266",
+      "pcmSha256": "40e7c2aff8d4715dff6885306c8c2a16a57772e186b7dfd254569d92ca971710",
+      "samples": 195600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      529212
+    ],
+    [
+      645210,
+      1126449
+    ],
+    [
+      1242493,
+      1505280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3653400,
+      "pcmSha256": "a4a16092c2c3e0435a658ac57485ed7afff2b1cd4d2bc78973ec47058a216e14",
+      "speechLeadFrames": 6825,
+      "speechTrailFrames": 39010
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3653400,
+      "endFrame48k": 3749400,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 291600,
+      "pcmSha256": "40e7c2aff8d4715dff6885306c8c2a16a57772e186b7dfd254569d92ca971710",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 80 through 82 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 291600,
+      "endFrame48k": 308400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 308400,
+      "endFrame48k": 3865800,
+      "pcmSha256": "a4a16092c2c3e0435a658ac57485ed7afff2b1cd4d2bc78973ec47058a216e14",
+      "speechLeadFrames": 6825,
+      "speechTrailFrames": 39010
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 3865800,
+      "endFrame48k": 4395012,
+      "pcmSha256": "e94c0d4506f04794be828f1e4a1c0f5cd3501ccfc047ca01b0e4d9cca4036427",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 17093,
+      "text": "Number 80. What should a volunteer suggest to a visitor who wants a short, complete story in large print for the bus and wants to match the text to the original drawings at home?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 4395012,
+      "endFrame48k": 4779012,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 4779012,
+      "endFrame48k": 5260251,
+      "pcmSha256": "6031446860bfc77fc5ea398436e027d3cad772db0ed78a7bc82a63f81ec0bdcc",
+      "speechLeadFrames": 16993,
+      "speechTrailFrames": 17028,
+      "text": "Number 81. An existing news subscriber recommends a title and asks for one reminder about it. What should staff do with the slip?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 5260251,
+      "endFrame48k": 5644251,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 5644251,
+      "endFrame48k": 5907038,
+      "pcmSha256": "7ea549269521d7a58ee26a04a85d062e31f7757683aa1a1c49cc85744cc0f0b3",
+      "speechLeadFrames": 16809,
+      "speechTrailFrames": 39549,
+      "text": "Number 82. What should the trail-card sign tell visitors?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 5907038,
+      "endFrame48k": 6291038,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6291038,
+      "endFrame48k": 6387038,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g080/media/audio/formal-groups/test-19/t19-g080.ogg",
+      "pcmSamples": 6387038,
+      "pcmSha256": "79538fcb02c671f42a212e96db4283224edcaf22b7c34ebc9c921a8c55e1872e",
+      "decodedSamples": 6387038,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 519182,
+      "bytes": 769031,
+      "sha256": "6d5d83f04beb6618795fbc49e09baf231def00777530ed91719feee07811a805",
+      "averageKbps": 46.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g080/media/audio/practice-groups/test-19/t19-g080.ogg",
+      "pcmSamples": 3749400,
+      "pcmSha256": "8505324c9ad0413a3a27ad8203b02037343ce6f8c93f3be8d077a8b3accc75fc",
+      "decodedSamples": 3749400,
+      "leadingQuietSamples": 102790,
+      "trailingQuietSamples": 134819,
+      "bytes": 535163,
+      "sha256": "5c9bf2e7b603ff9103d53dc7acd925a294fdf32b94e0bea03c327d2037eb171e",
+      "averageKbps": 54.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

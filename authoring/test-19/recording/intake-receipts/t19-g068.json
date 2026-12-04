@@ -1,0 +1,201 @@
+{
+  "testId": "test-19",
+  "edition": "t19",
+  "lockVersion": "t19-q-lock-v1",
+  "questionLockCommit": "1101348235484dc29a131d1dc626dcc546bad4bb",
+  "groupId": "t19-g068",
+  "questionNumbers": [
+    68,
+    69,
+    70
+  ],
+  "manuscript": {
+    "file": "authoring/test-19/recording/manuscript-032-070.json",
+    "sha256": "8b119c77dff0904d5ffd1de2ee9ea8c2a8b583c7a9abec03614fdb320b8f8165"
+  },
+  "lockedGroupSource": "authoring/test-19/groups/t19-g068/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G056 'read' (rɛd), G062 'live' (laɪv) and G074 'close' (kləʊs) carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "3d3e264c23a51429c0d514d235c0a2f28e0c3217e8aa78f885fe62f251f3b062",
+      "wavSha256": "53a01aa62cbe5067d92a79221b9948692fa995df10b1e3801e53eab7a3457363",
+      "pcmSha256": "a634d166cb862e433ee27cd387254b11725e66416b248426f4181e85e8cc3f0e",
+      "samples": 4064522,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "3f431dfc7be756dc8f145f2987bb02831e550132547555ec4fc0d7653cf60273",
+      "wavSha256": "eec7572f94a831ddf022ed798395c7d3568d64dc171b35307b0efddd46225a6e",
+      "pcmSha256": "517f38d1d675caf2e208fc2011be65ecd44ea93d182da840e742d68d96dbd485",
+      "samples": 1124880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "0e4dc1df51a1b3a14a37bc122701d3d515d76e4069463d8ec8f5b7b39bbf5f21",
+      "wavSha256": "33a77eea1ed3cd41510f11d6acaeddbb06353eab2a8fe322928e609d963e8ca5",
+      "pcmSha256": "9c4a8d29b6f8e881da9b270ac5d8afb03d84a2ab03a6aabce6bcd120436bec2b",
+      "samples": 255000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      307538
+    ],
+    [
+      423680,
+      750096
+    ],
+    [
+      866297,
+      1124880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4160522,
+      "pcmSha256": "a634d166cb862e433ee27cd387254b11725e66416b248426f4181e85e8cc3f0e",
+      "speechLeadFrames": 7515,
+      "speechTrailFrames": 40502
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4160522,
+      "endFrame48k": 4256522,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 351000,
+      "pcmSha256": "9c4a8d29b6f8e881da9b270ac5d8afb03d84a2ab03a6aabce6bcd120436bec2b",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38781,
+      "text": "Questions 68 through 70 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 351000,
+      "endFrame48k": 367800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 367800,
+      "endFrame48k": 4432322,
+      "pcmSha256": "a634d166cb862e433ee27cd387254b11725e66416b248426f4181e85e8cc3f0e",
+      "speechLeadFrames": 7515,
+      "speechTrailFrames": 40502
+    },
+    {
+      "phase": "question-stem",
+      "question": 68,
+      "startFrame48k": 4432322,
+      "endFrame48k": 4739860,
+      "pcmSha256": "dfc047aba114d92dd42346975461a69e7075738c97a118ccb036a63694f216ba",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 16946,
+      "text": "Number 68. Look at the graphic. Which table should the family choose?"
+    },
+    {
+      "phase": "response",
+      "question": 68,
+      "startFrame48k": 4739860,
+      "endFrame48k": 5123860,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 69,
+      "startFrame48k": 5123860,
+      "endFrame48k": 5450276,
+      "pcmSha256": "40ea70ca45a6aed2d25c202b00e57cec14012843be4bcb5cb20a0abeb43fd550",
+      "speechLeadFrames": 17225,
+      "speechTrailFrames": 16893,
+      "text": "Number 69. How should the family help Ben find out whether he likes the flatbread on its own?"
+    },
+    {
+      "phase": "response",
+      "question": 69,
+      "startFrame48k": 5450276,
+      "endFrame48k": 5834276,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 70,
+      "startFrame48k": 5834276,
+      "endFrame48k": 6092859,
+      "pcmSha256": "5bb3b79b6ca4b796e503525ee52506d509730941f568c1c1f9f6b27fc917188a",
+      "speechLeadFrames": 17224,
+      "speechTrailFrames": 39463,
+      "text": "Number 70. What should the others do while Tess is on her way?"
+    },
+    {
+      "phase": "response",
+      "question": 70,
+      "startFrame48k": 6092859,
+      "endFrame48k": 6476859,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6476859,
+      "endFrame48k": 6572859,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-19/groups/t19-g068/media/audio/formal-groups/test-19/t19-g068.ogg",
+      "pcmSamples": 6572859,
+      "pcmSha256": "15c0befeb4aed9c12e5b3b9380853b6d732c1762fe072da53e948cb61d49fe27",
+      "decodedSamples": 6572859,
+      "leadingQuietSamples": 103352,
+      "trailingQuietSamples": 518700,
+      "bytes": 737089,
+      "sha256": "737d9699a4dc220cadb3fe7d5e753cc865bedc3ab95d1e0cd252b7ede34df03f",
+      "averageKbps": 43.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-19/groups/t19-g068/media/audio/practice-groups/test-19/t19-g068.ogg",
+      "pcmSamples": 4256522,
+      "pcmSha256": "f8a635ead17e75f53b88ec217d8135cd32d1245578dd8e99ea45bf650a880185",
+      "decodedSamples": 4256522,
+      "leadingQuietSamples": 103311,
+      "trailingQuietSamples": 136032,
+      "bytes": 566316,
+      "sha256": "e9aabe59037a391aa35961a918e596680f46664b49a685c8126c1f2687c95cd3",
+      "averageKbps": 51.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
