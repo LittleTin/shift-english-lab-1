@@ -1,0 +1,295 @@
+{
+  "pinnedLock": "t20-q-lock-v2",
+  "deliveryCommit": "2c754fa211605b0c2b8c58a39e3ad08fd73e3b9d",
+  "status": "focused pronunciation observations; not a full audio or release pass",
+  "models": [
+    "Whisper Base.en blind on both modes",
+    "streaming Zipformer independent blind on both modes"
+  ],
+  "acousticMethod": "Praat Burg formants and pitch on actual Opus-decoded waveform; approximate word windows from blind audio timestamps; no human audition",
+  "salientObservations": {
+    "G025": "Both Base outputs recognize “second visitor read the sign”. Approximate vowel tracks have F1 increasing to around 400–525 Hz; no claim based on orthography alone. Before-and-after chronology stays explicit.",
+    "G032": "Both Base outputs recognize can read cards aloud and have it read to the whole room. Same-speaker “can read” has a clear high-front approximately 198–295 Hz F1, 1830–2407 Hz F2; second token has higher F1/lower F2 in the track, consistent with the intended contrast, but shorter and less cleanly segmented.",
+    "G050": "Both Base outputs identify shipping lead and recognize project lead(s) says; stem Q051 lead’s is also recognized apart from possessive tokenization. The relevant voiced windows include lower F1 and high F2 consistent with a high-front vowel. No alternative reading as led was supported by the group recognition.",
+    "G068": "Both Base outputs recognize Jo read the words, couldn’t read and then read the answer. Same-speaker first read has more open vowel F1 than the later infinitives, whose F2 climbs above 2650 Hz.",
+    "G086": "Both Base outputs recover read out a parent’s note and must be the wind. First token has open vowel ~485–635 Hz F1 with F2 around 1220–1880 Hz during selected midpoint frames; wind’s onset strongly colors F2, no phoneme claimed solely from word orthography.",
+    "G095": "Same voice infinitive and past/participle recovered in both Base modes. Infinitive selected F1 ~285–350 Hz with F2 >2450 Hz; later perfect-form voiced segment selected F1 approximately 570–730 Hz and lower F2, supporting distinct vowels. No evidence of a swapped realization."
+  },
+  "rawEvidenceSha256": {
+    "targeted-acoustics.json": "ee230c613c4d17f6e4f5b225f35c68e7419e9a65bfd66f1fe3f614caab18a9d1",
+    "targeted-times.json": "239c3ac585e5897b95378cd27882f8c723799358f227e52458d9a60f2ea31933",
+    "base-targeted-blind.jsonl": "7ba567d4112843e01dd2d24afd84e54e5ec68fe36dddd47d5ebc2d21bde8f0c0",
+    "zip-blind.jsonl": "c81cd117607b1915522782333f6df48f37fadc9ac236318767dd2b0dd17c6f41",
+    "focus-clue-gaps20-base.json": "0deb3b37d9898b3caa0e20186522b3b1ac1627c941bb005e9941d1ba559b4ede",
+    "focus-clue-gaps20-small.json": "195ed0f78aafed3ddbc332b55945766b73633fe3b98c69c447de09b71856aa9d"
+  },
+  "formalWordWindows": {
+    "t20-g025": [
+      [
+        "The second visitor read the sign, asked",
+        15.442,
+        15.922
+      ]
+    ],
+    "t20-g032": [
+      [
+        "names. We can read cards aloud from",
+        120.907,
+        121.228
+      ],
+      [
+        "not have it read to the whole",
+        127.147,
+        127.448
+      ]
+    ],
+    "t20-g050": [
+      [
+        "it. The project leads says we saved",
+        23.837,
+        24.278
+      ],
+      [
+        "teams. The shipping lead missed a problem",
+        55.938,
+        56.417
+      ],
+      [
+        "address the project lead S -concern without",
+        112.511,
+        112.961
+      ]
+    ],
+    "t20-g068": [
+      [
+        "playing drums. Joe read the words above",
+        51.695,
+        52.155
+      ],
+      [
+        "drums. He couldn't read the little answer",
+        69.255,
+        69.605
+      ],
+      [
+        "guessing first, then read the answer herself.",
+        74.615,
+        74.985
+      ]
+    ],
+    "t20-g086": [
+      [
+        "the discussion he read out a parent's",
+        23.405,
+        23.705
+      ],
+      [
+        "Must be the wind. The pupils won't",
+        59.125,
+        59.505
+      ]
+    ],
+    "t20-g095": [
+      [
+        "first visitor to read it, he said.",
+        50.465,
+        50.805
+      ],
+      [
+        "so she hasn't read it yet.",
+        63.105,
+        63.355
+      ]
+    ]
+  },
+  "focusedClueFollowup": {
+    "G032/Q034": "Both modes preserve optional sharing versus private discussion; focused Base spells the past participle red while Small spells read. Not a missing phrase.",
+    "G065/Q065": {
+      "state": "hold for adjudication, not a confirmed mispronunciation",
+      "lock": "t20-q-lock-v2",
+      "expected": "The cleaning team will wash the pads after each group.",
+      "estimatedWordWindowSeconds": {
+        "formal": [
+          36.15,
+          36.35
+        ],
+        "practice": [
+          30.075,
+          30.275
+        ]
+      },
+      "widerReviewWindowSeconds": {
+        "formal": [
+          31.075,
+          41.075
+        ],
+        "practice": [
+          25.0,
+          35.0
+        ]
+      },
+      "result": "Both unprompted Whispers hear parts in the full excerpt; other windows produce part/pot, Zipformer pat. Oval connector and separate voice track alone do not eliminate Ridge; wash after each group and no personal covers plus chart strongly suggest washable pads, but the noun is the decisive direct cue. Not a human audition. No lock edits or take selection."
+    },
+    "G065/Q066": "The phrase omitted by full-context Small is recovered by focused Base in both modes (I’ve already got the answer. What I don’t know is what to tell my colleague).",
+    "G068/Q068": "The bottom-edge clause omitted in broad Base is recovered by focused Base in both modes, and by Zipformer in broad transcription."
+  },
+  "pairedFocusedBlindRaw": {
+    "base": [
+      {
+        "group": "t20-g032",
+        "mode": "formal",
+        "name": "opening",
+        "start": 19.738,
+        "end": 42.737,
+        "asr": "I'm rehearsing our opening for the Small Business Association, and you won't have to explain the problem twice. Sarther thought that meant the same advisor would always call back. Yesterday, she emailed photos of a leak at her shop. up. We acknowledged the email, but nobody has opened a case for her yet. An advisor can pick up the note-"
+      },
+      {
+        "group": "t20-g032",
+        "mode": "formal",
+        "name": "consent-when-read-aloud",
+        "start": 111.037,
+        "end": 128.037,
+        "asr": "The chair also asked us not to call on anyone by name. The question cards have room for more than one answer and don't ask for names. We can read cards aloud from the front. Some guests may want to talk through an idea with the person beside them but not have it red to the whole room."
+      },
+      {
+        "group": "t20-g032",
+        "mode": "practice",
+        "name": "opening",
+        "start": 2.0,
+        "end": 25.0,
+        "asr": "I'm rehearsing our opening for the Small Business Association, and you won't have to explain the problem twice. Sarther thought that meant the same advisor would always call back. Yesterday she emailed photos of a leak at her shop. up. We acknowledged the email, but nobody has opened a case for her yet. An advisor can pick up the note-"
+      },
+      {
+        "group": "t20-g032",
+        "mode": "practice",
+        "name": "consent-when-read-aloud",
+        "start": 93.3,
+        "end": 110.3,
+        "asr": "The chair also asked us not to call on anyone by name. The question cards have room for more than one answer and don't ask for names. We can read cards aloud from the front. Some guests may want to talk through an idea with the person beside them but not have it red to the whole room."
+      },
+      {
+        "group": "t20-g065",
+        "mode": "formal",
+        "name": "pads-and-covers",
+        "start": 31.075,
+        "end": 41.075,
+        "asr": "And we are sharing the kids between groups. The cleaning team will wash the parts after each group. We aren't getting personal covers for this batch."
+      },
+      {
+        "group": "t20-g065",
+        "mode": "formal",
+        "name": "purpose-of-customer-response",
+        "start": 39.075,
+        "end": 56.075,
+        "asr": "Here's one of the calls we'll practice. A customer says, I've already got the answer. What I don't know is what to tell my colleague. In rehearsal, Finn explained the answer again with more detail."
+      },
+      {
+        "group": "t20-g065",
+        "mode": "practice",
+        "name": "pads-and-covers",
+        "start": 25.0,
+        "end": 35.0,
+        "asr": "And we are sharing the kids between groups. The cleaning team will wash the parts after each group. We aren't getting personal covers for this batch."
+      },
+      {
+        "group": "t20-g065",
+        "mode": "practice",
+        "name": "purpose-of-customer-response",
+        "start": 33.0,
+        "end": 50.0,
+        "asr": "Here's one of the calls we'll practice. A customer says, I've already got the answer. What I don't know is what to tell my colleague. In rehearsal, Fin explained the answer again with more detail."
+      },
+      {
+        "group": "t20-g068",
+        "mode": "formal",
+        "name": "bottom-edge-and-clips",
+        "start": 20.025,
+        "end": 36.025,
+        "asr": "one falls open when I hang it. The flap is attached along its bottom edge. The first line of the question sits right against the middle of the top edge, but the top corners are blank. The wide clip covers that whole edge. the little ones fit."
+      },
+      {
+        "group": "t20-g068",
+        "mode": "practice",
+        "name": "bottom-edge-and-clips",
+        "start": 15.0,
+        "end": 31.0,
+        "asr": "one falls open when I hang it. The flap is attached along its bottom edge. The first line of the question sits right against the middle of the top edge, but the top corners are blank. The wide clip covers that whole edge. the little ones fit."
+      }
+    ],
+    "small": [
+      {
+        "group": "t20-g032",
+        "mode": "formal",
+        "name": "opening",
+        "start": 19.738,
+        "end": 42.737,
+        "asr": "I'm rehearsing our opening for the Small Business Association, and you won't have to explain the problem twice. Sar thought that meant the same advisor would always call back. Yesterday, she emailed photos of a leak at her shop. We acknowledged the email, but nobody has opened a case for her yet. An advisor can pick up the note."
+      },
+      {
+        "group": "t20-g032",
+        "mode": "formal",
+        "name": "consent-when-read-aloud",
+        "start": 111.037,
+        "end": 128.037,
+        "asr": "The chair also asked us not to call on anyone by name. The question cards have room for more than one answer and don't ask for names. We can read cards aloud from the front. Some guests may want to talk through an idea with the person beside them but not have it read to the whole room."
+      },
+      {
+        "group": "t20-g032",
+        "mode": "practice",
+        "name": "opening",
+        "start": 2.0,
+        "end": 25.0,
+        "asr": "I'm rehearsing our opening for the Small Business Association, and you won't have to explain the problem twice. Sar thought that meant the same advisor would always call back. Yesterday she emailed photos of a leak at her shop. We acknowledged the email, but nobody has opened a case for her yet. An advisor can pick up the note."
+      },
+      {
+        "group": "t20-g032",
+        "mode": "practice",
+        "name": "consent-when-read-aloud",
+        "start": 93.3,
+        "end": 110.3,
+        "asr": "The chair also asked us not to call on anyone by name. The question cards have room for more than one answer and don't ask for names. We can read cards aloud from the front. Some guests may want to talk through an idea with the person beside them but not have it read to the whole room."
+      },
+      {
+        "group": "t20-g065",
+        "mode": "formal",
+        "name": "pads-and-covers",
+        "start": 31.075,
+        "end": 41.075,
+        "asr": "And we are sharing the kits between groups. The cleaning team will wash the parts after each group. We aren't getting personal covers for this batch."
+      },
+      {
+        "group": "t20-g065",
+        "mode": "formal",
+        "name": "purpose-of-customer-response",
+        "start": 39.075,
+        "end": 56.075,
+        "asr": "personal covers for this batch. Here's one of the calls we'll practice. A customer says, I've already got the answer. What I don't know is what to tell my colleague. In rehearsal, Finn explained the answer again with more detail."
+      },
+      {
+        "group": "t20-g065",
+        "mode": "practice",
+        "name": "pads-and-covers",
+        "start": 25.0,
+        "end": 35.0,
+        "asr": "And we are sharing the kits between groups. The cleaning team will wash the parts after each group. We aren't getting personal covers for this batch."
+      },
+      {
+        "group": "t20-g065",
+        "mode": "practice",
+        "name": "purpose-of-customer-response",
+        "start": 33.0,
+        "end": 50.0,
+        "asr": "personal covers for this batch. Here's one of the calls we'll practice. A customer says, I've already got the answer. What I don't know is what to tell my colleague. In rehearsal, Finn explained the answer again with more detail."
+      },
+      {
+        "group": "t20-g068",
+        "mode": "formal",
+        "name": "bottom-edge-and-clips",
+        "start": 20.025,
+        "end": 36.025,
+        "asr": "This one falls open when I hang it. The flap is attached along its bottom edge. The first line of the question sits right against the middle of the top edge, but the top corners are blank. The wide clip covers that whole edge. little one's fit."
+      }
+    ]
+  },
+  "scopedRetainedReleaseState": "Neither exam-lock nor deployment created. Secondary broad QA continues."
+}
