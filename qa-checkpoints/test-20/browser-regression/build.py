@@ -3,7 +3,7 @@ import argparse,hashlib,json,re,shutil,subprocess,sys,tarfile,tempfile
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 MAIN='538687059ffab8a3c6357a683730ef26cc83c441'
-INTAKE='2c754fa211605b0c2b8c58a39e3ad08fd73e3b9d'
+INTAKE='d2917f68b2cda37d9d23dd9f9b1ef82c35bfca9a'
 TOOLS='2c754fa211605b0c2b8c58a39e3ad08fd73e3b9d'
 MAIN_PATHS=('index.html','question-debug.html','assets/app.js','assets/style.css','assets/favicon.svg',
  'assets/question-uuid.js','assets/shift-sync-config.js','assets/shift-sync-records.js','data')
