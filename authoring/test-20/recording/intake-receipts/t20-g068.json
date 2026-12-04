@@ -1,0 +1,210 @@
+{
+  "testId": "test-20",
+  "edition": "t20",
+  "lockVersion": "t20-q-lock-v2",
+  "questionLockCommit": "4303eef6d637c22422eb4784cb52c55a6d71a174",
+  "groupId": "t20-g068",
+  "questionNumbers": [
+    68,
+    69,
+    70
+  ],
+  "manuscript": {
+    "file": "authoring/test-20/recording/manuscript-032-070.json",
+    "sha256": "2fa868a6466d21aeeddf40ea6c2ae52f9b00d86d4044d13953ed4052486807d4"
+  },
+  "lockedGroupSource": "authoring/test-20/groups/t20-g068/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; 'read' (rɛd) in G025, G032, G068, G086 and G095, 'lead' (liːd) twice in G050 and once in its question stem, and 'wind' (wɪnd) in G086 carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d97810975a0b11b821ad6c5a4a0306ffa54f8c8da43db9b5e67c2751fea15fbd",
+      "wavSha256": "ae3ecf499b99223b40de2f1236ff5a46144bce7eb93ddbbc8d60d59b51f0bc52",
+      "pcmSha256": "a49243becd4eef17e4395f1c498689be662b2c4f0bd55d766cf2a0b6b86adc1e",
+      "samples": 4027332,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "65a8eda9eb3030b7adbf62f689ccffbe5a98728c075d4b72fe1687f474dd10b6",
+      "wavSha256": "4696571f66d4bed691d47c34e0e9121917aef75c116103eceb2d8f69f31dfb56",
+      "pcmSha256": "35b4af87724dfb4066b7e0d289fa703b92db2ae60f76404bba05f0937102029d",
+      "samples": 1130280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "87d0c6920334f216a36de131c592ea496e921e520c381521e51042cdf126e3f6",
+      "wavSha256": "f3a783cb3b94c326f8b38ee0206544527595267be8d80a928187778f05676a0e",
+      "pcmSha256": "dfcb6881a054c8ac13dc73294d9284c6ef40263682228b251a15ed916e69aa28",
+      "samples": 224400,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      361055
+    ],
+    [
+      477389,
+      778221
+    ],
+    [
+      894497,
+      1130280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4123332,
+      "pcmSha256": "a49243becd4eef17e4395f1c498689be662b2c4f0bd55d766cf2a0b6b86adc1e",
+      "speechLeadFrames": 8998,
+      "speechTrailFrames": 42448
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4123332,
+      "endFrame48k": 4219332,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 320400,
+      "pcmSha256": "dfcb6881a054c8ac13dc73294d9284c6ef40263682228b251a15ed916e69aa28",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 38697,
+      "text": "Questions 68 through 70 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 320400,
+      "endFrame48k": 337200,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 337200,
+      "endFrame48k": 4364532,
+      "pcmSha256": "a49243becd4eef17e4395f1c498689be662b2c4f0bd55d766cf2a0b6b86adc1e",
+      "speechLeadFrames": 8998,
+      "speechTrailFrames": 42448
+    },
+    {
+      "phase": "question-stem",
+      "question": 68,
+      "startFrame48k": 4364532,
+      "endFrame48k": 4725587,
+      "pcmSha256": "8c09438d628003c65913522aadec16a41903128b797ab033c707ed9d8bcbb983",
+      "speechLeadFrames": 6869,
+      "speechTrailFrames": 17088,
+      "text": "Number 68. How should the speakers hang the card so visitors can read the question before uncovering the answer?"
+    },
+    {
+      "phase": "response",
+      "question": 68,
+      "startFrame48k": 4725587,
+      "endFrame48k": 5109587,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 69,
+      "startFrame48k": 5109587,
+      "endFrame48k": 5410419,
+      "pcmSha256": "d716c137b2ee9060168c776260c1e5bd30fbc4171654845bde1c12af2d3dcfce",
+      "speechLeadFrames": 16931,
+      "speechTrailFrames": 17676,
+      "text": "Number 69. What should the speakers do about the whisper instruction and the joke card?"
+    },
+    {
+      "phase": "response",
+      "question": 69,
+      "startFrame48k": 5410419,
+      "endFrame48k": 5794419,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 70,
+      "startFrame48k": 5794419,
+      "endFrame48k": 6030202,
+      "pcmSha256": "c16a64c97851e25e1888153926a9c3c748ae72a27bfdfe0f6617397ba5cdb0ab",
+      "speechLeadFrames": 17224,
+      "speechTrailFrames": 38560,
+      "text": "Number 70. How should they set up the joke for Dee?"
+    },
+    {
+      "phase": "response",
+      "question": 70,
+      "startFrame48k": 6030202,
+      "endFrame48k": 6414202,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6414202,
+      "endFrame48k": 6510202,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-20/groups/t20-g068/media/audio/formal-groups/test-20/t20-g068.ogg",
+      "pcmSamples": 6510202,
+      "pcmSha256": "40e41db1f7c765f8189583b5f89848bf4f901384166a6519e4d8b279c351a2fc",
+      "decodedSamples": 6510202,
+      "leadingQuietSamples": 103368,
+      "trailingQuietSamples": 518535,
+      "bytes": 781948,
+      "sha256": "62611a78c6396cbb07186ece6c2ab1b309aeedb596b8b0d92c7da0672847eb22",
+      "averageKbps": 46.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-20/groups/t20-g068/media/audio/practice-groups/test-20/t20-g068.ogg",
+      "pcmSamples": 4219332,
+      "pcmSha256": "546b1370a156958fa9b6c5b4c1775c7b3aad892b81a0de0bece810a222717771",
+      "decodedSamples": 4219332,
+      "leadingQuietSamples": 104736,
+      "trailingQuietSamples": 137895,
+      "bytes": 608350,
+      "sha256": "a0ea2b56542ed58d21fd0d626cbaf7f639dad7866640fd8bfeef0f900e1d0cde",
+      "averageKbps": 55.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "(?<=Jo )read\\b(?= the words)",
+        "<phoneme alphabet=\"ipa\" ph=\"rɛd\">read</phoneme>"
+      ]
+    ]
+  }
+}

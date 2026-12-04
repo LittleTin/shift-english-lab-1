@@ -1,0 +1,220 @@
+{
+  "testId": "test-20",
+  "edition": "t20",
+  "lockVersion": "t20-q-lock-v2",
+  "questionLockCommit": "4303eef6d637c22422eb4784cb52c55a6d71a174",
+  "groupId": "t20-g050",
+  "questionNumbers": [
+    50,
+    51,
+    52
+  ],
+  "manuscript": {
+    "file": "authoring/test-20/recording/manuscript-032-070.json",
+    "sha256": "2fa868a6466d21aeeddf40ea6c2ae52f9b00d86d4044d13953ed4052486807d4"
+  },
+  "lockedGroupSource": "authoring/test-20/groups/t20-g050/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; 'read' (rɛd) in G025, G032, G068, G086 and G095, 'lead' (liːd) twice in G050 and once in its question stem, and 'wind' (wɪnd) in G086 carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "ef05e6a398be5adcd208a706119cffa839f8668f5eae961854d30de6a716282f",
+      "wavSha256": "cdbfea645150cecacec7c20503ef0f16b96e6e42eceff56a699f195e024ddb31",
+      "pcmSha256": "8dffcf52f19f8c36492d7bc91b45e060a529cd4d8b2beffa6f46286dddfba3d7",
+      "samples": 4232660,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "66f3b89605e058e510bdc34fcfbe419df82040e27429f9e0804ad77e7742a814",
+      "wavSha256": "cb786cfe41c26a289ce578e92efb82cf983e0123f9bf7baef33e78b26343a48a",
+      "pcmSha256": "eee393ce6e381aebcda9f678f54ec3bdb60aa9c2abeba513e8f7d88fb9d2468f",
+      "samples": 1250880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "6030a48956007a4230824787f8bede294de99e31311056d38e8adbcf10173df8",
+      "wavSha256": "7b7b06fc40cacf35d05761c87018b01c26ab36ddadd637aa1c303c17598545cc",
+      "pcmSha256": "2692d12cdc802433101f5272b462b178ed6f2a899417153e1e4028c6bee2128f",
+      "samples": 222600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      246403
+    ],
+    [
+      362823,
+      742990
+    ],
+    [
+      859100,
+      1250880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4328660,
+      "pcmSha256": "8dffcf52f19f8c36492d7bc91b45e060a529cd4d8b2beffa6f46286dddfba3d7",
+      "speechLeadFrames": 6953,
+      "speechTrailFrames": 44466
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4328660,
+      "endFrame48k": 4424660,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318600,
+      "pcmSha256": "2692d12cdc802433101f5272b462b178ed6f2a899417153e1e4028c6bee2128f",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39329,
+      "text": "Questions 50 through 52 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318600,
+      "endFrame48k": 335400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 335400,
+      "endFrame48k": 4568060,
+      "pcmSha256": "8dffcf52f19f8c36492d7bc91b45e060a529cd4d8b2beffa6f46286dddfba3d7",
+      "speechLeadFrames": 6953,
+      "speechTrailFrames": 44466
+    },
+    {
+      "phase": "question-stem",
+      "question": 50,
+      "startFrame48k": 4568060,
+      "endFrame48k": 4814463,
+      "pcmSha256": "79f965502004f5b4121876c64787c1484964d74f0f7ea005502cd4bb9d1fbf19",
+      "speechLeadFrames": 6814,
+      "speechTrailFrames": 17515,
+      "text": "Number 50. Which statement about the pilot could the speakers support?"
+    },
+    {
+      "phase": "response",
+      "question": 50,
+      "startFrame48k": 4814463,
+      "endFrame48k": 5198463,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 51,
+      "startFrame48k": 5198463,
+      "endFrame48k": 5578630,
+      "pcmSha256": "85989216484df228f78b464cefadf731c54253c28a5fcae6bd7b3016caca30dd",
+      "speechLeadFrames": 17062,
+      "speechTrailFrames": 17719,
+      "text": "Number 51. What change would best address the project lead’s concern without losing information the teams need?"
+    },
+    {
+      "phase": "response",
+      "question": 51,
+      "startFrame48k": 5578630,
+      "endFrame48k": 5962630,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 52,
+      "startFrame48k": 5962630,
+      "endFrame48k": 6354410,
+      "pcmSha256": "d82651540eeeda381c3f73ef9446f56fbfc0ea96fbacee0893372477d74f8125",
+      "speechLeadFrames": 17060,
+      "speechTrailFrames": 39145,
+      "text": "Number 52. What should the speakers send when there are settled decisions and a separate choice for the client to make?"
+    },
+    {
+      "phase": "response",
+      "question": 52,
+      "startFrame48k": 6354410,
+      "endFrame48k": 6738410,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6738410,
+      "endFrame48k": 6834410,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-20/groups/t20-g050/media/audio/formal-groups/test-20/t20-g050.ogg",
+      "pcmSamples": 6834410,
+      "pcmSha256": "ce80a6bba8456a8881b431733c22036a3e9f96f30b1dd2ebc3d217e04ef6e550",
+      "decodedSamples": 6834410,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518944,
+      "bytes": 804348,
+      "sha256": "6f6eeb6be9ec28ee5812c3422629804c202980c85fe448e8a267b28d8cd96bbc",
+      "averageKbps": 45.2,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-20/groups/t20-g050/media/audio/practice-groups/test-20/t20-g050.ogg",
+      "pcmSamples": 4424660,
+      "pcmSha256": "6c72d3b7d0415d17ee941b8f20ff027f9d60d997cc4d1fdfa3aac659b19ea5de",
+      "decodedSamples": 4424660,
+      "leadingQuietSamples": 102854,
+      "trailingQuietSamples": 140172,
+      "bytes": 603882,
+      "sha256": "b4cf3101719b74fbb63f6ca85cbab8847ef2009d358f22170029b967d6528e26",
+      "averageKbps": 52.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "(?<=The project )lead\\b(?= says)",
+        "<phoneme alphabet=\"ipa\" ph=\"liːd\">lead</phoneme>"
+      ],
+      [
+        "(?<=The shipping )lead\\b(?= missed)",
+        "<phoneme alphabet=\"ipa\" ph=\"liːd\">lead</phoneme>"
+      ]
+    ],
+    "stems": [
+      [
+        "(?<=project )lead\\b(?=’s concern)",
+        "<phoneme alphabet=\"ipa\" ph=\"liːd\">lead</phoneme>"
+      ]
+    ]
+  }
+}

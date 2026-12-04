@@ -1,0 +1,201 @@
+{
+  "testId": "test-20",
+  "edition": "t20",
+  "lockVersion": "t20-q-lock-v2",
+  "questionLockCommit": "4303eef6d637c22422eb4784cb52c55a6d71a174",
+  "groupId": "t20-g080",
+  "questionNumbers": [
+    80,
+    81,
+    82
+  ],
+  "manuscript": {
+    "file": "authoring/test-20/recording/manuscript-071-100.json",
+    "sha256": "97fdcb0ca67b75d9daf31ad353b3cce58231f6998556eee3cb30562242711bbd"
+  },
+  "lockedGroupSource": "authoring/test-20/groups/t20-g080/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; 'read' (rɛd) in G025, G032, G068, G086 and G095, 'lead' (liːd) twice in G050 and once in its question stem, and 'wind' (wɪnd) in G086 carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "d2dcd0d28abcaade194019aa2ee35ef49bae2d690a49d7f6c0c3ba4838b90903",
+      "wavSha256": "444f6dd4567f19a442b3b371f74eebab6a15f628b3d8ae5332d27deff57e2f67",
+      "pcmSha256": "be7fb76276d73dc2ed112d7d8d500924b42ad4e84d671c4fb1fa6be7458648fc",
+      "samples": 4345800,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "80249dd9d6da9d52fad90a12ad2a59ceb0860f4c7f0982aefc7ab3f0be7ae1b6",
+      "wavSha256": "8fa297baf4be3261ba2a31458bd8107f6bcbd472464e8d84fad3f18412b78651",
+      "pcmSha256": "a19c9afafa1e187a1e7cb191d62e4fb0377351429cdcf65348af97e8f72b42d9",
+      "samples": 1130280,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "833dadca650e99a44d7ce9161b2f949308554915489eea16b1dbe85225a712ec",
+      "wavSha256": "ea58939282a743cbb483ced34a5ebac3119317e27edfbf1ba110c5e59232d55c",
+      "pcmSha256": "30a8ac4fd102244f2310c40b25c50d8ebfdd0a1bb9308dd49b963bab41e42be3",
+      "samples": 195600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      269366
+    ],
+    [
+      385461,
+      694470
+    ],
+    [
+      810696,
+      1130280
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4441800,
+      "pcmSha256": "be7fb76276d73dc2ed112d7d8d500924b42ad4e84d671c4fb1fa6be7458648fc",
+      "speechLeadFrames": 5277,
+      "speechTrailFrames": 39173
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4441800,
+      "endFrame48k": 4537800,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 291600,
+      "pcmSha256": "30a8ac4fd102244f2310c40b25c50d8ebfdd0a1bb9308dd49b963bab41e42be3",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39862,
+      "text": "Questions 80 through 82 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 291600,
+      "endFrame48k": 308400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 308400,
+      "endFrame48k": 4654200,
+      "pcmSha256": "be7fb76276d73dc2ed112d7d8d500924b42ad4e84d671c4fb1fa6be7458648fc",
+      "speechLeadFrames": 5277,
+      "speechTrailFrames": 39173
+    },
+    {
+      "phase": "question-stem",
+      "question": 80,
+      "startFrame48k": 4654200,
+      "endFrame48k": 4923566,
+      "pcmSha256": "db817959202ed662cb442f89b41a3ab66bcfa0c1c827209f5147ef3dacd4acad",
+      "speechLeadFrames": 6828,
+      "speechTrailFrames": 17214,
+      "text": "Number 80. How could the coach best prepare Luis to follow the routine at home?"
+    },
+    {
+      "phase": "response",
+      "question": 80,
+      "startFrame48k": 4923566,
+      "endFrame48k": 5307566,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 81,
+      "startFrame48k": 5307566,
+      "endFrame48k": 5616575,
+      "pcmSha256": "b9caf6a275ca5bcc51051448759d6d90cbc2b2550e9dc49a99587da0012ed10e",
+      "speechLeadFrames": 17220,
+      "speechTrailFrames": 17219,
+      "text": "Number 81. What change would address Cora’s concern without removing what she enjoys?"
+    },
+    {
+      "phase": "response",
+      "question": 81,
+      "startFrame48k": 5616575,
+      "endFrame48k": 6000575,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 82,
+      "startFrame48k": 6000575,
+      "endFrame48k": 6320159,
+      "pcmSha256": "ff2b2bf8f93fb154baaed82513ed81ccec850dea2dc43aec6b25fe75ed89a546",
+      "speechLeadFrames": 16903,
+      "speechTrailFrames": 39332,
+      "text": "Number 82. Which newsletter line best makes the distinction the speaker wants?"
+    },
+    {
+      "phase": "response",
+      "question": 82,
+      "startFrame48k": 6320159,
+      "endFrame48k": 6704159,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6704159,
+      "endFrame48k": 6800159,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-20/groups/t20-g080/media/audio/formal-groups/test-20/t20-g080.ogg",
+      "pcmSamples": 6800159,
+      "pcmSha256": "bd558522ea83e15b108e225132a6942ce74771c3967b1f7905e7358cba32ad4b",
+      "decodedSamples": 6800159,
+      "leadingQuietSamples": 103356,
+      "trailingQuietSamples": 518409,
+      "bytes": 805857,
+      "sha256": "b416f9618861d0da301e137c34eef531c952ad35154abe2daa88f4f92a0560bf",
+      "averageKbps": 45.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-20/groups/t20-g080/media/audio/practice-groups/test-20/t20-g080.ogg",
+      "pcmSamples": 4537800,
+      "pcmSha256": "97596ac4e4a06eaf35d5624a42b28743b8677fb4fd9620f73d63615c9eb669a5",
+      "decodedSamples": 4537800,
+      "leadingQuietSamples": 101176,
+      "trailingQuietSamples": 133935,
+      "bytes": 631102,
+      "sha256": "460e0fda298eeb7d557405d139b0689daeb61ed0f2a6853fd6329c8284df13e9",
+      "averageKbps": 53.4,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

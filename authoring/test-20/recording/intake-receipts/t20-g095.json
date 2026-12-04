@@ -1,0 +1,210 @@
+{
+  "testId": "test-20",
+  "edition": "t20",
+  "lockVersion": "t20-q-lock-v2",
+  "questionLockCommit": "4303eef6d637c22422eb4784cb52c55a6d71a174",
+  "groupId": "t20-g095",
+  "questionNumbers": [
+    95,
+    96,
+    97
+  ],
+  "manuscript": {
+    "file": "authoring/test-20/recording/manuscript-071-100.json",
+    "sha256": "97fdcb0ca67b75d9daf31ad353b3cce58231f6998556eee3cb30562242711bbd"
+  },
+  "lockedGroupSource": "authoring/test-20/groups/t20-g095/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; 'read' (rɛd) in G025, G032, G068, G086 and G095, 'lead' (liːd) twice in G050 and once in its question stem, and 'wind' (wɪnd) in G086 carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "eacb15a676d02afef84243a0119ae627a7195fea881ce999673cacf2c8269492",
+      "wavSha256": "b9e988150e5698366c2d218430bb0b0625c011fb6610bcee5ded6792aa73f77c",
+      "pcmSha256": "94dd968847630629ccfe2c0552b6ca82cadc6450a41caf4141e9278df58599dd",
+      "samples": 2751600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d2de05aa5816e7d6e49229251dd16e8741bf4f5b61697eb4637b6b8a6d633096",
+      "wavSha256": "d1e2db46fc9f5c4a8e2948f1f85a10b351da2a945b7ce43a6311164e8d533f98",
+      "pcmSha256": "62c96fa8614917a279bcbcff87ca56ed876510f7701237b94dd7bc85bd27dabf",
+      "samples": 1072080,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "d2e5e8c1fb9582783b3a6e04565e21119ce1e4924e40cce1906eb1c38d252df8",
+      "wavSha256": "9c61dc460bb882784abe96096a3e73aa7f97b28a5a424b494331cab841b2df4a",
+      "pcmSha256": "947f85606c2fc4b8b093d2544cd99be91f9aad73d83ce3e6908bde48bb31e5d2",
+      "samples": 222000,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      241582
+    ],
+    [
+      357854,
+      670260
+    ],
+    [
+      786613,
+      1072080
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 2847600,
+      "pcmSha256": "94dd968847630629ccfe2c0552b6ca82cadc6450a41caf4141e9278df58599dd",
+      "speechLeadFrames": 7134,
+      "speechTrailFrames": 16720
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 2847600,
+      "endFrame48k": 2943600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 318000,
+      "pcmSha256": "947f85606c2fc4b8b093d2544cd99be91f9aad73d83ce3e6908bde48bb31e5d2",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 39863,
+      "text": "Questions 95 through 97 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 318000,
+      "endFrame48k": 334800,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 334800,
+      "endFrame48k": 3086400,
+      "pcmSha256": "94dd968847630629ccfe2c0552b6ca82cadc6450a41caf4141e9278df58599dd",
+      "speechLeadFrames": 7134,
+      "speechTrailFrames": 16720
+    },
+    {
+      "phase": "question-stem",
+      "question": 95,
+      "startFrame48k": 3086400,
+      "endFrame48k": 3327982,
+      "pcmSha256": "3693bf6b18857f62e27989921b644819f9514e44aba73643e210397d669fce97",
+      "speechLeadFrames": 6881,
+      "speechTrailFrames": 18209,
+      "text": "Number 95. How should the guide introduce the pupil’s page?"
+    },
+    {
+      "phase": "response",
+      "question": 95,
+      "startFrame48k": 3327982,
+      "endFrame48k": 3711982,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 96,
+      "startFrame48k": 3711982,
+      "endFrame48k": 4024388,
+      "pcmSha256": "6b5c5a90b9394f86b6b492717a6c6efc1c2d6871d100e5c89219e9761471e4a2",
+      "speechLeadFrames": 16978,
+      "speechTrailFrames": 18000,
+      "text": "Number 96. What can the guide accurately say about the whistle and Mrs. Bell’s account?"
+    },
+    {
+      "phase": "response",
+      "question": 96,
+      "startFrame48k": 4024388,
+      "endFrame48k": 4408388,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 97,
+      "startFrame48k": 4408388,
+      "endFrame48k": 4693855,
+      "pcmSha256": "3b8fc83e356370233e938ae6f708ae2a4c6181c2cfbd7b9284e5dd248b211cb0",
+      "speechLeadFrames": 17068,
+      "speechTrailFrames": 39865,
+      "text": "Number 97. What should the guides do with the former pupil’s message?"
+    },
+    {
+      "phase": "response",
+      "question": 97,
+      "startFrame48k": 4693855,
+      "endFrame48k": 5077855,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5077855,
+      "endFrame48k": 5173855,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-20/groups/t20-g095/media/audio/formal-groups/test-20/t20-g095.ogg",
+      "pcmSamples": 5173855,
+      "pcmSha256": "91232dc6c42a15301ac7e20f8e0b5da4eb245b0a1f131419c2eef63b94082c98",
+      "decodedSamples": 5173855,
+      "leadingQuietSamples": 103363,
+      "trailingQuietSamples": 518595,
+      "bytes": 647765,
+      "sha256": "c6637cf96837b31cde529ab77da5b84b6783c1632351c15f17cb3751e9119f78",
+      "averageKbps": 48.1,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-20/groups/t20-g095/media/audio/practice-groups/test-20/t20-g095.ogg",
+      "pcmSamples": 2943600,
+      "pcmSha256": "1ad1ff78d3eeb6a302aa20269fb93fef0b5a0442994cca70d725864d5d45b28d",
+      "decodedSamples": 2943600,
+      "leadingQuietSamples": 102958,
+      "trailingQuietSamples": 112419,
+      "bytes": 481886,
+      "sha256": "5dc9c364e688160a8d213715774b232ae057427a4f5271a42a4eaee49c2b48d7",
+      "averageKbps": 62.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "(?<=hasn’t )read\\b(?= it yet)",
+        "<phoneme alphabet=\"ipa\" ph=\"rɛd\">read</phoneme>"
+      ]
+    ]
+  }
+}

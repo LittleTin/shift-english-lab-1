@@ -1,0 +1,217 @@
+{
+  "testId": "test-20",
+  "edition": "t20",
+  "lockVersion": "t20-q-lock-v2",
+  "questionLockCommit": "4303eef6d637c22422eb4784cb52c55a6d71a174",
+  "groupId": "t20-g071",
+  "questionNumbers": [
+    71,
+    72,
+    73
+  ],
+  "manuscript": {
+    "file": "authoring/test-20/recording/manuscript-071-100.json",
+    "sha256": "97fdcb0ca67b75d9daf31ad353b3cce58231f6998556eee3cb30562242711bbd"
+  },
+  "lockedGroupSource": "authoring/test-20/groups/t20-g071/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; 'read' (rɛd) in G025, G032, G068, G086 and G095, 'lead' (liːd) twice in G050 and once in its question stem, and 'wind' (wɪnd) in G086 carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "5affe8bb7340b64d74c4ac832a0ece94ff5e53b0ce7f3dd4cd608b828576ac34",
+      "wavSha256": "d6bc8daf465b0894a23b0f6189b28c654de94219b8956fa4e35af446d79962db",
+      "pcmSha256": "457d64e1c99847468cb1d669d9b06ab30cf77623ac577fa7c27b02c6c985faf2",
+      "samples": 4272600,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "310f5b76995749bc38a47b9e838e58c420e9e6e61c90973f72f1bf00a1587150",
+      "wavSha256": "5ddf03e895bdc74364369767f8e52f90288c51b48e3833c3284f294dca3bcade",
+      "pcmSha256": "d22c03ceaaa19aabea7e8ac327a5aae43323f01b432bd54df9323555d3f353a4",
+      "samples": 1111680,
+      "attempt": 1
+    },
+    "part-direction": {
+      "ssmlSha256": "349b29abfc380f11478116627dcbed1ef9781798a26a16cd9f6844e6bfeb2c98",
+      "wavSha256": "094404158f5b68545b71b5970613e910643347b65e896ed12cc62ab0b425a587",
+      "pcmSha256": "d37547f696f0ef8da2eb72a9af464581c013b1f970add630df3231f61b973538",
+      "samples": 543000,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "1ad9a7484bf7fe46d3202a1f22c545f84cd11465b9cf37633636a4e4039a42e2",
+      "wavSha256": "e3e8634fcb4d9844a39576a59a4b09371c576c5a59f7857c8e8aaf547bf5f11a",
+      "pcmSha256": "ed614b51b782b26d31657f6f8904fc46ab526553c408887069abe566e1cab601",
+      "samples": 220200,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      257230
+    ],
+    [
+      373459,
+      657697
+    ],
+    [
+      774043,
+      1111680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 4368600,
+      "pcmSha256": "457d64e1c99847468cb1d669d9b06ab30cf77623ac577fa7c27b02c6c985faf2",
+      "speechLeadFrames": 9880,
+      "speechTrailFrames": 39861
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 4368600,
+      "endFrame48k": 4464600,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "part-direction",
+      "startFrame48k": 96000,
+      "endFrame48k": 639000,
+      "pcmSha256": "d37547f696f0ef8da2eb72a9af464581c013b1f970add630df3231f61b973538",
+      "speechLeadFrames": 7136,
+      "speechTrailFrames": 39143,
+      "text": "Part Four. Listen to each talk and answer three questions about it. When a question refers to a graphic, use the talk and the information shown in the graphic."
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 639000,
+      "endFrame48k": 859200,
+      "pcmSha256": "ed614b51b782b26d31657f6f8904fc46ab526553c408887069abe566e1cab601",
+      "speechLeadFrames": 7404,
+      "speechTrailFrames": 39686,
+      "text": "Questions 71 through 73 refer to the following talk."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 859200,
+      "endFrame48k": 876000,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 876000,
+      "endFrame48k": 5148600,
+      "pcmSha256": "457d64e1c99847468cb1d669d9b06ab30cf77623ac577fa7c27b02c6c985faf2",
+      "speechLeadFrames": 9880,
+      "speechTrailFrames": 39861
+    },
+    {
+      "phase": "question-stem",
+      "question": 71,
+      "startFrame48k": 5148600,
+      "endFrame48k": 5405830,
+      "pcmSha256": "42e524c3c12075d7c58b7c52017eb4f1f305adadd2c4324277f8be74e596e766",
+      "speechLeadFrames": 6979,
+      "speechTrailFrames": 17533,
+      "text": "Number 71. Which introduction would be best supported by the briefing?"
+    },
+    {
+      "phase": "response",
+      "question": 71,
+      "startFrame48k": 5405830,
+      "endFrame48k": 5789830,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 72,
+      "startFrame48k": 5789830,
+      "endFrame48k": 6074068,
+      "pcmSha256": "7a1d4927f63dc901ff56f62b7f0ad20eaf137816ee5b9fbfdf8588a8b3c51c0d",
+      "speechLeadFrames": 17050,
+      "speechTrailFrames": 17154,
+      "text": "Number 72. What should the host clarify about the pool manager’s proposal?"
+    },
+    {
+      "phase": "response",
+      "question": 72,
+      "startFrame48k": 6074068,
+      "endFrame48k": 6458068,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 73,
+      "startFrame48k": 6458068,
+      "endFrame48k": 6795705,
+      "pcmSha256": "e3ee9ca6a2553ba68665a996aea56c6acaa4bdbe5f268dd5f74109406e5e0645",
+      "speechLeadFrames": 17088,
+      "speechTrailFrames": 39717,
+      "text": "Number 73. Which arrangement would make best use of both guests to answer the callers?"
+    },
+    {
+      "phase": "response",
+      "question": 73,
+      "startFrame48k": 6795705,
+      "endFrame48k": 7179705,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 7179705,
+      "endFrame48k": 7275705,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-20/groups/t20-g071/media/audio/formal-groups/test-20/t20-g071.ogg",
+      "pcmSamples": 7275705,
+      "pcmSha256": "a736abcfb43d9fc53681965cb73fc20d6d85d0118cc50ea4a4db1fd1b23b8178",
+      "decodedSamples": 7275705,
+      "leadingQuietSamples": 103085,
+      "trailingQuietSamples": 518703,
+      "bytes": 886674,
+      "sha256": "25c9db33e70557e6775b30194d72a3ea40383a794e80fb003790e0b26181d435",
+      "averageKbps": 46.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-20/groups/t20-g071/media/audio/practice-groups/test-20/t20-g071.ogg",
+      "pcmSamples": 4464600,
+      "pcmSha256": "1c84438bbc465d42a111098b7fe810955673727066fb0f2311837521a95c3dba",
+      "decodedSamples": 4464600,
+      "leadingQuietSamples": 105848,
+      "trailingQuietSamples": 135713,
+      "bytes": 633230,
+      "sha256": "deaf754b7b78caa2ce606e42b607aaa7b51d2c8e2746282a2f220d1f6b0a71fb",
+      "averageKbps": 54.5,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

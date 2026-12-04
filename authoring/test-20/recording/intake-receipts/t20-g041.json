@@ -1,0 +1,201 @@
+{
+  "testId": "test-20",
+  "edition": "t20",
+  "lockVersion": "t20-q-lock-v2",
+  "questionLockCommit": "4303eef6d637c22422eb4784cb52c55a6d71a174",
+  "groupId": "t20-g041",
+  "questionNumbers": [
+    41,
+    42,
+    43
+  ],
+  "manuscript": {
+    "file": "authoring/test-20/recording/manuscript-032-070.json",
+    "sha256": "2fa868a6466d21aeeddf40ea6c2ae52f9b00d86d4044d13953ed4052486807d4"
+  },
+  "lockedGroupSource": "authoring/test-20/groups/t20-g041/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; 'read' (rɛd) in G025, G032, G068, G086 and G095, 'lead' (liːd) twice in G050 and once in its question stem, and 'wind' (wɪnd) in G086 carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "4e79d1faacdf0b04b1aa67ce7899777564c4b6be68ff590a76ee450660e6115f",
+      "wavSha256": "e31823c799d41f873891dc5781246324bc71775551a714124080e708a095f176",
+      "pcmSha256": "dc27f727d4cf321046178d6b37b7bfaa0162d85e34c04a6e5d76be32e84906fa",
+      "samples": 2926399,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "72d0a4d85b75c1e84326d9c4588248048662b1bada64f15dbebc5da3ca16d24c",
+      "wavSha256": "fc66dfb605ab4a59acb63c57b08b18569706a2056a5b82f378e45272bcafb46c",
+      "pcmSha256": "77a5b664dd7df7553868bdf693324e90eaccba07ff7ed0c246d677c16d657074",
+      "samples": 1336680,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "c3d67e92a6905895c7190c5b218fe4d2e29799c43a79f4402d20e49135a2b509",
+      "wavSha256": "f40082ebcaa2438acfd6b2b3a9a5f66cde883b21c9554d25b66a632074e37d33",
+      "pcmSha256": "2be952784bfee2b88518919073ac55873ed192c396bb27ec5a850aaf0174d411",
+      "samples": 262800,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      351091
+    ],
+    [
+      467764,
+      846372
+    ],
+    [
+      963013,
+      1336680
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3022399,
+      "pcmSha256": "dc27f727d4cf321046178d6b37b7bfaa0162d85e34c04a6e5d76be32e84906fa",
+      "speechLeadFrames": 7125,
+      "speechTrailFrames": 42225
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3022399,
+      "endFrame48k": 3118399,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 358800,
+      "pcmSha256": "2be952784bfee2b88518919073ac55873ed192c396bb27ec5a850aaf0174d411",
+      "speechLeadFrames": 7369,
+      "speechTrailFrames": 39147,
+      "text": "Questions 41 through 43 refer to the following conversation and graphic."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 358800,
+      "endFrame48k": 375600,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 375600,
+      "endFrame48k": 3301999,
+      "pcmSha256": "dc27f727d4cf321046178d6b37b7bfaa0162d85e34c04a6e5d76be32e84906fa",
+      "speechLeadFrames": 7125,
+      "speechTrailFrames": 42225
+    },
+    {
+      "phase": "question-stem",
+      "question": 41,
+      "startFrame48k": 3301999,
+      "endFrame48k": 3653090,
+      "pcmSha256": "6fad6bea163cac265ccf7d6f669684a842e101bcf86b193696c2a9a312407f43",
+      "speechLeadFrames": 6882,
+      "speechTrailFrames": 17271,
+      "text": "Number 41. Look at the chart. Which pack should the speakers choose for the framed samples?"
+    },
+    {
+      "phase": "response",
+      "question": 41,
+      "startFrame48k": 3653090,
+      "endFrame48k": 4037090,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 42,
+      "startFrame48k": 4037090,
+      "endFrame48k": 4415698,
+      "pcmSha256": "e4b449466f7c87bc50d4f4c8a431a90e580f1c07f8d43cc75943a6adabc7e403",
+      "speechLeadFrames": 16958,
+      "speechTrailFrames": 17316,
+      "text": "Number 42. Look at the chart. Which pack would suit the way the fabric sets are stored and used?"
+    },
+    {
+      "phase": "response",
+      "question": 42,
+      "startFrame48k": 4415698,
+      "endFrame48k": 4799698,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 43,
+      "startFrame48k": 4799698,
+      "endFrame48k": 5173365,
+      "pcmSha256": "237b2064642a086745dfc4dc8632eb7dea8b48a9b4dd32455e8d4b6b5633170f",
+      "speechLeadFrames": 16929,
+      "speechTrailFrames": 38771,
+      "text": "Number 43. Why would the paper label be useful even though the framed samples can be seen through the top?"
+    },
+    {
+      "phase": "response",
+      "question": 43,
+      "startFrame48k": 5173365,
+      "endFrame48k": 5557365,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 5557365,
+      "endFrame48k": 5653365,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-20/groups/t20-g041/media/audio/formal-groups/test-20/t20-g041.ogg",
+      "pcmSamples": 5653365,
+      "pcmSha256": "68bcdddb11901480f8b52759a2038c280c842da4b3ac735f8e9e3a76d0d66c26",
+      "decodedSamples": 5653365,
+      "leadingQuietSamples": 103366,
+      "trailingQuietSamples": 518449,
+      "bytes": 677483,
+      "sha256": "843ad3cb5d4c15fe8daae194117cf958f612faa4c2043620adfa172d1da915dd",
+      "averageKbps": 46.0,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-20/groups/t20-g041/media/audio/practice-groups/test-20/t20-g041.ogg",
+      "pcmSamples": 3118399,
+      "pcmSha256": "354818cf64cd780ee568e0e53fd94310305831b9db2dd0a142e4c3cd2c3a0524",
+      "decodedSamples": 3118399,
+      "leadingQuietSamples": 103007,
+      "trailingQuietSamples": 137714,
+      "bytes": 465275,
+      "sha256": "e86c3fd6f1dfc6d9e3d576d663c26b2e2ac91f349a60fb67a8d29f909cd21cd5",
+      "averageKbps": 57.3,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}

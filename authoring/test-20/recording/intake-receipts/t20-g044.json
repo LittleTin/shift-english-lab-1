@@ -1,0 +1,201 @@
+{
+  "testId": "test-20",
+  "edition": "t20",
+  "lockVersion": "t20-q-lock-v2",
+  "questionLockCommit": "4303eef6d637c22422eb4784cb52c55a6d71a174",
+  "groupId": "t20-g044",
+  "questionNumbers": [
+    44,
+    45,
+    46
+  ],
+  "manuscript": {
+    "file": "authoring/test-20/recording/manuscript-032-070.json",
+    "sha256": "2fa868a6466d21aeeddf40ea6c2ae52f9b00d86d4044d13953ed4052486807d4"
+  },
+  "lockedGroupSource": "authoring/test-20/groups/t20-g044/group.json",
+  "status": "owner-delivered; pending media acceptance; not exam-locked, not releasable",
+  "method": {
+    "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
+    "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; 'read' (rɛd) in G025, G032, G068, G086 and G095, 'lead' (liːd) twice in G050 and once in its question stem, and 'wind' (wɪnd) in G086 carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
+    "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
+    "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
+    "encoder": "FFmpeg 7.1.1 libopus, mono 48 kHz, -b:a 56k",
+    "units": "48 kHz sample frames, start inclusive, end exclusive"
+  },
+  "sources": {
+    "shared": {
+      "ssmlSha256": "f2ce9d9b5b3bb00aedee7e431efb3e1ae29c9b176b55b9e727236dd43061b081",
+      "wavSha256": "aea88795e7b7d4ce6a03103422f7275027c931bc68e569192ff582e8f37b4edf",
+      "pcmSha256": "aabec6d928a0115b66d21282023fa9f0b0d7b49d0e123770117c284e911d4c95",
+      "samples": 3469200,
+      "attempt": 1
+    },
+    "stems": {
+      "ssmlSha256": "d577b609512eae600668f6564ecf692f50e9dab596bc9ae95b37c72c2674593e",
+      "wavSha256": "b25f5e79db4b5b2343da8fd662fed9d0c0a916ed7d3a21a7627b9c281bfdbe1d",
+      "pcmSha256": "c4d7cdb76b22db1e97c76a247bee2a3ba74c9e6ad2d2428155326cac255bc3f3",
+      "samples": 1784880,
+      "attempt": 1
+    },
+    "group-range": {
+      "ssmlSha256": "27fef432a42faf26a772d0edcbbcaceea5e053f20bb065e60e74f622d8bc0aff",
+      "wavSha256": "0822b7058424189b5d9c743ce1de93699c039f83dd08c2844577c3b87fdd45ce",
+      "pcmSha256": "99a3c4170d246b67604ee7087a9d88779a40b4b8d0c42162f6badbf7a622ed64",
+      "samples": 234600,
+      "attempt": 1
+    }
+  },
+  "stemCutsInRender48k": [
+    [
+      0,
+      331205
+    ],
+    [
+      447265,
+      1057990
+    ],
+    [
+      1174701,
+      1784880
+    ]
+  ],
+  "practicePhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 96000,
+      "endFrame48k": 3565200,
+      "pcmSha256": "aabec6d928a0115b66d21282023fa9f0b0d7b49d0e123770117c284e911d4c95",
+      "speechLeadFrames": 7153,
+      "speechTrailFrames": 41421
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 3565200,
+      "endFrame48k": 3661200,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "formalPhases": [
+    {
+      "phase": "edge-lead",
+      "startFrame48k": 0,
+      "endFrame48k": 96000,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    },
+    {
+      "phase": "group-range",
+      "startFrame48k": 96000,
+      "endFrame48k": 330600,
+      "pcmSha256": "99a3c4170d246b67604ee7087a9d88779a40b4b8d0c42162f6badbf7a622ed64",
+      "speechLeadFrames": 7508,
+      "speechTrailFrames": 38635,
+      "text": "Questions 44 through 46 refer to the following conversation."
+    },
+    {
+      "phase": "cue-gap",
+      "startFrame48k": 330600,
+      "endFrame48k": 347400,
+      "pcmSha256": "c84915d58f2cde58af67d9d2d689c93f08b991e0d041e77444a8d5162e2942a5"
+    },
+    {
+      "phase": "shared",
+      "startFrame48k": 347400,
+      "endFrame48k": 3816600,
+      "pcmSha256": "aabec6d928a0115b66d21282023fa9f0b0d7b49d0e123770117c284e911d4c95",
+      "speechLeadFrames": 7153,
+      "speechTrailFrames": 41421
+    },
+    {
+      "phase": "question-stem",
+      "question": 44,
+      "startFrame48k": 3816600,
+      "endFrame48k": 4147805,
+      "pcmSha256": "ac0eb47c1d9b60d37a2048a6d74f15a832129a63fdb68fcf8aee285a8ecab94f",
+      "speechLeadFrames": 7051,
+      "speechTrailFrames": 17373,
+      "text": "Number 44. Which arrangement would let both pairs play at Table Four while getting help with the rules?"
+    },
+    {
+      "phase": "response",
+      "question": 44,
+      "startFrame48k": 4147805,
+      "endFrame48k": 4531805,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 45,
+      "startFrame48k": 4531805,
+      "endFrame48k": 5142530,
+      "pcmSha256": "71535d3574d8004eaea06d42cdb58b7c016782f15351dfa93f91b333efbba78f",
+      "speechLeadFrames": 17041,
+      "speechTrailFrames": 16896,
+      "text": "Number 45. Leo is listed as the first player for his pair. Raj offers him the far chair so that he can see the tiles better. What can Leo expect if he takes it?"
+    },
+    {
+      "phase": "response",
+      "question": 45,
+      "startFrame48k": 5142530,
+      "endFrame48k": 5526530,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "question-stem",
+      "question": 46,
+      "startFrame48k": 5526530,
+      "endFrame48k": 6136709,
+      "pcmSha256": "4036eebe2fb9830f5b21a33a348fbd6acf23dade8f55d664712072328f5dab9c",
+      "speechLeadFrames": 17048,
+      "speechTrailFrames": 38871,
+      "text": "Number 46. Just after the welcome, a walk-in asks for one of the places at Table Four. Raj and Leo have not arrived yet. What should the volunteer do?"
+    },
+    {
+      "phase": "response",
+      "question": 46,
+      "startFrame48k": 6136709,
+      "endFrame48k": 6520709,
+      "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+    },
+    {
+      "phase": "edge-tail",
+      "startFrame48k": 6520709,
+      "endFrame48k": 6616709,
+      "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
+    }
+  ],
+  "media": {
+    "formal": {
+      "path": "authoring/test-20/groups/t20-g044/media/audio/formal-groups/test-20/t20-g044.ogg",
+      "pcmSamples": 6616709,
+      "pcmSha256": "64099d819fcf4d26cd1f88490e98cedfda561fa1a29e98d42e7664d2ce4777f9",
+      "decodedSamples": 6616709,
+      "leadingQuietSamples": 103423,
+      "trailingQuietSamples": 518552,
+      "bytes": 738465,
+      "sha256": "57999068bd4e692c40f15a86f45db0ef11951ae2f5242bf67476dc989d2f1abc",
+      "averageKbps": 42.9,
+      "maxAbsInZeroPhasesDecoded": 0
+    },
+    "practice": {
+      "path": "authoring/test-20/groups/t20-g044/media/audio/practice-groups/test-20/t20-g044.ogg",
+      "pcmSamples": 3661200,
+      "pcmSha256": "4cdb40fd6c096e54b72c279405bd109b075bb1f04fb73f485a8aa9a72ad2731c",
+      "decodedSamples": 3661200,
+      "leadingQuietSamples": 101565,
+      "trailingQuietSamples": 137014,
+      "bytes": 475112,
+      "sha256": "cbffb3981a788efd51d4226bcba50e3490174d9ca1b6842e89d1940defd28b06",
+      "averageKbps": 49.8,
+      "maxAbsInZeroPhasesDecoded": 0
+    }
+  }
+}
