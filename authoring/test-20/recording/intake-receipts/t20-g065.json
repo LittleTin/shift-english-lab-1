@@ -18,7 +18,7 @@
   "method": {
     "provider": "Azure Speech F0 (eastus) REST, riff-48khz-16bit-mono-pcm; owner-confirmed free tier; each request at most three attempts",
     "producedBy": "Claude, on the owner's instruction, from the locked manuscripts only",
-    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; 'read' (rɛd) in G025, G032, G068, G086 and G095, 'lead' (liːd) twice in G050 and once in its question stem, and 'wind' (wɪnd) in G086 carry one phoneme element each so they are not read as the other homograph; no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
+    "sharedSsml": "Shared speech: consecutive rows of one voice share a voice element; each row's gapAfterFrames48k (16800 for every non-last row) becomes a 350 ms break inside that row's voice; no break after the last row; xml:lang of the first row. Part 2 option letters carry say-as characters markup (letters unchanged) so they are not read as the article; G065 'pads' carries a phoneme element (pædz) followed by a 120 ms break so the vowel and voiced ending are clear (re-render v2 chosen by dot's blind ASR comparison; Claude's ruling); no word changed. Checked before synthesis: break count = rows - 1 in all 54 groups, voice order and row text match the manuscripts.",
     "stems": "One en-US-AriaNeural render of the group's question-stem lines with 2230 ms breaks; each split keeps 350 ms of the break on both sides.",
     "formalLines": "Each opening, part direction, range line, question number, example feedback and closing is one plain en-US-AriaNeural render used whole; the unscored example statements are one Aria render with 550 ms breaks, split at its long pauses and each trimmed to its speech (50 ms before, 100 ms after), because the manuscript sets cue-gaps between them.",
     "assembly": "Practice and formal follow the manuscript lists exactly; zero phases use the listed frames48k; markers are zero-length positions; formal and practice share the same shared-speech PCM.",
@@ -27,10 +27,10 @@
   },
   "sources": {
     "shared": {
-      "ssmlSha256": "467c5f210e31e2c68604e6b4c16fb84b55af8fc86f5489f22307221b0624a790",
-      "wavSha256": "5ec6c28a5a5204ddb1b948b9f8b13070a0649ee20e050bc7b526a26d59c3b5d0",
-      "pcmSha256": "bb50b2c3369a0496d26cbda6cf6e791686063966b90ad1b9b26bcf40056c5112",
-      "samples": 3967200,
+      "ssmlSha256": "d43c837153248ac83cf1957a0106974a316cab0a7cdcf552a1b7601b8a5ac508",
+      "wavSha256": "97d204ea990ec58d4040c5cdda8d18105d56c07e5a183d07ea9a9215b735d3ca",
+      "pcmSha256": "3c5977384ee447a010567c58be429e836a03ea9cfd401d71f9cd43e587bd364c",
+      "samples": 3981960,
       "attempt": 1
     },
     "stems": {
@@ -72,15 +72,15 @@
     {
       "phase": "shared",
       "startFrame48k": 96000,
-      "endFrame48k": 4063200,
-      "pcmSha256": "bb50b2c3369a0496d26cbda6cf6e791686063966b90ad1b9b26bcf40056c5112",
+      "endFrame48k": 4077960,
+      "pcmSha256": "3c5977384ee447a010567c58be429e836a03ea9cfd401d71f9cd43e587bd364c",
       "speechLeadFrames": 7347,
       "speechTrailFrames": 41245
     },
     {
       "phase": "edge-tail",
-      "startFrame48k": 4063200,
-      "endFrame48k": 4159200,
+      "startFrame48k": 4077960,
+      "endFrame48k": 4173960,
       "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
     }
   ],
@@ -109,16 +109,16 @@
     {
       "phase": "shared",
       "startFrame48k": 387600,
-      "endFrame48k": 4354800,
-      "pcmSha256": "bb50b2c3369a0496d26cbda6cf6e791686063966b90ad1b9b26bcf40056c5112",
+      "endFrame48k": 4369560,
+      "pcmSha256": "3c5977384ee447a010567c58be429e836a03ea9cfd401d71f9cd43e587bd364c",
       "speechLeadFrames": 7347,
       "speechTrailFrames": 41245
     },
     {
       "phase": "question-stem",
       "question": 65,
-      "startFrame48k": 4354800,
-      "endFrame48k": 4689598,
+      "startFrame48k": 4369560,
+      "endFrame48k": 4704358,
       "pcmSha256": "062413b10f40a98fa7cae0f8865e1c182b1c862856e43adde1492b020177fec9",
       "speechLeadFrames": 7001,
       "speechTrailFrames": 16976,
@@ -127,15 +127,15 @@
     {
       "phase": "response",
       "question": 65,
-      "startFrame48k": 4689598,
-      "endFrame48k": 5073598,
+      "startFrame48k": 4704358,
+      "endFrame48k": 5088358,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "question-stem",
       "question": 66,
-      "startFrame48k": 5073598,
-      "endFrame48k": 5334446,
+      "startFrame48k": 5088358,
+      "endFrame48k": 5349206,
       "pcmSha256": "af14037c63b65d610c44e46c24f2c05f6e1a1a277ff5ec389697c5be6381eec1",
       "speechLeadFrames": 17791,
       "speechTrailFrames": 17099,
@@ -144,15 +144,15 @@
     {
       "phase": "response",
       "question": 66,
-      "startFrame48k": 5334446,
-      "endFrame48k": 5718446,
+      "startFrame48k": 5349206,
+      "endFrame48k": 5733206,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "question-stem",
       "question": 67,
-      "startFrame48k": 5718446,
-      "endFrame48k": 6010561,
+      "startFrame48k": 5733206,
+      "endFrame48k": 6025321,
       "pcmSha256": "40f328a122a3ad9bb3bf4a4e9ea06f89982c81523849b02f76aa7dbc3d4f04d5",
       "speechLeadFrames": 16984,
       "speechTrailFrames": 38609,
@@ -161,41 +161,61 @@
     {
       "phase": "response",
       "question": 67,
-      "startFrame48k": 6010561,
-      "endFrame48k": 6394561,
+      "startFrame48k": 6025321,
+      "endFrame48k": 6409321,
       "pcmSha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
     },
     {
       "phase": "edge-tail",
-      "startFrame48k": 6394561,
-      "endFrame48k": 6490561,
+      "startFrame48k": 6409321,
+      "endFrame48k": 6505321,
       "pcmSha256": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5"
     }
   ],
   "media": {
     "formal": {
       "path": "authoring/test-20/groups/t20-g065/media/audio/formal-groups/test-20/t20-g065.ogg",
-      "pcmSamples": 6490561,
-      "pcmSha256": "7ccf004886ff4193273de56c3d3395dd7e66e32a45c9889e8b0cfa863f02c477",
-      "decodedSamples": 6490561,
+      "pcmSamples": 6505321,
+      "pcmSha256": "dd1a0d52922618fe98a8826cb6e56acb7cdf12c673fc62da926581be6f0602ec",
+      "decodedSamples": 6505321,
       "leadingQuietSamples": 103367,
       "trailingQuietSamples": 518539,
-      "bytes": 733932,
-      "sha256": "506d04aeb600b13da4005ddfdd1052fe46dfa67c947ce6546b62d44ac6d6f9d5",
-      "averageKbps": 43.4,
+      "bytes": 737439,
+      "sha256": "054ddef825ff0485042d5ac1170d603645d0d2b9d2d79afe6f87885808213994",
+      "averageKbps": 43.5,
       "maxAbsInZeroPhasesDecoded": 0
     },
     "practice": {
       "path": "authoring/test-20/groups/t20-g065/media/audio/practice-groups/test-20/t20-g065.ogg",
-      "pcmSamples": 4159200,
-      "pcmSha256": "4363bfa6a67145d39471b57fe2f95ff71526cc88c7c50676b45198916d5faa8f",
-      "decodedSamples": 4159200,
+      "pcmSamples": 4173960,
+      "pcmSha256": "2e969a1bc6cba99b4e027034554bc32246e9bd5d1179ab206166ea36363caadc",
+      "decodedSamples": 4173960,
       "leadingQuietSamples": 103068,
-      "trailingQuietSamples": 137042,
-      "bytes": 559563,
-      "sha256": "532f0926eaa99700dd81b10864d1d56a6d7451a2ac50db4d722e299818acbd5d",
-      "averageKbps": 51.7,
+      "trailingQuietSamples": 136875,
+      "bytes": 560567,
+      "sha256": "460cd9da20f23027b51494f09392a254c85cac936e79879d51580732233be531",
+      "averageKbps": 51.6,
       "maxAbsInZeroPhasesDecoded": 0
+    }
+  },
+  "pronunciationHints": {
+    "note": "SSML markup only; the locked words are unchanged",
+    "shared": [
+      [
+        "(?<=wash the )pads\\b",
+        "<phoneme alphabet=\"ipa\" ph=\"pædz\">pads</phoneme><break time=\"120ms\"/>"
+      ]
+    ]
+  },
+  "replaces": {
+    "deliveryCommit": "2c754fa211605b0c2b8c58a39e3ad08fd73e3b9d",
+    "formal": {
+      "sha256": "506d04aeb600b13da4005ddfdd1052fe46dfa67c947ce6546b62d44ac6d6f9d5",
+      "pcmSha256": "7ccf004886ff4193273de56c3d3395dd7e66e32a45c9889e8b0cfa863f02c477"
+    },
+    "practice": {
+      "sha256": "532f0926eaa99700dd81b10864d1d56a6d7451a2ac50db4d722e299818acbd5d",
+      "pcmSha256": "4363bfa6a67145d39471b57fe2f95ff71526cc88c7c50676b45198916d5faa8f"
     }
   }
 }
