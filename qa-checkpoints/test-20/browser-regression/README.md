@@ -1,6 +1,8 @@
 # Test 20 · Private browser test on the Test 19 release commit
 
-Build pin: main 538687059ffab8a3c6357a683730ef26cc83c441, original Test 20 media 2c754fa211605b0c2b8c58a39e3ad08fd73e3b9d, locked questions t20-q-lock-v2 at 4303eef6d637c22422eb4784cb52c55a6d71a174. The Test 20 build is provisional while G065/Q065 ("pads") awaits audio adjudication; no Exam Lock/Pages release. If a retake changes aggregate formal time, retain original build attribution and rerun affected checks on the replacement. Do not start a second 75-min test solely because an unrelated group changes; compare player, Reading questions/deadline, and final group before carrying results forward.
+> **Current G065 retake:** use [the updated pinned build and scoped retest](README-retake-d2917f68.md). Keep the original 2c754fa2 run under its original provenance.
+
+Original build pin: main 538687059ffab8a3c6357a683730ef26cc83c441, original Test 20 media 2c754fa211605b0c2b8c58a39e3ad08fd73e3b9d, locked questions t20-q-lock-v2 at 4303eef6d637c22422eb4784cb52c55a6d71a174. The Test 20 build is provisional while G065/Q065 ("pads") awaits audio adjudication; no Exam Lock/Pages release. If a retake changes aggregate formal time, retain original build attribution and rerun affected checks on the replacement. Do not start a second 75-min test solely because an unrelated group changes; compare player, Reading questions/deadline, and final group before carrying results forward.
 
 ```sh
 python qa-checkpoints/test-20/browser-regression/build.py --repo . --out ./test-20-private
